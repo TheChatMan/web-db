@@ -4,6 +4,7 @@ import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
 import ShareActions from "./ShareActions.astro";
 import VerifiedStamp from "./VerifiedStamp.astro";
+import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { mapClasses } from "../lib/classes.mjs";
 import { GROUP_ORDER, ORDINANCE_FIELD, httpUrl, slugify } from "../lib/rules.mjs";
@@ -102,7 +103,8 @@ const payload = {
 <details class="how" id="how-to-tell">
   <summary>How to tell your class</summary>
   <p>Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.</p>
-  <p>Class 2: may have a physical throttle, up to 20 mph. Some municipalities may require the throttle to be removed.</p>
+  <p>{CLASS_2_STATUTE}</p>
+  <p class="muted">{CLASS_2_LOCAL_NOTE}</p>
   <p>Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph.</p>
   <p><a href="https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph">Wis. Stat. 340.01(15ph)</a></p>
 </details>

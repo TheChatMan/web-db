@@ -76,7 +76,7 @@ const changelog = await readJson("changelog.json");
 const mapData = await readJson("county-paths.json");
 
 const snapshots = [
-  ["counties.json", counties, 72, "fb3213e008f36b80119e3ee7be30de7857e291fb618405a991a5f473eb90d15b"],
+  ["counties.json", counties, 72, "3fc402911c204cb71101e0666aee35efdc7e2be7700c9b86b268764ad2472ab2"],
   ["rules.json", rules, 227, "8bc03ef65795c10e14ccaa30dde95e5c7823c50b7fbb617df2c4adb68e60f9d3"],
   ["sources.json", sources, 180, "3f5b41e06057047faeb7fb0e3f5f0e57ff68c1b20aa75bf1b7ac761d6d46254d"],
   ["changelog.json", changelog, 100, "e1e6222c98ae28d5502fba1a3cd2e565dd1fe13153a9cd7da700f1530210f8f1"],

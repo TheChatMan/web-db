@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "validate": "node scripts/validate-data.mjs",
+    "validate": "node scripts/validate-data.mjs && node --test tests/headlines.check.mjs",
     "contrast": "python3 design/contrast.py",
     "prebuild": "node scripts/validate-data.mjs && python3 design/contrast.py && node scripts/generate-assets.mjs",
     "build": "astro build && node scripts/generate-sw.mjs && node scripts/validate-data.mjs --dist && node scripts/check-budget.mjs",
