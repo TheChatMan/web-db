@@ -1,76 +1,136 @@
 ---
 import "../styles/global.css";
+import { ogImagePath, SITE } from "../lib/paths.mjs";
 
 const {
   title,
   description,
   canonicalPath,
+  pagePath = canonicalPath,
+  robots = "",
+  ogAlt = description,
+  jsonLd = "",
+  active = "",
+  place = "",
   scripts = [],
 } = Astro.props;
 
-const canonical = new URL(canonicalPath, Astro.site).href;
-const og = new URL("/og.png", Astro.site).href;
-const home = canonicalPath === "/";
+const canonical = new URL(canonicalPath, Astro.site || SITE).href;
+const pageUrl = new URL(pagePath, Astro.site || SITE).href;
+const imagePath = ogImagePath(pagePath);
+const image = new URL(imagePath, Astro.site || SITE).href;
+const nav = [
+  ["home", "/", "Home"],
+  ["map", "/wi/", "Map"],
+  ["counties", "/wi/#counties", "Counties"],
+  ["verify", "/how-we-verify/", "How we verify"],
+  ["pro", "/pro/", "E-Bike Rules Pro"],
+];
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class="t-a" data-state="wi" data-mode="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline src="/scripts/mode-boot.js"></script>
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {robots === "noindex" && <meta name="robots" content="noindex, follow" />}
+    {robots === "bots" && (
+      <>
+        <meta name="googlebot" content="noindex, follow" />
+        <meta name="bingbot" content="noindex, follow" />
+        <meta name="duckduckbot" content="noindex, follow" />
+        <meta name="archive.org_bot" content="noindex, follow" />
+      </>
+    )}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" href="/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; connect-src 'self' https://formsubmit.co; form-action https://formsubmit.co; img-src 'self' data:;"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action https://formsubmit.co; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'"
     />
-    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#203731" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={og} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    {jsonLd && <script type="application/ld+json" is:inline set:html={jsonLd} />}
     {scripts.map((src) => <script is:inline src={src} defer />)}
+    <script is:inline src="/scripts/mode.js" defer></script>
+    <script is:inline src="/scripts/register-sw.js" defer></script>
   </head>
-  <body>
+  <body data-state="wi" data-place={place || undefined}>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap">
-        <a class="brand" href="/">
-          <svg viewBox="0 0 32 32" aria-hidden="true">
-            <rect width="32" height="32" rx="8" fill="#0b4f42"></rect>
-            <path d="M8 22.5c2.2-6 4.2-9 8-9s5.8 3 8 9" fill="none" stroke="#f4fffb" stroke-width="2"></path>
-            <circle cx="16" cy="11" r="2.2" fill="#f4fffb"></circle>
-          </svg>
-          WEB Db
-        </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="/" aria-current={home ? "page" : undefined}>Counties</a>
-          <a href="/state/" aria-current={canonicalPath === "/state/" ? "page" : undefined}>State rules</a>
-          <a href="/how-we-verify/" aria-current={canonicalPath === "/how-we-verify/" ? "page" : undefined}>How we verify</a>
-          <a href="/report-error/" aria-current={canonicalPath.startsWith("/report-error") ? "page" : undefined}>Report an error</a>
-        </nav>
+    <header class="top">
+      <a class="logo" href="/" aria-current={active === "home" ? "page" : undefined}>
+        <span class="lg-m" aria-hidden="true">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M13.5 2L5 13.5h6L10 22l9-12h-6.2z" fill="currentColor"></path></svg>
+        </span>
+        <span class="lg-t"><b>WEB Db</b></span>
+      </a>
+      <nav class="dnav" aria-label="Primary">
+        {nav.map(([key, href, label]) => (
+          <a href={href} class={active === key ? "on" : undefined} aria-current={active === key ? "page" : undefined}>
+            {label}
+            {key === "pro" && <span class="soon">Coming soon</span>}
+          </a>
+        ))}
+      </nav>
+      <div class="hact">
+        <button type="button" class="icb" id="mode-toggle" aria-label="Dark mode" aria-pressed="false">
+          <svg class="ic icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z" fill="currentColor"></path></svg>
+          <svg class="ic icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"></circle></svg>
+        </button>
       </div>
     </header>
-    <main id="main" class="wrap">
-      <slot />
-    </main>
-    <footer class="site-footer">
-      <div class="wrap">
-        <p><a href="https://chatman.solutions">A Chatman.Solutions project</a></p>
+    <div class="screen">
+      <main id="main">
+        <slot />
+      </main>
+      <footer class="foot">
+        <span>Official posted signs and the source control. Not legal advice.</span>
+        <span>
+          <a href="https://chatman.solutions">A Chatman.Solutions project</a>
+          {" · "}
+          <a href="/support/">Support</a>
+        </span>
+        <div class="update" id="update-banner" hidden>
+          <p>New rules available. Refresh.</p>
+          <button type="button" id="update-refresh">Refresh</button>
+        </div>
         <nav class="nav" aria-label="Footer">
+          <a href="/how-we-verify/">How we verify</a>
           <a href="/sources/">Sources</a>
           <a href="/changelog/">Changelog</a>
-          <a href="/support/">Support the build</a>
+          <a href="/contributors/">Contributors</a>
+          <a href="/report-error/">Report a change</a>
           <a href="/about/">About</a>
         </nav>
-      </div>
-    </footer>
+      </footer>
+    </div>
+    <nav class="tabbar" aria-label="Sections">
+      <a href="/" class={active === "home" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Home</span></a>
+      <a href="/wi/" class={active === "map" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2.1"></path></svg><span>Map</span></a>
+      <a href="/wi/#counties" class={active === "counties" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></svg><span>Counties</span></a>
+      <a href="/report-error/" class={active === "report" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h12l-2.5 4L18 13H6" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Report</span></a>
+    </nav>
   </body>
 </html>
+
+<style is:global>
+  html[data-mode="light"] .icon-sun { display: none; }
+  html[data-mode="dark"] .icon-moon { display: none; }
+</style>

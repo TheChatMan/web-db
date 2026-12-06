@@ -1,0 +1,64 @@
+---
+import Base from "../layouts/Base.astro";
+import ShareActions from "../components/ShareActions.astro";
+import StateTiles from "../components/StateTiles.astro";
+import { formatDate } from "../lib/format.mjs";
+import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
+import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
+
+const totals = verifiedTotals();
+const pct = Math.round((totals.verified / totals.total) * 100);
+const title = "Wisconsin first. 49 to go. | WEB Db";
+const description = `${totals.verified} of ${totals.total} Wisconsin counties have verified e-bike rules. The other states are still planned.`;
+const url = new URL("/progress/", Astro.site).href;
+const milestones = [25, 50, 75, 100];
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath="/progress/"
+  ogAlt={`Wisconsin first. 49 states to go. ${totals.verified} of ${totals.total} counties verified.`}
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: "Progress", url },
+    ]),
+    webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+  ])}
+  active="map"
+  scripts={["/scripts/share-boot.js"]}
+>
+  <div class="page gs">
+    <p class="eyebrow">Progress map</p>
+    <h1>Wisconsin first. 49 to go.</h1>
+    <p>Every state gets its own checked rules, one county at a time. Wisconsin is live. The next state is chosen from rider requests.</p>
+    <StateTiles />
+    <p class="big3"><b>{totals.verified}</b> of {totals.total} Wisconsin counties verified</p>
+    <svg class="prog-svg" viewBox="0 0 100 8" role="img" aria-label={`${totals.verified} of ${totals.total} counties verified`}>
+      <rect width="100" height="8" rx="4" fill="var(--surf2)"></rect>
+      <rect width={pct} height="8" rx="4" fill="var(--st-accent)"></rect>
+    </svg>
+    <ul class="milestones">
+      {milestones.map((mark) => (
+        <li class={pct >= mark ? "got" : ""}>
+          <b>{mark}%</b>
+          <span>{pct >= mark ? "Reached" : "Not yet"}. {mark}% of Wisconsin counties verified.</span>
+        </li>
+      ))}
+    </ul>
+    <ShareActions payload={{
+      kind: "progress",
+      headline: "49 to go",
+      place: "Wisconsin first",
+      title: "Wisconsin first. 49 to go.",
+      text: `Wisconsin first. 49 to go. ${totals.verified} of ${totals.total} counties verified. Check yours:`,
+      url,
+      status: "ok",
+      stamp: "Checked",
+      date: formatDate(snapshotDate()),
+    }} />
+    <p><a class="btn ghost" href="/report-error/?request=state">Request my state</a></p>
+    <p class="muted">No sign-up. Request my state opens a short form. No email is required.</p>
+  </div>
+</Base>

@@ -1,47 +1,57 @@
 ---
-import Chip from "./Chip.astro";
+import Icon from "./Icon.astro";
+import VerifiedStamp from "./VerifiedStamp.astro";
 import { sources } from "../lib/data.mjs";
 import { mapClasses } from "../lib/classes.mjs";
 import { formatDate } from "../lib/format.mjs";
+import { creditForRule, handleLabel } from "../lib/place.mjs";
 import { sourceMode } from "../lib/rules.mjs";
 import { verdict } from "../lib/status.mjs";
 
-const { rule } = Astro.props;
+const { rule, countySlug = "", hidden = false } = Astro.props;
 const mapped = mapClasses(rule.applies_to);
 const kind = verdict(rule.allowed);
 const source = sourceMode(rule);
-const verified = formatDate(rule.last_verified_date);
-const effective = formatDate(rule.effective_date);
+const credit = creditForRule(rule.rule_id);
+const icon = kind === "yes" ? "ok" : kind === "no" ? "no" : "cond";
+const tone = kind === "yes" ? "ok" : kind === "no" ? "no" : "cond";
 const recordIndex = source.type === "link"
   ? sources.findIndex((item) => String(item.url || "").trim() === source.url)
   : -1;
 const record = recordIndex >= 0 ? sources[recordIndex] : null;
+const report = `/report-error/?county=${countySlug}&rule=${rule.rule_id}`;
 ---
 
-<article class="rule" data-rule data-classes={mapped.ids.join(" ")} id={rule.rule_id}>
-  <h3>{rule.jurisdiction_name}</h3>
-  <p class="meta">{rule.location_type}</p>
-  <p><Chip kind={kind} /> <span>As recorded: {rule.allowed}</span></p>
-  <p>{rule.rule_summary}</p>
-  {rule.conditions && <p><strong>Conditions.</strong> {rule.conditions}</p>}
-  <p class="applies">
-    Applies to: {rule.applies_to}
-    {!mapped.confident && " (shown for every class; the source text does not name one)"}
-  </p>
-  <p>Citation: <span class="citation" data-citation>{rule.citation}</span></p>
-  {source.type === "link" ? (
-    <p>
-      <a class="source-link" data-source-link href={source.url}>
-        {record ? record.source_name : `Read source for ${rule.rule_id}`}
-      </a>
-      {record && (
-        <a class="source-link" href={`/sources/#source-${recordIndex}`}>In the source list</a>
-      )}
+<article class={`rule st-${tone}`} data-rule data-classes={mapped.ids.join(" ")} id={rule.rule_id} hidden={hidden}>
+  <div class="r-ic"><Icon name={icon} /></div>
+  <div class="r-b">
+    <div class="r-t"><b>{rule.jurisdiction_name}</b></div>
+    <p class="meta">{rule.location_type}</p>
+    <p>As recorded: {rule.allowed}</p>
+    <p>{rule.rule_summary}</p>
+    {rule.conditions && <p><strong>Conditions.</strong> {rule.conditions}</p>}
+    <p class="applies">
+      Applies to: {rule.applies_to}
+      {!mapped.confident && " (shown for every class; the source text does not name one)"}
     </p>
-  ) : (
-    <p data-source-onfile>Source: written statement from county staff, on file</p>
-  )}
-  <p>Verified {verified}</p>
-  {effective && <p>Effective {effective}</p>}
-  <p class="meta">{rule.rule_id}</p>
+    <div class="cite-strip">
+      <span class="cl">Source</span>
+      <span class="cite" data-citation>{rule.citation}</span>
+    </div>
+    <div class="r-foot">
+      <VerifiedStamp date={rule.last_verified_date} small />
+      {source.type === "link" ? (
+        <a class="source-link" data-source-link href={source.url}>
+          {record ? record.source_name : `Read source for ${rule.rule_id}`}
+        </a>
+      ) : (
+        <span data-source-onfile>Source: written statement from county staff, on file</span>
+      )}
+      {record && <a href={`/sources/#source-${recordIndex}`}>Source list</a>}
+      <a href={report}><Icon name="flag" small /> Report an error</a>
+    </div>
+    {rule.effective_date && <p class="meta">Effective {formatDate(rule.effective_date)}</p>}
+    {credit && <p>Verified with help from {handleLabel(credit.handle)}</p>}
+    <p class="meta">{rule.rule_id}</p>
+  </div>
 </article>

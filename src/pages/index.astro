@@ -1,59 +1,59 @@
 ---
 import Base from "../layouts/Base.astro";
 import ClassPicker from "../components/ClassPicker.astro";
-import CountyMap from "../components/CountyMap.astro";
-import { counties, searchBlob, verifiedCount } from "../lib/data.mjs";
-import { isPendingStatus, slugify } from "../lib/rules.mjs";
+import StateTiles from "../components/StateTiles.astro";
+import Icon from "../components/Icon.astro";
+import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
+import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
 
-const total = counties.length;
-const verified = verifiedCount();
-const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const description = "Look up Wisconsin e-bike rules by county, with the citation, the source, and the date each rule was last checked.";
+const totals = verifiedTotals();
+const title = "Can I ride here? Wisconsin e-bike rules | WEB Db";
+const description = "Look up Class 1, 2, and 3 e-bike rules for every Wisconsin county, with the citation, the source, and the date each rule was last checked.";
+const url = new URL("/", Astro.site).href;
+const graph = [
+  crumbList([{ name: "Home", url }]),
+  webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+  {
+    "@type": "WebSite",
+    name: "WEB Db",
+    url,
+    description,
+  },
+];
 ---
 
-<Base
-  title="WEB Db: Wisconsin e-bike rules"
-  description={description}
-  canonicalPath="/"
-  scripts={["/scripts/class.js", "/scripts/search.js"]}
->
-  <h1>Wisconsin e-bike rules, by county.</h1>
-  <p class="lede">
-    WEB Db is a free lookup for Class 1, Class 2, and Class 3 electric bicycles in Wisconsin.
-    Each rule names the citation, the source, and the day it was last checked.
-  </p>
-  <ClassPicker />
-  <div class="search">
-    <label for="county-search">Search counties, seats, and trail names</label>
-    <input id="county-search" type="search" autocomplete="off" enterkeyhint="search" />
-    <p id="search-status" class="muted" aria-live="polite"></p>
-  </div>
-  <noscript>
-    <p>JavaScript is off, so the full county list is below.</p>
-  </noscript>
-  <p class="tally">Counties verified: {verified} of {total}</p>
-  <h2>County status</h2>
-  <p class="prose">
-    Solid counties are verified. Hatched counties are pending verification.
-    The list under the map says the same thing in words. On a phone, swipe the map sideways or use the list.
-  </p>
-  <CountyMap />
-  <h2 id="counties">All counties</h2>
-  <ul class="county-list">
-    {rows.map((county) => {
-      const pending = isPendingStatus(county.research_status);
-      const status = pending ? "Pending verification" : "Verified";
-      return (
-        <li data-search-row data-terms={searchBlob(county)}>
-          <a href={`/county/${slugify(county.county_name)}/`} data-carry>
-            <span>
-              <span class="nm">{county.county_name}</span>
-              <span class="seat"> {county.county_seat}</span>
-            </span>
-            <span class={pending ? "status-pill pending" : "status-pill"}>{status}</span>
-          </a>
-        </li>
-      );
-    })}
-  </ul>
+<Base title={title} description={description} canonicalPath="/" jsonLd={jsonLd(graph)} active="home" scripts={["/scripts/search.js", "/scripts/picker.js"]}>
+  <section class="hero">
+    <div class="hero-in">
+      <p class="eyebrow">Wisconsin first. 49 to go.</p>
+      <h1>Can I ride<br />here?</h1>
+      <p class="sub">Pick your class. Search any trail or county. Get a plain answer with the source underneath.</p>
+      <form class="search" action="/wi/" method="get">
+        <label class="vh" for="county-search">Search a trail or county</label>
+        <div class="sbox">
+          <Icon name="search" />
+          <input id="county-search" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="County or trail" />
+          <button class="go" type="submit">Check</button>
+        </div>
+        <ul id="search-results" hidden></ul>
+        <p id="search-status" class="vh" aria-live="polite"></p>
+      </form>
+      <p class="lbl">Your e-bike class</p>
+      <ClassPicker current="1" />
+    </div>
+    <div class="hero-side">
+      <StateTiles />
+      <div class="stats">
+        <div><b>{totals.total}</b><span>counties</span></div>
+        <div><b>{totals.verified}</b><span>verified</span></div>
+        <div><b>{totals.pending}</b><span>pending</span></div>
+      </div>
+      <p class="cap"><a href="/wi/">Open the Wisconsin map</a></p>
+    </div>
+  </section>
+  <section class="below">
+    <p>State law is the baseline. Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} Wisconsin counties are verified.</p>
+    <p><a class="btn" href="/wi/">See the map</a> <a class="btn ghost" href="/wi/state-law/">State and DNR rules</a></p>
+  </section>
+  <noscript><p>JavaScript is off. The map lists every county.</p></noscript>
 </Base>

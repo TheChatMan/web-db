@@ -2,7 +2,9 @@
 
 WEB Db is a free lookup for Wisconsin e-bike rules. It is a Chatman.Solutions project.
 
-The site is a static Astro build. County pages, the state rules, and the status map are generated from the JSON snapshot in `data/`.
+The site is a static Astro build. County pages live at `/wi/{county}/`. State rules are at `/wi/state-law/`. The status map is `/wi/`. Pages are generated from the JSON snapshot in `data/`.
+
+Design notes are in `docs/DESIGN.md`. `satori` and `@resvg/resvg-js` draw the share cards at build time.
 
 ## Scripts
 

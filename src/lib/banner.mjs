@@ -1,0 +1,85 @@
+import { answerLine } from "./answers.mjs";
+import { mapClasses } from "./classes.mjs";
+import { isDecisive, verdict } from "./status.mjs";
+
+export function latestDate(rules) {
+  const dates = rules
+    .map((rule) => String(rule.last_verified_date || "").trim())
+    .filter((date) => /^\d{4}-\d{2}-\d{2}$/.test(date));
+  dates.sort();
+  return dates.at(-1) || "";
+}
+
+export function classBanner(classId, localRules, pending) {
+  const id = String(classId);
+  if (pending) {
+    const line = "Pending verification. This county is still being checked. No county answer is shown.";
+    return {
+      classId: id,
+      key: "pend",
+      headline: "Pending verification",
+      detail: "This county is still being checked. No county answer is shown.",
+      line,
+      answer: false,
+    };
+  }
+
+  const line = answerLine(id, localRules);
+  const detail = line.replace(/^Class \d: /, "").replace(/^Not sure: /, "");
+  if (id === "unsure") {
+    return {
+      classId: id,
+      key: "cond",
+      headline: "Every rule below",
+      detail,
+      line,
+      answer: true,
+    };
+  }
+
+  const wanted = Number(id);
+  const applicable = localRules.filter((rule) => mapClasses(rule.applies_to).ids.includes(wanted));
+  const kinds = new Set(
+    applicable.map((rule) => verdict(rule.allowed)).filter((kind) => isDecisive(kind)),
+  );
+
+  let key = "cond";
+  let headline = "Read the rules";
+  if (!kinds.size) {
+    headline = "No clear local yes or no";
+  } else if (kinds.size === 1 && kinds.has("yes")) {
+    key = "ok";
+    headline = "Yes";
+  } else if (kinds.size === 1 && kinds.has("no")) {
+    key = "no";
+    headline = "No";
+  } else if (kinds.has("yes") && kinds.has("no")) {
+    headline = "Mixed";
+  } else if (kinds.has("no")) {
+    key = "no";
+    headline = "No";
+  } else if (kinds.size === 1 && kinds.has("default")) {
+    headline = "State law applies";
+  } else if (kinds.size === 1 && kinds.has("qualified")) {
+    headline = "See the conditions";
+  } else {
+    headline = "Yes, with limits";
+  }
+
+  return { classId: id, key, headline, detail, line, answer: true };
+}
+
+export function overallStatus(banners, pending) {
+  if (pending) return { key: "pend", label: "Pending verification" };
+  const keys = banners.map((banner) => banner.key);
+  if (keys.every((key) => key === "ok")) return { key: "ok", label: "Yes" };
+  if (keys.every((key) => key === "no")) return { key: "no", label: "No" };
+  return { key: "cond", label: "Mixed: check your class" };
+}
+
+export const STATUS_WORD = {
+  ok: "Yes",
+  cond: "Yes, with limits",
+  no: "No",
+  pend: "Pending",
+};

@@ -3,6 +3,7 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import { join, relative } from "node:path";
 import { mapClasses } from "../src/lib/classes.mjs";
 import { answerLine } from "../src/lib/answers.mjs";
+import { classBanner } from "../src/lib/banner.mjs";
 import {
   GROUP_ORDER,
   ON_FILE_IDS,
@@ -171,9 +172,16 @@ if (email.test(blob)) fail("email address found in data");
 if (phone.test(blob)) fail("phone number found in data");
 
 if (mapData.counties?.length !== 72) fail("county map does not have 72 shapes");
+const simpleMap = await readJson("wi-counties-s.json");
+if (simpleMap.counties?.length !== 72) fail("simplified county map does not have 72 shapes");
+const simpleFips = new Set((simpleMap.counties || []).map((row) => row[0]));
+if (simpleFips.size !== 72) fail("simplified county map has duplicate shapes");
 const fips = new Set(counties.map((county) => county.fips_code));
 for (const shape of mapData.counties || []) {
   if (!fips.has(shape.fips)) fail(`map fips ${shape.fips} is not a county`);
+}
+for (const code of simpleFips) {
+  if (!fips.has(code)) fail(`simplified map fips ${code} is not a county`);
 }
 
 const textFiles = [
@@ -250,18 +258,40 @@ if (checkDist) {
   }
   for (const short of PENDING_SHORT) {
     const slug = slugify(`${short} County`);
-    const file = join(dist, "county", slug, "index.html");
+    const file = join(dist, "wi", slug, "index.html");
     const html = await readFile(file, "utf8");
     if (!html.includes("Pending verification")) fail(`${slug} page does not say Pending verification`);
     if (html.includes("data-county-answer")) fail(`${slug} page renders a rule answer`);
+    if (!html.includes('name="googlebot" content="noindex, follow"')) fail(`${slug} is missing a search noindex`);
+    const deep = await readFile(join(dist, "wi", slug, "c2", "index.html"), "utf8");
+    if (deep.includes("data-county-answer")) fail(`${slug} class page renders a rule answer`);
+  }
+  const sitemap = await readFile(join(dist, "sitemap.xml"), "utf8");
+  for (const short of PENDING_SHORT) {
+    const slug = slugify(`${short} County`);
+    if (sitemap.includes(`/wi/${slug}/`)) fail(`${short} is in the sitemap`);
   }
   for (const county of counties) {
-    const file = join(dist, "county", slugify(county.county_name), "index.html");
+    const file = join(dist, "wi", slugify(county.county_name), "index.html");
     const html = await readFile(file, "utf8");
     if (!html.includes("Official posted signs and the source control. Not legal advice.")) {
       fail(`${county.county_name} page is missing the disclaimer`);
     }
   }
+  const classTwo = await readFile(join(dist, "wi", "waukesha", "c2", "index.html"), "utf8");
+  if (!classTwo.includes("Class 2")) fail("Waukesha class 2 page is missing the class");
+  if (!classTwo.includes("noindex")) fail("class deep link should be noindex");
+  const moved = await readFile(join(dist, "county", "waukesha", "index.html"), "utf8");
+  if (!moved.includes("/wi/waukesha/")) fail("old county path does not point at /wi/waukesha/");
+  const og = await readFile(join(dist, "og", "wi", "waukesha.png"));
+  if (og[0] !== 0x89 || og[1] !== 0x50) fail("county card is not a png");
+  if (og.length > 80 * 1024) fail(`county card is ${og.length} bytes`);
+  const barron = counties.find((county) => shortName(county.county_name) === "Barron");
+  const barronBanner = classBanner("2", [], true);
+  if (barronBanner.headline !== "Pending verification" || barronBanner.answer) {
+    fail("pending banner would guess an answer");
+  }
+  if (!barron) fail("Barron is missing");
 }
 
 if (errors.length) {

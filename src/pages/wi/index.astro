@@ -1,0 +1,102 @@
+---
+import Base from "../../layouts/Base.astro";
+import ClassPicker from "../../components/ClassPicker.astro";
+import CountyMap from "../../components/CountyMap.astro";
+import Icon from "../../components/Icon.astro";
+import { counties } from "../../lib/data.mjs";
+import { snapshotDate, verifiedTotals } from "../../lib/place.mjs";
+import { countyHref } from "../../lib/paths.mjs";
+import { isPendingStatus, slugify } from "../../lib/rules.mjs";
+import { searchBlob } from "../../lib/data.mjs";
+import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
+
+const totals = verifiedTotals();
+const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
+const title = "Wisconsin e-bike map | WEB Db";
+const description = `Map of Wisconsin e-bike rules. ${totals.verified} of ${totals.total} counties are verified. Five counties are pending verification.`;
+const url = new URL("/wi/", Astro.site).href;
+const verifiedRows = rows.filter((county) => !isPendingStatus(county.research_status));
+const pendingRows = rows.filter((county) => isPendingStatus(county.research_status));
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath="/wi/"
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: "Wisconsin", url },
+    ]),
+    webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+  ])}
+  active="map"
+  scripts={["/scripts/search.js", "/scripts/picker.js"]}
+>
+  <h1 class="vh">Wisconsin e-bike map</h1>
+  <div class="s-map">
+    <div class="mapbar">
+      <form class="search" action="/wi/" method="get">
+        <label class="vh" for="map-search">Search a county or trail</label>
+        <div class="sbox">
+          <Icon name="search" />
+          <input id="map-search" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search a county or trail" />
+          <button class="go" type="submit">Check</button>
+        </div>
+        <ul id="search-results" hidden></ul>
+        <p id="search-status" class="vh" aria-live="polite"></p>
+      </form>
+      <ClassPicker current="1" />
+      <div class="chips">
+        <a class="chip on" href="#counties">Counties</a>
+        <a class="chip" href="/wi/state-law/#trails">State trails</a>
+      </div>
+    </div>
+    <div class="mapwrap">
+      <CountyMap />
+    </div>
+    <aside class="sheet" id="county-sheet">
+      <div class="grab"></div>
+      <div class="sh-h">
+        <div>
+          <p class="eyebrow" id="sheet-kicker">Wisconsin</p>
+          <h2 id="sheet-title">Pick a county</h2>
+        </div>
+        <a class="btn sm" id="sheet-link" href="/wi/#counties">Full rules</a>
+      </div>
+      <ul class="mini-rules" id="sheet-classes">
+        <li class="st-pend"><b>Class 1</b><span>Pick a county</span></li>
+        <li class="st-pend"><b>Class 2</b><span>Pick a county</span></li>
+        <li class="st-pend"><b>Class 3</b><span>Pick a county</span></li>
+      </ul>
+      <p class="vline" id="sheet-meta">{totals.verified} of {totals.total} counties verified.</p>
+      <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    </aside>
+  </div>
+  <section class="page" id="counties">
+    <h2>Counties by status</h2>
+    <p>Verified counties have at least one checked local rule. Pending counties do not show a county answer.</p>
+    <h3>Verified</h3>
+    <ul class="county-list">
+      {verifiedRows.map((county) => (
+        <li id={`county-${slugify(county.county_name)}`} data-search-row data-terms={searchBlob(county)}>
+          <a href={countyHref(slugify(county.county_name))}>
+            <span>{county.county_name} <span class="seat">{county.county_seat}</span></span>
+            <span>Verified</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <h3>Pending verification</h3>
+    <ul class="county-list">
+      {pendingRows.map((county) => (
+        <li id={`county-${slugify(county.county_name)}`} data-search-row data-terms={searchBlob(county)}>
+          <a href={countyHref(slugify(county.county_name))}>
+            <span>{county.county_name} <span class="seat">{county.county_seat}</span></span>
+            <span>Pending verification</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

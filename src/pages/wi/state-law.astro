@@ -1,0 +1,75 @@
+---
+import Base from "../../layouts/Base.astro";
+import ClassPicker from "../../components/ClassPicker.astro";
+import RuleCard from "../../components/RuleCard.astro";
+import { rules } from "../../lib/data.mjs";
+import { trailLabel } from "../../lib/format.mjs";
+import { snapshotDate } from "../../lib/place.mjs";
+import { trailHref } from "../../lib/paths.mjs";
+import { groupName, isDisplayable } from "../../lib/rules.mjs";
+import { trailRecords } from "../../lib/trails.mjs";
+import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
+
+const shown = rules.filter(isDisplayable);
+const stateRules = shown.filter((rule) => groupName(rule) === "State");
+const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith("WI-DNR-"));
+const trails = trailRecords();
+const title = "Wisconsin e-bike statute and DNR rules | WEB Db";
+const description = "Wisconsin statute and DNR e-bike rules, including the state trail list, with citations and verified dates.";
+const url = new URL("/wi/state-law/", Astro.site).href;
+const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort();
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath="/wi/state-law/"
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: "Wisconsin", url: new URL("/wi/", Astro.site).href },
+      { name: "State law", url },
+    ]),
+    webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+    {
+      "@type": "Dataset",
+      name: "Wisconsin e-bike statute and DNR rules",
+      description,
+      url,
+      temporalCoverage: dates[0] && dates.at(-1) ? `${dates[0]}/${dates.at(-1)}` : undefined,
+      license: new URL("/about/", Astro.site).href,
+      creator: {
+        "@type": "Organization",
+        name: "Chatman.Solutions",
+        url: "https://chatman.solutions",
+      },
+      isAccessibleForFree: true,
+    },
+  ])}
+  active="map"
+  scripts={["/scripts/picker.js"]}
+>
+  <div class="page">
+    <h1>State and DNR rules</h1>
+    <p>These rules come from Wisconsin statutes and Wisconsin DNR pages. They are the baseline under county ordinances.</p>
+    <ClassPicker current="1" />
+    <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    <section>
+      <h2>State</h2>
+      {stateRules.map((rule) => <RuleCard rule={rule} />)}
+    </section>
+    <section>
+      <h2>DNR</h2>
+      {dnrGeneral.map((rule) => <RuleCard rule={rule} />)}
+    </section>
+    <section id="trails">
+      <h2>State trail list</h2>
+      <p>Each line is a DNR trail row. Open it for the citation and the verified date.</p>
+      <ul class="trail-jump">
+        {trails.map((trail) => (
+          <li><a href={trailHref(trail.slug)}>{trailLabel(trail.rule.jurisdiction_name)}</a></li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>

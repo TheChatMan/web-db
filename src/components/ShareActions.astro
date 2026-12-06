@@ -1,0 +1,36 @@
+---
+import Icon from "./Icon.astro";
+
+const { payload } = Astro.props;
+const label = payload.kind === "progress" ? "Share this milestone" : "Share my answer";
+---
+
+<div class="acts">
+  <button
+    type="button"
+    class="sharebtn"
+    data-share
+    data-kind={payload.kind || "answer"}
+    data-class-label={payload.classLabel || ""}
+    data-headline={payload.headline}
+    data-place={payload.place}
+    data-text={payload.text}
+    data-title={payload.title}
+    data-url={payload.url}
+    data-status={payload.status}
+    data-stamp={payload.stamp}
+    data-date={payload.date}
+  >
+    <Icon name="share" small /> {label}
+  </button>
+  <button type="button" class="btn ghost" data-copy data-url={payload.url}>
+    <Icon name="link" small /> Copy link
+  </button>
+  <p class="toast" data-toast hidden>
+    <span data-toast-text aria-live="polite"></span>
+    <a data-download hidden download="ebike-answer.png">Download image</a>
+  </p>
+</div>
+<noscript>
+  <p>Share this link: <a href={payload.url}>{payload.url}</a></p>
+</noscript>

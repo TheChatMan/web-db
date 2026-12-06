@@ -2,8 +2,8 @@ module.exports = {
   ci: {
     collect: {
       staticDistDir: "./dist",
-      numberOfRuns: 1,
-      url: ["/", "/county/waukesha/", "/county/barron/", "/state/"],
+      numberOfRuns: 3,
+      url: ["/", "/wi/waukesha/", "/wi/barron/", "/wi/"],
       settings: {
         formFactor: "mobile",
         screenEmulation: {
@@ -17,6 +17,7 @@ module.exports = {
       },
     },
     assert: {
+      aggregationMethod: "median",
       assertions: {
         "categories:performance": ["error", { minScore: 0.9 }],
         "categories:accessibility": ["error", { minScore: 0.9 }],

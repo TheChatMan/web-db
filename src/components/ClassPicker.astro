@@ -1,25 +1,35 @@
 ---
-const notes = {
-  "1": "Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.",
-  "2": "Class 2: the bike may be powered by the motor alone, and it does not assist above 20 mph.",
-  "3": "Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph.",
-  unsure: "Not sure: every rule that might apply stays on the page, and the original wording stays visible.",
-};
-const statute = "https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph";
+const { current = "1", base = "", how = "/how-we-verify/#classes" } = Astro.props;
+const classes = [
+  ["1", "Class 1", "Pedal assist", "to 20 mph"],
+  ["2", "Class 2", "Throttle", "to 20 mph"],
+  ["3", "Class 3", "Pedal assist", "to 28 mph"],
+];
+const linked = Boolean(base);
 ---
 
-<nav class="class-picker" aria-label="E-bike class">
-  <a href="?class=1" data-class="1">Class 1</a>
-  <a href="?class=2" data-class="2">Class 2</a>
-  <a href="?class=3" data-class="3">Class 3</a>
-  <a href="?class=unsure" data-class="unsure" aria-current="true">Not sure</a>
-  <a href="/how-we-verify/#classes">What class is my bike?</a>
-</nav>
-<div class="class-notes">
-  {Object.entries(notes).map(([key, text]) => (
-    <p data-class-note={key} hidden={key !== "unsure"}>
-      {text}{" "}
-      <a href={statute}>Wis. Stat. 340.01(15ph)</a>.
-    </p>
-  ))}
+<div class="picker" role="group" aria-label="Your e-bike class">
+  {classes.map(([id, name, left, right]) => {
+    const on = current === id;
+    const href = `${base}c${id}/`;
+    const inner = (
+      <>
+        <span class="cn">{id}</span>
+        <span class="ct"><b>{name}</b><small>{left} · {right}</small></span>
+      </>
+    );
+    return linked ? (
+      <a class:list={["cls", { on }]} href={href} data-class={id} aria-current={on ? "page" : undefined}>
+        {inner}
+      </a>
+    ) : (
+      <button type="button" class:list={["cls", { on }]} data-class={id} aria-pressed={on ? "true" : "false"}>
+        {inner}
+      </button>
+    );
+  })}
+  <a class="cls" href={how} data-class="unsure">
+    <span class="cn">?</span>
+    <span class="ct"><b>Not sure</b><small>Show me how to tell</small></span>
+  </a>
 </div>
