@@ -12,3 +12,5 @@ The December 6, 2026 export is stored here, pretty-printed:
 `scripts/validate-data.mjs` checks those row counts and the sha256 of each file's canonical JSON (the same bytes as the minified export).
 
 `county-paths.json` is a simplified map of Wisconsin counties from the US Census Bureau cartographic boundary file `cb_2023_us_county_20m` (STATEFP 55). It is public-domain boundary data, committed so the site build does not download anything. Regenerate it with `node scripts/generate-county-map.mjs` after replacing `wi-counties.geojson`.
+
+`wi-counties-s.json` is the drawing used by the county map. `contributors.json` is a moderated list of handles. It is not part of the snapshot hash and it can be empty.

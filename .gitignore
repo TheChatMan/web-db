@@ -1,5 +1,6 @@
 node_modules/
 dist/
+public/search.json
 .astro/
 test-results/
 playwright-report/

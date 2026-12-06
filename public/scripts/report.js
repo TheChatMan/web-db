@@ -6,81 +6,78 @@
   var TIMEOUT_MS = 60000;
   var ENDPOINT = "https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff";
   var TIMEOUT_TEXT = "This is taking longer than usual. If you don't see a confirmation, try again later.";
-
-  var preset = new URLSearchParams(location.search).get("county");
-  if (preset) {
-    var select = form.querySelector("[name=county]");
-    if (select && Array.prototype.some.call(select.options, function (option) { return option.value === preset; })) {
-      select.value = preset;
-    }
+  var params = new URLSearchParams(location.search);
+  var preset = params.get("county");
+  var rule = params.get("rule");
+  var requestState = params.get("request") === "state";
+  var county = form.querySelector("[name=county]");
+  if (preset && county && Array.prototype.some.call(county.options, function (option) { return option.value === preset; })) {
+    county.value = preset;
   }
+  if (rule) form.querySelector("[name=rule_id]").value = rule;
+  if (requestState) form.querySelector("[name=what_changed]").value = "state";
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
-
     var data = new FormData(form);
+    var what = String(data.get("what_changed") || "");
     var ruleId = String(data.get("rule_id") || "").trim();
     var message = String(data.get("message") || "").trim();
     var source = String(data.get("source_link") || "").trim();
-    var email = String(data.get("email") || "").trim();
-
+    var credit = String(data.get("credit") || "").trim();
+    var subject = what === "state" ? "WEB Db state request" : "WEB Db error report";
     if (ruleId && !/^[A-Za-z0-9-]{1,32}$/.test(ruleId)) {
       status.textContent = "Rule ID can use letters, numbers, and hyphens, up to 32 characters.";
       return;
     }
     if (message.length < 10 || message.length > 2000) {
-      status.textContent = "Describe what is wrong in 10 to 2,000 characters.";
+      status.textContent = "Describe the change in 10 to 2,000 characters.";
       return;
     }
     if (source && (!/^https?:\/\//i.test(source) || source.length > 500)) {
       status.textContent = "Source link must start with http:// or https:// and stay under 500 characters.";
       return;
     }
-    if (email.length > 200 || (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
-      status.textContent = "Email does not look complete.";
+    if (credit && !/^@?[A-Za-z0-9_]{1,32}$/.test(credit)) {
+      status.textContent = "Use a handle with letters, numbers, or underscores.";
       return;
     }
-
     if (String(data.get("_honey") || "").trim() !== "") {
-      location.href = "/report-error/thanks/";
+      location.href = "/thanks/";
       return;
     }
-
+    var place = String(data.get("county") || "");
+    form.querySelector("[name=place]").value = place;
+    form.querySelector("[name=_subject]").value = subject;
     var payload = {
-      county: data.get("county"),
+      county: place,
+      place: place,
+      what_changed: what,
       rule_id: ruleId,
       message: message,
       source_link: source,
-      email: email,
+      credit: credit,
       _honey: "",
-      _subject: data.get("_subject"),
+      _subject: subject,
       _template: data.get("_template"),
       _captcha: data.get("_captcha"),
       _next: data.get("_next"),
     };
-
     status.textContent = "Sending.";
     fetch(ENDPOINT, {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(TIMEOUT_MS),
-    })
-      .then(function (response) {
-        if (!response.ok) throw new Error("status");
-        location.href = "/report-error/thanks/";
-      })
-      .catch(function (error) {
-        var name = error && error.name;
-        if (name === "TimeoutError" || name === "AbortError") {
-          status.textContent = TIMEOUT_TEXT;
-          return;
-        }
-        status.textContent = "The report did not send. Try again later.";
-      });
+    }).then(function (response) {
+      if (!response.ok) throw new Error("status");
+      location.href = "/thanks/";
+    }).catch(function (error) {
+      var name = error && error.name;
+      status.textContent = name === "TimeoutError" || name === "AbortError"
+        ? TIMEOUT_TEXT
+        : "The report did not send. Try again later.";
+    });
   });
 })();

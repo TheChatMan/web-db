@@ -1,0 +1,15 @@
+{
+ "neutrals":{"cream":"#FBF7EA","creamdark":"#F3EEDD","ink":"#14201C","muted":"#4F5C55","darkbg":"#0D1613"},
+ "states":{
+  "wi":{"label":"Wisconsin (launch)","primary":"#203731","accent":"#FFB612","status":"live"},
+  "example-2":{"label":"Example state 2 (swap demo)","primary":"#12355B","accent":"#F5A623","status":"planned"},
+  "example-3":{"label":"Example state 3 (swap demo)","primary":"#3B2A63","accent":"#FFD23F","status":"planned"}
+ },
+ "next":[],
+ "status":{
+  "ok":{"fill":"#1B7F45","bg":"#DDF3E4","ink":"#0F4F2A","filldark":"#3CC16E","bgdark":"#173A27","inkdark":"#8BE3AD"},
+  "cond":{"fill":"#B45309","bg":"#FDEBD3","ink":"#6B3004","filldark":"#F59E3B","bgdark":"#3D2A12","inkdark":"#FFC98A"},
+  "no":{"fill":"#B3261E","bg":"#FBE0DC","ink":"#7A1B14","filldark":"#FF6A5E","bgdark":"#3E1B18","inkdark":"#FFB1AA"},
+  "pend":{"fill":"#5F6B72","bg":"#E6E3D6","ink":"#3F4A52","filldark":"#8A98A0","bgdark":"#26332D","inkdark":"#C5D0CA"}
+ }
+}

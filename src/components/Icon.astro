@@ -1,0 +1,37 @@
+---
+const { name, small = false } = Astro.props;
+---
+
+<svg class:list={["ic", { s: small }]} viewBox="0 0 24 24" aria-hidden="true">
+  {name === "ok" && <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />}
+  {name === "cond" && (
+    <>
+      <path d="M12 5v9" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="12" cy="19" r="1.9" fill="currentColor" />
+    </>
+  )}
+  {name === "no" && <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />}
+  {name === "pend" && <path d="M7 4h10M7 20h10M8 4c0 5 8 5 8 8s-8 3-8 8M16 4c0 5-8 5-8 8s8 3 8 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />}
+  {name === "search" && (
+    <>
+      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6" />
+      <path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" />
+    </>
+  )}
+  {name === "home" && <path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />}
+  {name === "map" && <path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" />}
+  {name === "list" && (
+    <>
+      <path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+      <circle cx="4" cy="6" r="1.6" fill="currentColor" />
+      <circle cx="4" cy="12" r="1.6" fill="currentColor" />
+      <circle cx="4" cy="18" r="1.6" fill="currentColor" />
+    </>
+  )}
+  {name === "flag" && <path d="M6 21V4M6 5h12l-2.5 4L18 13H6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />}
+  {name === "bolt" && <path d="M13.5 2L5 13.5h6L10 22l9-12h-6.2z" fill="currentColor" />}
+  {name === "share" && <path d="M12 15V3M7.5 7.5L12 3l4.5 4.5M5 12v8h14v-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />}
+  {name === "link" && <path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />}
+  {name === "moon" && <path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z" fill="currentColor" />}
+  {name === "sun" && <path d="M12 7a5 5 0 100 10 5 5 0 000-10zM12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />}
+</svg>

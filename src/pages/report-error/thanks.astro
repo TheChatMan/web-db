@@ -1,13 +1,17 @@
 ---
-import Base from "../../layouts/Base.astro";
+const target = "/thanks/";
 ---
 
-<Base
-  title="Report received | WEB Db"
-  description="The error report was submitted."
-  canonicalPath="/report-error/thanks/"
->
-  <h1>Thanks</h1>
-  <p>The report was submitted. You can go back to the county list.</p>
-  <p><a href="/">County list</a></p>
-</Base>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Moved</title>
+    <link rel="canonical" href={new URL(target, Astro.site).href} />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+  </head>
+  <body>
+    <p><a href={target}>Thanks</a></p>
+  </body>
+</html>

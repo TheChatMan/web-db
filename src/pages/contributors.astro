@@ -1,0 +1,27 @@
+---
+import Base from "../layouts/Base.astro";
+import { formatDate } from "../lib/format.mjs";
+import { handleLabel, safeCredits } from "../lib/place.mjs";
+
+const credits = safeCredits();
+const description = "Handles credited after a WEB Db correction is checked against the source.";
+---
+
+<Base title="Contributors | WEB Db" description={description} canonicalPath="/contributors/">
+  <div class="page prose">
+    <h1>Contributors</h1>
+    <p>Credit is a handle only, and only after the change is checked against the source. Nothing from the report form is published on its own.</p>
+    {credits.length === 0 ? (
+      <p>No contributors are listed yet.</p>
+    ) : (
+      <ul class="log">
+        {credits.map((credit) => (
+          <li>
+            <p><strong>{handleLabel(credit.handle)}</strong></p>
+            <p class="meta">{credit.county || "Wisconsin"}{credit.date ? ` · ${formatDate(credit.date)}` : ""}</p>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+</Base>

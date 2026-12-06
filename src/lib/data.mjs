@@ -1,11 +1,13 @@
-import counties from "../../data/counties.json";
-import rules from "../../data/rules.json";
-import sources from "../../data/sources.json";
-import changelog from "../../data/changelog.json";
-import mapData from "../../data/county-paths.json";
+import counties from "../../data/counties.json" with { type: "json" };
+import rules from "../../data/rules.json" with { type: "json" };
+import sources from "../../data/sources.json" with { type: "json" };
+import changelog from "../../data/changelog.json" with { type: "json" };
+import contributors from "../../data/contributors.json" with { type: "json" };
+import mapData from "../../data/county-paths.json" with { type: "json" };
+import simpleMap from "../../data/wi-counties-s.json" with { type: "json" };
 import { isDisplayable, ruleTouchesCounty, shortName, slugify } from "./rules.mjs";
 
-export { counties, rules, sources, changelog, mapData };
+export { counties, rules, sources, changelog, contributors, mapData, simpleMap };
 
 export function bySlug(slug) {
   return counties.find((county) => slugify(county.county_name) === slug);

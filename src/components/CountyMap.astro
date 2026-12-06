@@ -1,45 +1,71 @@
 ---
-import { counties, mapData } from "../lib/data.mjs";
-import { isPendingStatus, slugify } from "../lib/rules.mjs";
+import { mapFills } from "../lib/place.mjs";
+import { countyHref } from "../lib/paths.mjs";
+import { simpleMap } from "../lib/data.mjs";
 
-const byFips = new Map(counties.map((county) => [county.fips_code, county]));
-const rows = mapData.counties.map((shape) => {
-  const county = byFips.get(shape.fips);
-  const pending = county ? isPendingStatus(county.research_status) : false;
-  const name = county ? county.county_name : `${shape.name} County`;
-  const status = pending ? "pending verification" : "verified";
-  return {
-    ...shape,
-    href: `/county/${slugify(name)}/`,
-    label: `${name}, ${status}`,
-    pending,
-  };
-});
+const rows = mapFills();
+const words = { ok: "yes", cond: "yes with limits", no: "no", pend: "pending verification" };
+
+function centroid(d) {
+  const nums = [...String(d).matchAll(/(-?\d+\.?\d*),(-?\d+\.?\d*)/g)].map((match) => [Number(match[1]), Number(match[2])]);
+  if (!nums.length) return [0, 0];
+  const xs = nums.map((pair) => pair[0]);
+  const ys = nums.map((pair) => pair[1]);
+  return [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2];
+}
 ---
 
-<div class="map-scroll">
-  <svg viewBox={mapData.viewBox} role="group" aria-label="Wisconsin counties by research status">
+<div class="mapcard big">
+  <svg class="wimap full" viewBox={`0 0 ${simpleMap.w} ${simpleMap.h}`} role="group" aria-label="Wisconsin counties by e-bike rule status">
     <defs>
-      <pattern id="pending-hatch" patternUnits="userSpaceOnUse" width="8" height="8">
-        <rect width="8" height="8" fill="#f6edd4"></rect>
-        <path d="M-2 8 L8 -2 M0 10 L10 0" stroke="#8a5a12" stroke-width="1.4"></path>
+      <pattern id="p-cond" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="26" height="26" fill="var(--cond-bg)"></rect>
+        <rect width="11" height="26" fill="var(--cond)"></rect>
+      </pattern>
+      <pattern id="p-no" width="22" height="22" patternUnits="userSpaceOnUse">
+        <rect width="22" height="22" fill="var(--no)"></rect>
+        <circle cx="11" cy="11" r="5.5" fill="var(--no-bg)"></circle>
       </pattern>
     </defs>
-    {rows.map((row) => (
-      <a href={row.href} data-carry aria-label={row.label}>
-        <title>{row.label}</title>
-        <path d={row.d} fill={row.pending ? "url(#pending-hatch)" : "#b7d8cf"}></path>
-      </a>
-    ))}
+    {rows.map((row) => {
+      const [x, y] = centroid(row.d);
+      const key = row.pending ? "pend" : row.classes[0].key;
+      const href = row.slug ? countyHref(row.slug) : "/wi/";
+      return (
+        <a
+          href={href}
+          data-map-link
+          data-name={row.name}
+          data-slug={row.slug}
+          data-pending={row.pending ? "1" : "0"}
+          data-c1={row.classes[0].key}
+          data-c2={row.classes[1].key}
+          data-c3={row.classes[2].key}
+          data-w1={row.classes[0].headline}
+          data-w2={row.classes[1].headline}
+          data-w3={row.classes[2].headline}
+          data-x={x.toFixed(1)}
+          data-y={y.toFixed(1)}
+          data-date={row.verified}
+          aria-label={`${row.name}, ${words[key]} for class 1`}
+        >
+          <title>{row.name}, {words[key]}</title>
+          <path class={`c s-${key}`} data-map-county d={row.d}></path>
+        </a>
+      );
+    })}
+    <g id="map-pin" class="pin is-off">
+      <circle class="pulse" r="22"></circle>
+      <circle class="dot" r="13"></circle>
+      <circle r="5" fill="#fff"></circle>
+    </g>
   </svg>
+  <p class="tip" id="map-tip" hidden>County</p>
 </div>
 <ul class="legend">
-  <li><span class="swatch solid"></span> Verified</li>
-  <li>
-    <svg class="swatch" viewBox="0 0 28 28" aria-hidden="true">
-      <rect width="28" height="28" fill="#f6edd4"></rect>
-      <path d="M-4 24 L24 -4 M0 32 L32 0 M8 36 L36 8" stroke="#8a5a12" stroke-width="3"></path>
-    </svg>
-    Pending verification
-  </li>
+  <li><i class="sw sw-ok"></i> Yes</li>
+  <li><i class="sw sw-cond"></i> Yes, with limits</li>
+  <li><i class="sw sw-no"></i> No</li>
+  <li><i class="sw sw-pend"></i> Pending</li>
 </ul>
+<p class="map-note" id="map-class-note">Colors show Class 1. Stripes mean yes with limits. Dots mean no. Plain means pending.</p>

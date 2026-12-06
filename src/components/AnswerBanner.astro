@@ -1,0 +1,20 @@
+---
+import Icon from "./Icon.astro";
+
+const { banner, place, big = false } = Astro.props;
+const icon = banner.key === "ok" ? "ok" : banner.key === "no" ? "no" : banner.key === "pend" ? "pend" : "cond";
+const klass = banner.classId === "unsure" ? "Not sure" : `Class ${banner.classId}`;
+---
+
+<div
+  class:list={["answer", `st-${banner.key}`, { big }]}
+  data-county-answer={banner.answer ? banner.classId : undefined}
+  data-answer={banner.answer ? banner.classId : undefined}
+>
+  <div class="a-ic"><Icon name={icon} /></div>
+  <div class="a-tx">
+    <div class="a-k">{place} · {klass}</div>
+    <div class="a-h">{banner.headline}</div>
+    <p>{banner.line}</p>
+  </div>
+</div>

@@ -1,23 +1,37 @@
 import { counties } from "../lib/data.mjs";
-import { slugify } from "../lib/rules.mjs";
+import { isPendingStatus, slugify } from "../lib/rules.mjs";
+import { trailRecords } from "../lib/trails.mjs";
+import { countyModel } from "../lib/place.mjs";
 
 export function GET({ site }) {
-  const paths = [
-    "/",
-    "/state/",
-    "/how-we-verify/",
-    "/sources/",
-    "/changelog/",
-    "/report-error/",
-    "/report-error/thanks/",
-    "/support/",
-    "/about/",
-    ...counties.map((county) => `/county/${slugify(county.county_name)}/`),
+  const staticPaths = [
+    ["/", ""],
+    ["/wi/", ""],
+    ["/wi/state-law/", ""],
+    ["/progress/", ""],
+    ["/how-we-verify/", ""],
+    ["/changelog/", ""],
+    ["/contributors/", ""],
+    ["/sources/", ""],
+    ["/report-error/", ""],
+    ["/support/", ""],
+    ["/about/", ""],
   ];
+  const countyPaths = counties
+    .filter((county) => !isPendingStatus(county.research_status))
+    .map((county) => {
+      const view = countyModel(county);
+      return [`/wi/${slugify(county.county_name)}/`, view.verified];
+    });
+  const trailPaths = trailRecords().map((record) => [`/wi/trail/${record.slug}/`, record.rule.last_verified_date]);
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${paths
-  .map((path) => `  <url><loc>${new URL(path, site).href}</loc></url>`)
+${[...staticPaths, ...countyPaths, ...trailPaths]
+  .map(([path, lastmod]) => {
+    const loc = new URL(path, site).href;
+    const mod = lastmod ? `<lastmod>${lastmod}</lastmod>` : "";
+    return `  <url><loc>${loc}</loc>${mod}</url>`;
+  })
   .join("\n")}
 </urlset>
 `;

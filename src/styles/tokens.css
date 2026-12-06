@@ -1,0 +1,8 @@
+/* ===== PER-STATE THEME TOKENS (only two colors change per state) =====
+   To add a state: add a [data-state="xx"] block with --st-primary and --st-accent,
+   add the same pair to states.json, run contrast.py (build fails on any AA miss). */
+:root,[data-state="wi"]{--st-primary:#203731;--st-accent:#FFB612}
+[data-state="example-2"]{--st-primary:#12355B;--st-accent:#F5A623}
+[data-state="example-3"]{--st-primary:#3B2A63;--st-accent:#FFD23F}
+/* shared neutrals (same in every state) */
+:root{--n-cream:#FBF7EA;--n-ink:#14201C;--n-muted:#4F5C55;--n-cream-dark:#F3EEDD}
