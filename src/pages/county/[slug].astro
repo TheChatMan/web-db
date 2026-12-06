@@ -49,18 +49,18 @@ const ordinance = county[ORDINANCE_FIELD];
       <p><a href={`/report-error/?county=${slug}`}>Report info for this county</a></p>
     </div>
   ) : (
-    answers.map((answer) => (
-      <p class="verdict" data-county-answer data-answer={answer.classId} hidden={answer.classId !== "unsure"}>
-        {answer.text}
-      </p>
-    ))
+    answers
+      .filter((answer) => answer.classId !== "unsure")
+      .map((answer) => (
+        <p class="verdict" data-county-answer data-answer={answer.classId} hidden>
+          {answer.text}
+        </p>
+      ))
   )}
   <p class="disclaimer">Official posted signs and the source control. Not legal advice.</p>
   <p class="share">
-    Share this page:
-    <a data-share href={`https://ebike.chatman.solutions/county/${slug}/`}>
-      https://ebike.chatman.solutions/county/{slug}/
-    </a>
+    Share this page:{" "}
+    <a data-share href={`https://ebike.chatman.solutions/county/${slug}/`}>https://ebike.chatman.solutions/county/{slug}/</a>
   </p>
   {httpUrl(county.county_website_url) && (
     <p>
