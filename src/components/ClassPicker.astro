@@ -1,0 +1,25 @@
+---
+const notes = {
+  "1": "Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.",
+  "2": "Class 2: the bike may be powered by the motor alone, and it does not assist above 20 mph.",
+  "3": "Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph.",
+  unsure: "Not sure: every rule that might apply stays on the page, and the original wording stays visible.",
+};
+const statute = "https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph";
+---
+
+<nav class="class-picker" aria-label="E-bike class">
+  <a href="?class=1" data-class="1">Class 1</a>
+  <a href="?class=2" data-class="2">Class 2</a>
+  <a href="?class=3" data-class="3">Class 3</a>
+  <a href="?class=unsure" data-class="unsure" aria-current="true">Not sure</a>
+  <a href="/how-we-verify/#classes">What class is my bike?</a>
+</nav>
+<div class="class-notes">
+  {Object.entries(notes).map(([key, text]) => (
+    <p data-class-note={key} hidden={key !== "unsure"}>
+      {text}{" "}
+      <a href={statute}>Wis. Stat. 340.01(15ph)</a>.
+    </p>
+  ))}
+</div>

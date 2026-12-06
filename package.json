@@ -1,0 +1,20 @@
+{
+  "name": "web-db",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-data.mjs",
+    "prebuild": "node scripts/validate-data.mjs",
+    "build": "astro build && node scripts/validate-data.mjs --dist",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "test": "playwright test",
+    "lhci": "lhci autorun",
+    "map": "node scripts/generate-county-map.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "0.16.1",
+    "@playwright/test": "1.65.2",
+    "astro": "7.4.14"
+  }
+}

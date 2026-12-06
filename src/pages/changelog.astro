@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import { sortedChangelog } from "../lib/data.mjs";
+import { formatDate } from "../lib/format.mjs";
+
+const entries = sortedChangelog();
+const description = "Changes recorded in the current WEB Db snapshot, newest first.";
+---
+
+<Base title="Changelog | WEB Db" description={description} canonicalPath="/changelog/">
+  <h1>Changelog</h1>
+  {entries.length === 0 ? (
+    <p>No changes are listed in the current snapshot.</p>
+  ) : (
+    <ol class="county-list">
+      {entries.map((entry) => (
+        <li>
+          <p>
+            <strong>{formatDate(entry.date)}</strong>
+            {entry.rule_id ? ` · ${entry.rule_id}` : ""}
+          </p>
+          <p>{entry.change}</p>
+          {entry.source && <p class="muted">{entry.source}</p>}
+        </li>
+      ))}
+    </ol>
+  )}
+</Base>

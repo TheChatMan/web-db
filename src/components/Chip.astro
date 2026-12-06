@@ -1,0 +1,20 @@
+---
+import { chipLabel } from "../lib/status.mjs";
+const { kind } = Astro.props;
+const label = chipLabel(kind);
+---
+
+<span class={`chip chip-${kind}`}>
+  <svg viewBox="0 0 16 16" aria-hidden="true">
+    {kind === "yes" && <path d="M3 8.2 6.2 11.5 13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" />}
+    {kind === "no" && <path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.8" />}
+    {(kind === "conditional" || kind === "qualified" || kind === "default") && (
+      <path d="M3 8h10" fill="none" stroke="currentColor" stroke-width="1.8" />
+    )}
+    {(kind === "unknown" || kind === "na") && (
+      <path d="M6 6.2a2 2 0 1 1 2.4 2c-.7.3-1 .7-1 1.6V11" fill="none" stroke="currentColor" stroke-width="1.5" />
+    )}
+    {(kind === "unknown" || kind === "na") && <circle cx="8" cy="13" r="0.8" fill="currentColor" />}
+  </svg>
+  {label}
+</span>
