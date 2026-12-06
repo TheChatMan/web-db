@@ -144,6 +144,16 @@ test("request my state prefills the form", async ({ page }) => {
   await expect(page.locator("select[name='what_changed']")).toHaveValue("state");
 });
 
+test("dark home class picker passes axe", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "dark");
+  await expectClean(page);
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await expectClean(page);
+});
+
 test("axe is clean on every page type", async ({ page }) => {
   test.setTimeout(180000);
   const paths = [

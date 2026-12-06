@@ -25,6 +25,19 @@ html.t-a[data-mode="dark"] .sh-h h2 {
   color: var(--st-accent);
 }
 
+html.t-a[data-mode="dark"] .cls:not(.on),
+html.t-a[data-mode="dark"] .hero .cls:not(.on) {
+  background: var(--surf);
+  color: var(--n-cream);
+  border-color: var(--st-accent);
+}
+
+html.t-a[data-mode="dark"] .cls:not(.on) .ct b,
+html.t-a[data-mode="dark"] .cls:not(.on) .ct small,
+html.t-a[data-mode="dark"] .hero .cls:not(.on) small {
+  color: var(--n-cream);
+}
+
 html.t-a[data-mode="dark"] .cls,
 html.t-a[data-mode="dark"] .btn,
 html.t-a[data-mode="dark"] .sharebtn,
@@ -292,12 +305,8 @@ main h1,
 
 .picker .ct b { color: #14201c; }
 .picker .ct small { color: #3d4a43; }
-html.t-a[data-mode="dark"] .picker .cls:not(.on) .ct b { color: var(--n-cream); }
-html.t-a[data-mode="dark"] .picker .cls:not(.on) .ct small { color: #d5e0d8; }
-html.t-a[data-mode="dark"] .hero .picker .ct b,
-html.t-a[data-mode="dark"] .picker .cls.on .ct b { color: #14201c; }
-html.t-a[data-mode="dark"] .hero .picker .ct small,
-html.t-a[data-mode="dark"] .picker .cls.on .ct small { color: #3d4a43; }
+html.t-a[data-mode="dark"] .picker .cls.on .ct b,
+html.t-a[data-mode="dark"] .picker .cls.on .ct small { color: #14201c; }
 
 .county-list a, .log li, .sources li, .trail-jump a, .milestones li {
   display: flex;
@@ -314,6 +323,20 @@ html.t-a[data-mode="dark"] .picker .cls.on .ct small { color: #3d4a43; }
 }
 
 .wimap .c:hover { filter: none; }
+
+body {
+  padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+@media (min-width: 900px) {
+  body { padding-bottom: 0; }
+}
 
 .county-list .seat, .muted, .meta { color: var(--mut); font-size: 13.5px; }
 .log li, .sources li, .milestones li { align-items: flex-start; flex-direction: column; }
