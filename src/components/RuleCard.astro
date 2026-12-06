@@ -1,5 +1,6 @@
 ---
 import Chip from "./Chip.astro";
+import { sources } from "../lib/data.mjs";
 import { mapClasses } from "../lib/classes.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { sourceMode } from "../lib/rules.mjs";
@@ -11,6 +12,10 @@ const kind = verdict(rule.allowed);
 const source = sourceMode(rule);
 const verified = formatDate(rule.last_verified_date);
 const effective = formatDate(rule.effective_date);
+const recordIndex = source.type === "link"
+  ? sources.findIndex((item) => String(item.url || "").trim() === source.url)
+  : -1;
+const record = recordIndex >= 0 ? sources[recordIndex] : null;
 ---
 
 <article class="rule" data-rule data-classes={mapped.ids.join(" ")} id={rule.rule_id}>
@@ -26,7 +31,12 @@ const effective = formatDate(rule.effective_date);
   <p>Citation: <span class="citation" data-citation>{rule.citation}</span></p>
   {source.type === "link" ? (
     <p>
-      <a class="source-link" data-source-link href={source.url}>Read source for {rule.rule_id}</a>
+      <a class="source-link" data-source-link href={source.url}>
+        {record ? record.source_name : `Read source for ${rule.rule_id}`}
+      </a>
+      {record && (
+        <a class="source-link" href={`/sources/#source-${recordIndex}`}>In the source list</a>
+      )}
     </p>
   ) : (
     <p data-source-onfile>Source: written statement from county staff, on file</p>

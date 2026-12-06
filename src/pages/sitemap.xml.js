@@ -6,6 +6,7 @@ export function GET({ site }) {
     "/",
     "/state/",
     "/how-we-verify/",
+    "/sources/",
     "/changelog/",
     "/report-error/",
     "/report-error/thanks/",

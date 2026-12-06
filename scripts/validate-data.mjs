@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readdir, readFile, stat } from "node:fs/promises";
 import { join, relative } from "node:path";
 import { mapClasses } from "../src/lib/classes.mjs";
@@ -73,10 +74,19 @@ const sources = await readJson("sources.json");
 const changelog = await readJson("changelog.json");
 const mapData = await readJson("county-paths.json");
 
-if (!Array.isArray(counties) || counties.length !== 72) fail(`expected 72 counties, found ${counties?.length}`);
-if (!Array.isArray(rules)) fail("rules.json must be an array");
-if (!Array.isArray(sources)) fail("sources.json must be an array");
-if (!Array.isArray(changelog)) fail("changelog.json must be an array");
+const snapshots = [
+  ["counties.json", counties, 72, "fb3213e008f36b80119e3ee7be30de7857e291fb618405a991a5f473eb90d15b"],
+  ["rules.json", rules, 227, "8bc03ef65795c10e14ccaa30dde95e5c7823c50b7fbb617df2c4adb68e60f9d3"],
+  ["sources.json", sources, 180, "3f5b41e06057047faeb7fb0e3f5f0e57ff68c1b20aa75bf1b7ac761d6d46254d"],
+  ["changelog.json", changelog, 100, "e1e6222c98ae28d5502fba1a3cd2e565dd1fe13153a9cd7da700f1530210f8f1"],
+];
+for (const [file, data, count, sha256] of snapshots) {
+  if (!Array.isArray(data) || data.length !== count) {
+    fail(`${file} expected ${count} rows, found ${data?.length}`);
+  }
+  const digest = createHash("sha256").update(Buffer.from(JSON.stringify(data))).digest("hex");
+  if (digest !== sha256) fail(`${file} sha256 ${digest} does not match the snapshot`);
+}
 
 const requiredCounty = [
   "county_name",
@@ -196,12 +206,30 @@ for (const rule of rules) {
   if (!applies.has(key)) applies.set(key, mapped);
 }
 
+const placeholderIds = [...placeholders].sort();
+const expectedPlaceholders = [...PLACEHOLDER_IDS].sort();
+if (placeholderIds.join("|") !== expectedPlaceholders.join("|")) {
+  fail(`placeholder rules are ${placeholderIds.join(", ") || "none"}`);
+}
+const onFileIds = [...onFile].sort();
+const expectedOnFile = [...ON_FILE_IDS].sort();
+if (onFileIds.join("|") !== expectedOnFile.join("|")) {
+  fail(`on-file rules are ${onFileIds.join(", ") || "none"}`);
+}
+for (const id of PLACEHOLDER_IDS) {
+  const rule = rules.find((item) => item.rule_id === id);
+  if (!rule || !isPlaceholderCitation(rule)) fail(`${id} must be excluded as an unverified citation`);
+}
+for (const id of ON_FILE_IDS) {
+  const rule = rules.find((item) => item.rule_id === id);
+  if (!rule) fail(`${id} is missing`);
+  else if (sourceMode(rule).type !== "onfile") fail(`${id} must use the on-file source label`);
+}
+
 console.log(`Counties: ${counties.length}. Verified: ${verified}. Pending: ${pending.join(", ")}.`);
-console.log(`Rules decoded: ${rules.length}. Sources: ${sources.length}. Changelog: ${changelog.length}.`);
-console.log(`Placeholder citation rules excluded: ${placeholders.length ? placeholders.sort().join(", ") : "none in this snapshot"}.`);
-console.log(`Expected placeholder IDs: ${PLACEHOLDER_IDS.join(", ")}.`);
-console.log(`On-file source rules: ${onFile.length ? onFile.sort().join(", ") : "none in this snapshot"}.`);
-console.log(`On-file allowlist: ${ON_FILE_IDS.join(", ")}.`);
+console.log(`Rules: ${rules.length}. Sources: ${sources.length}. Changelog: ${changelog.length}.`);
+console.log(`Placeholder citation rules excluded: ${placeholderIds.join(", ")}.`);
+console.log(`On-file source rules: ${onFileIds.join(", ")}.`);
 console.log("Class mapping (unconfident rows show for every class):");
 for (const [text, mapped] of [...applies.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
   console.log(`  ${mapped.confident ? "confident" : "unmapped "} [${mapped.ids.join(",")}] ${text}`);
@@ -241,4 +269,5 @@ if (errors.length) {
   for (const message of errors) console.error(`- ${message}`);
   process.exit(1);
 }
+console.log("Snapshot sha256 checks passed for counties, rules, sources, and changelog.");
 console.log(checkDist ? "Dist validation passed." : "Data validation passed.");

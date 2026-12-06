@@ -136,6 +136,7 @@ test("axe is clean on every page type", async ({ page }) => {
     "/county/barron/",
     "/state/",
     "/how-we-verify/",
+    "/sources/",
     "/changelog/",
     "/report-error/",
     "/report-error/thanks/",
@@ -152,12 +153,29 @@ test("axe is clean on every page type", async ({ page }) => {
   await expectClean(page);
 });
 
+test("on-file rules use the staff statement label and placeholder citations stay off the page", async ({ page }) => {
+  await page.goto("/county/walworth/");
+  await expect(page.getByText("Source: written statement from county staff, on file")).toBeVisible();
+  await expect(page.locator("#WAL-004")).toBeVisible();
+  for (const [slug, id] of [["milwaukee", "WTO-001"], ["milwaukee", "GFD-001"], ["ozaukee", "FRE-001"], ["brown", "HOB-001"]]) {
+    await page.goto(`/county/${slug}/`);
+    await expect(page.locator(`#${id}`)).toHaveCount(0);
+  }
+  await page.goto("/changelog/");
+  await expect(page.getByRole("heading", { level: 1, name: "Changelog" })).toBeVisible();
+  await expect(page.locator(".log li").first()).toBeVisible();
+  await page.goto("/sources/");
+  await expect(page.getByText("180 sources in this snapshot.")).toBeVisible();
+});
+
 test("screenshots at phone and desktop sizes", async ({ page }) => {
   const shots = [
     ["home", "/"],
     ["verified-waukesha", "/county/waukesha/"],
     ["pending-barron", "/county/barron/"],
+    ["onfile-walworth", "/county/walworth/"],
     ["state", "/state/"],
+    ["changelog", "/changelog/"],
     ["report-error", "/report-error/"],
   ];
   for (const [name, path] of shots) {

@@ -12,10 +12,10 @@ const description = "Changes recorded in the current WEB Db snapshot, newest fir
   {entries.length === 0 ? (
     <p>No changes are listed in the current snapshot.</p>
   ) : (
-    <ol class="county-list">
+    <ol class="log">
       {entries.map((entry) => (
         <li>
-          <p>
+          <p class="meta">
             <strong>{formatDate(entry.date)}</strong>
             {entry.rule_id ? ` · ${entry.rule_id}` : ""}
           </p>

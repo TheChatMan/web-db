@@ -364,6 +364,29 @@ button:disabled,
   stroke-width: 1.6;
 }
 
+.log,
+.sources {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 12px;
+}
+
+.log li,
+.sources li {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.quote {
+  margin: 8px 0 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--line);
+}
+
 .county-list {
   list-style: none;
   padding: 0;
