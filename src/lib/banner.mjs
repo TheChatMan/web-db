@@ -1,6 +1,4 @@
-import { answerLine } from "./answers.mjs";
-import { mapClasses } from "./classes.mjs";
-import { isDecisive, verdict } from "./status.mjs";
+import { describeClass } from "./answers.mjs";
 
 export function latestDate(rules) {
   const dates = rules
@@ -10,7 +8,7 @@ export function latestDate(rules) {
   return dates.at(-1) || "";
 }
 
-export function classBanner(classId, localRules, pending) {
+export function classBanner(classId, localRules, pending, contextRules = []) {
   const id = String(classId);
   if (pending) {
     const line = "Pending verification. This county is still being checked. No county answer is shown.";
@@ -24,7 +22,8 @@ export function classBanner(classId, localRules, pending) {
     };
   }
 
-  const line = answerLine(id, localRules);
+  const facts = describeClass(id, localRules, contextRules);
+  const { line, kinds } = facts;
   const detail = line.replace(/^Class \d: /, "").replace(/^Not sure: /, "");
   if (id === "unsure") {
     return {
@@ -37,27 +36,23 @@ export function classBanner(classId, localRules, pending) {
     };
   }
 
-  const wanted = Number(id);
-  const applicable = localRules.filter((rule) => mapClasses(rule.applies_to).ids.includes(wanted));
-  const kinds = new Set(
-    applicable.map((rule) => verdict(rule.allowed)).filter((kind) => isDecisive(kind)),
-  );
-
+  // A ban plus any broader allowance is mixed. One verdict that does not
+  // cover every named place in the bucket is mixed too.
+  const split = facts.split && !(kinds.size === 1 && kinds.has("no"));
   let key = "cond";
   let headline = "Read the rules";
   if (!kinds.size) {
     headline = "No clear local yes or no";
+  } else if (split) {
+    headline = "Mixed";
   } else if (kinds.size === 1 && kinds.has("yes")) {
     key = "ok";
     headline = "Yes";
   } else if (kinds.size === 1 && kinds.has("no")) {
     key = "no";
     headline = "No";
-  } else if (kinds.has("yes") && kinds.has("no")) {
-    headline = "Mixed";
   } else if (kinds.has("no")) {
-    key = "no";
-    headline = "No";
+    headline = "Mixed";
   } else if (kinds.size === 1 && kinds.has("default")) {
     headline = "State law applies";
   } else if (kinds.size === 1 && kinds.has("qualified")) {

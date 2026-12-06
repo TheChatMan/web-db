@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 
 const description = "How WEB Db checks e-bike rules against statutes, ordinances, DNR pages, and written county statements.";
 ---
@@ -38,7 +39,10 @@ const description = "How WEB Db checks e-bike rules against statutes, ordinances
     </p>
     <ul>
       <li>Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.</li>
-      <li>Class 2: may have a physical throttle, up to 20 mph. Some municipalities may require the throttle to be removed.</li>
+      <li>{CLASS_2_STATUTE}</li>
+    </ul>
+    <p class="muted">{CLASS_2_LOCAL_NOTE}</p>
+    <ul>
       <li>Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph. Riders under 16 may not operate one. A Class 3 bike needs a speedometer.</li>
     </ul>
     <p>
