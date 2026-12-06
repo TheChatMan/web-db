@@ -36,7 +36,8 @@ export function classBanner(classId, localRules, pending, contextRules = []) {
     };
   }
 
-  // A ban plus any broader allowance is mixed. One verdict that does not
+  // A ban plus a real riding allowance is mixed. A permit note or a
+  // motorized-vehicle ban is not that allowance. One verdict that does not
   // cover every named place in the bucket is mixed too.
   const split = facts.split && !(kinds.size === 1 && kinds.has("no"));
   let key = "cond";
@@ -48,11 +49,11 @@ export function classBanner(classId, localRules, pending, contextRules = []) {
   } else if (kinds.size === 1 && kinds.has("yes")) {
     key = "ok";
     headline = "Yes";
-  } else if (kinds.size === 1 && kinds.has("no")) {
+  } else if (kinds.has("no") && facts.hasAllowance) {
+    headline = "Mixed";
+  } else if (kinds.has("no")) {
     key = "no";
     headline = "No";
-  } else if (kinds.has("no")) {
-    headline = "Mixed";
   } else if (kinds.size === 1 && kinds.has("default")) {
     headline = "State law applies";
   } else if (kinds.size === 1 && kinds.has("qualified")) {

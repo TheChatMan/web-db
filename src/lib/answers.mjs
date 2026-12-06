@@ -51,6 +51,47 @@ export function verdictForClass(rule, classId) {
   return verdict(rule.allowed);
 }
 
+function namesClass(rule, classId) {
+  if (deniedClasses(rule.applies_to).has(Number(classId))) return false;
+  const low = String(rule.applies_to || "").toLowerCase();
+  if (new RegExp(`\\bclass\\s*${classId}\\b`).test(low)) return true;
+  return /class\s*1\s*-\s*3\b/.test(low);
+}
+
+function isBicycleRule(rule) {
+  const applies = String(rule.applies_to || "").toLowerCase();
+  if (!/\bbicycles?\b/.test(applies)) return false;
+  return !/\bnot legal e-bikes?\b/.test(applies);
+}
+
+/** Permit, pass, or fee logistics, with no statement that riding is allowed or banned. */
+function isPermitOrFeeNote(rule) {
+  const text = `${rule.rule_summary || ""} ${rule.conditions || ""}`.toLowerCase();
+  if (!/\b(permit|pass|fee|membership)\b/.test(text)) return false;
+  return !/\b(permitted|allowed|not allowed|prohibited|unlawful|barred|shall not operate|may operate|operation of)\b/.test(text);
+}
+
+/** A motor-vehicle rule that does not name bicycles, e-bikes, or a class. */
+function isMotorizedVehicleBan(rule) {
+  const applies = String(rule.applies_to || "").toLowerCase();
+  if (/\be-bikes?\b|\belectric bicycle|\bbicycles?\b|\bclass\s*[123]\b/.test(applies)) return false;
+  return /\bmotor vehicles?\b|\bmotorized\b/.test(applies);
+}
+
+/**
+ * Yes, Conditional, or default state law for this class.
+ * The row must name the class, or be a bicycle rule that covers e-bikes.
+ * Default state law counts when the row applies to the class: it is the
+ * state riding rule, not a separate local permission.
+ */
+export function isRidingAllowance(rule, classId) {
+  const kind = verdictForClass(rule, classId);
+  if (kind !== "yes" && kind !== "conditional" && kind !== "default") return false;
+  if (isMotorizedVehicleBan(rule) || isPermitOrFeeNote(rule)) return false;
+  if (namesClass(rule, classId) || isBicycleRule(rule)) return true;
+  return kind === "default" && mapClasses(rule.applies_to).ids.includes(Number(classId));
+}
+
 function phrase(rules, place, classId) {
   const kinds = new Set(
     rules
@@ -150,11 +191,13 @@ export function describeClass(classId, localRules, contextRules = []) {
   const applicable = rules.filter((rule) => mapClasses(rule.applies_to).ids.includes(wanted));
   const decisive = applicable.filter((rule) => isDecisive(verdictForClass(rule, wanted)));
   const kinds = new Set(decisive.map((rule) => verdictForClass(rule, wanted)));
+  const hasAllowance = decisive.some((rule) => isRidingAllowance(rule, wanted));
   if (!decisive.length) {
     return {
       line: `${label}: no clear county yes or no is in this snapshot. Read the rules below.`,
       kinds,
       split: false,
+      hasAllowance: false,
     };
   }
 
@@ -185,7 +228,7 @@ export function describeClass(classId, localRules, contextRules = []) {
   const hasRoad = decisive.some((rule) => inBucket(rule, "road"));
   const hasTrail = decisive.some((rule) => inBucket(rule, "trail"));
   if (!hasRoad && hasTrail) bits.push("no separate county road rule is in this snapshot");
-  return { line: `${label}: ${bits.join("; ")}.`, kinds, split };
+  return { line: `${label}: ${bits.join("; ")}.`, kinds, split, hasAllowance };
 }
 
 export function answerLine(classId, localRules, contextRules = []) {

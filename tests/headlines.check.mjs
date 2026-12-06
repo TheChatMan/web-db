@@ -27,6 +27,15 @@ test("Brown class 2 does not treat every trail as default state law", () => {
   assert.match(two.line, /default state law covers/);
 });
 
+test("Waukesha classes 2 and 3 stay No", () => {
+  const [one, two, three] = classes("Waukesha County");
+  assert.equal(one.headline, "Yes, with limits");
+  assert.equal(two.headline, "No");
+  assert.equal(two.key, "no");
+  assert.equal(three.headline, "No");
+  assert.equal(three.key, "no");
+});
+
 test("Vernon is mixed when parks allow the class", () => {
   const [one, two, three] = classes("Vernon County");
   assert.equal(one.headline, "Mixed");
