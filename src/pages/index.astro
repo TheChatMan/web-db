@@ -1,0 +1,59 @@
+---
+import Base from "../layouts/Base.astro";
+import ClassPicker from "../components/ClassPicker.astro";
+import CountyMap from "../components/CountyMap.astro";
+import { counties, searchBlob, verifiedCount } from "../lib/data.mjs";
+import { isPendingStatus, slugify } from "../lib/rules.mjs";
+
+const total = counties.length;
+const verified = verifiedCount();
+const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
+const description = "Look up Wisconsin e-bike rules by county, with the citation, the source, and the date each rule was last checked.";
+---
+
+<Base
+  title="WEB Db: Wisconsin e-bike rules"
+  description={description}
+  canonicalPath="/"
+  scripts={["/scripts/class.js", "/scripts/search.js"]}
+>
+  <h1>Wisconsin e-bike rules, by county.</h1>
+  <p class="lede">
+    WEB Db is a free lookup for Class 1, Class 2, and Class 3 electric bicycles in Wisconsin.
+    Each rule names the citation, the source, and the day it was last checked.
+  </p>
+  <ClassPicker />
+  <div class="search">
+    <label for="county-search">Search counties, seats, and trail names</label>
+    <input id="county-search" type="search" autocomplete="off" enterkeyhint="search" />
+    <p id="search-status" class="muted" aria-live="polite"></p>
+  </div>
+  <noscript>
+    <p>JavaScript is off, so the full county list is below.</p>
+  </noscript>
+  <p class="tally">Counties verified: {verified} of {total}</p>
+  <h2>County status</h2>
+  <p class="prose">
+    Solid counties are verified. Hatched counties are pending verification.
+    The list under the map says the same thing in words. On a phone, swipe the map sideways or use the list.
+  </p>
+  <CountyMap />
+  <h2 id="counties">All counties</h2>
+  <ul class="county-list">
+    {rows.map((county) => {
+      const pending = isPendingStatus(county.research_status);
+      const status = pending ? "Pending verification" : "Verified";
+      return (
+        <li data-search-row data-terms={searchBlob(county)}>
+          <a href={`/county/${slugify(county.county_name)}/`} data-carry>
+            <span>
+              <span class="nm">{county.county_name}</span>
+              <span class="seat"> {county.county_seat}</span>
+            </span>
+            <span class={pending ? "status-pill pending" : "status-pill"}>{status}</span>
+          </a>
+        </li>
+      );
+    })}
+  </ul>
+</Base>

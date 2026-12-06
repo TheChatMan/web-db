@@ -1,0 +1,46 @@
+---
+import Base from "../layouts/Base.astro";
+import ClassPicker from "../components/ClassPicker.astro";
+import RuleCard from "../components/RuleCard.astro";
+import { rules } from "../lib/data.mjs";
+import { trailLabel } from "../lib/format.mjs";
+import { groupName, isDisplayable } from "../lib/rules.mjs";
+
+const shown = rules.filter(isDisplayable);
+const stateRules = shown.filter((rule) => groupName(rule) === "State");
+const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith("WI-DNR-"));
+const trails = shown.filter((rule) => String(rule.rule_id).startsWith("DNR-T-"));
+const description = "Wisconsin statute and DNR e-bike rules, including the state trail list, with citations and verified dates.";
+---
+
+<Base
+  title="Wisconsin state and DNR e-bike rules | WEB Db"
+  description={description}
+  canonicalPath="/state/"
+  scripts={["/scripts/class.js"]}
+>
+  <h1>State and DNR rules</h1>
+  <p class="lede">
+    These rules come from Wisconsin statutes and Wisconsin DNR pages. They are the baseline under county ordinances.
+  </p>
+  <ClassPicker />
+  <p class="disclaimer">Official posted signs and the source control. Not legal advice.</p>
+  <section>
+    <h2>State</h2>
+    {stateRules.map((rule) => <RuleCard rule={rule} />)}
+  </section>
+  <section>
+    <h2>DNR</h2>
+    {dnrGeneral.map((rule) => <RuleCard rule={rule} />)}
+  </section>
+  <section>
+    <h2>State trail list</h2>
+    <p>Each line is a DNR trail row. Open it for the citation and the verified date.</p>
+    <ul class="trail-jump">
+      {trails.map((rule) => (
+        <li><a href={`#${rule.rule_id}`}>{trailLabel(rule.jurisdiction_name)}</a></li>
+      ))}
+    </ul>
+    {trails.map((rule) => <RuleCard rule={rule} />)}
+  </section>
+</Base>

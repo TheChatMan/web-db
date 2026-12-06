@@ -1,0 +1,62 @@
+---
+import Base from "../layouts/Base.astro";
+import { counties } from "../lib/data.mjs";
+import { slugify } from "../lib/rules.mjs";
+
+const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
+const description = "Tell WEB Db about a wrong citation, a changed ordinance, or a missing rule.";
+---
+
+<Base
+  title="Report an error | WEB Db"
+  description={description}
+  canonicalPath="/report-error/"
+  scripts={["/scripts/report.js"]}
+>
+  <h1>Report an error</h1>
+  <p class="lede">
+    Send a correction if a rule, citation, or date looks wrong. The report goes to FormSubmit. It is not stored on this website.
+  </p>
+  <form
+    id="report-form"
+    class="form"
+    method="post"
+    action="https://formsubmit.co/f5e3fbe34f93d6f3de31b1617048d4ff"
+  >
+    <div class="hp" aria-hidden="true">
+      <label>Leave blank <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+    </div>
+    <input type="hidden" name="_subject" value="WEB Db error report" />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="_captcha" value="false" />
+    <input type="hidden" name="_next" value="https://ebike.chatman.solutions/report-error/thanks/" />
+
+    <label>
+      County
+      <select name="county" required>
+        <option value="">Choose a county</option>
+        {rows.map((county) => (
+          <option value={slugify(county.county_name)}>{county.county_name}</option>
+        ))}
+      </select>
+    </label>
+    <label>
+      Rule ID, if you have it
+      <input name="rule_id" maxlength="32" pattern="[A-Za-z0-9-]{0,32}" autocomplete="off" />
+    </label>
+    <label>
+      What's wrong
+      <textarea name="message" required minlength="10" maxlength="2000"></textarea>
+    </label>
+    <label>
+      Source link, if you have one
+      <input name="source_link" type="url" maxlength="500" inputmode="url" placeholder="https://" />
+    </label>
+    <label>
+      Email, if you want a reply
+      <input name="email" type="email" maxlength="200" autocomplete="email" />
+    </label>
+    <button type="submit">Send report</button>
+    <p id="form-status" class="form-status" role="status"></p>
+  </form>
+</Base>

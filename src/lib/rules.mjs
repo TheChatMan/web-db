@@ -1,0 +1,95 @@
+export const ON_FILE_IDS = ["VER-003", "WPC-002", "MAR-003", "WAL-004"];
+export const ON_FILE = new Set(ON_FILE_IDS);
+export const PLACEHOLDER_IDS = ["WTO-001", "HOB-001", "FRE-001", "GFD-001"];
+export const PENDING_SHORT = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
+export const GROUP_ORDER = ["State", "DNR", "County", "Municipality", "Trail/Tribal"];
+export const ORDINANCE_FIELD = "code_of_ordinances_url (WSLL list, not individually verified)";
+
+export function slugify(countyName) {
+  return String(countyName || "")
+    .replace(/ County$/i, "")
+    .toLowerCase()
+    .replace(/['’.']/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+export function shortName(countyName) {
+  return String(countyName || "").replace(/ County$/i, "");
+}
+
+export function isPendingStatus(status) {
+  return status === "In progress";
+}
+
+export function isPlaceholderCitation(rule) {
+  return /needs verification/i.test(String(rule.citation || ""));
+}
+
+export function httpUrl(value) {
+  return /^https?:\/\//i.test(String(value || "").trim());
+}
+
+export function sourceMode(rule) {
+  const url = String(rule.source_url || "").trim();
+  if (httpUrl(url)) return { type: "link", url };
+  if (ON_FILE.has(rule.rule_id)) return { type: "onfile" };
+  return { type: "missing" };
+}
+
+export function isDisplayable(rule) {
+  if (isPlaceholderCitation(rule)) return false;
+  if (!String(rule.citation || "").trim()) return false;
+  if (!String(rule.last_verified_date || "").trim()) return false;
+  return sourceMode(rule).type !== "missing";
+}
+
+export function countiesInField(value) {
+  return String(value || "")
+    .split(";")
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+export function ruleTouchesCounty(rule, short) {
+  return countiesInField(rule.county).includes(short);
+}
+
+export function groupName(rule) {
+  const level = rule.jurisdiction_level;
+  const name = String(rule.jurisdiction_name || "");
+  if (level === "State") return "State";
+  if (level === "Agency" && name.startsWith("Wisconsin DNR")) return "DNR";
+  if (level === "County") return "County";
+  if (level === "Municipality") return "Municipality";
+  return "Trail/Tribal";
+}
+
+export function pageModel(county, rules) {
+  const short = shortName(county.county_name);
+  const pending = isPendingStatus(county.research_status);
+  const shown = rules.filter(isDisplayable);
+  const state = shown.filter((rule) => groupName(rule) === "State");
+  const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith("WI-DNR-"));
+  const groups = {
+    State: state,
+    DNR: dnrGeneral,
+    County: [],
+    Municipality: [],
+    "Trail/Tribal": [],
+  };
+  if (!pending) {
+    const trails = shown.filter(
+      (rule) => String(rule.rule_id).startsWith("DNR-T-") && ruleTouchesCounty(rule, short),
+    );
+    groups.DNR = [...dnrGeneral, ...trails];
+    for (const rule of shown) {
+      if (!ruleTouchesCounty(rule, short)) continue;
+      const group = groupName(rule);
+      if (group === "State" || group === "DNR") continue;
+      groups[group].push(rule);
+    }
+  }
+  const local = [...groups.County, ...groups.Municipality, ...groups["Trail/Tribal"]];
+  return { pending, short, groups, local };
+}

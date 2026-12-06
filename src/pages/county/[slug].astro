@@ -1,0 +1,87 @@
+---
+import Base from "../../layouts/Base.astro";
+import ClassPicker from "../../components/ClassPicker.astro";
+import RuleCard from "../../components/RuleCard.astro";
+import { counties, rules } from "../../lib/data.mjs";
+import { answerLine } from "../../lib/answers.mjs";
+import { GROUP_ORDER, ORDINANCE_FIELD, httpUrl, pageModel, slugify } from "../../lib/rules.mjs";
+
+export function getStaticPaths() {
+  return counties.map((county) => ({
+    params: { slug: slugify(county.county_name) },
+    props: { county },
+  }));
+}
+
+const { county } = Astro.props;
+const model = pageModel(county, rules);
+const slug = slugify(county.county_name);
+const description = model.pending
+  ? `${county.county_name} e-bike rules are pending verification. State and DNR rules that apply across Wisconsin are listed.`
+  : `${county.county_name} e-bike rules, with citations, sources, and verified dates.`;
+const answers = model.pending
+  ? []
+  : ["1", "2", "3", "unsure"].map((classId) => ({
+      classId,
+      text: answerLine(classId, model.local),
+    }));
+const ordinance = county[ORDINANCE_FIELD];
+---
+
+<Base
+  title={`${county.county_name} e-bike rules | WEB Db`}
+  description={description}
+  canonicalPath={`/county/${slug}/`}
+  scripts={["/scripts/class.js"]}
+>
+  <p class="meta">{county.county_seat} is the county seat.</p>
+  <h1>{county.county_name}</h1>
+  <p>
+    <span class={model.pending ? "status-pill pending" : "status-pill"}>
+      {model.pending ? "Pending verification" : "Verified"}
+    </span>
+  </p>
+  <ClassPicker />
+  {model.pending ? (
+    <div class="banner">
+      <p><strong>Pending verification.</strong> This county is still being checked. No county answer is shown.</p>
+      <p>State statute and Wisconsin DNR rules that apply across the state are below.</p>
+      <p><a href={`/report-error/?county=${slug}`}>Report info for this county</a></p>
+    </div>
+  ) : (
+    answers
+      .filter((answer) => answer.classId !== "unsure")
+      .map((answer) => (
+        <p class="verdict" data-county-answer data-answer={answer.classId} hidden>
+          {answer.text}
+        </p>
+      ))
+  )}
+  <p class="disclaimer">Official posted signs and the source control. Not legal advice.</p>
+  <p class="share">
+    Share this page:{" "}
+    <a data-share href={`https://ebike.chatman.solutions/county/${slug}/`}>https://ebike.chatman.solutions/county/{slug}/</a>
+  </p>
+  {httpUrl(county.county_website_url) && (
+    <p>
+      <a href={county.county_website_url}>County website</a>
+    </p>
+  )}
+  {ordinance && (
+    <p>
+      <a href={ordinance}>Code of ordinances list</a>
+      <span class="muted"> (WSLL list, not individually verified)</span>
+    </p>
+  )}
+  {GROUP_ORDER.map((group) => {
+    const items = model.groups[group];
+    if (!items.length) return null;
+    return (
+      <section>
+        <h2>{group === "Trail/Tribal" ? "Trail and tribal" : group}</h2>
+        {items.map((rule) => <RuleCard rule={rule} />)}
+      </section>
+    );
+  })}
+  <p><a href={`/report-error/?county=${slug}`}>Report an error in these rules</a></p>
+</Base>

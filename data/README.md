@@ -1,0 +1,14 @@
+# Data
+
+The source of truth is the master sheet. This folder is a snapshot. Refresh it by exporting the sheet again. Do not put the sheet ID in this repo, and do not edit these files by hand.
+
+The December 6, 2026 export is stored here, pretty-printed:
+
+- `counties.json`: 72 counties
+- `rules.json`: 227 rules
+- `sources.json`: 180 sources
+- `changelog.json`: 100 changelog rows
+
+`scripts/validate-data.mjs` checks those row counts and the sha256 of each file's canonical JSON (the same bytes as the minified export).
+
+`county-paths.json` is a simplified map of Wisconsin counties from the US Census Bureau cartographic boundary file `cb_2023_us_county_20m` (STATEFP 55). It is public-domain boundary data, committed so the site build does not download anything. Regenerate it with `node scripts/generate-county-map.mjs` after replacing `wi-counties.geojson`.

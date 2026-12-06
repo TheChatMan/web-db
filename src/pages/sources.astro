@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import { sources } from "../lib/data.mjs";
+import { formatDate } from "../lib/format.mjs";
+import { httpUrl } from "../lib/rules.mjs";
+
+const description = "Primary sources checked for WEB Db: ordinances, statutes, DNR pages, and other records, with the date each one was last checked.";
+---
+
+<Base title="Sources | WEB Db" description={description} canonicalPath="/sources/">
+  <h1>Sources</h1>
+  <p class="lede">
+    These are the records behind the rules. A link opens the public text. One agenda packet has no public URL, so it is named here without a link.
+  </p>
+  <p>{sources.length} sources in this snapshot.</p>
+  <ol class="sources">
+    {sources.map((source, index) => (
+      <li id={`source-${index}`}>
+        <p><strong>{source.source_name}</strong></p>
+        <p class="meta">{source.type} · Checked {formatDate(source.last_checked)}</p>
+        {httpUrl(source.url) ? (
+          <p><a class="source-link" href={source.url}>Open this source</a></p>
+        ) : (
+          <p>No public URL for this record.</p>
+        )}
+        {source.quoted_text && <p class="quote">{source.quoted_text}</p>}
+      </li>
+    ))}
+  </ol>
+</Base>

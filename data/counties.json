@@ -1,0 +1,650 @@
+[
+  {
+    "county_name": "Adams County",
+    "fips_code": "55001",
+    "county_seat": "Friendship",
+    "county_website_url": "https://www.co.adams.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/AD3603",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Ashland County",
+    "fips_code": "55003",
+    "county_seat": "Ashland",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ashlandcountywi.gov/?SEC=585B03A3-216E-4D5D-B965-D59D5690C5E3",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Barron County",
+    "fips_code": "55005",
+    "county_seat": "Barron",
+    "county_website_url": "https://www.barroncountywi.gov",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.barroncountywi.gov/index.asp?Type=B_BASIC&SEC={5849F663-F197-46AF-9020-7123068F82DF}",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Bayfield County",
+    "fips_code": "55007",
+    "county_seat": "Washburn",
+    "county_website_url": "https://bayfieldcounty.wi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.bayfieldcounty.wi.gov/752/County-Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Brown County",
+    "fips_code": "55009",
+    "county_seat": "Green Bay",
+    "county_website_url": "https://www.browncountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.browncountywi.gov/departments/county-clerk/general-information/brown-county-code-of-ordinances/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Buffalo County",
+    "fips_code": "55011",
+    "county_seat": "Alma",
+    "county_website_url": "https://www.buffalocountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.buffalocountywi.gov/AgendaCenter/Search/?term=&CIDs=23,&startDate=&endDate=&dateRange=&dateSelector=",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Burnett County",
+    "fips_code": "55013",
+    "county_seat": "Siren",
+    "county_website_url": "https://www.burnettcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/burnett_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Calumet County",
+    "fips_code": "55015",
+    "county_seat": "Chilton",
+    "county_website_url": "https://www.calumetcounty.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.calumet.wi.us/DocumentCenter/View/9723/Code-of-Ordinances?bidId=",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Chippewa County",
+    "fips_code": "55017",
+    "county_seat": "Chippewa Falls",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.chippewa.wi.us/about-us/code-of-chippewa-county",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Clark County",
+    "fips_code": "55019",
+    "county_seat": "Neillsville",
+    "county_website_url": "https://www.clarkcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.clarkcountywi.gov/code-of-ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Columbia County",
+    "fips_code": "55021",
+    "county_seat": "Portage",
+    "county_website_url": "https://www.co.columbia.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.columbia.wi.us/columbiacounty/countyclerk/ColumbiaCountyOrdinances/tabid/352/Default.aspx",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Crawford County",
+    "fips_code": "55023",
+    "county_seat": "Prairie du Chien",
+    "county_website_url": "https://www.crawfordcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/crawford_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Dane County",
+    "fips_code": "55025",
+    "county_seat": "Madison",
+    "county_website_url": "https://www.danecounty.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.countyofdane.com/ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Dodge County",
+    "fips_code": "55027",
+    "county_seat": "Juneau",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/dodge_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Door County",
+    "fips_code": "55029",
+    "county_seat": "Sturgeon Bay",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.door.wi.gov/194/Code-of-Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "55031",
+    "county_seat": "Superior",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.douglascountywi.gov/401/County-Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Dunn County",
+    "fips_code": "55033",
+    "county_seat": "Menomonie",
+    "county_website_url": "https://www.dunncountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.dunn.wi.us/ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Eau Claire County",
+    "fips_code": "55035",
+    "county_seat": "Eau Claire",
+    "county_website_url": "https://www.eauclairecounty.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.eauclairecounty.gov/our-government/government-resources/county-code",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Florence County",
+    "fips_code": "55037",
+    "county_seat": "Florence",
+    "county_website_url": "https://www.florencecountywi.com",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.florencecountywi.com/departments/page_7b4ea8869882/?department=b2d111e3ecff&subdepartment=804a7f08d586",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Fond du Lac County",
+    "fips_code": "55039",
+    "county_seat": "Fond du Lac",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/fond_du_lac_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Forest County",
+    "fips_code": "55041",
+    "county_seat": "Crandon",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "http://www.co.forest.wi.gov/docs_by_cat_type.asp?doccatid=255&locid=145",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Grant County",
+    "fips_code": "55043",
+    "county_seat": "Lancaster",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/GR2181",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Green County",
+    "fips_code": "55045",
+    "county_seat": "Monroe",
+    "county_website_url": "https://www.greencountywi.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.greencountywi.org/280/County-Code",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Green Lake County",
+    "fips_code": "55047",
+    "county_seat": "Green Lake",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/GR2053",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Iowa County",
+    "fips_code": "55049",
+    "county_seat": "Dodgeville",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.iowacounty.org/departments/countyboard/ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Iron County",
+    "fips_code": "55051",
+    "county_seat": "Hurley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "http://www.co.iron.wi.gov/docs_by_cat_type.asp?doccatid=138&locid=180",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "55053",
+    "county_seat": "Black River Falls",
+    "county_website_url": "https://www.co.jackson.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.jackson.wi.us/index.asp?Type=B_BASIC&SEC=%7b43B30B2D-533B-40FC-ACB2-4964A61C31BF%7d",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "55055",
+    "county_seat": "Jefferson",
+    "county_website_url": "https://www.jeffersoncountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.jeffersoncountywi.gov/government/jefferson_county_board/ordinances/index.php",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Juneau County",
+    "fips_code": "55057",
+    "county_seat": "Mauston",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/juneau_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Kenosha County",
+    "fips_code": "55059",
+    "county_seat": "Kenosha",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kenoshacounty.org/133/Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Kewaunee County",
+    "fips_code": "55061",
+    "county_seat": "Kewaunee",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kewauneeco.org/government/page/ordinances/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "La Crosse County",
+    "fips_code": "55063",
+    "county_seat": "La Crosse",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.lacrossecounty.org/DisplayDocuments/default?ID=7",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Lafayette County",
+    "fips_code": "55065",
+    "county_seat": "Darlington",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.lafayettecountywi.org/ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Langlade County",
+    "fips_code": "55067",
+    "county_seat": "Antigo",
+    "county_website_url": "https://www.langladecounty.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.langlade.wi.us/government/ordinances/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "55069",
+    "county_seat": "Merrill",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/lincoln_county",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Manitowoc County",
+    "fips_code": "55071",
+    "county_seat": "Manitowoc",
+    "county_website_url": "https://www.manitowoccountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://manitowoccountywi.gov/departments/corporation-counsel/county-code/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Marathon County",
+    "fips_code": "55073",
+    "county_seat": "Wausau",
+    "county_website_url": "https://www.marathoncounty.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/marathon_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Marinette County",
+    "fips_code": "55075",
+    "county_seat": "Marinette",
+    "county_website_url": "https://www.marinettecountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.marinettecountywi.gov/departments/administration/general-information/ordinances-and-policies/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Marquette County",
+    "fips_code": "55077",
+    "county_seat": "Montello",
+    "county_website_url": "https://www.marquettecountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.marquette.wi.us/government/county-code-of-ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Menominee County",
+    "fips_code": "55078",
+    "county_seat": "Keshena",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.menominee.wi.us/departments/?department=5731885a8cad&subdepartment=6d72c22a511e",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Milwaukee County",
+    "fips_code": "55079",
+    "county_seat": "Milwaukee",
+    "county_website_url": "https://county.milwaukee.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/milwaukee_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Monroe County",
+    "fips_code": "55081",
+    "county_seat": "Sparta",
+    "county_website_url": "https://www.co.monroe.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/monroe_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Oconto County",
+    "fips_code": "55083",
+    "county_seat": "Oconto",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ocontocountywi.gov/311/Oconto-County-Code-of-Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Oneida County",
+    "fips_code": "55085",
+    "county_seat": "Rhinelander",
+    "county_website_url": "https://www.oneidacountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/ON3970",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Outagamie County",
+    "fips_code": "55087",
+    "county_seat": "Appleton",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/outagamie_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Ozaukee County",
+    "fips_code": "55089",
+    "county_seat": "Port Washington",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.ozaukee.wi.us/1198/Code-of-Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Pepin County",
+    "fips_code": "55091",
+    "county_seat": "Durand",
+    "county_website_url": "https://www.co.pepin.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.pepin.wi.us/index.asp?SEC=CE060312-D163-464E-87D4-AE294D495C8F&Type=B_BASIC",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Pierce County",
+    "fips_code": "55093",
+    "county_seat": "Ellsworth",
+    "county_website_url": "https://www.co.pierce.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/PI1852",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Polk County",
+    "fips_code": "55095",
+    "county_seat": "Balsam Lake",
+    "county_website_url": "https://www.polkcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/polk_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Portage County",
+    "fips_code": "55097",
+    "county_seat": "Stevens Point",
+    "county_website_url": "https://www.co.portage.wi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/portage_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Price County",
+    "fips_code": "55099",
+    "county_seat": "Phillips",
+    "county_website_url": "https://www.co.price.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/PR2691",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Racine County",
+    "fips_code": "55101",
+    "county_seat": "Racine",
+    "county_website_url": "https://www.racinecounty.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/racine_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Richland County",
+    "fips_code": "55103",
+    "county_seat": "Richland Center",
+    "county_website_url": "https://www.richlandcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://zoning.co.richland.wi.us/ordinances/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Rock County",
+    "fips_code": "55105",
+    "county_seat": "Janesville",
+    "county_website_url": "https://www.rockcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.rock.wi.us/departments/corporation-counsel/code-of-ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Rusk County",
+    "fips_code": "55107",
+    "county_seat": "Ladysmith",
+    "county_website_url": "https://www.ruskcounty.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/rusk_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "St. Croix County",
+    "fips_code": "55109",
+    "county_seat": "Hudson",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.sccwi.gov/490/Ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Sauk County",
+    "fips_code": "55111",
+    "county_seat": "Baraboo",
+    "county_website_url": "https://www.co.sauk.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/sauk_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Sawyer County",
+    "fips_code": "55113",
+    "county_seat": "Hayward",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.sawyercountygov.org/225/OrdinanceRules-Bylaws",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Shawano County",
+    "fips_code": "55115",
+    "county_seat": "Shawano",
+    "county_website_url": "https://www.co.shawano.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.shawano.wi.us/departments/planning-and-development/general-information/ordinances-4cb77d46647d/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Sheboygan County",
+    "fips_code": "55117",
+    "county_seat": "Sheboygan",
+    "county_website_url": "https://www.sheboygancounty.com",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.sheboygancounty.com/government/sheboygan-county-code-of-ordinances",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Taylor County",
+    "fips_code": "55119",
+    "county_seat": "Medford",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://co.taylor.wi.us/topic/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Trempealeau County",
+    "fips_code": "55121",
+    "county_seat": "Whitehall",
+    "county_website_url": "https://www.co.trempealeau.wi.us",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://co.trempealeau.wi.us/government/county_ordinances.php",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Vernon County",
+    "fips_code": "55123",
+    "county_seat": "Viroqua",
+    "county_website_url": "https://www.vernoncountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/vernon_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Vilas County",
+    "fips_code": "55125",
+    "county_seat": "Eagle River",
+    "county_website_url": "https://www.vilascountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://vilascountywi.documents-on-demand.com/?l=c968b6d23387ea11a2f3000c29a59557",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Walworth County",
+    "fips_code": "55127",
+    "county_seat": "Elkhorn",
+    "county_website_url": "https://www.co.walworth.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/walworth_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Washburn County",
+    "fips_code": "55129",
+    "county_seat": "Shell Lake",
+    "county_website_url": "https://www.co.washburn.wi.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/washburn_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "55131",
+    "county_seat": "West Bend",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/WA3863",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Waukesha County",
+    "fips_code": "55133",
+    "county_seat": "Waukesha",
+    "county_website_url": "https://www.waukeshacounty.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.waukeshacounty.gov/corporation-counsel/waukesha-county-code/",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Waupaca County",
+    "fips_code": "55135",
+    "county_seat": "Waupaca",
+    "county_website_url": "https://www.waupacacounty-wi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.waupacacounty-wi.gov/departments/government_departments/county_clerk/waupaca_county_code_of_ordinances.php#outer-87",
+    "ordinance_host": "County website / other"
+  },
+  {
+    "county_name": "Waushara County",
+    "fips_code": "55137",
+    "county_seat": "Wautoma",
+    "county_website_url": "https://www.wausharacountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/waushara_county/codes/code_of_ordinances",
+    "ordinance_host": "Municode"
+  },
+  {
+    "county_name": "Winnebago County",
+    "fips_code": "55139",
+    "county_seat": "Oshkosh",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.winnebago.wi.us/GeneralCode",
+    "ordinance_host": "eCode360"
+  },
+  {
+    "county_name": "Wood County",
+    "fips_code": "55141",
+    "county_seat": "Wisconsin Rapids",
+    "county_website_url": "https://www.woodcountywi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "http://www.co.wood.wi.us/Departments/Clerk/Ordinances.aspx",
+    "ordinance_host": "County website / other"
+  }
+]

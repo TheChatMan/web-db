@@ -1,0 +1,45 @@
+---
+import { counties, mapData } from "../lib/data.mjs";
+import { isPendingStatus, slugify } from "../lib/rules.mjs";
+
+const byFips = new Map(counties.map((county) => [county.fips_code, county]));
+const rows = mapData.counties.map((shape) => {
+  const county = byFips.get(shape.fips);
+  const pending = county ? isPendingStatus(county.research_status) : false;
+  const name = county ? county.county_name : `${shape.name} County`;
+  const status = pending ? "pending verification" : "verified";
+  return {
+    ...shape,
+    href: `/county/${slugify(name)}/`,
+    label: `${name}, ${status}`,
+    pending,
+  };
+});
+---
+
+<div class="map-scroll">
+  <svg viewBox={mapData.viewBox} role="group" aria-label="Wisconsin counties by research status">
+    <defs>
+      <pattern id="pending-hatch" patternUnits="userSpaceOnUse" width="8" height="8">
+        <rect width="8" height="8" fill="#f6edd4"></rect>
+        <path d="M-2 8 L8 -2 M0 10 L10 0" stroke="#8a5a12" stroke-width="1.4"></path>
+      </pattern>
+    </defs>
+    {rows.map((row) => (
+      <a href={row.href} data-carry aria-label={row.label}>
+        <title>{row.label}</title>
+        <path d={row.d} fill={row.pending ? "url(#pending-hatch)" : "#b7d8cf"}></path>
+      </a>
+    ))}
+  </svg>
+</div>
+<ul class="legend">
+  <li><span class="swatch solid"></span> Verified</li>
+  <li>
+    <svg class="swatch" viewBox="0 0 28 28" aria-hidden="true">
+      <rect width="28" height="28" fill="#f6edd4"></rect>
+      <path d="M-4 24 L24 -4 M0 32 L32 0 M8 36 L36 8" stroke="#8a5a12" stroke-width="3"></path>
+    </svg>
+    Pending verification
+  </li>
+</ul>

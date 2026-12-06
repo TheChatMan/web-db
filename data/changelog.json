@@ -1,0 +1,602 @@
+[
+  {
+    "date": "2026-11-27",
+    "rule_id": "WI-ST-001..012",
+    "change": "Initial entry of statewide e-bike statutes",
+    "source": "Wis. Stats. / 2019 Act 34"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "WI-DNR-001..006",
+    "change": "Initial entry of DNR rules and policy",
+    "source": "NR 45.05, NR 51.73, DNR pages"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "DNR-T-001..",
+    "change": "Imported DNR bicycle-trail e-bike table (one row per trail/property)",
+    "source": "https://dnr.wisconsin.gov/topic/parks/recreation/biking"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "WAU-001..004",
+    "change": "Initial entry for Waukesha County",
+    "source": "Waukesha Co. Code ch. 14"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "MKE-001..004",
+    "change": "Initial entry for Milwaukee County (MKE-003 is a PENDING proposal - watch)",
+    "source": "County Parks page; Urban Milwaukee"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "DANE-001..003",
+    "change": "Initial entry for Dane County",
+    "source": "Dane Co. Code ch. 53; bike map"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "DEL-001",
+    "change": "Delafield Ord. 852 (s. 48-15) flagged; adoption and text need verification",
+    "source": "Delafield 9/21/2026 draft minutes"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "ADA-001; GRA-001; GLK-001; GLK-002",
+    "change": "Added Adams, Grant, Green Lake rows (eCode360 chapters searched)",
+    "source": "https://ecode360.com/AD3603"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "ONE-001..004",
+    "change": "Added Oneida County e-bike provisions (definition, Class 1/3 silent sports trails, closed forest roads)",
+    "source": "https://ecode360.com/33797050"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "PIE-001..002; PRI-001..003; WAS-001",
+    "change": "Added Pierce, Price (Class 2 ban in nonmotorized areas, Ord. 1-24), Washington rows",
+    "source": "https://ecode360.com/11898532"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "FDL-001..002",
+    "change": "Added Fond du Lac County ch. 42 (e-bikes allowed on recreational trails)",
+    "source": "Fond du Lac Co. Code ch. 42 PDF"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "BUR, CRA, DOD, JUN, LIN, MAR, MON, OUT, POL, POR, RAC, RUS, SAU, VER, WAL, WAH, WSH, WIN rows",
+    "change": "Added Municode/other county rows (many from search excerpts; flagged needs verification)",
+    "source": "see Rules sources"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "DNR-T-001..073",
+    "change": "Filled county column on DNR trail rows where the DNR property page names the county; Hank Aaron State Trail left as Milwaukee from geography",
+    "source": "DNR property pages under https://dnr.wisconsin.gov/topic/parks/"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "Counties tab",
+    "change": "Research status updated: Verified (Adams, Grant, Green Lake, Oneida, Pierce, Price, Washington, Fond du Lac); In progress (remaining Municode counties plus Winnebago)",
+    "source": "-"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "ASH, BAR, BAY, BRO, BUF, CAL, CHI, CLA, COL, DOO, DOU, DUN, ECL, FLO, FOR, GRE, IOW, IRO, JAC, JEF, KEN, KEW, LAC, LAF, LAN, MAN, MNT, MQT, OCO, OZA, PEP, RIC, SAW, SCC, SHB, SHW, TAY, VIL, WOO, WPC rows",
+    "change": "Added rows for 40 counties that host their own code (primary text read where verified_by says so)",
+    "source": "See Rules tab"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "BUR, CRA, DOD, JUN, LIN, MAR, MON, OUT, POL, POR, RAC, RUS, SAU, VER, WAL, WAH, WSH, MKE-002",
+    "change": "Replaced excerpt-based Municode rows with verbatim browser-read text ([name removed] findings file); Lincoln \"Class 1 and 3 only on forest roads\" removed as unconfirmed",
+    "source": "Municode via browser"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "Counties tab",
+    "change": "Status review: 41 Verified, 28 In progress, 3 Not started; Green Lake code root URL fixed to https://ecode360.com/GR2053",
+    "source": "https://ecode360.com/GR2053"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "Review tab",
+    "change": "Added Review tab: one row per county with status, rule counts, headline finding, confidence, next action",
+    "source": "-"
+  },
+  {
+    "date": "2026-11-27",
+    "rule_id": "Rules!H",
+    "change": "Added \"Default state law\" and \"N/A (definition)\" to the allowed dropdown list",
+    "source": "-"
+  },
+  {
+    "date": "2026-11-28",
+    "rule_id": "MEN, ROC, TRE rows (new); WIN-002, DOU-002, IOW-002, SHW-002, RIC-002, RIC-003 (new); ASH, WIN, COL, DOU, IOW, IRO, JAC, MNT, OZA, TAY, JEF, DOD, SHW, RIC rows updated",
+    "change": "Task 4 cleanup pass: researched Menominee, Rock, Trempealeau; retried blocked sources (Ashland read in full; Winnebago ch. 19 revised 2026, excerpts only; Kenosha trails, Lafayette, Sheboygan, Buffalo still blocked); read Douglas forest ordinances, Iowa 350.01/600.18, Taylor ch. 43, Iron plans; checked newer versions for Columbia, Marinette, Jackson, Ozaukee; entered [name removed]'s Municode findings for Jefferson, Shawano, Richland, Dodge. 11 rows added; 17 rows rewritten. Review tab and Counties status updated.",
+    "source": "Grok Bot"
+  },
+  {
+    "date": "2026-11-28",
+    "rule_id": "RAC, WSH, KEN, ROC, SHB, LAF, BUF, WIN rows updated; LAF-002 added",
+    "change": "Entered [name removed]'s browser findings (batch 3): Racine ch. 14, Waushara ch. 30, Kenosha Rules of the Trails (citation corrected to s. 10.07(3)), Rock ch. 5 primary PDF, Sheboygan ch. 24, Lafayette chs. 15 and 8, Winnebago ch. 19 primary text. Buffalo site certificate invalid, not read. Review tab and Counties status updated.",
+    "source": "Grok Bot"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WAU-001",
+    "change": "Updated row: Rewrote summary/citation to s. 14-165(a),(b),(d); source URL changed to current ch. 14 PDF (through Enrolled Ord. 181-35); effective date 6/1/2021 confirmed",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WAU-002",
+    "change": "Updated row: Source URL changed to current ch. 14 PDF; text re-read, unchanged",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WAU-003",
+    "change": "Updated row: Source URL changed to current ch. 14 PDF; s. 14-164 amendment noted",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "KEN-001",
+    "change": "Updated row: Code text read: citation now s. 10.70(3),(4)(b) (formerly 10.07(3)); source changed to municipal.codes; summary quotes code; Class 1 e-MTB clause noted as web-page only",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "DEL-001",
+    "change": "Updated row: Ord. 852 confirmed ADOPTED 9/21/2026; summary rewritten from ordinance text; allowed Unknown -> Conditional; source changed to council packet",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "MKE-003",
+    "change": "Updated row: Status update: file 26-628 still In Committee as of 11/24/2026 (Legistar); still not law",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "CRA-001",
+    "change": "Updated row: Parks ch. 19 read: citation s. 19.04(7)-(8); source changed to Municode section; still Default state law",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "MON-001",
+    "change": "Updated row: Parks ch. 23 read: citation s. 23-34(b)(1)-(3); allowed Default state law -> Conditional (15 mph)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "POL-002",
+    "change": "Updated row: Attribution fixed: quote is s. 26-49(18); source URL changed",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "POL-001",
+    "change": "Updated row: Re-read in codified ch. 26 s. 26-1",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "SAU-001",
+    "change": "Updated row: Current Municode ch. 10 read: citation now ss. 10.09(a),(b), 10.08(b),(g); allowed Unknown -> Conditional",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WAL-001",
+    "change": "Updated row: Note added: parks ch. 42 found (see WAL-002/003)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "BUF-001",
+    "change": "Updated row: Traffic ordinance 65-10-XX and full ordinance index read; citation and source changed; still Default state law",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "CHI-001",
+    "change": "Updated row: Note added: parks ch. 50 found (see CHI-002)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "DUN-001",
+    "change": "Updated row: Full ordinance list and ch. 18 read: citation s. 18.04(2)(e); allowed Unknown -> Default state law",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "GRE-001",
+    "change": "Updated row: Summary quotes s. 7-4-16; effective date 2004-10-19 (Ord. 04-1101) added",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "DANE-001",
+    "change": "Updated row: Re-read ch. 53; note added (53.11(1), 53.10(1))",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "IRO-001",
+    "change": "Updated row: Note added: new motorized trails ordinance adopted 6/30/2026 (see IRO-002)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "SAW-001",
+    "change": "Updated row: Primary source: 7/10/2024 LWFR Committee minutes approving Class 1 e-bikes replaces 2022 news article; still needs ordinance text",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "VIL-001",
+    "change": "Updated row: Section numbers added: ch. 26 s. 26.04(4), ch. 16 s. 16.07(14)(j)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "TRE-001",
+    "change": "Updated row: Note added: Ch. 5 behind Cloudflare Turnstile challenge; no other copy online",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "POL-003",
+    "change": "New row: s. 26-49(15) 15 mph in parks; s. 26-27(d)(7) 25 mph forest roads/trails",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WAL-002",
+    "change": "New row: s. 42-1(a)(14)-(15) no bicycles on park trails/paths (No)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WAL-003",
+    "change": "New row: s. 42-1(b)(2)-(3) bicycling permitted on White River State Recreation Trail with state trail pass",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "CHI-002",
+    "change": "New row: ch. 50 s. 50-16(a),(c),(e) motor bicycles/power-driven cycles barred in parks",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "GRE-002",
+    "change": "New row: s. 7-4-16(B)(2) Tri County Trail sticker for bicyclists 18+; s. 7-4-14-1 parks no bike rules",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "IRO-002",
+    "change": "New row: Res. 2026-4093 motorized trails ordinance adopted 6/30/2026, text not posted",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "VIL-002",
+    "change": "New row: ss. 26.04(19)(a), 26.06(10) e-bikes are URVs barred from MRV trails without permit",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Buffalo",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Crawford",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Monroe",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Sauk",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Walworth",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Polk",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Chippewa",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Dane",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Dunn",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Green",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Waukesha",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Counties: Vilas",
+    "change": "research_status In progress -> Verified (ordinance text read 2026-11-30)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Sources",
+    "change": "Added column E quoted_text (verbatim quotes) and 20 source rows for the 2026-11-30 detective pass",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Review",
+    "change": "Updated 18 Review rows (status, rule counts, headline, confidence, next action)",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "Outreach list",
+    "change": "Outreach sheet: updated 16 rows (findings, questions, notes); 5 rows set to \"Resolved online\" (Waukesha, Buffalo, Crawford, Monroe, Sauk). Nothing sent.",
+    "source": "Grok Bot (detective pass)"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "WTO-001",
+    "change": "New row: Wauwatosa passed ordinances Nov 17, 2026 banning e-motos >28 mph (news report; needs verification)",
+    "source": "https://www.tosanews.com/as-e-bike-ridership-grows-wauwatosa-moves-to-ban-certain-models-the-fastest-ones/"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "HOB-001",
+    "change": "New row: Hobart village e-bike/micromobility ordinance, Aug 2026 (news report; needs verification)",
+    "source": "https://www.wbay.com/2026/08/19/hobart-passes-ordinance-cracking-down-e-bikes/"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "FRE-001",
+    "change": "New row: Fredonia e-bike ordinance, Sep 2026 (news report; needs verification)",
+    "source": "https://www.ozaukeepress.com/content/fredonia-passes-ordinance-regulating-e-bikes"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "GFD-001",
+    "change": "New row: Greenfield sidewalk/park path e-bike ban, approved Oct 6, 2026 (news report; needs verification)",
+    "source": "https://www.tmj4.com/news/local-news/in-your-community/milwaukee-county/greenfield-sidewalk-ban-for-e-bikes-e-scooters-draws-mixed-reactions-from-riders-and-pedestrians"
+  },
+  {
+    "date": "2026-11-30",
+    "rule_id": "-",
+    "change": "Weekly check: no state bill, NR 45 e-bike change, Milwaukee Co. 26-628 change (still in committee) or Delafield 852 change found",
+    "source": "e-bike rule watch"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "BAY-002; BAY-003",
+    "change": "New rows: 2024 Bayfield policy (Class 1 on CAMBA trails in the county forest; all classes on undesignated county forest roads unless posted). Plan and ordinances not yet amended.",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "BAY-001",
+    "change": "Notes updated: silent code remains, but 2024 policy now governs practice (see BAY-002/003).",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "CLA-002",
+    "change": "New row: forest plan s. 940.1.2 pedal-assist only on county forest and designated trails (including Levis); throttle-only prohibited. Staff confirmed Class 1 and 3 yes, Class 2 no.",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "CLA-001",
+    "change": "Notes updated: Ch. 28 unsettled vehicle question now answered in practice by CLA-002.",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "VER-003",
+    "change": "New row: no e-bike ordinance; county parks follow DNR rules (Class 1 and 3, 15 mph, Class 3 age 16+, no Class 2). Planned committee ordinance is not yet adopted.",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "VER-001",
+    "change": "Official interpretation added: s. 46-25(2) applies to motorized bicycles, not e-bikes. Ordinance text kept.",
+    "source": "Grok Bot (county email 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "WPC-002",
+    "change": "New row: no specific parks e-bike policy; staff follow DNR rules (Class 1 and 3 pedal-assist, 15 mph; Class 2 only with motor off).",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "WPC-001",
+    "change": "Notes updated: Ch. 19 remains silent; official practice is WPC-002, not an unrestricted state default.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "WIN-001",
+    "change": "CONFLICT TO VERIFY: updated with official staff word (Class 1-3 allowed; bicycling year-round). Old Apr 1-Nov 30 ordinance text kept in the summary and notes.",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "WIN-002",
+    "change": "Notes updated: staff say the county does not operate public campgrounds, so the campground excerpt appears inapplicable. Old excerpt kept.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "MAR-001; MAR-003",
+    "change": "MAR-001 updated with Forest Administrator confirmation and 9-Mile dates/pass details. New MAR-003: Class 1-3 allowed on county park MTB and multi-use trails.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "WAL-004; WAL-001; WAL-003",
+    "change": "New WAL-004: no adopted e-bike-specific ordinance. WAL-001/003 notes: s. 16-12 and White River DNR MOU confirmed; unconfirmed draft-ordinance rumor not confirmed.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "VIL-001; VIL-002",
+    "change": "CONFLICT TO VERIFY: updated with official staff word (presently no e-bike restrictions; rules may be explored this winter). Old forest-plan appendix text kept in the summaries and notes.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "CAL-001; CAL-002",
+    "change": "Notes/status: Parks Director confirmed current Ch. 46 should be applied as written; a winter e-bike ordinance is planned but not adopted. No new rule row for the planned ordinance.",
+    "source": "Grok Bot (county emails 2026-11-30 and 2026-12-01; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "RIC-001; RIC-002",
+    "change": "Notes only (no new rule): Public Works Committee is set to discuss specifying e-bikes vs motorized vehicles on Dec 3, 2026, at 5:30 PM CT.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "IOW-001; IOW-002",
+    "change": "Notes only (no new rule): Land Conservation is checking how e-bikes fit the ordinances and will write back.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "DOU-001; DOU-002",
+    "change": "Notes only (no new rule): Forestry asked to discuss e-bike treatment by phone; ordinance question remains unverified.",
+    "source": "Grok Bot (county email 2026-11-30; logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "Sources",
+    "change": "Added 15 source rows (county emails and related plan/packet cites) with verbatim quotes. No personal email addresses or phone numbers entered.",
+    "source": "Grok Bot (county emails logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "Review; Counties",
+    "change": "Updated Review headlines, rule counts, confidence, and next actions, plus Counties notes, for the 12 counties that replied.",
+    "source": "Grok Bot (county emails logged 2026-12-01)"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "CAL-001; CAL-002",
+    "change": "[name removed] asked to see the summary of what other Wisconsin counties are doing.",
+    "source": "Email from [name removed], Calumet County ([email removed]), 2026-12-01"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "WAL-004",
+    "change": "[name removed] asked to see the compiled information when ready.",
+    "source": "Email from [name removed], Walworth County ([email removed]), 2026-12-01"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "MAR-001",
+    "change": "[name removed] pointed to the county website drop-down with current biking information: https://www.marathoncounty.gov/recreation/things-to-do (URL recorded; page not opened this run).",
+    "source": "Email from [name removed], Marathon County ([email removed]), 2026-12-02"
+  },
+  {
+    "date": "2026-12-01",
+    "rule_id": "VER-001",
+    "change": "Marked needs verification: staff interpretation that s. 46-25(2) applies to motorized bicycles, not e-bikes, conflicts with the ordinance wording (\"motor bicycle\"). Ordinance text kept.",
+    "source": "Email from [name removed], Vernon County ([email removed]), 2026-12-01"
+  },
+  {
+    "date": "2026-12-03",
+    "rule_id": "BRO-001",
+    "change": "Brown County Parks Director says ch. 8 does not name e-bikes; general restrictions in s. 8.03 apply. Posted rules: Fox River and Mountain Bay State Trails allow Class 1 and 3 at 15 mph or less; Reforestation Camp mountain bike trails allow Class 1; connective trails and other parks without signage follow state and local law. Marked needs verification (s. 8.03 not yet read).",
+    "source": "Email from [name removed], Brown County ([email removed]), 2026-12-03"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "BRO-001",
+    "change": "Rewrote BRO-001 (after the 2026-12-03 combined stub, which noted s. 8.03 had not been read): now limited to Fox River and Mountain Bay State Trails, Class 1 and 3 at 15 mph or less. Cited director email Dec 3, 2026, s. 8.03(5) (text now read), and the posted State Trails page. s. 8.13(1) kept in notes.",
+    "source": "Grok Bot (director email 2026-12-03; read s. 8.03 and posted trail pages 2026-12-04)"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "BRO-002",
+    "change": "New row: Class 1 only on summer and winter bike trails at Reforestation Camp, per director email Dec 3, 2026 and the posted mountain-bike trails page.",
+    "source": "Grok Bot (director email 2026-12-03; read s. 8.03 and posted trail pages 2026-12-04)"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "BRO-003",
+    "change": "New row: other county parks and connective trails with no trailheads or use signage follow state and local law for legal e-bike use, per director email Dec 3, 2026.",
+    "source": "Grok Bot (director email 2026-12-03; read s. 8.03 and posted trail pages 2026-12-04)"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "Review",
+    "change": "Brown: headline updated; # rules 4 -> 6; confidence Medium -> High; next action changed from 'Ask Brown County Parks for written e-bike policy' to 'Verified, director-confirmed'.",
+    "source": "Grok Bot (director email 2026-12-03; logged 2026-12-04)"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "Sources",
+    "change": "Added 4 source rows (director email with verbatim quotes; s. 8.03/8.13(1); State Trails page; Reforestation Camp mountain-bike page).",
+    "source": "Grok Bot (director email 2026-12-03; logged 2026-12-04)"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "Outreach list",
+    "change": "Brown status Sent -> Answered; finding and answer columns filled from the Dec 3, 2026 director email. Nothing sent.",
+    "source": "Grok Bot (director email 2026-12-03; logged 2026-12-04)"
+  },
+  {
+    "date": "2026-12-04",
+    "rule_id": "Counties: Brown",
+    "change": "Notes updated: director-confirmed posted rules read 2026-12-04 (ss. 8.03, 8.13(1) and website). research_status was already Verified.",
+    "source": "Grok Bot (director email 2026-12-03; logged 2026-12-04)"
+  }
+]

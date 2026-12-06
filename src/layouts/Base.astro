@@ -1,0 +1,76 @@
+---
+import "../styles/global.css";
+
+const {
+  title,
+  description,
+  canonicalPath,
+  scripts = [],
+} = Astro.props;
+
+const canonical = new URL(canonicalPath, Astro.site).href;
+const og = new URL("/og.png", Astro.site).href;
+const home = canonicalPath === "/";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' https://formsubmit.co; form-action https://formsubmit.co; img-src 'self' data:;"
+    />
+    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    {scripts.map((src) => <script is:inline src={src} defer />)}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#0b4f42"></rect>
+            <path d="M8 22.5c2.2-6 4.2-9 8-9s5.8 3 8 9" fill="none" stroke="#f4fffb" stroke-width="2"></path>
+            <circle cx="16" cy="11" r="2.2" fill="#f4fffb"></circle>
+          </svg>
+          WEB Db
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="/" aria-current={home ? "page" : undefined}>Counties</a>
+          <a href="/state/" aria-current={canonicalPath === "/state/" ? "page" : undefined}>State rules</a>
+          <a href="/how-we-verify/" aria-current={canonicalPath === "/how-we-verify/" ? "page" : undefined}>How we verify</a>
+          <a href="/report-error/" aria-current={canonicalPath.startsWith("/report-error") ? "page" : undefined}>Report an error</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p><a href="https://chatman.solutions">A Chatman.Solutions project</a></p>
+        <nav class="nav" aria-label="Footer">
+          <a href="/sources/">Sources</a>
+          <a href="/changelog/">Changelog</a>
+          <a href="/support/">Support the build</a>
+          <a href="/about/">About</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
