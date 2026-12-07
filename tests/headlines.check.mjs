@@ -36,6 +36,38 @@ test("Waukesha classes 2 and 3 stay No", () => {
   assert.equal(three.key, "no");
 });
 
+test("St. Croix class 3 is No", () => {
+  assert.equal(classes("St. Croix County")[2].headline, "No");
+});
+
+test("Bayfield classes 2 and 3 are Mixed", () => {
+  const [one, two, three] = classes("Bayfield County");
+  assert.equal(one.headline, "Yes, with limits");
+  assert.equal(two.headline, "Mixed");
+  assert.equal(three.headline, "Mixed");
+});
+
+test("Calumet is Mixed for every class", () => {
+  for (const banner of classes("Calumet County")) {
+    assert.equal(banner.headline, "Mixed");
+  }
+});
+
+test("Pierce, Polk, and Monroe have no clear local yes or no", () => {
+  for (const name of ["Pierce County", "Polk County", "Monroe County"]) {
+    for (const banner of classes(name)) {
+      assert.equal(banner.headline, "No clear local yes or no");
+    }
+  }
+});
+
+test("Kenosha class 2 has no clear local yes or no", () => {
+  const [one, two, three] = classes("Kenosha County");
+  assert.equal(one.headline, "Yes, with limits");
+  assert.equal(two.headline, "No clear local yes or no");
+  assert.equal(three.headline, "Yes, with limits");
+});
+
 test("Vernon is mixed when parks allow the class", () => {
   const [one, two, three] = classes("Vernon County");
   assert.equal(one.headline, "Mixed");

@@ -5,9 +5,9 @@ The source of truth is the master sheet. This folder is a snapshot. Refresh it b
 The December 6, 2026 export is stored here, pretty-printed:
 
 - `counties.json`: 72 counties
-- `rules.json`: 227 rules
+- `rules.json`: 228 rules
 - `sources.json`: 180 sources
-- `changelog.json`: 100 changelog rows
+- `changelog.json`: 109 changelog rows
 
 `scripts/validate-data.mjs` checks those row counts and the sha256 of each file's canonical JSON (the same bytes as the minified export).
 
