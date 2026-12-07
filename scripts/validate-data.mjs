@@ -77,9 +77,9 @@ const mapData = await readJson("county-paths.json");
 
 const snapshots = [
   ["counties.json", counties, 72, "3fc402911c204cb71101e0666aee35efdc7e2be7700c9b86b268764ad2472ab2"],
-  ["rules.json", rules, 227, "8bc03ef65795c10e14ccaa30dde95e5c7823c50b7fbb617df2c4adb68e60f9d3"],
+  ["rules.json", rules, 228, "872f1ccec9ec6cc249f1c9cdb6a877ee2258681ed74f4ad475de4efd206d4f96"],
   ["sources.json", sources, 180, "3f5b41e06057047faeb7fb0e3f5f0e57ff68c1b20aa75bf1b7ac761d6d46254d"],
-  ["changelog.json", changelog, 100, "e1e6222c98ae28d5502fba1a3cd2e565dd1fe13153a9cd7da700f1530210f8f1"],
+  ["changelog.json", changelog, 109, "7d239a3e89264de46e8e51ef20edf9134144b353eb34c52fb945bf88ea7a2a00"],
 ];
 for (const [file, data, count, sha256] of snapshots) {
   if (!Array.isArray(data) || data.length !== count) {

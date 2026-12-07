@@ -69,7 +69,7 @@
     "rule_summary": "A person may ride an e-bike with the power unit in operation on a bikeway under DNR jurisdiction, subject to restrictions in DNR rules promulgated under s. 349.18(4)(b) (see NR 45.05(3)(em)).",
     "allowed": "Conditional",
     "conditions": "Subject to DNR rule",
-    "citation": "Wis. Stat. 346.806(3)(a)-(b); 349.18(4)(b)",
+    "citation": "Wis. Stat. 346.806(3)(a); 349.18(4)(b)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "effective_date": "2019-11-22",
     "last_verified_date": "2026-11-27"
@@ -1687,12 +1687,12 @@
     "applies_to": "all",
     "location_type": "county park",
     "rule_summary": "s. 172-11: speed limit 10 mph for any vehicle in county parks; unlawful to operate or park any motor vehicle on bridle path, hiking trail, beach, playground, picnic area or outside established roads/parking/boat ramps/service areas or contrary to posted notice.",
-    "allowed": "Conditional",
+    "allowed": "Unknown (speed limit only; e-bikes not named)",
     "conditions": "10 mph limit (applies to 'any vehicle')",
     "citation": "Pierce Co. Code s. 172-11(A)-(B)",
     "source_url": "https://ecode360.com/9817138",
     "effective_date": "",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-06"
   },
   {
     "rule_id": "PRI-001",
@@ -1927,12 +1927,12 @@
     "applies_to": "all vehicles (e-bikes not named)",
     "location_type": "county parks, campgrounds, forest and other county lands",
     "rule_summary": "Ch. 23 read in full; no bicycle/e-bike text. s. 23-34(b)(1): \"No person shall operate any vehicle at a speed in excess of 15 miles per hour or contrary to official traffic signs in any county park, campground or picnic area in any county forest...\"; (b)(2) vehicles must be road legal with license and registration; (b)(3) no motor vehicle on any hiking trail, beach, playground or picnic area.",
-    "allowed": "Conditional",
+    "allowed": "Unknown (speed limit only; e-bikes not named)",
     "conditions": "15 mph for any vehicle; motor vehicles off hiking trails",
     "citation": "Monroe Co. Code s. 23-34(b)(1)-(3)",
     "source_url": "https://library.municode.com/wi/monroe_county/codes/code_of_ordinances?nodeId=CH23PARE_ARTIIOURE_S23-34VEWAOPPA",
     "effective_date": "2015-06-24",
-    "last_verified_date": "2026-11-30"
+    "last_verified_date": "2026-12-06"
   },
   {
     "rule_id": "OUT-001",
@@ -2584,7 +2584,7 @@
     "jurisdiction_level": "County",
     "jurisdiction_name": "Kenosha County Parks",
     "county": "Kenosha",
-    "applies_to": "pedal-assist e-bikes (class not specified in code)",
+    "applies_to": "Class 1 and Class 3 (pedal-assist e-bikes per code; Class 2 throttle not named)",
     "location_type": "county park multi-use trails",
     "rule_summary": "s. 10.70(3): \"Pedal assist electric bikes and electric handicapped mobility vehicles are permitted on multi-use trails with a maximum speed of no more than posted speed limit or 20 miles per hour.\" Other vehicles only on regular drives/designated areas. s. 10.70(4)(b): no vehicle over the posted speed limit.",
     "allowed": "Conditional",
@@ -2592,7 +2592,7 @@
     "citation": "Kenosha Co. Code s. 10.70(3), (4)(b) (formerly s. 10.07(3))",
     "source_url": "https://kenoshacounty.municipal.codes/MCKC/10.70",
     "effective_date": "2022",
-    "last_verified_date": "2026-11-30"
+    "last_verified_date": "2026-12-06"
   },
   {
     "rule_id": "KEW-001",
@@ -2795,14 +2795,14 @@
     "jurisdiction_name": "Sawyer County Forest",
     "county": "Sawyer",
     "applies_to": "Class 1 e-bikes",
-    "location_type": "county forest mountain-bike trails",
+    "location_type": "Sawyer County Forest trails",
     "rule_summary": "Land, Water & Forest Resources Committee 7/10/2024: \"A motion was made by Ms. Wilson to approve the request to allow Class 1 E-bikes on the trails; second by Mr. Neumann. Motion carried without negative vote. This will require an update to our ordinance and 15-year Plan.\" (CAMBA request: Class 1 only on singletrack; Class 2/3 not permitted.)",
-    "allowed": "Conditional",
-    "conditions": "Class 1 only (2022 trial)",
+    "allowed": "Yes (Class 1 only)",
+    "conditions": "Class 1 only on Sawyer County Forest trails; Class 2 and 3 not approved; ordinance and 15-year Plan update still pending",
     "citation": "Sawyer Co. LWFR Committee minutes 7/10/2024, item \"Non-motorized Trail Ordinance Update - E-bike Review\"",
     "source_url": "https://sawyercounty.gov/AgendaCenter/ViewFile/Minutes/_07102024-1949",
     "effective_date": "2024-07-10",
-    "last_verified_date": "2026-11-30"
+    "last_verified_date": "2026-12-06"
   },
   {
     "rule_id": "SHB-001",
@@ -2914,7 +2914,7 @@
     "jurisdiction_level": "County",
     "jurisdiction_name": "St. Croix County Parks",
     "county": "St. Croix",
-    "applies_to": "e-bikes",
+    "applies_to": "Class 1 and Class 2 e-bikes (Class 3 not allowed)",
     "location_type": "Wildwood Trail; St. Croix County Loop Trail",
     "rule_summary": "Sec. 30.10(B)(5): \"E-bicycles are only allowed on the following designated trails: (a) Wildwood Trail (b) St. Croix County Loop Trail.\" Sec. 30.10(A): bicycles prohibited on Parks Department lands except public roads, parking lots and areas or trails posted for their use.",
     "allowed": "Conditional",
@@ -3112,12 +3112,12 @@
     "applies_to": "all vehicles (e-bikes not named)",
     "location_type": "county parks; county forest roads and trails",
     "rule_summary": "s. 26-49(15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-27(d)(7): \"The speed limit on all designated county forest roads and trails is 25 mph.\"",
-    "allowed": "Conditional",
+    "allowed": "Unknown (speed limits only; e-bikes not named)",
     "conditions": "15 mph in parks unless posted; 25 mph on forest roads/trails",
     "citation": "Polk Co. Code ss. 26-49(15), 26-27(d)(7)",
     "source_url": "https://library.municode.com/wi/polk_county/codes/code_of_ordinances?nodeId=COOR_CH26PARE_ARTIIIPAUSRE_S26-49USRE",
     "effective_date": "2021-08-17",
-    "last_verified_date": "2026-11-30"
+    "last_verified_date": "2026-12-06"
   },
   {
     "rule_id": "WAL-002",
@@ -3274,7 +3274,7 @@
     "jurisdiction_level": "County",
     "jurisdiction_name": "Bayfield County",
     "county": "Bayfield",
-    "applies_to": "Class 1",
+    "applies_to": "Class 1 (Class 2 not allowed; Class 3 not allowed)",
     "location_type": "CAMBA mountain bike trails on county forest",
     "rule_summary": "2024 Bayfield County policy: Class 1 e-bikes are allowed on Chequamegon Area Mountain Bike Association (CAMBA) trails located in the County Forest. Class 2 and Class 3 are not allowed on those mountain bike / singletrack trails. The land use plan and ordinances have not yet been amended to match this policy.",
     "allowed": "Yes (Class 1 only)",
@@ -3403,5 +3403,20 @@
     "source_url": "https://www.browncountywi.gov/i/f/files/County-Clerk/Ordinances/CHAP008-UPDATED%2006-22-23.pdf",
     "effective_date": "",
     "last_verified_date": "2026-12-04"
+  },
+  {
+    "rule_id": "CAL-003",
+    "jurisdiction_level": "County",
+    "jurisdiction_name": "Calumet County Parks",
+    "county": "Calumet",
+    "applies_to": "bicycles and e-bikes (as vehicles under Wis. Stat. 340.01(74); e-bikes not named)",
+    "location_type": "county park roads and parking lots",
+    "rule_summary": "Sec. 46-3(a): \"No person shall operate any vehicle, as defined in Wis. Stats. §340.01(74), except on the road or parking lots located in any county park unless given specific permission by the Parks Director or staff.\" Sec. 46-3(b): 15 mph on park roads. An e-bike is a vehicle to the same extent as a bicycle (Wis. Stat. 346.806(1)).",
+    "allowed": "Conditional",
+    "conditions": "Park roads and parking lots only unless the Parks Director or staff give permission; 15 mph on park roads; no bicycles on Ledge Park trails (CAL-001)",
+    "citation": "Calumet Co. Code s. 46-3(a),(b); Wis. Stat. 346.806(1)",
+    "source_url": "https://www.co.calumet.wi.us/DocumentCenter/View/9723/Code-of-Ordinances",
+    "effective_date": "",
+    "last_verified_date": "2026-12-06"
   }
 ]
