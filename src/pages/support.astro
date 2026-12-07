@@ -1,13 +1,74 @@
 ---
 import Base from "../layouts/Base.astro";
+
 const description = "WEB Db stays free for riders. Support helps cover hosting, records requests, and data upkeep.";
+const donateUrl = "https://ebike.chatman.solutions/support/#donate";
+const coins = [
+  {
+    label: "BTC",
+    name: "Copy Bitcoin address",
+    address: "bc1qlcrqcanntfrtddsy3zmpf0alk3a9z48f997w4u",
+  },
+  {
+    label: "ETH (Base preferred, also Ethereum mainnet and Avalanche C-Chain)",
+    name: "Copy Ethereum address",
+    address: "0x90AF617ab4f7c878F6ec23C93F6B5222C1c862B3",
+  },
+  {
+    label: "SOL",
+    name: "Copy Solana address",
+    address: "2yx2vqnGWSgtNgUX3Xn1sfciUvwPP2ERKE5YDpJbwGR3",
+  },
+];
 ---
 
-<Base title="Support the build | WEB Db" description={description} canonicalPath="/support/">
-  <h1>Support the build</h1>
-  <div class="prose">
-    <p>The database stays free for riders.</p>
-    <p>Support helps cover hosting, records requests, and data upkeep. There is no checkout on this page.</p>
-    <p><button type="button" disabled>Coming soon</button></p>
+<Base title="Support the build | WEB Db" description={description} canonicalPath="/support/" scripts={["/scripts/share-boot.js"]}>
+  <div class="page">
+    <h1>Support the build</h1>
+    <div class="prose">
+      <p>The database stays free for riders.</p>
+      <p>Support helps cover hosting, records requests, and data upkeep.</p>
+    </div>
+    <section id="donate" class="donate" aria-labelledby="donate-heading">
+      <h2 id="donate-heading" class="sec">Donate</h2>
+      <p>This is a voluntary contribution to support the free lookup, not a tax-deductible charitable donation.</p>
+      <a class="btn donate-stripe" href="https://donate.stripe.com/8x28wP7LMgCv6YrbsPawo01">Donate with Stripe</a>
+      <ul class="donate-rows">
+        <li>
+          <span class="donate-name">Cash App</span>
+          <a href="https://cash.app/$TheChatman">$TheChatman</a>
+        </li>
+        <li>
+          <span class="donate-name">Venmo</span>
+          <a href="https://venmo.com/u/chatmansolutions">@chatmansolutions</a>
+        </li>
+        <li>
+          <span class="donate-name">X Money</span>
+          <span class="donate-handle">@The_Chatman</span>
+        </li>
+      </ul>
+      <details class="donate-crypto">
+        <summary>Crypto</summary>
+        <p class="donate-warn">Send only on the listed network. Coins sent on the wrong network can be lost.</p>
+        <ul class="donate-coins">
+          {coins.map((coin) => (
+            <li>
+              <span class="donate-net">{coin.label}</span>
+              <code class="donate-addr">{coin.address}</code>
+              <button type="button" class="btn ghost" data-copy data-url={coin.address} data-copied="Copied" aria-label={coin.name}>Copy</button>
+            </li>
+          ))}
+        </ul>
+      </details>
+      <div class="donate-share">
+        <button type="button" class="btn ghost" data-copy data-url={donateUrl}>Share</button>
+        <p class="toast" data-toast hidden>
+          <span data-toast-text aria-live="polite"></span>
+        </p>
+        <p class="donate-qr">
+          <img src="/images/donate-qr.png" width="200" height="200" alt="QR code that opens the Wisconsin E-Bike Database donate page" />
+        </p>
+      </div>
+    </section>
   </div>
 </Base>

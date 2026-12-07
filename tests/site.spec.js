@@ -185,6 +185,8 @@ test("axe is clean on every page type", async ({ page }) => {
   await expectClean(page);
   await page.goto("/wi/waukesha/");
   await expectClean(page);
+  await page.goto("/support/");
+  await expectClean(page);
   const missing = await page.goto("/not-a-real-page/");
   expect(missing?.status()).toBe(404);
   await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
@@ -216,6 +218,207 @@ test("reduced motion removes the class animation", async ({ page }) => {
   await page.goto("/");
   const name = await page.locator(".cls").first().evaluate((el) => getComputedStyle(el).animationName);
   expect(name).toBe("none");
+});
+
+test("support page donate section", async ({ page, context }) => {
+  const donateUrl = "https://ebike.chatman.solutions/support/#donate";
+  const stripeUrl = "https://donate.stripe.com/8x28wP7LMgCv6YrbsPawo01";
+  const addresses = [
+    "bc1qlcrqcanntfrtddsy3zmpf0alk3a9z48f997w4u",
+    "0x90AF617ab4f7c878F6ec23C93F6B5222C1c862B3",
+    "2yx2vqnGWSgtNgUX3Xn1sfciUvwPP2ERKE5YDpJbwGR3",
+  ];
+  const copyNames = ["Copy Bitcoin address", "Copy Ethereum address", "Copy Solana address"];
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/support/");
+  await expect(page).toHaveTitle("Support the build | WEB Db");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://ebike.chatman.solutions/support/");
+  await expect(page.getByRole("heading", { level: 1, name: "Support the build" })).toBeVisible();
+  await expect(page.getByText("The database stays free for riders.")).toBeVisible();
+  await expect(page.getByText("There is no checkout on this page.")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Coming soon" })).toHaveCount(0);
+  await expect(page.locator("button[disabled]")).toHaveCount(0);
+
+  await page.goto("/support/#donate");
+  const donate = page.locator("#donate");
+  await expect(donate).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "Donate" })).toBeVisible();
+  const donateTop = await donate.evaluate((el) => el.getBoundingClientRect().top);
+  expect(donateTop).toBeGreaterThan(-20);
+  expect(donateTop).toBeLessThan(80);
+
+  const stripe = page.getByRole("link", { name: "Donate with Stripe" });
+  await expect(stripe).toBeVisible();
+  await expect(stripe).toHaveAttribute("href", stripeUrl);
+  await expect(stripe).not.toHaveAttribute("target", /_blank/);
+  const stripeBox = await stripe.boundingBox();
+  expect(stripeBox.height).toBeGreaterThanOrEqual(52);
+  expect(stripeBox.width).toBeGreaterThanOrEqual(300);
+
+  const cash = page.getByRole("link", { name: "$TheChatman" });
+  await expect(cash).toBeVisible();
+  await expect(cash).toHaveAttribute("href", "https://cash.app/$TheChatman");
+  await expect(page.locator("#donate")).toContainText("Cash App");
+  const venmo = page.getByRole("link", { name: "@chatmansolutions" });
+  await expect(venmo).toBeVisible();
+  await expect(venmo).toHaveAttribute("href", "https://venmo.com/u/chatmansolutions");
+  await expect(page.locator("#donate")).toContainText("Venmo");
+  const xmoney = page.locator("#donate .donate-rows li").filter({ hasText: "X Money" });
+  await expect(xmoney).toContainText("@The_Chatman");
+  await expect(xmoney.locator("a")).toHaveCount(0);
+  await expect(page.locator('#donate a[href*="The_Chatman"], #donate a[href*="x.com"], #donate a[href*="twitter.com"]')).toHaveCount(0);
+  const rowHeights = await page.locator("#donate .donate-rows li").evaluateAll((rows) => rows.map((row) => row.getBoundingClientRect().height));
+  for (const height of rowHeights) expect(height).toBeGreaterThanOrEqual(44);
+
+  const details = page.locator("#donate details");
+  await expect(details).toHaveCount(1);
+  expect(await details.evaluate((el) => el.open)).toBe(false);
+  const warning = page.getByText("Send only on the listed network. Coins sent on the wrong network can be lost.");
+  await expect(warning).toBeHidden();
+  expect(await tabOrder()).toEqual(["Donate with Stripe", "$TheChatman", "@chatmansolutions", "Crypto", "Share"]);
+  await page.locator("#donate summary").click();
+  await expect(warning).toBeVisible();
+  const codes = page.locator("#donate code");
+  await expect(codes).toHaveCount(3);
+  for (let index = 0; index < addresses.length; index += 1) {
+    await expect(codes.nth(index)).toHaveText(addresses[index]);
+    const copy = page.getByRole("button", { name: copyNames[index], exact: true });
+    await expect(copy).toBeVisible();
+    await expect(copy).toHaveAttribute("data-copy", "");
+    await expect(copy).toHaveAttribute("data-url", addresses[index]);
+    await expect(copy).toHaveAttribute("data-copied", "Copied");
+    const copyBox = await copy.boundingBox();
+    expect(copyBox.width).toBeGreaterThanOrEqual(44);
+    expect(copyBox.height).toBeGreaterThanOrEqual(44);
+  }
+  await expect(page.locator("#donate .donate-net").nth(1)).toHaveText("ETH (Base preferred, also Ethereum mainnet and Avalanche C-Chain)");
+
+  const share = page.getByRole("button", { name: "Share", exact: true });
+  await expect(share).toBeVisible();
+  await expect(share).toHaveAttribute("data-copy", "");
+  await expect(share).toHaveAttribute("data-url", donateUrl);
+  await expect(share).not.toHaveAttribute("data-copied", /.+/);
+  await expect(share).not.toHaveAttribute("data-share", /.+/);
+
+  const qr = page.getByRole("img", { name: "QR code that opens the Wisconsin E-Bike Database donate page" });
+  await expect(qr).toBeVisible();
+  await expect(qr).toHaveAttribute("src", "/images/donate-qr.png");
+  const qrResponse = await page.request.get("/images/donate-qr.png");
+  expect(qrResponse.status()).toBe(200);
+  expect(qrResponse.headers()["content-type"] || "").toContain("image/png");
+  async function expectWhiteQr() {
+    const colors = await page.locator(".donate-qr").evaluate((el) => {
+      const img = el.querySelector("img");
+      const frame = getComputedStyle(el);
+      const image = getComputedStyle(img);
+      return { frame: frame.backgroundColor, image: image.backgroundColor, filter: image.filter };
+    });
+    expect(colors.frame).toBe("rgb(255, 255, 255)");
+    expect(colors.image).toBe("rgb(255, 255, 255)");
+    expect(colors.filter).toBe("none");
+  }
+  await expectWhiteQr();
+
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
+  const shareBox = await share.boundingBox();
+  expect(stripeBox.width).toBeGreaterThan(shareBox.width);
+  expect(stripeBox.height).toBeGreaterThan(shareBox.height);
+
+  const closedOrder = ["Donate with Stripe", "$TheChatman", "@chatmansolutions", "Crypto", "Share"];
+  async function tabOrder() {
+    return page.locator("#donate").evaluate((root) => {
+      return [...root.querySelectorAll("a, button, summary")]
+        .filter((el) => {
+          if (el.closest("[hidden]")) return false;
+          const group = el.closest("details");
+          if (group && !group.open && el.tagName !== "SUMMARY") return false;
+          return true;
+        })
+        .map((el) => (el.getAttribute("aria-label") || el.textContent || "").replace(/\s+/g, " ").trim());
+    });
+  }
+  expect(await tabOrder()).toEqual([
+    ...closedOrder.slice(0, 4),
+    ...copyNames,
+    "Share",
+  ]);
+  await stripe.focus();
+  await expect(stripe).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(cash).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(venmo).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(page.locator("#donate summary")).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("button", { name: copyNames[0], exact: true })).toBeFocused();
+
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.getByRole("button", { name: copyNames[0], exact: true }).click();
+  await expect(page.locator("[data-toast-text]")).toHaveText("Copied");
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe(addresses[0]);
+  await share.click();
+  await expect(page.locator("[data-toast-text]")).toHaveText("Link copied");
+  await expect.poll(() => page.evaluate(() => navigator.clipboard.readText())).toBe(donateUrl);
+
+  await expectClean(page);
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.evaluate(() => localStorage.setItem("webdb-mode", "dark"));
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "dark");
+  await page.locator("#donate summary").click();
+  await expectWhiteQr();
+  const darkOverflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(darkOverflow).toBeLessThanOrEqual(1);
+  await expectClean(page);
+
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto("/support/#donate");
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "dark");
+  await page.locator("#donate summary").click();
+  await expectWhiteQr();
+  const wideOverflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(wideOverflow).toBeLessThanOrEqual(1);
+  await expectClean(page);
+
+  const csp = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action https://formsubmit.co; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'";
+  await expect(page.locator('meta[http-equiv="Content-Security-Policy"]')).toHaveAttribute("content", csp);
+  const scripts = await page.locator("script[src]").evaluateAll((els) => els.map((el) => el.getAttribute("src")));
+  expect(scripts).toContain("/scripts/share-boot.js");
+  for (const src of scripts) {
+    expect(src.startsWith("/")).toBeTruthy();
+    expect(src.toLowerCase()).not.toContain("stripe");
+  }
+  await expect(page.locator('script[src*="stripe"], iframe')).toHaveCount(0);
+
+  await page.goto("/thanks/");
+  await expect(page.getByRole("heading", { level: 1, name: "Thanks" })).toBeVisible();
+  await expect(page.getByText("The report was submitted. Nothing is published until it is checked against the source.")).toBeVisible();
+  await expect(page.locator('a[href*="donate.stripe.com"]')).toHaveCount(0);
+  await page.goto("/report-error/");
+  await expect(page.locator("input[name='_next']")).toHaveValue("https://ebike.chatman.solutions/thanks/");
+
+  mkdirSync("test-results/screenshots", { recursive: true });
+  async function shoot(name, width, height, mode, openCrypto) {
+    await page.setViewportSize({ width, height });
+    await page.emulateMedia({ colorScheme: mode });
+    await page.goto("/support/#donate", { waitUntil: "load" });
+    await page.evaluate((value) => localStorage.setItem("webdb-mode", value), mode);
+    await page.reload({ waitUntil: "load" });
+    await expect(page.locator("html")).toHaveAttribute("data-mode", mode);
+    if (openCrypto) await page.locator("#donate summary").click();
+    if (openCrypto && width < 900) {
+      await page.locator(".tabbar").evaluate((el) => { el.style.display = "none"; });
+    }
+    await page.evaluate(() => document.fonts.ready);
+    await page.screenshot({ path: `test-results/screenshots/${name}.png`, fullPage: true });
+  }
+  await shoot("donate-390-light", 390, 844, "light", false);
+  await shoot("donate-1280-light", 1280, 800, "light", false);
+  await shoot("donate-390-crypto", 390, 844, "light", true);
+  await shoot("donate-1280-dark-crypto", 1280, 800, "dark", true);
 });
 
 test("screenshots at phone and desktop sizes", async ({ page }) => {
