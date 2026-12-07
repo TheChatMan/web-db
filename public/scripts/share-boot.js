@@ -7,9 +7,9 @@
     node.hidden = false;
   }
 
-  function copy(url) {
+  function copy(url, copiedText) {
     function done(ok) {
-      toast(ok ? "Link copied" : "Copy this link: " + url);
+      toast(ok ? (copiedText || "Link copied") : "Copy this link: " + url);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(function () {
@@ -39,7 +39,7 @@
 
   document.querySelectorAll("[data-copy]").forEach(function (button) {
     button.addEventListener("click", function () {
-      copy(button.getAttribute("data-url") || location.href);
+      copy(button.getAttribute("data-url") || location.href, button.getAttribute("data-copied"));
     });
   });
 
