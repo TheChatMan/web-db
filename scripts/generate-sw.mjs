@@ -37,8 +37,8 @@ const version = createHash("sha256")
   .slice(0, 12);
 
 const source = `const VERSION=${JSON.stringify(version)};
-const SHELL="webdb-shell-"+VERSION;
-const PAGES="webdb-pages-"+VERSION;
+const SHELL="usebikedb-shell-"+VERSION;
+const PAGES="usebikedb-pages-"+VERSION;
 const PRECACHE=${JSON.stringify(unique)};
 self.addEventListener("install",function(event){
   event.waitUntil(caches.open(SHELL).then(function(cache){return cache.addAll(PRECACHE);}).then(function(){return self.skipWaiting();}));

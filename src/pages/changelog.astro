@@ -7,7 +7,7 @@ import { countiesInField, slugify } from "../lib/rules.mjs";
 import { trailRecords } from "../lib/trails.mjs";
 
 const entries = sortedChangelog();
-const description = "Changes recorded in the current WEB Db snapshot, newest first.";
+const description = "Changes recorded in the current US eBike Database snapshot, newest first.";
 const hrefFor = new Map();
 for (const trail of trailRecords()) {
   hrefFor.set(trail.rule.rule_id, `${trailHref(trail.slug)}#${trail.rule.rule_id}`);
@@ -60,7 +60,7 @@ function ruleParts(ruleId) {
 }
 ---
 
-<Base title="Changelog | WEB Db" description={description} canonicalPath="/changelog/">
+<Base title="Changelog | US eBike Database" description={description} canonicalPath="/changelog/">
   <h1>Changelog</h1>
   {groups.length === 0 ? (
     <p>No changes are listed in the current snapshot.</p>

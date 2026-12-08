@@ -128,10 +128,10 @@ function cardTree(card) {
             height: 52,
           },
         },
-        text("WEB Db", { color: cream, fontSize: 40, letterSpacing: 1 }),
+        text("US eBike Database", { color: cream, fontSize: 40, letterSpacing: 1 }),
       ]),
     ]),
-    text(card.kicker || "WEB Db", {
+    text(card.kicker || "US eBike Database", {
       color: cream,
       fontSize: 22,
       letterSpacing: 2,

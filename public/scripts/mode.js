@@ -1,23 +1,28 @@
 (function () {
-  var button = document.getElementById("mode-toggle");
-  if (!button) return;
+  var select = document.getElementById("theme-select");
+  if (!select) return;
 
-  function label(mode) {
-    button.setAttribute("aria-label", mode === "dark" ? "Light mode" : "Dark mode");
-    button.setAttribute("aria-pressed", mode === "dark" ? "true" : "false");
+  function current() {
+    var theme = document.documentElement.getAttribute("data-mode");
+    if (theme !== "team" && theme !== "light" && theme !== "dark") theme = "team";
+    return theme;
   }
 
-  label(document.documentElement.getAttribute("data-mode") || "light");
-
-  button.addEventListener("click", function () {
-    var next = document.documentElement.getAttribute("data-mode") === "dark" ? "light" : "dark";
-    document.documentElement.setAttribute("data-mode", next);
-    document.documentElement.style.colorScheme = next;
+  function apply(theme, save) {
+    document.documentElement.setAttribute("data-mode", theme);
+    document.documentElement.style.colorScheme = theme === "dark" ? "dark" : "light";
+    select.value = theme;
+    if (!save) return;
     try {
-      localStorage.setItem("webdb-mode", next);
+      localStorage.setItem("webdb-theme", theme);
+      localStorage.setItem("webdb-mode", theme);
     } catch (error) {
       return;
     }
-    label(next);
+  }
+
+  apply(current(), false);
+  select.addEventListener("change", function () {
+    apply(select.value, true);
   });
 })();

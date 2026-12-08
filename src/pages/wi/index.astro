@@ -13,7 +13,7 @@ import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
 
 const totals = verifiedTotals();
 const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const title = "Wisconsin e-bike map | WEB Db";
+const title = "Wisconsin e-bike map | US eBike Database";
 const description = `Map of Wisconsin e-bike rules. ${totals.verified} of ${totals.total} counties are verified. Five counties are pending verification.`;
 const url = new URL("/wi/", Astro.site).href;
 const verifiedRows = rows.filter((county) => !isPendingStatus(county.research_status));

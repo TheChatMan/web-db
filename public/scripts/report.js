@@ -27,7 +27,7 @@
     var source = String(data.get("source_link") || "").trim();
     var credit = String(data.get("credit") || "").trim();
     var email = String(data.get("email") || "").trim();
-    var subject = what === "state" ? "WEB Db state request" : "WEB Db error report";
+    var subject = what === "state" ? "US eBike Database state request" : "US eBike Database error report";
     if (ruleId && !/^[A-Za-z0-9-]{1,32}$/.test(ruleId)) {
       status.textContent = "Rule ID can use letters, numbers, and hyphens, up to 32 characters.";
       return;

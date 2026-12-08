@@ -4,11 +4,11 @@ import { counties } from "../lib/data.mjs";
 import { slugify } from "../lib/rules.mjs";
 
 const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const description = "Tell WEB Db about a wrong citation, a changed ordinance, or a missing rule.";
+const description = "Tell US eBike Database about a wrong citation, a changed ordinance, or a missing rule.";
 ---
 
 <Base
-  title="Report a change | WEB Db"
+  title="Report a change | US eBike Database"
   description={description}
   canonicalPath="/report-error/"
   active="report"
@@ -21,7 +21,7 @@ const description = "Tell WEB Db about a wrong citation, a changed ordinance, or
       <div class="hp" aria-hidden="true">
         <label>Leave blank <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
       </div>
-      <input type="hidden" name="_subject" value="WEB Db error report" />
+      <input type="hidden" name="_subject" value="US eBike Database error report" />
       <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="_captcha" value="false" />
       <input type="hidden" name="_next" value="https://ebike.chatman.solutions/thanks/" />

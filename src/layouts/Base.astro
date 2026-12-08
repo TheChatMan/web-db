@@ -33,7 +33,7 @@ const updated = sortedChangelog()[0]?.date || "";
 ---
 
 <!doctype html>
-<html lang="en" class="t-a" data-state="wi" data-mode="light">
+<html lang="en" class="t-a" data-state="wi" data-mode="team">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -83,7 +83,7 @@ const updated = sortedChangelog()[0]?.date || "";
         <span class="lg-m" aria-hidden="true">
           <svg class="ic" viewBox="0 0 24 24"><path d="M13.5 2L5 13.5h6L10 22l9-12h-6.2z" fill="currentColor"></path></svg>
         </span>
-        <span class="lg-t"><b>WEB Db</b></span>
+        <span class="lg-t"><b>US eBike Database</b></span>
       </a>
       <nav class="dnav" aria-label="Primary">
         {nav.map(([key, href, label]) => (
@@ -93,10 +93,12 @@ const updated = sortedChangelog()[0]?.date || "";
         ))}
       </nav>
       <div class="hact">
-        <button type="button" class="icb" id="mode-toggle" aria-label="Dark mode" aria-pressed="false">
-          <svg class="ic icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z" fill="currentColor"></path></svg>
-          <svg class="ic icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"></circle></svg>
-        </button>
+        <label class="vh" for="theme-select">Theme</label>
+        <select id="theme-select" class="theme-select">
+          <option value="team">Team colors</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
       </div>
     </header>
     <div class="screen">
@@ -134,7 +136,3 @@ const updated = sortedChangelog()[0]?.date || "";
   </body>
 </html>
 
-<style is:global>
-  html[data-mode="light"] .icon-sun { display: none; }
-  html[data-mode="dark"] .icon-moon { display: none; }
-</style>

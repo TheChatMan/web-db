@@ -97,7 +97,7 @@ export async function shareAnswer(button, copy) {
   ctx.fill();
   ctx.fillStyle = cream;
   ctx.font = "800 64px \"Barlow Condensed\", sans-serif";
-  ctx.fillText("WEB Db", 176, 132);
+  ctx.fillText("US eBike Database", 176, 132);
   var kind = button.getAttribute("data-kind");
   var headline = kind === "progress" ? "49 TO GO" : (button.getAttribute("data-class-label") || "Class") + "?";
   ctx.fillStyle = accent;
@@ -136,7 +136,7 @@ export async function shareAnswer(button, copy) {
   var file = new File([blob], "ebike-answer.png", { type: "image/png" });
   var shareData = {
     files: [file],
-    title: button.getAttribute("data-title") || "WEB Db",
+    title: button.getAttribute("data-title") || "US eBike Database",
     text: button.getAttribute("data-text") || "",
     url: url,
   };

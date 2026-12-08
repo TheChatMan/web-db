@@ -13,6 +13,7 @@ html.t-a {
   --fhw: 800;
 }
 
+html[data-mode="team"],
 html[data-mode="light"] { color-scheme: light; }
 html[data-mode="dark"] { color-scheme: dark; }
 
@@ -22,20 +23,20 @@ html.t-a[data-mode="dark"] .gs h1,
 html.t-a[data-mode="dark"] .prose h1,
 html.t-a[data-mode="dark"] .sec,
 html.t-a[data-mode="dark"] .sh-h h2 {
-  color: var(--st-accent);
+  color: var(--ink);
 }
 
 html.t-a[data-mode="dark"] .cls:not(.on),
 html.t-a[data-mode="dark"] .hero .cls:not(.on) {
   background: var(--surf);
-  color: var(--n-cream);
-  border-color: var(--st-accent);
+  color: var(--ink);
+  border-color: var(--line);
 }
 
 html.t-a[data-mode="dark"] .cls:not(.on) .ct b,
 html.t-a[data-mode="dark"] .cls:not(.on) .ct small,
 html.t-a[data-mode="dark"] .hero .cls:not(.on) small {
-  color: var(--n-cream);
+  color: var(--ink);
 }
 
 html.t-a[data-mode="dark"] .cls,
@@ -52,9 +53,9 @@ html.t-a[data-mode="dark"] .rule {
 
 html.t-a[data-mode="dark"] .cn,
 html.t-a[data-mode="dark"] .cls.on .cn {
-  background: var(--st-accent);
-  color: var(--n-ink);
-  border-color: #050807;
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--line);
 }
 
 html.t-a .cls.on,
@@ -79,8 +80,8 @@ html.t-a[data-mode="dark"] .btn:not(.ghost),
 html.t-a[data-mode="dark"] .go,
 html.t-a[data-mode="dark"] .sharebtn,
 html.t-a[data-mode="dark"] .btn.gold {
-  background: var(--st-accent);
-  color: var(--n-ink);
+  background: var(--ink);
+  color: var(--bg);
 }
 
 html.t-a[data-mode="dark"] .top,
@@ -106,9 +107,14 @@ html.t-a[data-mode="dark"] .hero .sbox {
   outline-offset: 3px;
 }
 
-.top :focus-visible,
-.tabbar :focus-visible {
+html[data-mode="team"] .top :focus-visible,
+html[data-mode="team"] .tabbar :focus-visible {
   outline-color: var(--st-accent);
+}
+
+html[data-mode="light"] :focus-visible,
+html[data-mode="dark"] :focus-visible {
+  outline-color: var(--ink);
 }
 
 .sbox input:focus-visible {
@@ -141,10 +147,15 @@ html.t-a[data-mode="dark"] .hero .sbox {
 .tabbar a { min-height: 44px; }
 
 .t-a .tabbar a,
-.t-a .dnav a { color: var(--n-cream); }
+.t-a .dnav a { color: var(--hdr-ink); }
 .t-a .tabbar a.on,
-.t-a .dnav a.on { color: var(--st-accent); }
-.t-a .dnav a.on { background: rgba(255, 255, 255, 0.14); }
+.t-a .dnav a.on { color: var(--accent); }
+html[data-mode="team"] .t-a .dnav a.on,
+.t-a[data-mode="team"] .dnav a.on { background: rgba(255, 255, 255, 0.14); }
+html[data-mode="light"] .t-a .dnav a.on,
+.t-a[data-mode="light"] .dnav a.on { background: rgba(20, 32, 28, 0.08); }
+html[data-mode="dark"] .t-a .dnav a.on,
+.t-a[data-mode="dark"] .dnav a.on { background: rgba(255, 255, 255, 0.12); }
 
 .soon {
   display: inline-block;
@@ -602,6 +613,12 @@ html[data-mode="dark"] .donate-qr img {
 .key-limits ul {
   margin: 0 0 16px;
   padding-left: 1.2em;
+}
+
+.pending-next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 @media (prefers-reduced-motion: reduce) {

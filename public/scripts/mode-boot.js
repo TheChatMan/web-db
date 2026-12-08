@@ -1,13 +1,19 @@
 (function () {
-  var mode = null;
+  var theme = null;
   try {
-    mode = localStorage.getItem("webdb-mode");
+    theme = localStorage.getItem("webdb-theme");
   } catch (error) {
-    mode = null;
+    theme = null;
   }
-  if (mode !== "dark" && mode !== "light") {
-    mode = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  if (theme !== "team" && theme !== "light" && theme !== "dark") {
+    try {
+      var older = localStorage.getItem("webdb-mode");
+      if (older === "light" || older === "dark") theme = older;
+    } catch (error) {
+      theme = null;
+    }
   }
-  document.documentElement.setAttribute("data-mode", mode);
-  document.documentElement.style.colorScheme = mode;
+  if (theme !== "team" && theme !== "light" && theme !== "dark") theme = "team";
+  document.documentElement.setAttribute("data-mode", theme);
+  document.documentElement.style.colorScheme = theme === "dark" ? "dark" : "light";
 })();

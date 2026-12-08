@@ -104,7 +104,7 @@ test("report form has a honeypot and posts to FormSubmit without a live submit",
   });
   await page.goto("/report-error/?county=waukesha");
   await expect(page.locator("input[name='_honey']")).toHaveCount(1);
-  await expect(page.locator("input[name='_subject']")).toHaveValue("WEB Db error report");
+  await expect(page.locator("input[name='_subject']")).toHaveValue("US eBike Database error report");
   await expect(page.locator("input[name='_template']")).toHaveValue("table");
   await expect(page.locator("input[name='_captcha']")).toHaveValue("false");
   await expect(page.locator("input[name='_next']")).toHaveValue("https://ebike.chatman.solutions/thanks/");
@@ -117,7 +117,7 @@ test("report form has a honeypot and posts to FormSubmit without a live submit",
   expect(requests[0].url()).toBe("https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff");
   const body = requests[0].postDataJSON();
   expect(body.county).toBe("waukesha");
-  expect(body._subject).toBe("WEB Db error report");
+  expect(body._subject).toBe("US eBike Database error report");
   expect(body.what_changed).toBe("sign");
 });
 
@@ -148,6 +148,15 @@ test("dark home class picker passes axe", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "team");
+  await expect(page.locator("#theme-select")).toHaveValue("team");
+  await expectClean(page);
+  await page.evaluate(() => localStorage.setItem("webdb-theme", "light"));
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "light");
+  await expectClean(page);
+  await page.evaluate(() => localStorage.setItem("webdb-theme", "dark"));
+  await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-mode", "dark");
   await expectClean(page);
   await page.setViewportSize({ width: 1280, height: 800 });
@@ -232,7 +241,7 @@ test("support page donate section", async ({ page, context }) => {
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/support/");
-  await expect(page).toHaveTitle("Support the build | WEB Db");
+  await expect(page).toHaveTitle("Support the build | US eBike Database");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://ebike.chatman.solutions/support/");
   await expect(page.getByRole("heading", { level: 1, name: "Support the build" })).toBeVisible();
   await expect(page.getByText("The database stays free for riders.")).toBeVisible();

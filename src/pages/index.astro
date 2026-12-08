@@ -8,7 +8,7 @@ import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
 import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
 
 const totals = verifiedTotals();
-const title = "Can I ride here? Wisconsin e-bike rules | WEB Db";
+const title = "Can I ride here? Wisconsin e-bike rules | US eBike Database";
 const description = "Look up Class 1, 2, and 3 e-bike rules for every Wisconsin county, with the citation, the source, and the date each rule was last checked.";
 const url = new URL("/", Astro.site).href;
 const graph = [
@@ -16,7 +16,7 @@ const graph = [
   webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
   {
     "@type": "WebSite",
-    name: "WEB Db",
+    name: "US eBike Database",
     url,
     description,
   },
@@ -28,7 +28,7 @@ const graph = [
     <div class="hero-in">
       <p class="eyebrow">Wisconsin first. 49 to go.</p>
       <h1>Can I ride<br />here?</h1>
-      <p class="sub">WEB Db, the Wisconsin eBike Database. Pick your class. Search any trail or county. Get a plain answer with the source underneath.</p>
+      <p class="sub">US eBike Database. Pick your class. Search any trail or county. Get a plain answer with the source underneath.</p>
       <form class="search" action="/wi/" method="get">
         <label class="vh" for="county-search">Search a trail or county</label>
         <div class="sbox">

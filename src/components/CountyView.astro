@@ -76,10 +76,9 @@ const payload = {
   </section>
 )}
 {model.pending && (
-  <p>
+  <p class="pending-next">
     <a class="btn gold" href={`/report-error/?county=${slug}`}>Know this county's rule? Send it</a>
-    {" "}
-    <a href="/wi/state-law/">State and DNR rules</a>
+    <a class="btn ghost" href="/wi/state-law/">State and DNR rules</a>
   </p>
 )}
 <ul class="mini-rules mini-answers">

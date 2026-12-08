@@ -19,7 +19,7 @@ const { county } = Astro.props;
 const view = countyModel(county);
 const path = countyHref(view.slug);
 const url = new URL(path, Astro.site).href;
-const title = `${county.county_name} WI e-bike rules (Class 1, 2, 3) | WEB Db`;
+const title = `${county.county_name} WI e-bike rules (Class 1, 2, 3) | US eBike Database`;
 const description = view.model.pending
   ? `${county.county_name} e-bike rules are pending verification. State and DNR rules that apply across Wisconsin are listed.`
   : `${county.county_name} e-bike rules for Class 1, 2, and 3, with citations, sources, and verified dates.`;

@@ -14,7 +14,7 @@ const shown = rules.filter(isDisplayable);
 const stateRules = shown.filter((rule) => groupName(rule) === "State");
 const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith("WI-DNR-"));
 const trails = trailRecords();
-const title = "Wisconsin e-bike statute and DNR rules | WEB Db";
+const title = "Wisconsin e-bike statute and DNR rules | US eBike Database";
 const description = "Wisconsin statute and DNR e-bike rules, including the state trail list, with citations and verified dates.";
 const url = new URL("/wi/state-law/", Astro.site).href;
 const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort();

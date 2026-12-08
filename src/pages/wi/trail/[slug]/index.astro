@@ -28,7 +28,7 @@ const shareUrl = new URL(trailHref(record.slug, "1"), Astro.site).href;
 const label = segmentLabel(record.rule);
 const hub = hubForRule(record.rule.rule_id);
 const siblings = hub ? hubRecords(hub).filter((item) => item.rule.rule_id !== record.rule.rule_id) : [];
-const title = `${label} | WEB Db`;
+const title = `${label} | US eBike Database`;
 const description = `${label}: ${banner.headline}. ${banner.detail}`;
 const places = trailCounties(record.rule);
 ---
