@@ -1,0 +1,82 @@
+---
+import Base from "../layouts/Base.astro";
+import SocialLinks from "../components/SocialLinks.astro";
+
+const description = "Send a note to US eBike Database. Questions, county tips, and partnership ideas welcome.";
+---
+
+<Base
+  title="Contact | US eBike Database"
+  description={description}
+  canonicalPath="/contact/"
+  active="contact"
+  scripts={["/scripts/contact.js"]}
+>
+  <div class="page contact">
+    <div class="contact-hero">
+      <svg class="contact-mark" viewBox="0 0 1080 1080" aria-hidden="true">
+        <rect width="1080" height="1080" fill="var(--st-primary)"></rect>
+        <path d="M307.19 550.26A271.19 271.19 0 1 1 772.81 550.26L540 940Z" fill="var(--st-accent)"></path>
+        <path d="M18.2 3.2 8.4 17.2h6.2l-1.6 11.6 11-14.8h-7.2z" transform="translate(392.75 241.69) scale(10.5932)" fill="var(--st-primary)"></path>
+      </svg>
+      <div>
+        <p class="eyebrow">The gate is open</p>
+        <h1>Say hello</h1>
+      </div>
+    </div>
+    <div class="ride" aria-hidden="true">
+      <svg class="ride-svg" viewBox="0 0 148 52">
+        <path d="M6 44h136" fill="none" stroke="var(--line)" stroke-width="2" stroke-linecap="round"></path>
+        <g class="ride-roll">
+          <circle class="ride-wheel" cx="28" cy="40" r="9" fill="none" stroke="var(--ink)" stroke-width="2.2"></circle>
+          <circle class="ride-wheel" cx="78" cy="40" r="9" fill="none" stroke="var(--ink)" stroke-width="2.2"></circle>
+          <path d="M28 40H46L58 24h14L78 40" fill="none" stroke="var(--brand-ink2)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>
+          <path d="M58 24 52 40h14" fill="none" stroke="var(--brand-ink2)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></path>
+          <path d="M72 24l8-4" fill="none" stroke="var(--brand-ink2)" stroke-width="2.2" stroke-linecap="round"></path>
+          <path d="M52 22h10" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round"></path>
+          <path d="M61 27.2 57.6 32h2.6l-.7 3.8 4.8-5.6h-2.7z" fill="var(--st-accent)" stroke="var(--st-primary)" stroke-width="0.6" stroke-linejoin="round"></path>
+        </g>
+      </svg>
+    </div>
+    <p>Questions, county tips, and ideas for riding together can hop in the basket. Short notes roll the best.</p>
+    <h2 class="sec">Out on the path</h2>
+    <SocialLinks variant="buttons" label="Project social" />
+    <p><a class="btn ghost" href="/report-error/">Report a change</a></p>
+    <p>Use that page if a rule, a sign, or a date looks off.</p>
+    <h2 class="sec">Send a note</h2>
+    <form id="contact-form" class="form" method="post" action="https://formsubmit.co/f5e3fbe34f93d6f3de31b1617048d4ff">
+      <div class="hp" aria-hidden="true">
+        <label>Leave blank <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+      </div>
+      <input type="hidden" name="_subject" value="US eBike Database contact" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="type" value="contact" />
+      <label>
+        Name
+        <input name="name" required maxlength="200" autocomplete="name" />
+      </label>
+      <label>
+        Email
+        <input name="email" type="email" required maxlength="200" autocomplete="email" />
+      </label>
+      <label>
+        Topic
+        <select name="topic" required>
+          <option value="">Choose one</option>
+          <option value="Correction">Correction</option>
+          <option value="County info">County info</option>
+          <option value="Partnership">Partnership</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <label>
+        Message
+        <textarea name="message" required minlength="10" maxlength="2000"></textarea>
+      </label>
+      <button type="submit">Send note</button>
+      <p>The note goes to FormSubmit. It is not stored on this website.</p>
+      <p id="form-status" class="form-status" role="status"></p>
+    </form>
+  </div>
+</Base>

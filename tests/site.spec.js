@@ -179,6 +179,7 @@ test("axe is clean on every page type", async ({ page }) => {
     "/changelog/",
     "/contributors/",
     "/report-error/",
+    "/contact/",
     "/thanks/",
     "/support/",
     "/about/",
@@ -475,4 +476,216 @@ test("screenshots at phone and desktop sizes", async ({ page }) => {
   writeFileSync("test-results/screenshots/og-waukesha.png", bytes);
   await page.goto("/og/wi/waukesha.png");
   await page.screenshot({ path: "test-results/screenshots/og-waukesha-1280x800.png" });
+});
+
+function boxesOverlap(a, b) {
+  if (!a || !b) return false;
+  const x = Math.min(a.x + a.width, b.x + b.width) - Math.max(a.x, b.x);
+  const y = Math.min(a.y + a.height, b.y + b.height) - Math.max(a.y, b.y);
+  return x > 1 && y > 1;
+}
+
+test("footer social links, contact form, and wide map columns", async ({ page }) => {
+  test.setTimeout(180000);
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(String(error)));
+  page.on("console", (msg) => {
+    if (msg.type() === "error") errors.push(msg.text());
+  });
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await expect(page.locator(".tabbar a")).toHaveCount(4);
+  const social = page.locator("footer .social.icons a");
+  await expect(social).toHaveCount(3);
+  await expect(social.nth(0)).toHaveAttribute("href", "https://x.com/usebikedb");
+  await expect(social.nth(1)).toHaveAttribute("href", "https://www.instagram.com/usebikedb/");
+  await expect(social.nth(2)).toHaveAttribute("href", "https://www.linkedin.com/company/usebikedb/");
+  for (let index = 0; index < 3; index += 1) {
+    const link = social.nth(index);
+    const rel = await link.getAttribute("rel");
+    expect(rel).toContain("noopener");
+    expect(rel).toContain("me");
+    await expect(link).toHaveAttribute("aria-label", /.+/);
+    const box = await link.boundingBox();
+    expect(box.width).toBeGreaterThanOrEqual(44);
+    expect(box.height).toBeGreaterThanOrEqual(44);
+  }
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  const socialBox = await page.locator("footer .social.icons").boundingBox();
+  const tabBox = await page.locator(".tabbar").boundingBox();
+  expect(socialBox.y + socialBox.height).toBeLessThanOrEqual(tabBox.y + 1);
+  await social.nth(0).focus();
+  await expect(social.nth(0)).toBeFocused();
+  const focusStyle = await social.nth(0).evaluate((el) => {
+    const style = getComputedStyle(el);
+    return { style: style.outlineStyle, width: parseFloat(style.outlineWidth), color: style.outlineColor };
+  });
+  expect(focusStyle.style).not.toBe("none");
+  expect(focusStyle.width).toBeGreaterThanOrEqual(2);
+  expect(focusStyle.color).not.toBe("rgba(0, 0, 0, 0)");
+
+  await page.goto("/contact/");
+  await expect(page).toHaveTitle("Contact | US eBike Database");
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://ebike.chatman.solutions/contact/");
+  await expect(page.getByRole("heading", { level: 1, name: "Say hello" })).toBeVisible();
+  const mainText = await page.locator("main").innerText();
+  expect(mainText).not.toContain("\u2014");
+  await expect(page.locator("main .social.buttons a")).toHaveCount(3);
+  await expect(page.getByRole("link", { name: "Report a change" }).first()).toHaveAttribute("href", "/report-error/");
+  await expect(page.locator("input[name='type']")).toHaveValue("contact");
+  await expect(page.locator("input[name='_honey']")).toHaveCount(1);
+  await expect(page.locator("#contact-form")).toHaveAttribute("action", "https://formsubmit.co/f5e3fbe34f93d6f3de31b1617048d4ff");
+  const big = await page.locator("main .social.buttons a").first().boundingBox();
+  expect(big.height).toBeGreaterThanOrEqual(44);
+  await page.locator("input[name='name']").focus();
+  const fieldFocus = await page.locator("input[name='name']").evaluate((el) => getComputedStyle(el).outlineStyle);
+  expect(fieldFocus).not.toBe("none");
+  const rideStill = await page.locator(".ride-roll").evaluate((el) => getComputedStyle(el).animationName);
+  expect(rideStill).not.toBe("none");
+  await expectClean(page);
+
+  const requests = [];
+  await page.route("https://formsubmit.co/**", async (route) => {
+    requests.push(route.request());
+    await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ success: true }) });
+  });
+  await page.locator("input[name='name']").fill("Rider");
+  await page.locator("input[name='email']").fill("rider@example.com");
+  await page.locator("select[name='topic']").selectOption("County info");
+  await page.locator("textarea[name='message']").fill("The basket has room for one short note.");
+  await page.locator("#contact-form button[type='submit']").click();
+  await expect(page.locator("#form-status")).toHaveText("Sent. Your note is in the basket.");
+  await expect(page).toHaveURL(/\/contact\/?$/);
+  expect(requests).toHaveLength(1);
+  expect(requests[0].url()).toBe("https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff");
+  const body = requests[0].postDataJSON();
+  expect(body.type).toBe("contact");
+  expect(body.name).toBe("Rider");
+  expect(body.email).toBe("rider@example.com");
+  expect(body.topic).toBe("County info");
+  expect(body._subject).toBe("US eBike Database contact");
+  expect(body._template).toBe("table");
+  expect(body._captcha).toBe("false");
+
+  await page.locator("input[name='name']").fill("Spam");
+  await page.locator("input[name='email']").fill("spam@example.com");
+  await page.locator("select[name='topic']").selectOption("Other");
+  await page.locator("textarea[name='message']").fill("This note should stay on the bike.");
+  await page.locator("input[name='_honey']").fill("bot", { force: true });
+  const before = requests.length;
+  await page.locator("#contact-form button[type='submit']").click();
+  await expect(page.locator("#form-status")).toHaveText("Sent. Your note is in the basket.");
+  await expect(page).toHaveURL(/\/contact\/?$/);
+  expect(requests).toHaveLength(before);
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.reload();
+  const reduced = await page.locator(".ride-roll").evaluate((el) => getComputedStyle(el).animationName);
+  expect(reduced).toBe("none");
+  const markReduced = await page.locator(".contact-mark").evaluate((el) => getComputedStyle(el).animationName);
+  expect(markReduced).toBe("none");
+
+  const sitemap = await page.request.get("/sitemap.xml");
+  expect(await sitemap.text()).toContain("/contact/");
+  expect((await page.request.get("/og/contact.png")).status()).toBe(200);
+
+  async function columnBoxes() {
+    return {
+      map: await page.locator(".mapwrap").boundingBox(),
+      list: await page.locator(".map-list").boundingBox(),
+      sheet: await page.locator(".sheet").boundingBox(),
+      picker: await page.locator(".mapbar .picker").boundingBox(),
+    };
+  }
+
+  async function expectWideColumns() {
+    const box = await columnBoxes();
+    expect(box.list.x).toBeGreaterThan(box.map.x + box.map.width - 2);
+    expect(box.sheet.x).toBeGreaterThan(box.list.x + box.list.width - 2);
+    expect(box.picker.x).toBeGreaterThan(box.list.x + box.list.width - 8);
+    expect(box.picker.y + box.picker.height).toBeLessThanOrEqual(box.sheet.y + 2);
+    expect(boxesOverlap(box.map, box.list)).toBe(false);
+    expect(boxesOverlap(box.list, box.sheet)).toBe(false);
+    expect(boxesOverlap(box.map, box.sheet)).toBe(false);
+    expect(boxesOverlap(box.picker, box.sheet)).toBe(false);
+    expect(boxesOverlap(box.picker, box.list)).toBe(false);
+    const scrolling = await page.locator(".map-list").evaluate((el) => {
+      const style = getComputedStyle(el);
+      return {
+        overflow: style.overflowY,
+        maxHeight: style.maxHeight,
+        scrolls: el.scrollHeight > el.clientHeight + 4,
+      };
+    });
+    expect(scrolling.overflow).toBe("auto");
+    expect(scrolling.maxHeight).not.toBe("none");
+    expect(scrolling.scrolls).toBe(true);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(overflow).toBeLessThanOrEqual(1);
+    const hit = await page.evaluate(() => {
+      function probe(selector) {
+        const el = document.querySelector(selector);
+        const rect = el.getBoundingClientRect();
+        const node = document.elementFromPoint(rect.x + Math.min(24, rect.width / 2), rect.y + Math.min(40, rect.height / 2));
+        const owner = node && node.closest(".mapwrap, .map-list, .sheet, .picker");
+        return owner ? owner.className : "";
+      }
+      return { map: probe(".mapwrap"), list: probe(".map-list"), sheet: probe(".sheet") };
+    });
+    expect(hit.map).toContain("mapwrap");
+    expect(hit.list).toContain("map-list");
+    expect(hit.sheet).toContain("sheet");
+  }
+
+  async function expectStacked() {
+    const box = await columnBoxes();
+    expect(box.picker.y + box.picker.height).toBeLessThanOrEqual(box.map.y + 2);
+    expect(box.sheet.y).toBeGreaterThan(box.map.y + 40);
+    expect(box.list.y).toBeGreaterThanOrEqual(box.sheet.y + box.sheet.height - 2);
+    expect(boxesOverlap(box.map, box.list)).toBe(false);
+    expect(boxesOverlap(box.map, box.sheet)).toBe(false);
+  }
+
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/wi/");
+  await expectStacked();
+  const narrowOverflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(narrowOverflow).toBeLessThanOrEqual(1);
+
+  await page.setViewportSize({ width: 1100, height: 800 });
+  await page.goto("/wi/");
+  const mid = await columnBoxes();
+  expect(mid.sheet.x).toBeGreaterThan(mid.map.x + mid.map.width - 2);
+  expect(mid.list.y).toBeGreaterThanOrEqual(mid.map.y + mid.map.height - 2);
+  expect(mid.picker.y + mid.picker.height).toBeLessThanOrEqual(mid.map.y + 2);
+
+  for (const [width, height] of [[1280, 800], [1280, 720], [1920, 1080]]) {
+    await page.setViewportSize({ width, height });
+    await page.goto("/wi/");
+    await expectWideColumns();
+  }
+
+  for (const mode of ["light", "dark"]) {
+    await page.emulateMedia({ colorScheme: mode });
+    await page.addInitScript((value) => localStorage.setItem("webdb-theme", value), mode);
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/contact/");
+    await expect(page.locator("html")).toHaveAttribute("data-mode", mode);
+    await page.locator("footer .social.icons a").first().focus();
+    const outline = await page.locator("footer .social.icons a").first().evaluate((el) => {
+      const style = getComputedStyle(el);
+      return { style: style.outlineStyle, color: style.outlineColor };
+    });
+    expect(outline.style).not.toBe("none");
+    expect(outline.color).not.toBe("rgba(0, 0, 0, 0)");
+    await expectClean(page);
+    await page.setViewportSize({ width: 1920, height: 1080 });
+    await page.goto("/wi/");
+    await expect(page.locator("html")).toHaveAttribute("data-mode", mode);
+    await expectWideColumns();
+  }
+
+  expect(errors, errors.join("\n")).toEqual([]);
 });

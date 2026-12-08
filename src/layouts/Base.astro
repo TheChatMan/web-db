@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import SocialLinks from "../components/SocialLinks.astro";
 import { DISCLAIMER } from "../lib/copy.mjs";
 import { sortedChangelog } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
@@ -111,24 +112,28 @@ const updated = sortedChangelog()[0]?.date || "";
         <slot />
       </main>
       <footer class="foot">
-        <span>{DISCLAIMER}</span>
-        {updated && <span>Data last updated {formatDate(updated)}</span>}
-        <span>
-          <a href="/about/">A Chatman.Solutions project</a>
-          {" · "}
-          <a href="/support/">Support</a>
-        </span>
-        <div class="update" id="update-banner" hidden>
-          <p>New rules available. Refresh.</p>
-          <button type="button" id="update-refresh">Refresh</button>
+        <div class="foot-main">
+          <span>{DISCLAIMER}</span>
+          {updated && <span>Data last updated {formatDate(updated)}</span>}
+          <span>
+            <a href="/about/">A Chatman.Solutions project</a>
+            {" · "}
+            <a href="/support/">Support</a>
+          </span>
+          <div class="update" id="update-banner" hidden>
+            <p>New rules available. Refresh.</p>
+            <button type="button" id="update-refresh">Refresh</button>
+          </div>
+          <nav class="nav" aria-label="Footer">
+            <a href="/how-we-verify/">How we verify</a>
+            <a href="/sources/">Sources</a>
+            <a href="/changelog/">Changelog</a>
+            <a href="/report-error/">Report a change</a>
+            <a href="/about/">About</a>
+            <a href="/contact/" aria-current={active === "contact" ? "page" : undefined}>Contact</a>
+          </nav>
         </div>
-        <nav class="nav" aria-label="Footer">
-          <a href="/how-we-verify/">How we verify</a>
-          <a href="/sources/">Sources</a>
-          <a href="/changelog/">Changelog</a>
-          <a href="/report-error/">Report a change</a>
-          <a href="/about/">About</a>
-        </nav>
+        <SocialLinks />
       </footer>
     </div>
     <nav class="tabbar" aria-label="Sections">
