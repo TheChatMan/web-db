@@ -14,7 +14,8 @@
 [data-mode=light].t-a .dnav a.on{background:rgba(20,32,28,.08)}
 [data-mode=light].t-a .icb,[data-mode=light].t-a .theme-select{border-color:rgba(20,32,28,.4)}
 .t-a .lg-t small{color:color-mix(in srgb,var(--hdr-ink) 72%,transparent)}
-.t-a .lg-m{transform:rotate(-6deg);border-radius:9px;background:var(--accent);color:var(--accent-ink)}
+.t-a .lg-m{transform:rotate(-6deg);border-radius:9px;background:#203731;overflow:hidden;width:34px;height:34px}
+.logo-mark{width:34px;height:34px;display:block}
 .t-a .icb{background:transparent;border-color:rgba(255,255,255,.35);color:var(--hdr-ink)}
 .t-a .dnav a{color:color-mix(in srgb,var(--hdr-ink) 78%,transparent)}.t-a .dnav a.on{background:rgba(255,255,255,.14);color:var(--hdr-ink)}
 .t-a .ex-tag{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}

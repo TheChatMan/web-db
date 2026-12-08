@@ -50,8 +50,9 @@ const updated = sortedChangelog()[0]?.date || "";
         <meta name="archive.org_bot" content="noindex, follow" />
       </>
     )}
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="preload" href="/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
     <meta
@@ -81,7 +82,11 @@ const updated = sortedChangelog()[0]?.date || "";
     <header class="top">
       <a class="logo" href="/" aria-current={active === "home" ? "page" : undefined}>
         <span class="lg-m" aria-hidden="true">
-          <svg class="ic" viewBox="0 0 24 24"><path d="M13.5 2L5 13.5h6L10 22l9-12h-6.2z" fill="currentColor"></path></svg>
+          <svg class="logo-mark" viewBox="0 0 1080 1080">
+            <rect width="1080" height="1080" fill="#203731"></rect>
+            <path d="M307.19 550.26A271.19 271.19 0 1 1 772.81 550.26L540 940Z" fill="#FFB612"></path>
+            <path d="M18.2 3.2 8.4 17.2h6.2l-1.6 11.6 11-14.8h-7.2z" transform="translate(392.75 241.69) scale(10.5932)" fill="#203731"></path>
+          </svg>
         </span>
         <span class="lg-t"><b>US eBike Database</b></span>
       </a>
