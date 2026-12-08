@@ -2,12 +2,12 @@
 
 The source of truth is the master sheet. This folder is a snapshot. Refresh it by exporting the sheet again. Do not put the sheet ID in this repo, and do not edit these files by hand.
 
-The December 6, 2026 export is stored here, pretty-printed:
+The December 6, 2026 export is stored here, with a December 8, 2026 correction to the Winnebago Ch. 19 dates, pretty-printed:
 
 - `counties.json`: 72 counties
 - `rules.json`: 228 rules
 - `sources.json`: 180 sources
-- `changelog.json`: 109 changelog rows
+- `changelog.json`: 110 changelog rows
 
 `scripts/validate-data.mjs` checks those row counts and the sha256 of each file's canonical JSON (the same bytes as the minified export).
 

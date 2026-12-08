@@ -2136,12 +2136,12 @@
     "county": "Winnebago",
     "applies_to": "Class 1, Class 2, Class 3",
     "location_type": "county recreation trails",
-    "rule_summary": "Official staff interpretation: Class 1, 2, and 3 e-bikes are allowed on the parks and trails Winnebago County manages, and bicycling is allowed year-round on those trails. CONFLICT TO VERIFY: Ch. 19 s. 19.27(4) (revised 08/18/2026) still states: \"From on or about April 1 to on or about November 30, the recreation trails may be used for hiking, bicycling or in designated areas, horseback riding. No vehicles of any kind shall be operated on the recreation trail except police vehicles, emergency, and rescue vehicles or County maintenance vehicles unless permission is granted...\" Sec. 19.01(15): Vehicle means \"any device by which a person or property may be transported and which is self-propelled.\"",
+    "rule_summary": "Official staff interpretation: Class 1, 2, and 3 e-bikes are allowed on the parks and trails Winnebago County manages, and bicycling is allowed year-round on those trails. CONFLICT TO VERIFY: Ch. 19 (rev. 10/20/2026; s. 19.27 last amended 01/16/2024) s. 19.27(4) still states: \"From on or about April 1 to on or about November 30, the recreation trails may be used for hiking, bicycling or in designated areas, horseback riding. No vehicles of any kind shall be operated on the recreation trail except police vehicles, emergency, and rescue vehicles or County maintenance vehicles unless permission is granted...\" Sec. 19.01(15): Vehicle means \"any device by which a person or property may be transported and which is self-propelled.\"",
     "allowed": "Yes (official staff interpretation; CONFLICT with ordinance season text)",
     "conditions": "Official staff: year-round. Ordinance text of s. 19.27(4) still says about April 1 to about November 30.",
     "citation": "Winnebago Co. Code ss. 19.01(15), 19.27(4); official interpretation by county parks staff",
     "source_url": "https://www.winnebagocountywi.gov/415/General-Code",
-    "effective_date": "2026-08-18",
+    "effective_date": "2024-01-16",
     "last_verified_date": "2026-12-01"
   },
   {
@@ -3011,7 +3011,7 @@
     "conditions": "",
     "citation": "Winnebago Co. Code ch. 19 (campground rules; section not recorded)",
     "source_url": "https://www.winnebagocountywi.gov/DocumentCenter/View/2087/Chapter-19-Parks-and-Recreation-PDF",
-    "effective_date": "2026-08-18",
+    "effective_date": "2023-02-28",
     "last_verified_date": "2026-12-01"
   },
   {

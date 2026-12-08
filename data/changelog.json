@@ -652,5 +652,11 @@
     "rule_id": "Outreach list",
     "change": "Status Sent -> Answered for Bayfield, Calumet, Clark, Marathon, Vernon, Vilas, Walworth, Waupaca, Winnebago (replies logged 2026-12-01). Douglas, Iowa, Richland left Sent with a dated reply-pending note. Nothing sent.",
     "source": "Grok Bot (validation recheck 2026-12-06; owner-approved edits)"
+  },
+  {
+    "date": "2026-12-08",
+    "rule_id": "WIN-001; WIN-002; Sources #133 and #153",
+    "change": "Corrected Winnebago Ch. 19 dates. Published PDF revision is 10/20/2026. WIN-001 effective date set to 01/16/2024 (s. 19.27 last amended). WIN-002 effective date set to 02/28/2023 (s. 19.23 last amended). Source labels updated to rev. 10/20/2026.",
+    "source": "Winnebago Co. Ch. 19 Parks and Recreation PDF (DocumentCenter/View/2087), header Revised 10/20/2026 and legislative history index, read 2026-12-08"
   }
 ]
