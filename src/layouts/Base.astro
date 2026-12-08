@@ -1,5 +1,8 @@
 ---
 import "../styles/global.css";
+import { DISCLAIMER, DISCLOSURE } from "../lib/copy.mjs";
+import { sortedChangelog } from "../lib/data.mjs";
+import { formatDate } from "../lib/format.mjs";
 import { ogImagePath, SITE } from "../lib/paths.mjs";
 
 const {
@@ -21,11 +24,12 @@ const imagePath = ogImagePath(pagePath);
 const image = new URL(imagePath, Astro.site || SITE).href;
 const nav = [
   ["home", "/", "Home"],
-  ["map", "/wi/", "Map"],
-  ["counties", "/wi/#counties", "Counties"],
+  ["counties", "/wi/", "Counties"],
   ["verify", "/how-we-verify/", "How we verify"],
-  ["pro", "/pro/", "E-Bike Rules Pro"],
+  ["sources", "/sources/", "Sources"],
+  ["about", "/about/", "About"],
 ];
+const updated = sortedChangelog()[0]?.date || "";
 ---
 
 <!doctype html>
@@ -85,7 +89,6 @@ const nav = [
         {nav.map(([key, href, label]) => (
           <a href={href} class={active === key ? "on" : undefined} aria-current={active === key ? "page" : undefined}>
             {label}
-            {key === "pro" && <span class="soon">Coming soon</span>}
           </a>
         ))}
       </nav>
@@ -101,9 +104,11 @@ const nav = [
         <slot />
       </main>
       <footer class="foot">
-        <span>Official posted signs and the source control. Not legal advice.</span>
+        <p class="disclosure">{DISCLOSURE}</p>
+        <span>{DISCLAIMER}</span>
+        {updated && <span>Data last updated {formatDate(updated)}</span>}
         <span>
-          <a href="https://chatman.solutions">A Chatman.Solutions project</a>
+          <a href="/about/">A Chatman.Solutions project</a>
           {" · "}
           <a href="/support/">Support</a>
         </span>
@@ -115,7 +120,6 @@ const nav = [
           <a href="/how-we-verify/">How we verify</a>
           <a href="/sources/">Sources</a>
           <a href="/changelog/">Changelog</a>
-          <a href="/contributors/">Contributors</a>
           <a href="/report-error/">Report a change</a>
           <a href="/about/">About</a>
         </nav>

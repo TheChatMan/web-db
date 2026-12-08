@@ -1,9 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { Resvg } from "@resvg/resvg-js";
 import { counties } from "../src/lib/data.mjs";
-import { countyHref, trailHref } from "../src/lib/paths.mjs";
+import { countyHref, parkHref, trailHref } from "../src/lib/paths.mjs";
 import { shortName, slugify } from "../src/lib/rules.mjs";
-import { trailRecords } from "../src/lib/trails.mjs";
+import { PARK_HUBS, segmentLabel, trailRecords } from "../src/lib/trails.mjs";
 
 const rows = [
   ...counties.map((county) => [
@@ -12,7 +12,11 @@ const rows = [
     "c",
     `${shortName(county.county_name)} ${county.county_seat}`.toLowerCase(),
   ]),
-  ...trailRecords().map((trail) => [trail.name, trailHref(trail.slug), "t", trail.name.toLowerCase()]),
+  ...trailRecords().map((trail) => {
+    const label = segmentLabel(trail.rule);
+    return [label, trailHref(trail.slug), "t", `${label} ${trail.name}`.toLowerCase()];
+  }),
+  ...PARK_HUBS.map((hub) => [hub.title, parkHref(hub.slug), "p", hub.title.toLowerCase()]),
 ];
 await writeFile(new URL("../public/search.json", import.meta.url), JSON.stringify(rows));
 console.log(`Search index ${JSON.stringify(rows).length} bytes, ${rows.length} rows.`);

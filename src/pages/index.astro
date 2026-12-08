@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "../components/ClassPicker.astro";
 import StateTiles from "../components/StateTiles.astro";
 import Icon from "../components/Icon.astro";
@@ -27,7 +28,7 @@ const graph = [
     <div class="hero-in">
       <p class="eyebrow">Wisconsin first. 49 to go.</p>
       <h1>Can I ride<br />here?</h1>
-      <p class="sub">Pick your class. Search any trail or county. Get a plain answer with the source underneath.</p>
+      <p class="sub">WEB Db, the Wisconsin eBike Database. Pick your class. Search any trail or county. Get a plain answer with the source underneath.</p>
       <form class="search" action="/wi/" method="get">
         <label class="vh" for="county-search">Search a trail or county</label>
         <div class="sbox">
@@ -37,7 +38,9 @@ const graph = [
         </div>
         <ul id="search-results" hidden></ul>
         <p id="search-status" class="vh" aria-live="polite"></p>
+        <p id="search-miss" class="search-miss" hidden></p>
       </form>
+      <p class="scope">{SCOPE}</p>
       <p class="lbl">Your e-bike class</p>
       <ClassPicker current="1" />
     </div>
@@ -52,7 +55,8 @@ const graph = [
     </div>
   </section>
   <section class="below">
-    <p>State law is the baseline. Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} Wisconsin counties are verified.</p>
+    <h2>State law is the baseline</h2>
+    <p>Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} Wisconsin counties are verified.</p>
     <p><a class="btn" href="/wi/">See the map</a> <a class="btn ghost" href="/wi/state-law/">State and DNR rules</a></p>
   </section>
   <noscript><p>JavaScript is off. The map lists every county.</p></noscript>

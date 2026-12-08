@@ -15,6 +15,10 @@ export function trailHref(slug, classId) {
   return `/wi/trail/${slug}/`;
 }
 
+export function parkHref(slug) {
+  return `/wi/park/${slug}/`;
+}
+
 export function absUrl(path) {
   return new URL(path, SITE).href;
 }

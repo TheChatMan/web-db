@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { DISCLAIMER } from "../lib/copy.mjs";
 const description = "You are offline. WEB Db can still open pages this browser has already loaded.";
 ---
 
@@ -9,6 +10,6 @@ const description = "You are offline. WEB Db can still open pages this browser h
     <p>This browser has no connection. Pages you already opened may still load. New counties need the network.</p>
     <p>The verified date on a saved page is the day that rule was checked. A sign at the trail can be newer.</p>
     <p><a href="/">Home</a> <a href="/wi/">Wisconsin map</a></p>
-    <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>

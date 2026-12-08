@@ -1,5 +1,6 @@
 ---
 import AnswerBanner from "./AnswerBanner.astro";
+import { DISCLAIMER, SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
 import ShareActions from "./ShareActions.astro";
@@ -7,7 +8,7 @@ import VerifiedStamp from "./VerifiedStamp.astro";
 import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { mapClasses } from "../lib/classes.mjs";
-import { GROUP_ORDER, ORDINANCE_FIELD, httpUrl, slugify } from "../lib/rules.mjs";
+import { ORDINANCE_FIELD, httpUrl, slugify } from "../lib/rules.mjs";
 import { countyHref } from "../lib/paths.mjs";
 import { creditsForCounty, handleLabel, neighbors } from "../lib/place.mjs";
 
@@ -27,6 +28,11 @@ const labels = {
   "Trail/Tribal": "Trail and tribal",
 };
 const applies = (rule) => !deep || mapClasses(rule.applies_to).ids.includes(Number(classId));
+const localGroups = ["County", "Municipality", "Trail/Tribal"];
+const baselineGroups = ["State", "DNR"];
+const limitRules = model.pending
+  ? []
+  : model.local.filter((rule) => applies(rule) && String(rule.conditions || "").trim()).slice(0, 4);
 const payload = {
   headline: banner.headline,
   place: county.county_name,
@@ -51,13 +57,31 @@ const payload = {
     <span class="h-kicker">Can I ride a Class 1, 2 or 3 e-bike in</span>
     {county.county_name}, Wisconsin?
   </h1>
-  <VerifiedStamp pending={model.pending} date={verified} />
+  <VerifiedStamp pending={model.pending} date={verified} label="County last verified" />
 </div>
+<p class="scope">{SCOPE}</p>
 <p class="meta">{county.county_seat} is the county seat.</p>
 <div class="mobpick">
   <ClassPicker current={classId} base={base} how="#how-to-tell" />
 </div>
 <AnswerBanner banner={banner} place={county.county_name} big />
+{limitRules.length > 0 && (
+  <section class="key-limits">
+    <h2>Key limits</h2>
+    <ul>
+      {limitRules.map((rule) => (
+        <li><a href={`#${rule.rule_id}`}>{rule.conditions}</a></li>
+      ))}
+    </ul>
+  </section>
+)}
+{model.pending && (
+  <p>
+    <a class="btn gold" href={`/report-error/?county=${slug}`}>Know this county's rule? Send it</a>
+    {" "}
+    <a href="/wi/state-law/">State and DNR rules</a>
+  </p>
+)}
 <ul class="mini-rules mini-answers">
   {classes.map((item) => (
     <li class={`st-${item.key}`}>
@@ -69,7 +93,20 @@ const payload = {
 <ShareActions payload={payload} />
 <h2 class="sec">The rules, with sources</h2>
 <div class="rules">
-  {GROUP_ORDER.map((group) => {
+  {localGroups.map((group) => {
+    const items = model.groups[group].filter(applies);
+    if (!items.length) return null;
+    return (
+      <section>
+        <h2>{labels[group]}</h2>
+        {items.map((rule) => <RuleCard rule={rule} countySlug={slug} />)}
+      </section>
+    );
+  })}
+  {baselineGroups.some((group) => model.groups[group].filter(applies).length) && (
+    <h2>State rules that apply everywhere</h2>
+  )}
+  {baselineGroups.map((group) => {
     const items = model.groups[group].filter(applies);
     if (!items.length) return null;
     return (
@@ -108,7 +145,7 @@ const payload = {
   <p>Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph.</p>
   <p><a href="https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph">Wis. Stat. 340.01(15ph)</a></p>
 </details>
-<div class="disc"><b>Check posted signs.</b> Official posted signs and the source control. Not legal advice.</div>
+<div class="disc">{DISCLAIMER}</div>
 {!model.pending && (
   <p class="supp">Free for riders. <a href="/support/">Support the build</a></p>
 )}

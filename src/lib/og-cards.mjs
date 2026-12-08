@@ -1,7 +1,7 @@
 import { counties } from "./data.mjs";
 import { formatShortDate } from "./format.mjs";
 import { countyModel, snapshotDate, trailModel, verifiedTotals } from "./place.mjs";
-import { trailRecords } from "./trails.mjs";
+import { PARK_HUBS, trailRecords } from "./trails.mjs";
 
 function stamp(pending, iso) {
   return {
@@ -165,6 +165,15 @@ export function cards() {
         alt: `Class ${banner.classId} on ${record.name}, Wisconsin: ${banner.headline}. Verified ${mark.date}.`,
       });
     }
+  }
+
+  for (const hub of PARK_HUBS) {
+    list.push(pageCard(
+      `wi/park/${hub.slug}`,
+      `${hub.title} segments`,
+      `ebike.chatman.solutions/wi/park/${hub.slug}`,
+      `${hub.title} lists each DNR bicycle-trail row on its own page.`,
+    ));
   }
 
   return list;

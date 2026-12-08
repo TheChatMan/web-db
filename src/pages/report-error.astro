@@ -63,7 +63,12 @@ const description = "Tell WEB Db about a wrong citation, a changed ordinance, or
         Credit me as this handle after it is verified (optional)
         <input name="credit" maxlength="32" autocomplete="off" placeholder="@handle" />
       </label>
+      <label>
+        Email, only to follow up on this report (optional)
+        <input name="email" type="email" maxlength="200" autocomplete="email" />
+      </label>
       <button type="submit">Send report</button>
+      <p>Nothing you send is published without checking. Your email is used only to follow up. The form is processed by formsubmit.co.</p>
       <p id="form-status" class="form-status" role="status"></p>
     </form>
   </div>

@@ -12,7 +12,7 @@ const description = "Handles credited after a WEB Db correction is checked again
     <h1>Contributors</h1>
     <p>Credit is a handle only, and only after the change is checked against the source. Nothing from the report form is published on its own.</p>
     {credits.length === 0 ? (
-      <p>No contributors are listed yet.</p>
+      <p>Credit goes to people whose reports are checked against the source. <a href="/report-error/">Send one</a>.</p>
     ) : (
       <ul class="log">
         {credits.map((credit) => (

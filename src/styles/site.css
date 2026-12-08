@@ -577,6 +577,33 @@ html[data-mode="dark"] .donate-qr img {
   }
 }
 
+.cls:focus-visible,
+#search-results a:focus-visible,
+#search-results a.is-active,
+.wimap a:focus-visible,
+.tabbar a:focus-visible,
+#mode-toggle:focus-visible,
+.form :focus-visible {
+  outline: 3px solid var(--st-accent);
+  outline-offset: 3px;
+}
+
+.search-miss,
+.disclosure,
+.scope {
+  max-width: 70ch;
+}
+
+.search-miss,
+.disclosure {
+  font-weight: 700;
+}
+
+.key-limits ul {
+  margin: 0 0 16px;
+  padding-left: 1.2em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {

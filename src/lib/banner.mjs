@@ -8,7 +8,7 @@ export function latestDate(rules) {
   return dates.at(-1) || "";
 }
 
-export function classBanner(classId, localRules, pending, contextRules = []) {
+export function classBanner(classId, localRules, pending, contextRules = [], options = {}) {
   const id = String(classId);
   if (pending) {
     const line = "Pending verification. This county is still being checked. No county answer is shown.";
@@ -22,7 +22,7 @@ export function classBanner(classId, localRules, pending, contextRules = []) {
     };
   }
 
-  const facts = describeClass(id, localRules, contextRules);
+  const facts = describeClass(id, localRules, contextRules, options);
   const { line, kinds } = facts;
   const detail = line.replace(/^Class \d: /, "").replace(/^Not sure: /, "");
   if (id === "unsure") {

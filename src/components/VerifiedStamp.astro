@@ -2,13 +2,13 @@
 import Icon from "./Icon.astro";
 import { formatDate } from "../lib/format.mjs";
 
-const { pending = false, date = "", small = false } = Astro.props;
-const label = pending ? "Pending" : "Verified";
+const { pending = false, date = "", small = false, label = "Verified" } = Astro.props;
+const word = pending ? "Pending" : label;
 const when = pending ? "Verification" : formatDate(date);
 ---
 
 <span class:list={["stamp", { sm: small, pend: pending }]}>
   {pending && <Icon name="pend" small />}
-  <b>{label}</b>
+  <b>{word}</b>
   <span>{when}</span>
 </span>

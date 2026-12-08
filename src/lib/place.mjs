@@ -49,9 +49,21 @@ export function countyModel(county) {
   };
 }
 
+function motorOffTrail(rule) {
+  const summary = String(rule.rule_summary || "");
+  const conditions = String(rule.conditions || "");
+  return /motor not engaged are allowed/i.test(summary) && /motor must be off/i.test(conditions);
+}
+
 export function trailModel(record) {
   const local = [record.rule];
-  const classes = ["1", "2", "3"].map((id) => classBanner(id, local, false));
+  const classes = ["1", "2", "3"].map((id) => {
+    const banner = classBanner(id, local, false, [], { trailPage: true });
+    if (banner.headline === "No" && motorOffTrail(record.rule)) {
+      banner.headline = "No with the motor on. Motor off is allowed";
+    }
+    return banner;
+  });
   return {
     ...record,
     classes,

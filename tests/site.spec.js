@@ -2,11 +2,11 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { readFileSync } from "node:fs";
+import { DISCLAIMER as disclaimer } from "../src/lib/copy.mjs";
 import { slugify } from "../src/lib/rules.mjs";
 
 const counties = JSON.parse(readFileSync(new URL("../data/counties.json", import.meta.url), "utf8"));
 const pending = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
-const disclaimer = "Official posted signs and the source control. Not legal advice.";
 
 async function expectClean(page) {
   const results = await new AxeBuilder({ page }).analyze();
@@ -276,7 +276,7 @@ test("support page donate section", async ({ page, context }) => {
   expect(await details.evaluate((el) => el.open)).toBe(false);
   const warning = page.getByText("Send only on the listed network. Coins sent on the wrong network can be lost.");
   await expect(warning).toBeHidden();
-  expect(await tabOrder()).toEqual(["Donate with Stripe", "$TheChatman", "@chatmansolutions", "Crypto", "Share"]);
+  expect(await tabOrder()).toEqual(["Donate with Stripe", "$TheChatman", "@chatmansolutions", "More ways", "Share"]);
   await page.locator("#donate summary").click();
   await expect(warning).toBeVisible();
   const codes = page.locator("#donate code");
@@ -326,7 +326,7 @@ test("support page donate section", async ({ page, context }) => {
   expect(stripeBox.width).toBeGreaterThan(shareBox.width);
   expect(stripeBox.height).toBeGreaterThan(shareBox.height);
 
-  const closedOrder = ["Donate with Stripe", "$TheChatman", "@chatmansolutions", "Crypto", "Share"];
+  const closedOrder = ["Donate with Stripe", "$TheChatman", "@chatmansolutions", "More ways", "Share"];
   async function tabOrder() {
     return page.locator("#donate").evaluate((root) => {
       return [...root.querySelectorAll("a, button, summary")]

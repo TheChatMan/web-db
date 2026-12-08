@@ -12,7 +12,7 @@
     "citation": "Wis. Stat. 340.01(15ph)",
     "source_url": "https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-002",
@@ -27,7 +27,7 @@
     "citation": "Wis. Stat. 346.806(1)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-003",
@@ -42,7 +42,7 @@
     "citation": "Wis. Stat. 346.806(2)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-004",
@@ -57,7 +57,7 @@
     "citation": "Wis. Stat. 346.806(3)(a)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-005",
@@ -72,7 +72,7 @@
     "citation": "Wis. Stat. 346.806(3)(a); 349.18(4)(b)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-006",
@@ -87,7 +87,22 @@
     "citation": "Wis. Stat. 346.806(4)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
+  },
+  {
+    "rule_id": "WI-ST-013",
+    "jurisdiction_level": "State",
+    "jurisdiction_name": "State of Wisconsin",
+    "county": "Statewide",
+    "applies_to": "all",
+    "location_type": "bikeway (department of transportation)",
+    "rule_summary": "A person may ride an electric bicycle, with the power unit in operation, upon a bikeway as defined in s. 84.60(1)(a) under the jurisdiction of the department, subject to any restrictions specified in a rule promulgated by the department. s. 340.01(12) defines department as the department of transportation.",
+    "allowed": "Conditional",
+    "conditions": "Subject to a rule promulgated by the department of transportation",
+    "citation": "Wis. Stat. 346.806(3)(b); 340.01(12)",
+    "source_url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
+    "effective_date": "2019-11-22",
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-007",
@@ -102,7 +117,7 @@
     "citation": "Wis. Stat. 349.18(4)(a)-(b)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/349.18",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-008",
@@ -117,7 +132,7 @@
     "citation": "Wis. Stat. 347.489(3m)(a)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/347.489",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-009",
@@ -132,7 +147,7 @@
     "citation": "Wis. Stat. 347.489(3m)(b)-(c)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/347.489",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-010",
@@ -147,7 +162,7 @@
     "citation": "Wis. Stat. 347.489(3m)(d)",
     "source_url": "https://docs.legis.wisconsin.gov/document/statutes/347.489",
     "effective_date": "2019-11-22",
-    "last_verified_date": "2026-11-27"
+    "last_verified_date": "2026-12-08"
   },
   {
     "rule_id": "WI-ST-011",

@@ -1,5 +1,6 @@
 ---
 import Base from "../../../../layouts/Base.astro";
+import { DISCLAIMER } from "../../../../lib/copy.mjs";
 import AnswerBanner from "../../../../components/AnswerBanner.astro";
 import ClassPicker from "../../../../components/ClassPicker.astro";
 import RuleCard from "../../../../components/RuleCard.astro";
@@ -9,7 +10,7 @@ import { formatDate } from "../../../../lib/format.mjs";
 import { trailModel } from "../../../../lib/place.mjs";
 import { trailHref } from "../../../../lib/paths.mjs";
 import { crumbList, jsonLd, webPage } from "../../../../lib/schema.mjs";
-import { trailRecords } from "../../../../lib/trails.mjs";
+import { segmentLabel, trailRecords } from "../../../../lib/trails.mjs";
 
 export function getStaticPaths() {
   const paths = [];
@@ -28,8 +29,9 @@ const banner = view.classes[Number(classId) - 1];
 const path = trailHref(record.slug, classId);
 const canonical = trailHref(record.slug);
 const url = new URL(path, Astro.site).href;
-const title = `Class ${classId} on ${record.name}, Wisconsin | WEB Db`;
-const description = `Class ${classId} on ${record.name}: ${banner.headline}. ${banner.detail}`;
+const label = segmentLabel(record.rule);
+const title = `Class ${classId}: ${label} | WEB Db`;
+const description = `Class ${classId} on ${label}: ${banner.headline}. ${banner.detail}`;
 ---
 
 <Base
@@ -38,11 +40,11 @@ const description = `Class ${classId} on ${record.name}: ${banner.headline}. ${b
   canonicalPath={canonical}
   pagePath={path}
   robots="noindex"
-  ogAlt={`Class ${classId} on ${record.name}, Wisconsin: ${banner.headline}. Verified ${formatDate(view.verified)}.`}
+  ogAlt={`Class ${classId} on ${label}: ${banner.headline}. Verified ${formatDate(view.verified)}.`}
   jsonLd={jsonLd([
     crumbList([
       { name: "Home", url: new URL("/", Astro.site).href },
-      { name: record.name, url: new URL(canonical, Astro.site).href },
+      { name: label, url: new URL(canonical, Astro.site).href },
       { name: `Class ${classId}`, url },
     ]),
     webPage({ url: new URL(canonical, Astro.site).href, name: title, description }),
@@ -53,25 +55,22 @@ const description = `Class ${classId} on ${record.name}: ${banner.headline}. ${b
 >
   <div class="page">
     <div class="chead">
-      <h1>
-        <span class="h-kicker">Class {classId} on</span>
-        {record.name}
-      </h1>
-      <VerifiedStamp date={view.verified} />
+      <h1>Class {classId}: {label}</h1>
+      <VerifiedStamp date={view.verified} label="Last verified" />
     </div>
     <ClassPicker current={classId} base={canonical} how="/how-we-verify/#classes" />
     <AnswerBanner banner={banner} place={record.name} big />
     <ShareActions payload={{
       headline: banner.headline,
-      place: record.name,
-      title: `${banner.headline} on ${record.name}`,
-      text: `Class ${classId}? ${banner.headline} on ${record.name}. Check yours:`,
+      place: label,
+      title: `${banner.headline} on ${label}`,
+      text: `Class ${classId}? ${banner.headline} on ${label}. Check yours:`,
       url,
       status: banner.key,
       stamp: "Verified",
       date: formatDate(view.verified),
     }} />
     <RuleCard rule={record.rule} />
-    <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>

@@ -658,5 +658,11 @@
     "rule_id": "WIN-001; WIN-002; Sources #133 and #153",
     "change": "Corrected Winnebago Ch. 19 dates. Published PDF revision is 10/20/2026. WIN-001 effective date set to 01/16/2024 (s. 19.27 last amended). WIN-002 effective date set to 02/28/2023 (s. 19.23 last amended). Source labels updated to rev. 10/20/2026.",
     "source": "Winnebago Co. Ch. 19 Parks and Recreation PDF (DocumentCenter/View/2087), header Revised 10/20/2026 and legislative history index, read 2026-12-08"
+  },
+  {
+    "date": "2026-12-08",
+    "rule_id": "Site",
+    "change": "Polish round: disclosure, about page, trail segment labels for three DNR properties, trail headlines where motor-off riding is already in the row, search no-match and scope note, source grouping, county key limits, navigation, date labels, changelog layout, disclaimer, report form, and pending-county prompt. Class 2 picker now says the motor can propel the bike alone up to 20 mph. Removed the unsourced throttle line on How we verify. Added WI-ST-013 for s. 346.806(3)(b). Statute rows for ss. 340.01(15ph), 346.806, 347.489, and 349.18 were checked 2026-12-08.",
+    "source": "Maintainer, owner-approved edits"
   }
 ]

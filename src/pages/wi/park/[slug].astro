@@ -1,0 +1,61 @@
+---
+import Base from "../../../layouts/Base.astro";
+import { DISCLAIMER } from "../../../lib/copy.mjs";
+import { formatDate } from "../../../lib/format.mjs";
+import { trailModel } from "../../../lib/place.mjs";
+import { parkHref, trailHref } from "../../../lib/paths.mjs";
+import { crumbList, jsonLd, webPage } from "../../../lib/schema.mjs";
+import { PARK_HUBS, hubRecords, segmentLabel } from "../../../lib/trails.mjs";
+
+export function getStaticPaths() {
+  return PARK_HUBS.map((hub) => ({
+    params: { slug: hub.slug },
+    props: { hub },
+  }));
+}
+
+const { hub } = Astro.props;
+const segments = hubRecords(hub).map((record) => ({
+  record,
+  label: segmentLabel(record.rule),
+  view: trailModel(record),
+}));
+const path = parkHref(hub.slug);
+const url = new URL(path, Astro.site).href;
+const title = `${hub.title} e-bike trail segments | WEB Db`;
+const description = `${hub.title} has more than one DNR bicycle-trail row. Each segment below keeps its own answer.`;
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath={path}
+  ogAlt={description}
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: "State trails", url: new URL("/wi/state-law/#trails", Astro.site).href },
+      { name: hub.title, url },
+    ]),
+    webPage({ url, name: title, description }),
+  ])}
+  active="counties"
+>
+  <div class="page">
+    <p class="crumbs"><a href="/">Home</a> / <a href="/wi/state-law/#trails">State trails</a> / {hub.title}</p>
+    <h1>{hub.title} trail segments</h1>
+    <p>The DNR bicycle-trail table lists more than one row for this property. Open a segment for its citation. The headlines below are the same ones on those pages.</p>
+    <ul class="trail-jump">
+      {segments.map(({ record, label, view }) => (
+        <li>
+          <a href={trailHref(record.slug)}>{label}</a>
+          <span>
+            {view.classes.map((banner) => `Class ${banner.classId}: ${banner.headline}`).join(". ")}.
+            Last verified {formatDate(view.verified)}.
+          </span>
+        </li>
+      ))}
+    </ul>
+    <p class="disc">{DISCLAIMER}</p>
+  </div>
+</Base>

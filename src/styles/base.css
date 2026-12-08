@@ -33,7 +33,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .cls{display:flex;align-items:center;gap:10px;padding:10px 12px;text-align:left;border:var(--bw) solid var(--line);background:var(--surf);border-radius:var(--rad-m);min-height:56px;transition:transform .15s}
 .cls:active{transform:scale(.97)}
 .cn{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;font-family:var(--fh);font-weight:var(--fhw);font-size:20px;background:var(--surf2);color:var(--ink)}
-.ct{display:flex;flex-direction:column;line-height:1.15;min-width:0}.ct b{font-size:15px}.ct small{font-size:11.5px;color:var(--mut)}
+.ct{display:flex;flex-direction:column;line-height:1.15;min-width:0}.ct b{font-size:15px}.ct small{display:block;font-size:11.5px;color:var(--mut);overflow-wrap:break-word}
 .cls.on{border-color:var(--brand);background:var(--brand-soft)}
 .cls.on .cn{background:var(--brand);color:var(--brand-ink)}
 .lbl{margin:16px 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}

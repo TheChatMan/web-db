@@ -39,7 +39,7 @@ const report = `/report-error/?county=${countySlug}&rule=${rule.rule_id}`;
       <span class="cite" data-citation>{rule.citation}</span>
     </div>
     <div class="r-foot">
-      <VerifiedStamp date={rule.last_verified_date} small />
+      <VerifiedStamp date={rule.last_verified_date} small label="Rule checked" />
       {source.type === "link" ? (
         <a class="source-link" data-source-link href={source.url}>
           {record ? record.source_name : `Read source for ${rule.rule_id}`}
