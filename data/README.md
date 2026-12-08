@@ -6,8 +6,8 @@ The December 6, 2026 export is stored here, with December 8, 2026 corrections fo
 
 - `counties.json`: 72 counties
 - `rules.json`: 229 rules
-- `sources.json`: 180 sources
-- `changelog.json`: 111 changelog rows
+- `sources.json`: 194 sources
+- `changelog.json`: 113 changelog rows
 
 `scripts/validate-data.mjs` checks those row counts and the sha256 of each file's canonical JSON (the same bytes as the minified export).
 

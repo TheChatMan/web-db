@@ -77,10 +77,10 @@ const changelog = await readJson("changelog.json");
 const mapData = await readJson("county-paths.json");
 
 const snapshots = [
-  ["counties.json", counties, 72, "c2963e016542419078bf3400b48abb6d197b50b5aa77708916d51a094f2067dc"],
-  ["rules.json", rules, 229, "bf6c645dd2cdad85d7932eaf2d91b250615c95cd9fbbabf0255462d79672091b"],
-  ["sources.json", sources, 180, "259a805566a0b23badd9d3f8e210d1df5df6c9f00001156aa2aa1a205c62b81d"],
-  ["changelog.json", changelog, 111, "fccb7d9fe8a203b159ca09c3faf1bce2fb949b4f6f438f24ddd34e9cf71cbe5a"],
+  ["counties.json", counties, 72, "458a4a6fef3f6bdbc1c75c0cc6de9e4112001ac34b901f4e2312d6088786f392"],
+  ["rules.json", rules, 229, "b01553494c68e4cccc7a6498d0e7329f7e725a1350ab47ae000c2c8939c18498"],
+  ["sources.json", sources, 194, "444939c6447d8161032fc039cf3b5a87fb8a559cda816ed519651d9424fd2621"],
+  ["changelog.json", changelog, 113, "7597c30d7e6024e5727d1fc6d259d95548ad40f83205b6bd862e29df2ce62977"],
 ];
 for (const [file, data, count, sha256] of snapshots) {
   if (!Array.isArray(data) || data.length !== count) {

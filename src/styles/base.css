@@ -14,10 +14,10 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .icb{width:38px;height:38px;border-radius:50%;border:var(--bw) solid var(--line);background:var(--surf);display:grid;place-items:center;padding:0}
 .ex-tag{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:99px;background:var(--cond-bg);color:var(--cond-ink);border:1px dashed var(--cond)}
 /* tabbar */
-.tabbar{position:fixed;left:0;right:0;bottom:0;height:64px;display:grid;grid-template-columns:repeat(4,1fr);z-index:10;background:var(--surf);border-top:var(--bw) solid var(--line)}
+.tabbar{position:fixed;left:0;right:0;bottom:0;min-height:calc(64px + env(safe-area-inset-bottom, 0px));height:auto;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom, 0px);display:grid;grid-template-columns:repeat(4,1fr);z-index:10;background:var(--surf);border-top:var(--bw) solid var(--line)}
 .tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;font-size:11.5px;font-weight:600;color:var(--mut)}
 .tabbar a.on{color:var(--brand-ink2)}
-.screen{padding-bottom:84px}
+.screen{padding-bottom:0}
 /* answer */
 .answer{display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:center;padding:14px;border-radius:var(--rad);border:var(--bw) solid var(--c);background:var(--cb);--c:var(--cond);--cb:var(--cond-bg);--ci:var(--cond-ink)}
 .answer.st-ok{--c:var(--ok);--cb:var(--ok-bg);--ci:var(--ok-ink)}.answer.st-no{--c:var(--no);--cb:var(--no-bg);--ci:var(--no-ink)}.answer.st-pend{--c:var(--pend);--cb:var(--pend-bg);--ci:var(--pend-ink)}
@@ -75,7 +75,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .cap{text-align:center;font-size:12px;color:var(--mut);margin:4px 0 0}
 .mapcard{padding:14px;border-radius:var(--rad);background:var(--surf);border:var(--bw) solid var(--line)}
 .mapcard .mini{max-height:300px;margin:0 auto;width:auto;max-width:100%}
-.s-map{display:flex;flex-direction:column;height:calc(100vh - 56px);padding-bottom:64px;overflow:hidden}
+.s-map{display:flex;flex-direction:column;height:calc(100vh - 56px);padding-bottom:calc(64px + env(safe-area-inset-bottom, 0px));overflow:hidden}
 .mapbar{padding:4px 16px 8px;display:flex;flex-direction:column;gap:8px}
 .mapbar .sbox{min-height:50px}.mapbar .go{display:none}
 .mapbar .picker{grid-template-columns:repeat(4,1fr);gap:6px}
@@ -84,6 +84,7 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .chips{display:flex;gap:6px;overflow:hidden}.chip{flex:none;padding:7px 12px;border-radius:99px;border:var(--bw) solid var(--line);background:var(--surf);font-size:13px;font-weight:600}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip em{font-style:normal;opacity:.6;font-size:11px}
 .mapwrap{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 16px}
+.mapwrap>.legend,.mapwrap>.map-note{flex:none}
 .mapcard.big{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;position:relative;padding:8px}
 .wimap.full{height:100%;width:auto;max-width:100%}
 .tip{position:absolute;top:10px;right:10px;padding:5px 10px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700}

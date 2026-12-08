@@ -77,7 +77,7 @@
     "county_seat": "Chippewa Falls",
     "county_website_url": "",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.chippewa.wi.us/about-us/code-of-chippewa-county",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://chippewacountywi.gov/166/Code-of-Chippewa-County",
     "ordinance_host": "County website / other"
   },
   {
@@ -158,7 +158,7 @@
     "county_seat": "Eau Claire",
     "county_website_url": "https://www.eauclairecounty.gov",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.eauclairecounty.gov/our-government/government-resources/county-code",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.eauclairecounty.gov/government/transparency/county_code",
     "ordinance_host": "County website / other"
   },
   {
@@ -185,7 +185,7 @@
     "county_seat": "Crandon",
     "county_website_url": "",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "http://www.co.forest.wi.gov/docs_by_cat_type.asp?doccatid=255&locid=145",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://co.forest.wi.gov/resolutions-%26-ordinances",
     "ordinance_host": "County website / other"
   },
   {
@@ -410,7 +410,7 @@
     "county_seat": "Port Washington",
     "county_website_url": "",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.ozaukee.wi.us/1198/Code-of-Ordinances",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ozaukeecounty.gov/1198/Code-of-Ordinances",
     "ordinance_host": "County website / other"
   },
   {
@@ -473,7 +473,7 @@
     "county_seat": "Richland Center",
     "county_website_url": "https://www.richlandcountywi.gov",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://zoning.co.richland.wi.us/ordinances/",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://richlandcountywi.gov/?SEC=1BA57D62-B9A4-4327-BD4A-2BF36C21372A",
     "ordinance_host": "County website / other"
   },
   {
@@ -581,7 +581,7 @@
     "county_seat": "Elkhorn",
     "county_website_url": "https://www.co.walworth.wi.us",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://library.municode.com/wi/walworth_county/codes/code_of_ordinances",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.walworth.wi.us/479/County-Ordinances",
     "ordinance_host": "Municode"
   },
   {
@@ -644,7 +644,7 @@
     "county_seat": "Wisconsin Rapids",
     "county_website_url": "https://www.woodcountywi.gov",
     "research_status": "Verified",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "http://www.co.wood.wi.us/Departments/Clerk/Ordinances.aspx",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.woodcountywi.gov/departments/Clerk/Ordinances.aspx",
     "ordinance_host": "County website / other"
   }
 ]

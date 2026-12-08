@@ -1,6 +1,6 @@
 ---
 import "../styles/global.css";
-import { DISCLAIMER, DISCLOSURE } from "../lib/copy.mjs";
+import { DISCLAIMER } from "../lib/copy.mjs";
 import { sortedChangelog } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { ogImagePath, SITE } from "../lib/paths.mjs";
@@ -36,7 +36,7 @@ const updated = sortedChangelog()[0]?.date || "";
 <html lang="en" class="t-a" data-state="wi" data-mode="team">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <script is:inline src="/scripts/mode-boot.js"></script>
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -111,7 +111,6 @@ const updated = sortedChangelog()[0]?.date || "";
         <slot />
       </main>
       <footer class="foot">
-        <p class="disclosure">{DISCLOSURE}</p>
         <span>{DISCLAIMER}</span>
         {updated && <span>Data last updated {formatDate(updated)}</span>}
         <span>
