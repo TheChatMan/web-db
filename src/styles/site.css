@@ -621,6 +621,10 @@ html[data-mode="dark"] .donate-qr img {
   gap: 8px;
 }
 
+.hero .stats b { color: var(--ink); }
+.hero .stats span { color: var(--mut); }
+.hero .cap a { color: var(--hero-tx); font-weight: 700; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
