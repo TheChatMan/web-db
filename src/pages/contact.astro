@@ -44,14 +44,13 @@ const description = "Send a note to US eBike Database. Questions, county tips, a
     <p><a class="btn ghost" href="/report-error/">Report a change</a></p>
     <p>Use that page if a rule, a sign, or a date looks off.</p>
     <h2 class="sec">Send a note</h2>
-    <form id="contact-form" class="form" method="post" action="https://formsubmit.co/f5e3fbe34f93d6f3de31b1617048d4ff">
+    <form id="contact-form" class="form" method="post" action="https://script.google.com/macros/s/AKfycbxUYPCPmpUmriiTWYrNUg3j8HW3wSVkpBk0M-GPhQRpd7FZInWZfopSGb7d8clGKnY5/exec">
       <div class="hp" aria-hidden="true">
-        <label>Leave blank <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+        <label>Leave blank <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
       </div>
-      <input type="hidden" name="_subject" value="US eBike Database contact" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
-      <input type="hidden" name="type" value="contact" />
+      <input type="hidden" name="source" value="contact" />
+      <input type="hidden" name="form_type" value="contact" />
+      <input type="hidden" name="site" value="usebikedb" />
       <label>
         Name
         <input name="name" required maxlength="200" autocomplete="name" />
@@ -75,7 +74,6 @@ const description = "Send a note to US eBike Database. Questions, county tips, a
         <textarea name="message" required minlength="10" maxlength="2000"></textarea>
       </label>
       <button type="submit">Send note</button>
-      <p>The note goes to FormSubmit. It is not stored on this website.</p>
       <p id="form-status" class="form-status" role="status"></p>
     </form>
   </div>

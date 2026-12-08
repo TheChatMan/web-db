@@ -401,7 +401,7 @@ test("support page donate section", async ({ page, context }) => {
   expect(wideOverflow).toBeLessThanOrEqual(1);
   await expectClean(page);
 
-  const csp = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action https://formsubmit.co; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'";
+  const csp = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co https://script.google.com https://script.googleusercontent.com; form-action https://formsubmit.co https://script.google.com; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'";
   await expect(page.locator('meta[http-equiv="Content-Security-Policy"]')).toHaveAttribute("content", csp);
   const scripts = await page.locator("script[src]").evaluateAll((els) => els.map((el) => el.getAttribute("src")));
   expect(scripts).toContain("/scripts/share-boot.js");
@@ -553,9 +553,13 @@ test("footer social links, contact form, and wide map columns", async ({ page })
   expect(mainText).not.toContain("\u2014");
   await expect(page.locator("main .social.buttons a")).toHaveCount(3);
   await expect(page.getByRole("link", { name: "Report a change" }).first()).toHaveAttribute("href", "/report-error/");
-  await expect(page.locator("input[name='type']")).toHaveValue("contact");
-  await expect(page.locator("input[name='_honey']")).toHaveCount(1);
-  await expect(page.locator("#contact-form")).toHaveAttribute("action", "https://formsubmit.co/f5e3fbe34f93d6f3de31b1617048d4ff");
+  expect(mainText).not.toContain("FormSubmit");
+  await expect(page.locator("input[name='source']")).toHaveValue("contact");
+  await expect(page.locator("input[name='form_type']")).toHaveValue("contact");
+  await expect(page.locator("input[name='site']")).toHaveValue("usebikedb");
+  await expect(page.locator("input[name='_gotcha']")).toHaveCount(1);
+  await expect(page.locator("input[name='_honey']")).toHaveCount(0);
+  await expect(page.locator("#contact-form")).toHaveAttribute("action", "https://script.google.com/macros/s/AKfycbxUYPCPmpUmriiTWYrNUg3j8HW3wSVkpBk0M-GPhQRpd7FZInWZfopSGb7d8clGKnY5/exec");
   const big = await page.locator("main .social.buttons a").first().boundingBox();
   expect(big.height).toBeGreaterThanOrEqual(44);
   await page.locator("input[name='name']").focus();
@@ -566,9 +570,10 @@ test("footer social links, contact form, and wide map columns", async ({ page })
   await expectClean(page);
 
   const requests = [];
-  await page.route("https://formsubmit.co/**", async (route) => {
+  const endpoint = "https://script.google.com/macros/s/AKfycbxUYPCPmpUmriiTWYrNUg3j8HW3wSVkpBk0M-GPhQRpd7FZInWZfopSGb7d8clGKnY5/exec";
+  await page.route(endpoint, async (route) => {
     requests.push(route.request());
-    await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ success: true }) });
+    await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ ok: true }) });
   });
   await page.locator("input[name='name']").fill("Rider");
   await page.locator("input[name='email']").fill("rider@example.com");
@@ -578,21 +583,26 @@ test("footer social links, contact form, and wide map columns", async ({ page })
   await expect(page.locator("#form-status")).toHaveText("Sent. Your note is in the basket.");
   await expect(page).toHaveURL(/\/contact\/?$/);
   expect(requests).toHaveLength(1);
-  expect(requests[0].url()).toBe("https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff");
-  const body = requests[0].postDataJSON();
-  expect(body.type).toBe("contact");
-  expect(body.name).toBe("Rider");
-  expect(body.email).toBe("rider@example.com");
-  expect(body.topic).toBe("County info");
-  expect(body._subject).toBe("US eBike Database contact");
-  expect(body._template).toBe("table");
-  expect(body._captcha).toBe("false");
+  expect(requests[0].url()).toBe(endpoint);
+  expect(requests[0].method()).toBe("POST");
+  const headers = requests[0].headers();
+  expect(headers["content-type"] || "").toContain("application/x-www-form-urlencoded");
+  expect(JSON.stringify(headers)).not.toContain("application/json");
+  const body = new URLSearchParams(requests[0].postData() || "");
+  expect(body.get("source")).toBe("contact");
+  expect(body.get("form_type")).toBe("contact");
+  expect(body.get("site")).toBe("usebikedb");
+  expect(body.get("topic")).toBe("County info");
+  expect(body.get("name")).toBe("Rider");
+  expect(body.get("email")).toBe("rider@example.com");
+  expect(body.get("_gotcha")).toBe("");
+  expect(body.get("message")).toBe("Site: US eBike Database\nTopic: County info\n\nThe basket has room for one short note.");
 
   await page.locator("input[name='name']").fill("Spam");
   await page.locator("input[name='email']").fill("spam@example.com");
   await page.locator("select[name='topic']").selectOption("Other");
   await page.locator("textarea[name='message']").fill("This note should stay on the bike.");
-  await page.locator("input[name='_honey']").fill("bot", { force: true });
+  await page.locator("input[name='_gotcha']").fill("bot", { force: true });
   const before = requests.length;
   await page.locator("#contact-form button[type='submit']").click();
   await expect(page.locator("#form-status")).toHaveText("Sent. Your note is in the basket.");

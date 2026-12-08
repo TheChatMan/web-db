@@ -3,8 +3,7 @@
   var status = document.getElementById("form-status");
   if (!form || !status) return;
 
-  var TIMEOUT_MS = 60000;
-  var ENDPOINT = "https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff";
+  var TIMEOUT_MS = 20000;
   var TIMEOUT_TEXT = "This is taking longer than usual. If you don't see a confirmation, try again later.";
   var TOPICS = ["Correction", "County info", "Partnership", "Other"];
   var sending = false;
@@ -12,6 +11,25 @@
   function show(kind, text) {
     status.className = "form-status" + (kind ? " is-" + kind : "");
     status.textContent = text;
+  }
+
+  function postForm(body, signal) {
+    return fetch(form.getAttribute("action"), {
+      method: "POST",
+      body: body,
+      redirect: "follow",
+      credentials: "omit",
+      signal: signal,
+    }).then(function (response) {
+      return response.json().then(
+        function (data) {
+          return { ok: !!(data && data.ok === true), data: data };
+        },
+        function () {
+          return { ok: false, data: null };
+        }
+      );
+    });
   }
 
   form.addEventListener("submit", function (event) {
@@ -39,30 +57,27 @@
       show("err", "Write the note in 10 to 2,000 characters.");
       return;
     }
-    if (String(data.get("_honey") || "").trim() !== "") {
+    if (String(data.get("_gotcha") || "").trim() !== "") {
       show("ok", "Sent. Your note is in the basket.");
       return;
     }
-    var payload = {
-      type: "contact",
-      name: person,
-      email: email,
-      topic: topic,
-      message: message,
-      _honey: "",
-      _subject: data.get("_subject"),
-      _template: data.get("_template"),
-      _captcha: data.get("_captcha"),
-    };
+    var params = new URLSearchParams(new FormData(form));
+    params.set("name", person);
+    params.set("email", email);
+    params.set("topic", topic);
+    params.set("source", "contact");
+    params.set("form_type", "contact");
+    params.set("site", "usebikedb");
+    params.set("_gotcha", "");
+    params.set("message", "Site: US eBike Database\nTopic: " + topic + "\n\n" + message);
     sending = true;
     show("wait", "Sending.");
-    fetch(ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Accept: "application/json" },
-      body: JSON.stringify(payload),
-      signal: AbortSignal.timeout(TIMEOUT_MS),
-    }).then(function (response) {
-      if (!response.ok) throw new Error("status");
+    var controller = new AbortController();
+    var timer = window.setTimeout(function () {
+      controller.abort();
+    }, TIMEOUT_MS);
+    postForm(params, controller.signal).then(function (sent) {
+      if (!sent.ok) throw new Error("status");
       form.reset();
       show("ok", "Sent. Your note is in the basket.");
     }).catch(function (error) {
@@ -71,6 +86,7 @@
         ? TIMEOUT_TEXT
         : "The note did not send. Try again later.");
     }).then(function () {
+      window.clearTimeout(timer);
       sending = false;
     });
   });
