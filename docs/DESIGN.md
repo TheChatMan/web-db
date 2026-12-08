@@ -1,4 +1,4 @@
-# WEB Db design
+# US eBike Database design
 
 Trailhead is the look for the public site. Wisconsin uses two colors. Everything else is shared or derived.
 
@@ -8,7 +8,7 @@ Trailhead is the look for the public site. Wisconsin uses two colors. Everything
 - Accent is a fill. Text on accent is ink. Accent text is only used on the deep primary or on the dark background.
 - `design/contrast.py` reads `design/states.json` and fails when a pair is under 4.5:1 for text or 3:1 for icons.
 - Headings use the self-hosted Barlow Condensed 800 file. Body and citations use the system font stack. No third-party font host.
-- Dark mode follows the system preference until the header toggle saves a choice.
+- Team colors are the default. Light and dark are saved choices. The system color scheme does not override a first visit.
 - Motion stays under 600ms and turns off for `prefers-reduced-motion`.
 - Touch targets are at least 44px.
 - County URLs are `/wi/{county}/`, with class links at `/c1/`, `/c2/`, and `/c3/`. Old `/county/{slug}/` pages redirect there.

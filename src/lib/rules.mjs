@@ -37,6 +37,11 @@ export function sourceMode(rule) {
   return { type: "missing" };
 }
 
+export function showsCheckedBadge(rule) {
+  if (rule.needs_verification) return false;
+  return /^\d{4}-\d{2}-\d{2}$/.test(String(rule.last_verified_date || "").trim());
+}
+
 export function isDisplayable(rule) {
   if (isPlaceholderCitation(rule)) return false;
   if (!String(rule.citation || "").trim()) return false;

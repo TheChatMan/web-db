@@ -1,5 +1,6 @@
 ---
 import Base from "../../layouts/Base.astro";
+import { DISCLAIMER, SCOPE } from "../../lib/copy.mjs";
 import ClassPicker from "../../components/ClassPicker.astro";
 import CountyMap from "../../components/CountyMap.astro";
 import Icon from "../../components/Icon.astro";
@@ -12,7 +13,7 @@ import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
 
 const totals = verifiedTotals();
 const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const title = "Wisconsin e-bike map | WEB Db";
+const title = "Wisconsin e-bike map | US eBike Database";
 const description = `Map of Wisconsin e-bike rules. ${totals.verified} of ${totals.total} counties are verified. Five counties are pending verification.`;
 const url = new URL("/wi/", Astro.site).href;
 const verifiedRows = rows.filter((county) => !isPendingStatus(county.research_status));
@@ -45,7 +46,9 @@ const pendingRows = rows.filter((county) => isPendingStatus(county.research_stat
         </div>
         <ul id="search-results" hidden></ul>
         <p id="search-status" class="vh" aria-live="polite"></p>
+        <p id="search-miss" class="search-miss" hidden></p>
       </form>
+      <p class="scope">{SCOPE}</p>
       <ClassPicker current="1" />
       <div class="chips">
         <a class="chip on" href="#counties">Counties</a>
@@ -70,7 +73,7 @@ const pendingRows = rows.filter((county) => isPendingStatus(county.research_stat
         <li class="st-pend"><b>Class 3</b><span>Pick a county</span></li>
       </ul>
       <p class="vline" id="sheet-meta">{totals.verified} of {totals.total} counties verified.</p>
-      <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+      <p class="disc">{DISCLAIMER}</p>
     </aside>
   </div>
   <section class="page" id="counties">

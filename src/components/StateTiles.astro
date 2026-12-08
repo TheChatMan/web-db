@@ -2,7 +2,7 @@
 import { STATE_GRID, gridStatus, statusPhrase } from "../lib/us-states.mjs";
 ---
 
-<ul class="tilemap" aria-label="States in the WEB Db plan">
+<ul class="tilemap" aria-label="States in the US eBike Database plan">
   {STATE_GRID.map(([postal, name, col, row]) => {
     const status = gridStatus(postal);
     const phrase = statusPhrase(status);

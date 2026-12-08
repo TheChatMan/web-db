@@ -3,14 +3,14 @@
     "source_name": "Wisconsin Statutes - 340.01(15ph)",
     "url": "https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph",
     "type": "State statute",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "quoted_text": ""
   },
   {
     "source_name": "Wisconsin Statutes - 346.806",
     "url": "https://docs.legis.wisconsin.gov/document/statutes/346.806",
     "type": "State statute",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "quoted_text": ""
   },
   {
@@ -24,14 +24,14 @@
     "source_name": "Wisconsin Statutes - 347.489",
     "url": "https://docs.legis.wisconsin.gov/document/statutes/347.489",
     "type": "State statute",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "quoted_text": ""
   },
   {
     "source_name": "Wisconsin Statutes - 349.18",
     "url": "https://docs.legis.wisconsin.gov/document/statutes/349.18",
     "type": "State statute",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "quoted_text": ""
   },
   {
@@ -252,11 +252,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Polk County Res. 36-21 amending ch. 26 (Municode PDF)",
-    "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/15790/1102271/pdf?forceDownload=true",
+    "source_name": "Polk County Res. 36-21 (2021-08-17)",
+    "url": "https://www.polkcountywi.gov/Document%20_Center/Government/County%20Board%20Of%20Supervisors/Resolutions/2021/Res_36-21_to_Amend_Polk_County_Code_Chapter_26_(Regulating_activities_on_County_Forest)_FINAL_-_all_pgs.pdf",
     "type": "County resolution",
-    "last_checked": "2026-11-27",
-    "quoted_text": ""
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 26-49(18): \"It is unlawful to use trails at any time or for any purpose other than those posted. ... No person shall drive any motorized vehicles such as cars, trucks, or go-carts, on any trail at any time or operate off-road motorcycles on a designated trail.\" s. 26-49(15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-1: \"Off-highway motorcycle does not include an electric bicycle as defined under Wis. Stats. § 340.01(15ph).\""
   },
   {
     "source_name": "Sauk County ch. 10 Parks amendment (2022)",
@@ -311,7 +311,7 @@
     "source_name": "Burnett County Park Rules",
     "url": "https://www.burnettcountywi.gov/200/Park-Rules-and-Regulations",
     "type": "County policy page",
-    "last_checked": "search excerpt only",
+    "last_checked": "2026-12-08 link only; text needs verification",
     "quoted_text": ""
   },
   {
@@ -336,11 +336,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Juneau County trail pass page",
-    "url": "https://www.juneaucountyparks.com/parks/passes/omaha_trail_pass/",
+    "source_name": "Juneau County Omaha Trail",
+    "url": "https://co.juneau.wi.gov/departments/land,_forestry,___parks/trails/omaha.php",
     "type": "County policy page",
-    "last_checked": "search excerpt only",
-    "quoted_text": ""
+    "last_checked": "2026-12-08 link only; text needs verification",
+    "quoted_text": "County pass: $10 annual / $3 day, required over 18. Applies to the Omaha Trail only."
   },
   {
     "source_name": "Lincoln County Ord. 2025-01-778 adoption (Citizen Portal)",
@@ -581,11 +581,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Walworth Co. Code s. 16-12 (Ord. 432-05/07, 692-10/11)",
+    "source_name": "Walworth Co. Code s. 16-12 (through Ord. 1402-05/26)",
     "url": "https://library.municode.com/wi/walworth_county/codes/code_of_ordinances?nodeId=WACOCOOR_CH16PUPR_ARTIIPUPR_S16-12USPR",
-    "type": "County ordinance / code",
-    "last_checked": "2026-11-27",
-    "quoted_text": ""
+    "type": "County code index",
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 16-12: \"...nor shall bicycles be operated on County-owned sidewalks and grounds.\" Exceptions in (b): White River State Recreation Trail, supervised educational activities at Lakeland School, and law enforcement officers."
   },
   {
     "source_name": "Outagamie Co. Code s. 40-8",
@@ -609,11 +609,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Ashland Co. Code ch. 24, art. III, s. 24.3.8(a),(d),(e)",
-    "url": "http://ashlandcountywi.gov/vertical/sites/%7B215E4EAC-21AA-4D0B-8377-85A847C0D0ED%7D/uploads/Ordinance.pdf",
+    "source_name": "Ashland Co. Code ch. 24, art. III, s. 24.3.8(e)",
+    "url": "https://ashlandcountywi.gov/vertical/sites/%7B215E4EAC-21AA-4D0B-8377-85A847C0D0ED%7D/uploads/Ordinance.pdf",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-27",
-    "quoted_text": ""
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 24.3.8(e): \"Use of bicycles and electric bikes is allowed. Use is limited to existing roads, unless signed otherwise. Any off road use is strictly prohibited.\""
   },
   {
     "source_name": "Barron Co. Park Policies and Rules, item 11(g) (adopted by Forestry, Parks and Recreation Committee; file date",
@@ -661,7 +661,7 @@
     "source_name": "Chippewa Co. Code s. 16-9; Forest Plan ch. 900, s. 940.1.2.1",
     "url": "https://chippewacountywi.gov/DocumentCenter/View/142/Chapter-16---County-Forest-Lands-PDF",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "quoted_text": ""
   },
   {
@@ -700,11 +700,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Eau Claire Co. Code s. 16.30.140",
-    "url": "https://cms2.revize.com/revize/eauclairecountywi/Documents/Government/Transparency/County%20Code/TITLE%2016.pdf",
+    "source_name": "Eau Claire Co. Code Title 16, s. 16.30.140",
+    "url": "https://www.eauclairecounty.gov/Documents/Government/Transparency/County%20Code/TITLE%2016.pdf",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-27",
-    "quoted_text": ""
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 16.30.140(C): \"Bicycles and Class 1 e-bikes shall be allowed on the Lowes Creek Park Ski Trail year round providing there is minimal impact on the ski trail…\""
   },
   {
     "source_name": "Florence Co. Code ch. 19 (vehicle provisions)",
@@ -717,7 +717,7 @@
     "source_name": "Forest Co. Forestry and Recreation Code (full text searched)",
     "url": "https://img1.wsimg.com/blobby/go/a94f6cd6-a91c-466a-9f3e-9420cb9c9904/downloads/02d0c7ff-f7b8-4be3-8fae-61ab1e35b916/Forestry%20and%20Recreation%20Code%20of%20Forest%20County.pdf?ver=1793134928428",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-27",
+    "last_checked": "2026-12-08",
     "quoted_text": ""
   },
   {
@@ -840,10 +840,10 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Richland Co. Bike Trail Ordinance (per excerpt)",
-    "url": "https://parkscommission.co.richland.wi.us/bike-trail-ordinance-97-21-amended/",
-    "type": "County ordinance / code",
-    "last_checked": "2026-11-27",
+    "source_name": "Richland County code index",
+    "url": "https://richlandcountywi.gov/?SEC=1BA57D62-B9A4-4327-BD4A-2BF36C21372A",
+    "type": "County code index",
+    "last_checked": "2026-12-08 link only; text needs verification",
     "quoted_text": ""
   },
   {
@@ -931,7 +931,7 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Winnebago Co. Ch. 19 Parks and Recreation (rev. 08/18/2026; excerpt only)",
+    "source_name": "Winnebago Co. Ch. 19 Parks and Recreation (rev. 10/20/2026; excerpt only)",
     "url": "https://www.winnebagocountywi.gov/DocumentCenter/View/2087/Chapter-19-Parks-and-Recreation-PDF",
     "type": "County ordinance / code",
     "last_checked": "2026-11-28",
@@ -987,11 +987,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Ozaukee Co. Code ch. 5 (current official file)",
+    "source_name": "Ozaukee Co. Code ch. 5",
     "url": "https://www.ozaukeecounty.gov/DocumentCenter/View/1323",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-28",
-    "quoted_text": ""
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 5.08(3)(b)1: \"No motor vehicles are authorized for operation on the Ozaukee Interurban Trail except for: police, emergency, rescue vehicles, authorized maintenance vehicles, motorized wheelchairs, and other power-driven mobility devices…\""
   },
   {
     "source_name": "Jefferson Co. Code s. 12-29 (Municode, browser)",
@@ -1008,11 +1008,11 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Richland Co. Code s. 20.08.040 (Municode, browser)",
+    "source_name": "Richland Co. Code s. 20.08.040 (Ord. 17-32)",
     "url": "https://library.municode.com/wi/richland_county/codes/code_of_ordinances?nodeId=SPAGECO_CH20PAOTREFA_ART20.08USRE_S20.08.040PIRITR",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-28",
-    "quoted_text": ""
+    "last_checked": "2026-12-08",
+    "quoted_text": "(b)(1): \"Hiking, bicycling and snowmobiling\" (b)(4): \"Hunting is not allowed on the trail.\""
   },
   {
     "source_name": "Dodge Co. Code s. 19.04 (Municode, browser)",
@@ -1071,7 +1071,7 @@
     "quoted_text": ""
   },
   {
-    "source_name": "Winnebago Co. Ch. 19 Parks and Recreation (rev. 08/18/2026, browser)",
+    "source_name": "Winnebago Co. Ch. 19 Parks and Recreation (rev. 10/20/2026, browser)",
     "url": "https://www.winnebagocountywi.gov/DocumentCenter/View/2087/Chapter-19-Parks-and-Recreation-PDF",
     "type": "County ordinance / code",
     "last_checked": "2026-11-28",
@@ -1102,7 +1102,7 @@
     "source_name": "City of Delafield Common Council minutes 9/21/2026",
     "url": "https://www.cityofdelafieldwi.gov/AgendaCenter/ViewFile/Minutes/_09212026-1320",
     "type": "Municipal minutes",
-    "last_checked": "2026-11-30",
+    "last_checked": "2026-12-08",
     "quoted_text": "Item 9.A: \"Motion by Laughland, seconded by Wilken, to adopt Ordinance No. 852 ... All in favor. Motion Carried.\" (Minutes approved as presented 10/19/2026: https://www.cityofdelafieldwi.gov/AgendaCenter/ViewFile/Minutes/_10192026-1332)"
   },
   {
@@ -1134,18 +1134,18 @@
     "quoted_text": "s. 10.09(a): \"Riders of bicycles shall comply with the rules and regulations of other vehicles as stated in section 10.07 of this Code and Wis. Stats. §§ 346.77 through 346.82.\" (a)(1): \"Bicycles are only allowed on designated areas.\""
   },
   {
-    "source_name": "Walworth Co. Code ch. 42 s. 42-1 (Municode, Supp. 98)",
+    "source_name": "Walworth Co. Code s. 42-1 (Ord. 1378-08/25)",
     "url": "https://library.municode.com/wi/walworth_county/codes/code_of_ordinances?nodeId=WACOCOOR_CH42PARE_S42-1RUCOPATR",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-30",
-    "quoted_text": "s. 42-1(a)(14): \"Motorized vehicles may be operated only in parking lots and roads.\" (a)(15): \"Bicycles are not permitted on park trails or paths, except as authorized in (b).\" (b)(2) White River State Recreation Trail: \"Hiking and bicycling are permitted uses.\""
+    "last_checked": "2026-12-08",
+    "quoted_text": "(a)(14): \"Motorized vehicles may be operated only in parking lots and roads.\" (a)(15): \"Bicycles are not permitted on park trails or paths, except as authorized in (b).\" (b)(2): \"Hiking and bicycling are permitted uses.\" (b)(3) requires a valid State trail permit. Pedestrians and mobility-device users are exempt."
   },
   {
     "source_name": "Polk Co. Code ch. 26 s. 26-49 (Municode, through Res. 26-26)",
     "url": "https://library.municode.com/wi/polk_county/codes/code_of_ordinances?nodeId=COOR_CH26PARE_ARTIIIPAUSRE_S26-49USRE",
     "type": "County ordinance / code",
     "last_checked": "2026-11-30",
-    "quoted_text": "s. 26-49(18): \"No person shall drive any motorized vehicles such as cars, trucks, or go-carts, on any trail at any time or operate off-road motorcycles on a designated trail.\" (15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-27(d)(7): \"The speed limit on all designated county forest roads and trails is 25 mph.\" s. 26-1: \"Off-highway motorcycle does not include an electric bicycle as defined under Wis. Stats. § 340.01(15ph).\""
+    "quoted_text": "s. 26-49(18): \"No person shall drive any motorized vehicles such as cars, trucks, or go-carts, on any trail at any time or operate off-road motorcycles on a designated trail.\" (15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-1: \"Off-highway motorcycle does not include an electric bicycle as defined under Wis. Stats. § 340.01(15ph).\""
   },
   {
     "source_name": "Buffalo Co. Traffic Ordinance 65-10-XX",
@@ -1165,8 +1165,8 @@
     "source_name": "Chippewa Co. Code ch. 50 Parks (Ord. 09-26, 7/14/2026)",
     "url": "https://chippewacountywi.gov/DocumentCenter/View/126/Chapter-50---Parks-PDF",
     "type": "County ordinance / code",
-    "last_checked": "2026-11-30",
-    "quoted_text": "s. 50-16(e): \"No person shall operate a motorcycle, motor bicycle, motor driven cycle or power-driven cycle whether licensed or not within the confines of any county park.\" (a): \"No person shall operate any vehicle at a speed in excess of 15 miles per hour or contrary to official traffic signs in any county park.\""
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 50-16(e): \"No person shall operate a motorcycle, motor bicycle, motor driven cycle or power-driven cycle whether licensed or not within the confines of any county park.\""
   },
   {
     "source_name": "Dane Co. Code ch. 53 (Parks)",
@@ -1258,5 +1258,103 @@
     "type": "County policy page",
     "last_checked": "2026-12-04",
     "quoted_text": "Electric bicycles are allowed on the Reforestation Camp designated bike trails. This is limited to Class 1 E-bikes only. A class 1 E-bikes is defined as an electric bicycle equipped with a motor (750 watts or less) that provides assistance only when the rider is pedaling and that ceases to provide assistance when the bicycle reaches the speed of 20 miles per hour."
+  },
+  {
+    "source_name": "Eau Claire County code index",
+    "url": "https://www.eauclairecounty.gov/government/transparency/county_code",
+    "type": "County code index",
+    "last_checked": "2026-12-08",
+    "quoted_text": ""
+  },
+  {
+    "source_name": "Chippewa County code index",
+    "url": "https://chippewacountywi.gov/166/Code-of-Chippewa-County",
+    "type": "County code index",
+    "last_checked": "2026-12-08",
+    "quoted_text": ""
+  },
+  {
+    "source_name": "Ozaukee County code index",
+    "url": "https://www.ozaukeecounty.gov/1198/Code-of-Ordinances",
+    "type": "County code index",
+    "last_checked": "2026-12-08",
+    "quoted_text": ""
+  },
+  {
+    "source_name": "Forest County resolutions and ordinances",
+    "url": "https://co.forest.wi.gov/resolutions-%26-ordinances",
+    "type": "County code index",
+    "last_checked": "2026-12-08",
+    "quoted_text": "80 miles of maintained logging roads for hunters, hikers, bikers, and any other outdoor enthusiasts."
+  },
+  {
+    "source_name": "Wood County ordinances (Ord. 500 and Ord. 600)",
+    "url": "https://www.woodcountywi.gov/departments/Clerk/Ordinances.aspx",
+    "type": "County code index",
+    "last_checked": "2026-12-08",
+    "quoted_text": "s. 600.06(1)(E): \"No person shall operate an unlicensed motorized vehicle on any park road, trail, or otherwise.\""
+  },
+  {
+    "source_name": "City of Delafield Common Council minutes 10/19/2026",
+    "url": "https://www.cityofdelafieldwi.gov/AgendaCenter/ViewFile/Minutes/_10192026-1332",
+    "type": "Municipal minutes",
+    "last_checked": "2026-12-08",
+    "quoted_text": "Approval of the September 21, 2026 minutes."
+  },
+  {
+    "source_name": "Wisconsin DNR Hillsboro State Trail",
+    "url": "https://dnr.wisconsin.gov/topic/parks/hillsboro",
+    "type": "DNR trail page",
+    "last_checked": "2026-12-08",
+    "quoted_text": "A state trail pass is required for bicycling."
+  },
+  {
+    "source_name": "Polk County forestry page",
+    "url": "https://www.polkcountywi.gov/government/divisions_and_departments/environmental_services_division/forestry/forestry.php",
+    "type": "County policy page",
+    "last_checked": "2026-12-08 link only; text needs verification",
+    "quoted_text": "25 mph limit confirmed on the forestry page. Subsection number not confirmed."
+  },
+  {
+    "source_name": "Walworth County ordinances index",
+    "url": "https://www.co.walworth.wi.us/479/County-Ordinances",
+    "type": "County code index",
+    "last_checked": "2026-12-08 link only",
+    "quoted_text": ""
+  },
+  {
+    "source_name": "Richland Co. Code s. 20.08.010(c)",
+    "url": "https://library.municode.com/wi/richland_county/codes/code_of_ordinances?nodeId=SPAGECO_CH20PAOTREFA_ART20.08USRE_S20.08.010ASCRCOFOPA",
+    "type": "County ordinance / code",
+    "last_checked": "2026-12-08",
+    "quoted_text": "No motor vehicles of any nature whatsoever, including, but not limited to, ... motorized bicycles, motor scooters, and motorcycles shall be operated ... within any area of the park not expressly designated ... as being a parking area"
+  },
+  {
+    "source_name": "Richland Co. Code s. 18.04.010(c)(2) (Ord. 24-26)",
+    "url": "https://library.municode.com/wi/richland_county/codes/code_of_ordinances?nodeId=SPAGECO_CH18OF_ART18.04INGE_S18.04.010DICO",
+    "type": "County ordinance / code",
+    "last_checked": "2026-12-08",
+    "quoted_text": "'Motor vehicle' does not include an electric bicycle or an electric personal assistive mobility device, if it is being used for that purpose."
+  },
+  {
+    "source_name": "Juneau Co. Code s. 24-68 User fees (Ord. 26-01)",
+    "url": "https://library.municode.com/wi/juneau_county/codes/code_of_ordinances?nodeId=CH24PARE_ARTIIIRURE_S24-68USFE",
+    "type": "County ordinance / code",
+    "last_checked": "2026-12-08",
+    "quoted_text": "(b)(1): \"Bicyclists who are 18 years of age or older shall purchase an individual, nontransferable trail permit.\""
+  },
+  {
+    "source_name": "Juneau County Omaha Trail pass page",
+    "url": "https://www.juneaucountyparks.com/parks/passes/omaha_trail_pass/",
+    "type": "County policy page",
+    "last_checked": "2026-12-08",
+    "quoted_text": "County pass amounts, not in the ordinance: $10 annual / $3 day, required over 18, Omaha Trail only."
+  },
+  {
+    "source_name": "Burnett Co. Code s. 38-21(12) (Res. 2017-21; Res. 2021-31)",
+    "url": "https://library.municode.com/wi/burnett_county/codes/code_of_ordinances?nodeId=CD_ORD_CH38PAREFO_ARTIIREAR_S38-21CL1REARRU",
+    "type": "County ordinance / code",
+    "last_checked": "2026-12-08",
+    "quoted_text": "Section history: Res. 2017-21 (9-21-2017) and Res. 2021-31 (10-21-2021). The ATV, UTV, ORV, and motorcycle ban is not in this ordinance text."
   }
 ]

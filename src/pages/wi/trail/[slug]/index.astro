@@ -1,5 +1,6 @@
 ---
 import Base from "../../../../layouts/Base.astro";
+import { DISCLAIMER } from "../../../../lib/copy.mjs";
 import RuleCard from "../../../../components/RuleCard.astro";
 import AnswerBanner from "../../../../components/AnswerBanner.astro";
 import ClassPicker from "../../../../components/ClassPicker.astro";
@@ -7,10 +8,9 @@ import ShareActions from "../../../../components/ShareActions.astro";
 import VerifiedStamp from "../../../../components/VerifiedStamp.astro";
 import { formatDate } from "../../../../lib/format.mjs";
 import { trailModel } from "../../../../lib/place.mjs";
-import { trailHref } from "../../../../lib/paths.mjs";
+import { countyHref, parkHref, trailHref } from "../../../../lib/paths.mjs";
 import { crumbList, jsonLd, webPage } from "../../../../lib/schema.mjs";
-import { trailCounties, trailRecords } from "../../../../lib/trails.mjs";
-import { countyHref } from "../../../../lib/paths.mjs";
+import { hubForRule, hubRecords, segmentLabel, trailCounties, trailRecords } from "../../../../lib/trails.mjs";
 
 export function getStaticPaths() {
   return trailRecords().map((record) => ({
@@ -25,8 +25,11 @@ const banner = view.classes[0];
 const path = trailHref(record.slug);
 const url = new URL(path, Astro.site).href;
 const shareUrl = new URL(trailHref(record.slug, "1"), Astro.site).href;
-const title = `E-bike rules on ${record.name}, Wisconsin | WEB Db`;
-const description = `${record.name}: ${banner.headline}. ${banner.detail}`;
+const label = segmentLabel(record.rule);
+const hub = hubForRule(record.rule.rule_id);
+const siblings = hub ? hubRecords(hub).filter((item) => item.rule.rule_id !== record.rule.rule_id) : [];
+const title = `${label} | US eBike Database`;
+const description = `${label}: ${banner.headline}. ${banner.detail}`;
 const places = trailCounties(record.rule);
 ---
 
@@ -34,13 +37,13 @@ const places = trailCounties(record.rule);
   title={title}
   description={description}
   canonicalPath={path}
-  ogAlt={`E-bike rules on ${record.name}, Wisconsin. ${view.overall.label}. Verified ${formatDate(view.verified)}.`}
+  ogAlt={`${label}. ${view.overall.label}. Verified ${formatDate(view.verified)}.`}
   jsonLd={jsonLd([
     crumbList([
       { name: "Home", url: new URL("/", Astro.site).href },
       { name: "Wisconsin", url: new URL("/wi/", Astro.site).href },
       { name: "State law", url: new URL("/wi/state-law/", Astro.site).href },
-      { name: record.name, url },
+      { name: label, url },
     ]),
     webPage({ url, name: title, description, dateModified: view.verified || undefined }),
   ])}
@@ -49,26 +52,34 @@ const places = trailCounties(record.rule);
   scripts={["/scripts/picker.js", "/scripts/share-boot.js"]}
 >
   <div class="page">
-    <p class="crumbs"><a href="/">Home</a> / <a href="/wi/state-law/#trails">State trails</a> / {record.name}</p>
+    <p class="crumbs"><a href="/">Home</a> / <a href="/wi/state-law/#trails">State trails</a> / {label}</p>
     <div class="chead">
-      <h1>
-        <span class="h-kicker">Can I ride a Class 1, 2 or 3 e-bike on</span>
-        {record.name}?
-      </h1>
-      <VerifiedStamp date={view.verified} />
+      <h1>{label}</h1>
+      <VerifiedStamp date={view.verified} label="Last verified" />
     </div>
     <ClassPicker current="1" base={path} how="/how-we-verify/#classes" />
     <AnswerBanner banner={banner} place={record.name} big />
     <ShareActions payload={{
       headline: banner.headline,
-      place: record.name,
-      title: `${banner.headline} on ${record.name}`,
-      text: `Class 1? ${banner.headline} on ${record.name}. Check yours:`,
+      place: label,
+      title: `${banner.headline} on ${label}`,
+      text: `Class 1? ${banner.headline} on ${label}. Check yours:`,
       url: shareUrl,
       status: banner.key,
       stamp: "Verified",
       date: formatDate(view.verified),
     }} />
+    {hub && (
+      <p>
+        <a href={parkHref(hub.slug)}>{hub.title} segments</a>
+        {siblings.map((item) => (
+          <>
+            {" · "}
+            <a href={trailHref(item.slug)}>{segmentLabel(item.rule)}</a>
+          </>
+        ))}
+      </p>
+    )}
     <h2 class="sec">The rule, with sources</h2>
     <RuleCard rule={record.rule} />
     {places.length > 0 && (
@@ -78,6 +89,6 @@ const places = trailCounties(record.rule);
       </p>
     )}
     <p><a href="/wi/state-law/">State and DNR rules</a></p>
-    <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>

@@ -4,18 +4,38 @@ import { sources } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { httpUrl } from "../lib/rules.mjs";
 
-const description = "Primary sources checked for WEB Db: ordinances, statutes, DNR pages, and other records, with the date each one was last checked.";
+const description = "Primary sources checked for US eBike Database: ordinances, statutes, DNR pages, and other records, with the date each one was last checked.";
+const rows = sources.map((source, index) => ({ source, index }));
+const dated = (row) => /^\d{4}-\d{2}-\d{2}$/.test(String(row.source.last_checked || "").trim());
+const opened = rows.filter(dated);
+const unread = rows.filter((row) => !dated(row));
 ---
 
-<Base title="Sources | WEB Db" description={description} canonicalPath="/sources/">
+<Base title="Sources | US eBike Database" description={description} canonicalPath="/sources/" active="sources">
   <h1>Sources</h1>
   <p class="lede">
     These are the records behind the rules. A link opens the public text. One agenda packet has no public URL, so it is named here without a link.
   </p>
-  <p>{sources.length} sources in this snapshot.</p>
+  <p>{sources.length} sources in this snapshot. {opened.length} have a check date. {unread.length} were not opened in full.</p>
   <ol class="sources">
-    {sources.map((source, index) => (
-      <li id={`source-${index}`}>
+    {opened.map(({ source, index }) => (
+      <li id={`source-${index}`} value={index + 1}>
+        <p><strong>{source.source_name}</strong></p>
+        <p class="meta">{source.type} · Checked {formatDate(source.last_checked)}</p>
+        {httpUrl(source.url) ? (
+          <p><a class="source-link" href={source.url}>Open this source</a></p>
+        ) : (
+          <p>No public URL for this record.</p>
+        )}
+        {source.quoted_text && <p class="quote">{source.quoted_text}</p>}
+      </li>
+    ))}
+  </ol>
+  <h2>Not yet opened in full</h2>
+  <p>These records were named in a list or a search excerpt. The full text was not opened for this snapshot. The check note on each row says how far the read went.</p>
+  <ol class="sources">
+    {unread.map(({ source, index }) => (
+      <li id={`source-${index}`} value={index + 1}>
         <p><strong>{source.source_name}</strong></p>
         <p class="meta">{source.type} · Checked {formatDate(source.last_checked)}</p>
         {httpUrl(source.url) ? (

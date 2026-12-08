@@ -1,28 +1,93 @@
 ---
 import Base from "../layouts/Base.astro";
-import { sortedChangelog } from "../lib/data.mjs";
+import { rules, sortedChangelog } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
+import { countyHref, trailHref } from "../lib/paths.mjs";
+import { countiesInField, slugify } from "../lib/rules.mjs";
+import { trailRecords } from "../lib/trails.mjs";
 
 const entries = sortedChangelog();
-const description = "Changes recorded in the current WEB Db snapshot, newest first.";
+const description = "Changes recorded in the current US eBike Database snapshot, newest first.";
+const hrefFor = new Map();
+for (const trail of trailRecords()) {
+  hrefFor.set(trail.rule.rule_id, `${trailHref(trail.slug)}#${trail.rule.rule_id}`);
+}
+for (const rule of rules) {
+  if (hrefFor.has(rule.rule_id)) continue;
+  if (rule.jurisdiction_level === "State" || String(rule.rule_id).startsWith("WI-DNR-")) {
+    hrefFor.set(rule.rule_id, `/wi/state-law/#${rule.rule_id}`);
+    continue;
+  }
+  const names = countiesInField(rule.county).filter((name) => name && name !== "Statewide");
+  if (!names.length) continue;
+  const full = /county$/i.test(names[0]) ? names[0] : `${names[0]} County`;
+  hrefFor.set(rule.rule_id, `${countyHref(slugify(full))}#${rule.rule_id}`);
+}
+
+const groups = [];
+for (const entry of entries) {
+  const last = groups.at(-1);
+  if (!last || last.date !== entry.date) groups.push({ date: entry.date, items: [entry] });
+  else last.items.push(entry);
+}
+
+function creditView(source) {
+  const text = String(source || "").trim();
+  const wrapped = text.match(/^Grok Bot\s*\((.*)\)\s*$/i);
+  if (wrapped) return { credit: "Maintainer, owner-approved edits", detail: wrapped[1] };
+  if (/grok bot/i.test(text)) {
+    const detail = text.replace(/grok bot/ig, "").replace(/[()]/g, "").trim();
+    return { credit: "Maintainer, owner-approved edits", detail };
+  }
+  return { credit: text, detail: "" };
+}
+
+function ruleParts(ruleId) {
+  const text = String(ruleId || "");
+  const out = [];
+  const re = /[A-Za-z0-9-]+/g;
+  let last = 0;
+  for (const match of text.matchAll(re)) {
+    if (match.index > last) out.push({ text: text.slice(last, match.index) });
+    const token = match[0];
+    const href = hrefFor.get(token);
+    if (href) out.push({ id: token, href });
+    else out.push({ text: token });
+    last = match.index + token.length;
+  }
+  if (last < text.length) out.push({ text: text.slice(last) });
+  return out;
+}
 ---
 
-<Base title="Changelog | WEB Db" description={description} canonicalPath="/changelog/">
+<Base title="Changelog | US eBike Database" description={description} canonicalPath="/changelog/">
   <h1>Changelog</h1>
-  {entries.length === 0 ? (
+  {groups.length === 0 ? (
     <p>No changes are listed in the current snapshot.</p>
   ) : (
-    <ol class="log">
-      {entries.map((entry) => (
-        <li>
-          <p class="meta">
-            <strong>{formatDate(entry.date)}</strong>
-            {entry.rule_id ? ` · ${entry.rule_id}` : ""}
-          </p>
-          <p>{entry.change}</p>
-          {entry.source && <p class="muted">{entry.source}</p>}
-        </li>
-      ))}
-    </ol>
+    groups.map((group) => (
+      <section>
+        <h2>{formatDate(group.date)}</h2>
+        <ul class="log">
+          {group.items.map((entry) => {
+            const credit = creditView(entry.source);
+            return (
+              <li>
+                {entry.rule_id && (
+                  <p class="meta">
+                    {ruleParts(entry.rule_id).map((part) => part.href
+                      ? <a href={part.href}>{part.id}</a>
+                      : part.text)}
+                  </p>
+                )}
+                <p>{entry.change}</p>
+                {credit.credit && <p class="muted">{credit.credit}</p>}
+                {credit.detail && <p class="muted">{credit.detail}</p>}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    ))
   )}
 </Base>

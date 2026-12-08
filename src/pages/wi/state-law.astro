@@ -1,20 +1,20 @@
 ---
 import Base from "../../layouts/Base.astro";
+import { DISCLAIMER } from "../../lib/copy.mjs";
 import ClassPicker from "../../components/ClassPicker.astro";
 import RuleCard from "../../components/RuleCard.astro";
 import { rules } from "../../lib/data.mjs";
-import { trailLabel } from "../../lib/format.mjs";
 import { snapshotDate } from "../../lib/place.mjs";
-import { trailHref } from "../../lib/paths.mjs";
+import { parkHref, trailHref } from "../../lib/paths.mjs";
 import { groupName, isDisplayable } from "../../lib/rules.mjs";
-import { trailRecords } from "../../lib/trails.mjs";
+import { PARK_HUBS, segmentLabel, trailRecords } from "../../lib/trails.mjs";
 import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
 
 const shown = rules.filter(isDisplayable);
 const stateRules = shown.filter((rule) => groupName(rule) === "State");
 const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith("WI-DNR-"));
 const trails = trailRecords();
-const title = "Wisconsin e-bike statute and DNR rules | WEB Db";
+const title = "Wisconsin e-bike statute and DNR rules | US eBike Database";
 const description = "Wisconsin statute and DNR e-bike rules, including the state trail list, with citations and verified dates.";
 const url = new URL("/wi/state-law/", Astro.site).href;
 const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort();
@@ -53,7 +53,7 @@ const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort(
     <h1>State and DNR rules</h1>
     <p>These rules come from Wisconsin statutes and Wisconsin DNR pages. They are the baseline under county ordinances.</p>
     <ClassPicker current="1" />
-    <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    <p class="disc">{DISCLAIMER}</p>
     <section>
       <h2>State</h2>
       {stateRules.map((rule) => <RuleCard rule={rule} />)}
@@ -64,10 +64,13 @@ const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort(
     </section>
     <section id="trails">
       <h2>State trail list</h2>
-      <p>Each line is a DNR trail row. Open it for the citation and the verified date.</p>
+      <p>Each line is a DNR trail row. Open it for the citation and the verified date. Three properties have more than one row.</p>
       <ul class="trail-jump">
+        {PARK_HUBS.map((hub) => (
+          <li><a href={parkHref(hub.slug)}>{hub.title} segments</a></li>
+        ))}
         {trails.map((trail) => (
-          <li><a href={trailHref(trail.slug)}>{trailLabel(trail.rule.jurisdiction_name)}</a></li>
+          <li><a href={trailHref(trail.slug)}>{segmentLabel(trail.rule)}</a></li>
         ))}
       </ul>
     </section>

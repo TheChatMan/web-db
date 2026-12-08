@@ -1,6 +1,6 @@
-# WEB Db
+# US eBike Database
 
-WEB Db is a free lookup for Wisconsin e-bike rules. It is a Chatman.Solutions project.
+US eBike Database is a free lookup for Wisconsin e-bike rules. It is a Chatman.Solutions project.
 
 The site is a static Astro build. County pages live at `/wi/{county}/`. State rules are at `/wi/state-law/`. The status map is `/wi/`. Pages are generated from the JSON snapshot in `data/`.
 

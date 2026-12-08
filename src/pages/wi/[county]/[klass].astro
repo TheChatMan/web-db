@@ -28,7 +28,7 @@ const banner = view.classes[Number(classId) - 1];
 const path = countyHref(view.slug, classId);
 const canonical = countyHref(view.slug);
 const url = new URL(path, Astro.site).href;
-const title = `Class ${classId} e-bike rules in ${county.county_name}, Wisconsin | WEB Db`;
+const title = `Class ${classId}: ${county.county_name} WI e-bike rules | US eBike Database`;
 const description = view.model.pending
   ? `Class ${classId} in ${county.county_name} is pending verification. No county answer is shown.`
   : `Class ${classId} in ${county.county_name}, Wisconsin: ${banner.headline}. ${banner.detail}`;

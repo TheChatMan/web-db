@@ -8,7 +8,7 @@ import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
 
 const totals = verifiedTotals();
 const pct = Math.round((totals.verified / totals.total) * 100);
-const title = "Wisconsin first. 49 to go. | WEB Db";
+const title = "Wisconsin first. 49 to go. | US eBike Database";
 const description = `${totals.verified} of ${totals.total} Wisconsin counties have verified e-bike rules. The other states are still planned.`;
 const url = new URL("/progress/", Astro.site).href;
 const milestones = [25, 50, 75, 100];

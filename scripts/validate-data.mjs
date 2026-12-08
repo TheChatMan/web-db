@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { readdir, readFile, stat } from "node:fs/promises";
 import { join, relative } from "node:path";
 import { mapClasses } from "../src/lib/classes.mjs";
+import { DISCLAIMER } from "../src/lib/copy.mjs";
 import { answerLine } from "../src/lib/answers.mjs";
 import { classBanner } from "../src/lib/banner.mjs";
 import {
@@ -76,10 +77,10 @@ const changelog = await readJson("changelog.json");
 const mapData = await readJson("county-paths.json");
 
 const snapshots = [
-  ["counties.json", counties, 72, "3fc402911c204cb71101e0666aee35efdc7e2be7700c9b86b268764ad2472ab2"],
-  ["rules.json", rules, 228, "872f1ccec9ec6cc249f1c9cdb6a877ee2258681ed74f4ad475de4efd206d4f96"],
-  ["sources.json", sources, 180, "3f5b41e06057047faeb7fb0e3f5f0e57ff68c1b20aa75bf1b7ac761d6d46254d"],
-  ["changelog.json", changelog, 109, "7d239a3e89264de46e8e51ef20edf9134144b353eb34c52fb945bf88ea7a2a00"],
+  ["counties.json", counties, 72, "458a4a6fef3f6bdbc1c75c0cc6de9e4112001ac34b901f4e2312d6088786f392"],
+  ["rules.json", rules, 229, "b01553494c68e4cccc7a6498d0e7329f7e725a1350ab47ae000c2c8939c18498"],
+  ["sources.json", sources, 194, "444939c6447d8161032fc039cf3b5a87fb8a559cda816ed519651d9424fd2621"],
+  ["changelog.json", changelog, 113, "7597c30d7e6024e5727d1fc6d259d95548ad40f83205b6bd862e29df2ce62977"],
 ];
 for (const [file, data, count, sha256] of snapshots) {
   if (!Array.isArray(data) || data.length !== count) {
@@ -274,7 +275,7 @@ if (checkDist) {
   for (const county of counties) {
     const file = join(dist, "wi", slugify(county.county_name), "index.html");
     const html = await readFile(file, "utf8");
-    if (!html.includes("Official posted signs and the source control. Not legal advice.")) {
+    if (!html.includes(DISCLAIMER)) {
       fail(`${county.county_name} page is missing the disclaimer`);
     }
   }

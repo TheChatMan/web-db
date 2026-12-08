@@ -254,7 +254,7 @@
   {
     "date": "2026-11-30",
     "rule_id": "POL-003",
-    "change": "New row: s. 26-49(15) 15 mph in parks; s. 26-27(d)(7) 25 mph forest roads/trails",
+    "change": "New row: s. 26-49(15) 15 mph in parks; 25 mph on forest roads and trails",
     "source": "Grok Bot (detective pass)"
   },
   {
@@ -652,5 +652,29 @@
     "rule_id": "Outreach list",
     "change": "Status Sent -> Answered for Bayfield, Calumet, Clark, Marathon, Vernon, Vilas, Walworth, Waupaca, Winnebago (replies logged 2026-12-01). Douglas, Iowa, Richland left Sent with a dated reply-pending note. Nothing sent.",
     "source": "Grok Bot (validation recheck 2026-12-06; owner-approved edits)"
+  },
+  {
+    "date": "2026-12-08",
+    "rule_id": "WIN-001; WIN-002; Sources #133 and #153",
+    "change": "Corrected Winnebago Ch. 19 dates. Published PDF revision is 10/20/2026. WIN-001 effective date set to 01/16/2024 (s. 19.27 last amended). WIN-002 effective date set to 02/28/2023 (s. 19.23 last amended). Source labels updated to rev. 10/20/2026.",
+    "source": "Winnebago Co. Ch. 19 Parks and Recreation PDF (DocumentCenter/View/2087), header Revised 10/20/2026 and legislative history index, read 2026-12-08"
+  },
+  {
+    "date": "2026-12-08",
+    "rule_id": "Site",
+    "change": "Polish round: disclosure, about page, trail segment labels for three DNR properties, trail headlines where motor-off riding is already in the row, search no-match and scope note, source grouping, county key limits, navigation, date labels, changelog layout, disclaimer, report form, and pending-county prompt. Class 2 picker now says the motor can propel the bike alone up to 20 mph. Removed the unsourced throttle line on How we verify. Added WI-ST-013 for s. 346.806(3)(b). Statute rows for ss. 340.01(15ph), 346.806, 347.489, and 349.18 were checked 2026-12-08. The public name is US eBike Database. A theme control offers team colors, light, and dark, and team colors stay the default. Icons use the pin-and-bolt mark. Class 2 cards say Motor alone OK, to 20 mph.",
+    "source": "Maintainer, owner-approved edits"
+  },
+  {
+    "date": "2026-12-08",
+    "rule_id": "ECL-001; ECL-002; CHI-001; CHI-002; OZA-001; OZA-002; FOR-001; WOO-001; ASH-001; DEL-001; POL-002; POL-003; WAL-001; WAL-002; WAL-003; WAL-004; RIC-001; RIC-002; RIC-003; BUR-002; JUN-002",
+    "change": "Opened county source links on 2026-12-08. Confirmed rows use the opened quotes and show Rule checked. Walworth, Richland, BUR-002, JUN-002, and POL-003 still need verification, so those rows do not show a Rule checked badge. POL-003 does not show a 25 mph subsection. BUR-002 cites s. 38-21(12). The 2015 Richland bike trail ordinance is not cited.",
+    "source": "County code indexes, ordinances, minutes, and trail pages checked 2026-12-08"
+  },
+  {
+    "date": "2026-12-08",
+    "rule_id": "WAL-001; WAL-002; WAL-003; WAL-004; RIC-001; RIC-002; RIC-003; JUN-002; BUR-002",
+    "change": "Municode read 2026-12-08. WAL-001 through WAL-003, RIC-001 through RIC-003, and JUN-002 are verified and show Rule checked. WAL-004 still rests on the county email and shows no badge. BUR-002 now cites s. 38-21(12) with Res. 2017-21 and Res. 2021-31. Its ATV ban stays unverified, so that row shows no badge.",
+    "source": "Municode texts opened 2026-12-08"
   }
 ]

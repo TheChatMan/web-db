@@ -2,10 +2,18 @@
   var input = document.getElementById("county-search") || document.getElementById("map-search");
   var results = document.getElementById("search-results");
   var status = document.getElementById("search-status");
+  var miss = document.getElementById("search-miss");
   var form = input && input.closest("form");
   if (!input || !results || !form) return;
 
+  input.setAttribute("role", "combobox");
+  input.setAttribute("aria-autocomplete", "list");
+  input.setAttribute("aria-expanded", "false");
+  input.setAttribute("aria-controls", results.id);
+  results.setAttribute("role", "listbox");
+  var active = -1;
   var indexPromise = null;
+
   function load() {
     if (!indexPromise) {
       indexPromise = fetch("/search.json").then(function (response) {
@@ -32,7 +40,15 @@
 
   function destination(url) {
     if (!url || url.indexOf("/wi/") !== 0) return "/wi/";
-    return url.replace(/\/?$/, "/") + "c" + selectedClass() + "/";
+    var path = url.replace(/\/?$/, "/");
+    if (path.indexOf("/wi/park/") === 0) return path;
+    return path + "c" + selectedClass() + "/";
+  }
+
+  function kindLabel(kind) {
+    if (kind === "t") return "Trail";
+    if (kind === "p") return "Park";
+    return "County";
   }
 
   function filterRows(query) {
@@ -46,31 +62,68 @@
     return count;
   }
 
+  function setActive(next) {
+    var options = results.querySelectorAll("[role='option']");
+    active = next;
+    options.forEach(function (option, index) {
+      var on = index === active;
+      option.classList.toggle("is-active", on);
+      option.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    if (active >= 0 && options[active]) input.setAttribute("aria-activedescendant", options[active].id);
+    else input.removeAttribute("aria-activedescendant");
+  }
+
+  function showMiss(query) {
+    if (!miss) return;
+    miss.hidden = false;
+    miss.textContent = "No match for '" + query + "'. Which county is this in?";
+  }
+
+  function hideMiss() {
+    if (miss) miss.hidden = true;
+  }
+
   function render(rows, query) {
     results.textContent = "";
+    active = -1;
+    input.removeAttribute("aria-activedescendant");
     if (!query) {
       results.hidden = true;
+      input.setAttribute("aria-expanded", "false");
       if (status) status.textContent = "";
+      hideMiss();
       filterRows("");
-      return;
+      return 0;
     }
     var matches = rows.filter(function (row) {
       return (row[0] + " " + (row[3] || "")).toLowerCase().indexOf(query) !== -1;
     }).slice(0, 8);
-    matches.forEach(function (row) {
+    matches.forEach(function (row, index) {
       var item = document.createElement("li");
+      item.id = "search-opt-" + index;
+      item.setAttribute("role", "option");
       var link = document.createElement("a");
       link.href = destination(row[1]);
       link.textContent = row[0];
       var kind = document.createElement("span");
-      kind.textContent = row[2] === "t" ? "Trail" : "County";
+      kind.textContent = kindLabel(row[2]);
       link.appendChild(kind);
       item.appendChild(link);
       results.appendChild(item);
     });
     results.hidden = matches.length === 0;
-    var listed = filterRows(query);
+    input.setAttribute("aria-expanded", matches.length ? "true" : "false");
+    if (matches.length) {
+      hideMiss();
+      filterRows(query);
+    } else {
+      filterRows("");
+      showMiss(query);
+    }
+    var listed = document.querySelectorAll("[data-search-row]:not([hidden])").length;
     if (status) status.textContent = (matches.length || listed) + " matches";
+    return matches.length;
   }
 
   input.addEventListener("focus", function () {
@@ -84,17 +137,55 @@
       filterRows(query);
     });
   });
+  input.addEventListener("keydown", function (event) {
+    var options = results.querySelectorAll("[role='option']");
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      if (!options.length) return;
+      event.preventDefault();
+      var next = event.key === "ArrowDown" ? active + 1 : active - 1;
+      if (next < 0) next = options.length - 1;
+      if (next >= options.length) next = 0;
+      setActive(next);
+    } else     if (event.key === "Enter" && active >= 0 && options[active]) {
+      event.preventDefault();
+      var chosen = options[active].querySelector("a");
+      if (chosen) location.href = chosen.href;
+    } else if (event.key === "Escape") {
+      results.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      setActive(-1);
+    }
+  });
   form.addEventListener("submit", function (event) {
-    if (!indexPromise) return;
     event.preventDefault();
-    var query = input.value.trim().toLowerCase();
+    var raw = input.value.trim();
+    var query = raw.toLowerCase();
     load().then(function (rows) {
+      var count = render(rows, query);
+      if (!query) {
+        if (location.pathname === "/wi/" || location.pathname === "/wi") location.hash = "counties";
+        else location.href = "/wi/#counties";
+        return;
+      }
+      if (!count) {
+        if (input.id === "map-search") return;
+        location.href = "/wi/?q=" + encodeURIComponent(raw) + "#counties";
+        return;
+      }
       var match = rows.find(function (row) {
         return (row[0] + " " + (row[3] || "")).toLowerCase().indexOf(query) !== -1;
       });
-      location.href = match ? destination(match[1]) : "/wi/";
+      location.href = match ? destination(match[1]) : "/wi/#counties";
     }).catch(function () {
       form.submit();
     });
   });
+
+  var preset = new URLSearchParams(location.search).get("q");
+  if (preset && input.id === "map-search") {
+    input.value = preset;
+    load().then(function (rows) {
+      render(rows, preset.trim().toLowerCase());
+    }).catch(function () {});
+  }
 })();

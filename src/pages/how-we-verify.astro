@@ -1,11 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
-import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
+import { CLASS_2_STATUTE } from "../lib/class-copy.mjs";
+import { DISCLAIMER } from "../lib/copy.mjs";
 
-const description = "How WEB Db checks e-bike rules against statutes, ordinances, DNR pages, and written county statements.";
+const description = "How US eBike Database checks e-bike rules against statutes, ordinances, DNR pages, and written county statements.";
 ---
 
-<Base title="How we verify | WEB Db" description={description} canonicalPath="/how-we-verify/">
+<Base title="How we verify | US eBike Database" description={description} canonicalPath="/how-we-verify/">
   <h1>How we verify</h1>
   <div class="prose">
     <p>
@@ -40,9 +41,6 @@ const description = "How WEB Db checks e-bike rules against statutes, ordinances
     <ul>
       <li>Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.</li>
       <li>{CLASS_2_STATUTE}</li>
-    </ul>
-    <p class="muted">{CLASS_2_LOCAL_NOTE}</p>
-    <ul>
       <li>Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph. Riders under 16 may not operate one. A Class 3 bike needs a speedometer.</li>
     </ul>
     <p>
@@ -50,6 +48,6 @@ const description = "How WEB Db checks e-bike rules against statutes, ordinances
       If the label is missing or you do not know the class, choose Not sure. The page then keeps every rule that might apply, and the original wording stays visible.
     </p>
     <p>Speed limits in miles per hour are in the rule text. There is no separate speed column.</p>
-    <p class="disclaimer">Official posted signs and the source control. Not legal advice.</p>
+    <p class="disclaimer">{DISCLAIMER}</p>
   </div>
 </Base>

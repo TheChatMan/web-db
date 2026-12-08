@@ -1,7 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 
-const description = "WEB Db stays free for riders. Support helps cover hosting, records requests, and data upkeep.";
+const description = "US eBike Database stays free for riders. Support helps cover hosting, records requests, and data upkeep.";
 const donateUrl = "https://ebike.chatman.solutions/support/#donate";
 const coins = [
   {
@@ -22,7 +22,7 @@ const coins = [
 ];
 ---
 
-<Base title="Support the build | WEB Db" description={description} canonicalPath="/support/" scripts={["/scripts/share-boot.js"]}>
+<Base title="Support the build | US eBike Database" description={description} canonicalPath="/support/" scripts={["/scripts/share-boot.js"]}>
   <div class="page">
     <h1>Support the build</h1>
     <div class="prose">
@@ -48,7 +48,7 @@ const coins = [
         </li>
       </ul>
       <details class="donate-crypto">
-        <summary>Crypto</summary>
+        <summary>More ways</summary>
         <p class="donate-warn">Send only on the listed network. Coins sent on the wrong network can be lost.</p>
         <ul class="donate-coins">
           {coins.map((coin) => (

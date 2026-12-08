@@ -1,17 +1,33 @@
 ---
 import Base from "../layouts/Base.astro";
-const description = "WEB Db is a Chatman.Solutions project: a free Wisconsin e-bike rules lookup.";
+import { DISCLAIMER, DISCLOSURE, SCOPE } from "../lib/copy.mjs";
+import { sortedChangelog } from "../lib/data.mjs";
+import { formatDate } from "../lib/format.mjs";
+
+const updated = sortedChangelog()[0]?.date || "";
+const description = "US eBike Database is a free Wisconsin e-bike rules lookup from Chatman.Solutions. Here is who runs it, what it covers, and how to reach the project.";
 ---
 
-<Base title="About | WEB Db" description={description} canonicalPath="/about/">
-  <h1>About</h1>
-  <div class="prose">
-    <p>WEB Db is a Chatman.Solutions project.</p>
-    <p>
-      It is a free, mobile-first lookup for Wisconsin e-bike rules.
-      County pages are built from the current data snapshot: statutes, DNR rules, and local rules that have been checked.
-      The legal text belongs to its public sources. This lookup is free to read.
-    </p>
-    <p><a href="https://chatman.solutions">chatman.solutions</a></p>
+<Base title="About | US eBike Database" description={description} canonicalPath="/about/" active="about">
+  <div class="page prose">
+    <h1>About</h1>
+    <h2>What this is</h2>
+    <p>US eBike Database is a free lookup for e-bike rules, with the citation and the date each rule was last checked. Wisconsin is the first state covered.</p>
+    <h2>Who runs it</h2>
+    <p>Jameson Chatman runs US eBike Database as a Chatman.Solutions project.</p>
+    <p>Email <a href="mailto:support@chatman.solutions">support@chatman.solutions</a>.</p>
+    <h2>Disclosure</h2>
+    <p class="disclosure">{DISCLOSURE}</p>
+    <h2>What the site covers</h2>
+    <p>{SCOPE}</p>
+    <h2>How the records are kept</h2>
+    <ul>
+      <li><a href="/how-we-verify/">How we verify</a></li>
+      <li><a href="/sources/">Sources</a></li>
+      <li><a href="/changelog/">Changelog</a></li>
+      <li><a href="/report-error/">Report a change</a></li>
+    </ul>
+    {updated && <p>Data last updated {formatDate(updated)}.</p>}
+    <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>

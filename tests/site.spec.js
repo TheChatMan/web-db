@@ -2,11 +2,11 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { readFileSync } from "node:fs";
+import { DISCLAIMER as disclaimer } from "../src/lib/copy.mjs";
 import { slugify } from "../src/lib/rules.mjs";
 
 const counties = JSON.parse(readFileSync(new URL("../data/counties.json", import.meta.url), "utf8"));
 const pending = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
-const disclaimer = "Official posted signs and the source control. Not legal advice.";
 
 async function expectClean(page) {
   const results = await new AxeBuilder({ page }).analyze();
@@ -104,7 +104,7 @@ test("report form has a honeypot and posts to FormSubmit without a live submit",
   });
   await page.goto("/report-error/?county=waukesha");
   await expect(page.locator("input[name='_honey']")).toHaveCount(1);
-  await expect(page.locator("input[name='_subject']")).toHaveValue("WEB Db error report");
+  await expect(page.locator("input[name='_subject']")).toHaveValue("US eBike Database error report");
   await expect(page.locator("input[name='_template']")).toHaveValue("table");
   await expect(page.locator("input[name='_captcha']")).toHaveValue("false");
   await expect(page.locator("input[name='_next']")).toHaveValue("https://ebike.chatman.solutions/thanks/");
@@ -117,7 +117,7 @@ test("report form has a honeypot and posts to FormSubmit without a live submit",
   expect(requests[0].url()).toBe("https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff");
   const body = requests[0].postDataJSON();
   expect(body.county).toBe("waukesha");
-  expect(body._subject).toBe("WEB Db error report");
+  expect(body._subject).toBe("US eBike Database error report");
   expect(body.what_changed).toBe("sign");
 });
 
@@ -148,6 +148,15 @@ test("dark home class picker passes axe", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "team");
+  await expect(page.locator("#theme-select")).toHaveValue("team");
+  await expectClean(page);
+  await page.evaluate(() => localStorage.setItem("webdb-theme", "light"));
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-mode", "light");
+  await expectClean(page);
+  await page.evaluate(() => localStorage.setItem("webdb-theme", "dark"));
+  await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-mode", "dark");
   await expectClean(page);
   await page.setViewportSize({ width: 1280, height: 800 });
@@ -194,9 +203,17 @@ test("axe is clean on every page type", async ({ page }) => {
 });
 
 test("on-file rules use the staff statement label and placeholder citations stay off the page", async ({ page }) => {
-  await page.goto("/wi/walworth/");
+  await page.goto("/wi/vernon/");
   await expect(page.getByText("Source: written statement from county staff, on file")).toBeVisible();
-  await expect(page.locator("#WAL-004")).toBeVisible();
+  await page.goto("/wi/walworth/");
+  const wal = page.locator("#WAL-004");
+  await expect(wal).toBeVisible();
+  await expect(wal).toContainText("Source: written statement from county staff, on file");
+  await expect(wal).not.toContainText("Rule checked");
+  await expect(wal.getByText("Needs verification")).toBeVisible();
+  await expect(page.locator("#WAL-001")).toContainText("Rule checked");
+  await expect(page.locator("#WAL-002")).toContainText("Rule checked");
+  await expect(page.locator("#WAL-003")).toContainText("Rule checked");
   for (const [slug, id] of [["milwaukee", "WTO-001"], ["milwaukee", "GFD-001"], ["ozaukee", "FRE-001"], ["brown", "HOB-001"]]) {
     await page.goto(`/wi/${slug}/`);
     await expect(page.locator(`#${id}`)).toHaveCount(0);
@@ -232,7 +249,7 @@ test("support page donate section", async ({ page, context }) => {
 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/support/");
-  await expect(page).toHaveTitle("Support the build | WEB Db");
+  await expect(page).toHaveTitle("Support the build | US eBike Database");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", "https://ebike.chatman.solutions/support/");
   await expect(page.getByRole("heading", { level: 1, name: "Support the build" })).toBeVisible();
   await expect(page.getByText("The database stays free for riders.")).toBeVisible();
@@ -276,7 +293,7 @@ test("support page donate section", async ({ page, context }) => {
   expect(await details.evaluate((el) => el.open)).toBe(false);
   const warning = page.getByText("Send only on the listed network. Coins sent on the wrong network can be lost.");
   await expect(warning).toBeHidden();
-  expect(await tabOrder()).toEqual(["Donate with Stripe", "$TheChatman", "@chatmansolutions", "Crypto", "Share"]);
+  expect(await tabOrder()).toEqual(["Donate with Stripe", "$TheChatman", "@chatmansolutions", "More ways", "Share"]);
   await page.locator("#donate summary").click();
   await expect(warning).toBeVisible();
   const codes = page.locator("#donate code");
@@ -326,7 +343,7 @@ test("support page donate section", async ({ page, context }) => {
   expect(stripeBox.width).toBeGreaterThan(shareBox.width);
   expect(stripeBox.height).toBeGreaterThan(shareBox.height);
 
-  const closedOrder = ["Donate with Stripe", "$TheChatman", "@chatmansolutions", "Crypto", "Share"];
+  const closedOrder = ["Donate with Stripe", "$TheChatman", "@chatmansolutions", "More ways", "Share"];
   async function tabOrder() {
     return page.locator("#donate").evaluate((root) => {
       return [...root.querySelectorAll("a, button, summary")]

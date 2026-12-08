@@ -1,7 +1,7 @@
 import { mapClasses } from "./classes.mjs";
 import { isDecisive, verdict } from "./status.mjs";
 
-const ROAD = /road|highway|street|roadway/i;
+const ROAD = /(?<!off-)road|highway|street|roadway/i;
 const TRAIL = /trail|park|forest|bike|bikeway|path|recreation/i;
 
 function places(rule) {
@@ -177,7 +177,7 @@ function missedIn(rules, bucket, classId) {
  * One class summary. `split` is true when one verdict does not cover every
  * place in a bucket, because other rules name a different class set.
  */
-export function describeClass(classId, localRules, contextRules = []) {
+export function describeClass(classId, localRules, contextRules = [], options = {}) {
   const rules = (localRules || []).filter(drivesClassAnswer);
   const label = classId === "unsure" ? "Not sure" : `Class ${classId}`;
   if (classId === "unsure") {
@@ -227,7 +227,7 @@ export function describeClass(classId, localRules, contextRules = []) {
   ].filter(Boolean);
   const hasRoad = decisive.some((rule) => inBucket(rule, "road"));
   const hasTrail = decisive.some((rule) => inBucket(rule, "trail"));
-  if (!hasRoad && hasTrail) bits.push("no separate county road rule is in this snapshot");
+  if (!hasRoad && hasTrail && !options.trailPage) bits.push("no separate county road rule is in this snapshot");
   return { line: `${label}: ${bits.join("; ")}.`, kinds, split, hasAllowance };
 }
 

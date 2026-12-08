@@ -1,14 +1,15 @@
 ---
 import Base from "../layouts/Base.astro";
-const description = "You are offline. WEB Db can still open pages this browser has already loaded.";
+import { DISCLAIMER } from "../lib/copy.mjs";
+const description = "You are offline. US eBike Database can still open pages this browser has already loaded.";
 ---
 
-<Base title="You are offline | WEB Db" description={description} canonicalPath="/offline/" robots="noindex">
+<Base title="You are offline | US eBike Database" description={description} canonicalPath="/offline/" robots="noindex">
   <div class="page prose">
     <h1>You are offline</h1>
     <p>This browser has no connection. Pages you already opened may still load. New counties need the network.</p>
     <p>The verified date on a saved page is the day that rule was checked. A sign at the trail can be newer.</p>
     <p><a href="/">Home</a> <a href="/wi/">Wisconsin map</a></p>
-    <p class="disc">Official posted signs and the source control. Not legal advice.</p>
+    <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>
