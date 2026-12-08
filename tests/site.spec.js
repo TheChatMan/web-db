@@ -485,6 +485,26 @@ function boxesOverlap(a, b) {
   return x > 1 && y > 1;
 }
 
+test("home baseline section keeps heading, copy, and buttons close", async ({ page }) => {
+  for (const [width, height] of [[390, 844], [1280, 800]]) {
+    await page.setViewportSize({ width, height });
+    await page.goto("/");
+    const gaps = await page.locator("section.below").evaluate((el) => {
+      const kids = [...el.children].map((child) => child.getBoundingClientRect());
+      return {
+        headingToCopy: kids[1].top - kids[0].bottom,
+        copyToButtons: kids[2].top - kids[1].bottom,
+        lefts: kids.map((box) => Math.round(box.left)),
+      };
+    });
+    expect(gaps.headingToCopy).toBeGreaterThanOrEqual(0);
+    expect(gaps.headingToCopy).toBeLessThanOrEqual(16);
+    expect(gaps.copyToButtons).toBeGreaterThanOrEqual(0);
+    expect(gaps.copyToButtons).toBeLessThanOrEqual(16);
+    expect(new Set(gaps.lefts).size).toBe(1);
+  }
+});
+
 test("footer social links, contact form, and wide map columns", async ({ page }) => {
   test.setTimeout(180000);
   const errors = [];
