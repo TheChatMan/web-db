@@ -96,34 +96,42 @@ test("state law page carries the disclaimer and trail list", async ({ page }) =>
   await expect(page).toHaveURL(/\/wi\/state-law\/$/);
 });
 
-test("report form has a honeypot and posts to FormSubmit without a live submit", async ({ page }) => {
+test("report form has a honeypot and posts without a live submit", async ({ page }) => {
   const requests = [];
-  await page.route("https://formsubmit.co/**", async (route) => {
+  const endpoint = "https://script.google.com/macros/s/AKfycbxUYPCPmpUmriiTWYrNUg3j8HW3wSVkpBk0M-GPhQRpd7FZInWZfopSGb7d8clGKnY5/exec";
+  await page.route(endpoint, async (route) => {
     requests.push(route.request());
-    await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ success: true }) });
+    await route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ ok: true }) });
   });
   await page.goto("/report-error/?county=waukesha");
-  await expect(page.locator("input[name='_honey']")).toHaveCount(1);
-  await expect(page.locator("input[name='_subject']")).toHaveValue("US eBike Database error report");
-  await expect(page.locator("input[name='_template']")).toHaveValue("table");
-  await expect(page.locator("input[name='_captcha']")).toHaveValue("false");
-  await expect(page.locator("input[name='_next']")).toHaveValue("https://ebike.chatman.solutions/thanks/");
+  await expect(page.locator("input[name='_gotcha']")).toHaveCount(1);
+  await expect(page.locator("input[name='source']")).toHaveValue("report");
+  await expect(page.locator("input[name='form_type']")).toHaveValue("report");
+  await expect(page.locator("input[name='site']")).toHaveValue("usebikedb");
+  await expect(page.getByText("Your note comes straight to me.").first()).toBeVisible();
   await expect(page.locator("select[name='county']")).toHaveValue("waukesha");
   await page.locator("select[name='what_changed']").selectOption("sign");
   await page.locator("textarea[name='message']").fill("The trail note is out of date.");
   await page.locator("button[type='submit']").click();
   await expect(page).toHaveURL(/\/thanks\/?$/);
   expect(requests).toHaveLength(1);
-  expect(requests[0].url()).toBe("https://formsubmit.co/ajax/f5e3fbe34f93d6f3de31b1617048d4ff");
-  const body = requests[0].postDataJSON();
-  expect(body.county).toBe("waukesha");
-  expect(body._subject).toBe("US eBike Database error report");
-  expect(body.what_changed).toBe("sign");
+  expect(requests[0].url()).toBe(endpoint);
+  expect(requests[0].headers()["content-type"] || "").toContain("application/x-www-form-urlencoded");
+  const body = new URLSearchParams(requests[0].postData() || "");
+  expect(body.get("source")).toBe("report");
+  expect(body.get("form_type")).toBe("report");
+  expect(body.get("site")).toBe("usebikedb");
+  expect(body.get("county")).toBe("waukesha");
+  expect(body.get("what_changed")).toBe("sign");
+  expect(body.get("message")).toContain("Site: US eBike Database");
+  expect(body.get("message")).toContain("What changed: sign");
+  expect(body.get("message")).toContain("County: waukesha");
+  expect(body.get("message")).toContain("The trail note is out of date.");
 });
 
 test("honeypot skips the network", async ({ page }) => {
   let called = false;
-  await page.route("https://formsubmit.co/**", async (route) => {
+  await page.route("https://script.google.com/**", async (route) => {
     called = true;
     await route.abort();
   });
@@ -131,7 +139,7 @@ test("honeypot skips the network", async ({ page }) => {
   await page.locator("select[name='what_changed']").selectOption("missing");
   await page.locator("select[name='county']").selectOption("dane");
   await page.locator("textarea[name='message']").fill("This should not be sent.");
-  await page.locator("input[name='_honey']").fill("spam", { force: true });
+  await page.locator("input[name='_gotcha']").fill("spam", { force: true });
   await page.locator("button[type='submit']").click();
   await expect(page).toHaveURL(/\/thanks\/?$/);
   expect(called).toBe(false);
@@ -401,7 +409,7 @@ test("support page donate section", async ({ page, context }) => {
   expect(wideOverflow).toBeLessThanOrEqual(1);
   await expectClean(page);
 
-  const csp = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co https://script.google.com https://script.googleusercontent.com; form-action https://formsubmit.co https://script.google.com; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'";
+  const csp = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action https://script.google.com; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'";
   await expect(page.locator('meta[http-equiv="Content-Security-Policy"]')).toHaveAttribute("content", csp);
   const scripts = await page.locator("script[src]").evaluateAll((els) => els.map((el) => el.getAttribute("src")));
   expect(scripts).toContain("/scripts/share-boot.js");
@@ -416,7 +424,8 @@ test("support page donate section", async ({ page, context }) => {
   await expect(page.getByText("The report was submitted. Nothing is published until it is checked against the source.")).toBeVisible();
   await expect(page.locator('a[href*="donate.stripe.com"]')).toHaveCount(0);
   await page.goto("/report-error/");
-  await expect(page.locator("input[name='_next']")).toHaveValue("https://ebike.chatman.solutions/thanks/");
+  await expect(page.locator("input[name='source']")).toHaveValue("report");
+  await expect(page.getByText("Your note comes straight to me.").first()).toBeVisible();
 
   mkdirSync("test-results/screenshots", { recursive: true });
   async function shoot(name, width, height, mode, openCrypto) {
@@ -553,7 +562,8 @@ test("footer social links, contact form, and wide map columns", async ({ page })
   expect(mainText).not.toContain("\u2014");
   await expect(page.locator("main .social.buttons a")).toHaveCount(3);
   await expect(page.getByRole("link", { name: "Report a change" }).first()).toHaveAttribute("href", "/report-error/");
-  expect(mainText).not.toContain("FormSubmit");
+  expect(mainText.toLowerCase().includes("form" + "submit")).toBe(false);
+  await expect(page.getByText("Your note comes straight to me.")).toBeVisible();
   await expect(page.locator("input[name='source']")).toHaveValue("contact");
   await expect(page.locator("input[name='form_type']")).toHaveValue("contact");
   await expect(page.locator("input[name='site']")).toHaveValue("usebikedb");
