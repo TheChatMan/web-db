@@ -1,0 +1,49 @@
+---
+const { variant = "icons", label = "Social" } = Astro.props;
+const links = [
+  {
+    href: "https://x.com/usebikedb",
+    label: "US eBike Database on X",
+    short: "X",
+    icon: "x",
+  },
+  {
+    href: "https://www.instagram.com/usebikedb/",
+    label: "US eBike Database on Instagram",
+    short: "Instagram",
+    icon: "ig",
+  },
+  {
+    href: "https://www.linkedin.com/company/usebikedb/",
+    label: "US eBike Database on LinkedIn",
+    short: "LinkedIn",
+    icon: "in",
+  },
+];
+---
+
+<nav class:list={["social", variant]} aria-label={label}>
+  {links.map((link) => (
+    <a href={link.href} target="_blank" rel="me noopener noreferrer" aria-label={link.label}>
+      {link.icon === "x" && (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+        </svg>
+      )}
+      {link.icon === "ig" && (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect>
+          <circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="2"></circle>
+          <circle cx="17.2" cy="6.8" r="1" fill="currentColor"></circle>
+        </svg>
+      )}
+      {link.icon === "in" && (
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.5 10v7.5M6.5 6.8v.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path>
+          <path d="M10.5 17.5V10M10.5 13.2c.5-1.6 1.5-2.4 2.8-2.4 1.8 0 2.7 1.1 2.7 3.2v3.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      )}
+      {variant === "buttons" ? <span>{link.short}</span> : <span class="vh">{link.label}</span>}
+    </a>
+  ))}
+</nav>

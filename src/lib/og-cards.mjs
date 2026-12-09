@@ -76,6 +76,7 @@ export function cards() {
     pageCard("contributors", "Contributors", "ebike.chatman.solutions/contributors", "US eBike Database contributors"),
     pageCard("sources", "Sources", "ebike.chatman.solutions/sources", "US eBike Database sources"),
     pageCard("report-error", "Report a change", "ebike.chatman.solutions/report-error", "Report a change to US eBike Database"),
+    pageCard("contact", "Say hello", "ebike.chatman.solutions/contact", "Contact US eBike Database"),
     pageCard("thanks", "Thanks", "ebike.chatman.solutions/thanks", "US eBike Database report received"),
     pageCard("support", "Support the build", "ebike.chatman.solutions/support", "Support the US eBike Database build"),
     pageCard("about", "About US eBike Database", "ebike.chatman.solutions/about", "About US eBike Database"),

@@ -16,15 +16,14 @@ const description = "Tell US eBike Database about a wrong citation, a changed or
 >
   <div class="page">
     <h1>Report a change</h1>
-    <p>Send a correction if a rule, citation, or date looks wrong. The report goes to FormSubmit. It is not stored on this website, and it is not published until someone checks the source.</p>
-    <form id="report-form" class="form" method="post" action="https://formsubmit.co/f5e3fbe34f93d6f3de31b1617048d4ff">
+    <p>Send a correction if a rule, citation, or date looks wrong. Your note comes straight to me. Nothing is published until someone checks the source.</p>
+    <form id="report-form" class="form" method="post" action="https://script.google.com/macros/s/AKfycbxUYPCPmpUmriiTWYrNUg3j8HW3wSVkpBk0M-GPhQRpd7FZInWZfopSGb7d8clGKnY5/exec">
       <div class="hp" aria-hidden="true">
-        <label>Leave blank <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+        <label>Leave blank <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
       </div>
-      <input type="hidden" name="_subject" value="US eBike Database error report" />
-      <input type="hidden" name="_template" value="table" />
-      <input type="hidden" name="_captcha" value="false" />
-      <input type="hidden" name="_next" value="https://ebike.chatman.solutions/thanks/" />
+      <input type="hidden" name="source" value="report" />
+      <input type="hidden" name="form_type" value="report" />
+      <input type="hidden" name="site" value="usebikedb" />
       <input type="hidden" name="place" value="" />
       <label>
         What changed
@@ -68,7 +67,7 @@ const description = "Tell US eBike Database about a wrong citation, a changed or
         <input name="email" type="email" maxlength="200" autocomplete="email" />
       </label>
       <button type="submit">Send report</button>
-      <p>Nothing you send is published without checking. Your email is used only to follow up. The form is processed by formsubmit.co.</p>
+      <p>Nothing you send is published without checking. Your email is used only to follow up. Your note comes straight to me.</p>
       <p id="form-status" class="form-status" role="status"></p>
     </form>
   </div>

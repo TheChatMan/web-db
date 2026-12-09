@@ -75,8 +75,7 @@ const pendingRows = rows.filter((county) => isPendingStatus(county.research_stat
       <p class="vline" id="sheet-meta">{totals.verified} of {totals.total} counties verified.</p>
       <p class="disc">{DISCLAIMER}</p>
     </aside>
-  </div>
-  <section class="page" id="counties">
+    <section class="page map-list" id="counties">
     <h2>Counties by status</h2>
     <p>Verified counties have at least one checked local rule. Pending counties do not show a county answer.</p>
     <h3>Verified</h3>
@@ -101,5 +100,6 @@ const pendingRows = rows.filter((county) => isPendingStatus(county.research_stat
         </li>
       ))}
     </ul>
-  </section>
+    </section>
+  </div>
 </Base>

@@ -15,6 +15,7 @@ export function GET({ site }) {
     ["/contributors/", ""],
     ["/sources/", ""],
     ["/report-error/", ""],
+    ["/contact/", ""],
     ["/support/", ""],
     ["/about/", ""],
   ];

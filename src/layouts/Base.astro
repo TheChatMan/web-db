@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import SocialLinks from "../components/SocialLinks.astro";
 import { DISCLAIMER } from "../lib/copy.mjs";
 import { sortedChangelog } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
@@ -57,7 +58,7 @@ const updated = sortedChangelog()[0]?.date || "";
     <link rel="preload" href="/fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action https://formsubmit.co; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; form-action https://script.google.com; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'"
     />
     <meta name="theme-color" content="#203731" />
     <meta property="og:title" content={title} />
@@ -111,24 +112,28 @@ const updated = sortedChangelog()[0]?.date || "";
         <slot />
       </main>
       <footer class="foot">
-        <span>{DISCLAIMER}</span>
-        {updated && <span>Data last updated {formatDate(updated)}</span>}
-        <span>
-          <a href="/about/">A Chatman.Solutions project</a>
-          {" · "}
-          <a href="/support/">Support</a>
-        </span>
-        <div class="update" id="update-banner" hidden>
-          <p>New rules available. Refresh.</p>
-          <button type="button" id="update-refresh">Refresh</button>
+        <div class="foot-main">
+          <span>{DISCLAIMER}</span>
+          {updated && <span>Data last updated {formatDate(updated)}</span>}
+          <span>
+            <a href="/about/">A Chatman.Solutions project</a>
+            {" · "}
+            <a href="/support/">Support</a>
+          </span>
+          <div class="update" id="update-banner" hidden>
+            <p>New rules available. Refresh.</p>
+            <button type="button" id="update-refresh">Refresh</button>
+          </div>
+          <nav class="nav" aria-label="Footer">
+            <a href="/how-we-verify/">How we verify</a>
+            <a href="/sources/">Sources</a>
+            <a href="/changelog/">Changelog</a>
+            <a href="/report-error/">Report a change</a>
+            <a href="/about/">About</a>
+            <a href="/contact/" aria-current={active === "contact" ? "page" : undefined}>Contact</a>
+          </nav>
         </div>
-        <nav class="nav" aria-label="Footer">
-          <a href="/how-we-verify/">How we verify</a>
-          <a href="/sources/">Sources</a>
-          <a href="/changelog/">Changelog</a>
-          <a href="/report-error/">Report a change</a>
-          <a href="/about/">About</a>
-        </nav>
+        <SocialLinks />
       </footer>
     </div>
     <nav class="tabbar" aria-label="Sections">
