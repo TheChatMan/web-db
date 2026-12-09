@@ -756,6 +756,7 @@ test("trail overrides render only for counties with a different official rule", 
   await expect(milwaukee).not.toContainText("Oak Leaf");
   await expect(milwaukee).not.toContainText("|");
   await expect(milwaukee.locator("[data-trail-table]")).toHaveText("DNR trail table: e-bikes allowed: Yes");
+  await expect(milwaukee.locator("[data-trail-override='TRL-0008']")).toContainText("Class 1 and Class 3 motor-on is allowed, with a 15 mph limit. Class 2: not listed by DNR.");
   await expect(milwaukee.locator("[data-trail-basis-quote]")).toHaveCount(1);
 
   for (const slug of ["adams", "jefferson", "walworth", "dane"]) {
