@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { countyOverrideModel, extraSearchRows, trailPageForRuleId, trailPageModel } from "../src/lib/trail-rules.mjs";
+import { readFileSync } from "node:fs";
+import { basisGroups, countyOverrideModel, extraSearchRows, tableLines, trailPageForRuleId, trailPageModel, trailRules } from "../src/lib/trail-rules.mjs";
 
 function ids(model) {
   return model ? model.official.map((row) => row.trail_id) : [];
@@ -40,6 +41,23 @@ test("Emma Carlin and John Muir resolve to the Southern Unit page", () => {
     const hit = rows.find((row) => row[0] === label);
     assert.equal(hit[1], page.href);
   }
+});
+
+test("reader lines use the table Yes or No and keep the raw row in the file", () => {
+  const raw = readFileSync(new URL("../data/trail-rules.json", import.meta.url), "utf8");
+  assert.match(raw, /Kettle Moraine State Forest - Lapham Peak \| 5 \| -- \| No \|/);
+  assert.match(raw, /Glacial Drumlin State Trail \| 52 \| \$ \| \.\.\. \| Yes \|/);
+  const byId = Object.fromEntries(trailRules.map((row) => [row.trail_id, row]));
+  assert.deepEqual(tableLines(byId["TRL-0001"]), ["DNR trail table: e-bikes allowed: No"]);
+  assert.deepEqual(tableLines(byId["TRL-0002"]), ["DNR trail table: e-bikes allowed: No"]);
+  assert.deepEqual(tableLines(byId["TRL-0007"]), ["DNR trail table: e-bikes allowed: Yes"]);
+  assert.deepEqual(tableLines(byId["TRL-0008"]), ["DNR trail table: e-bikes allowed: Yes"]);
+  assert.equal(byId["TRL-0007"].rule_summary, "Class 1 and Class 3: allowed with the motor on, 15 mph limit. Class 2: not listed by DNR.");
+  const groups = basisGroups(countyOverrideModel("Waukesha County").official);
+  assert.equal(groups.length, 2);
+  assert.equal(groups[0].rows.length, 1);
+  assert.equal(groups[1].rows.length, 1);
+  assert.notEqual(groups[0].basis, groups[1].basis);
 });
 
 test("Northern Unit names its three property counties", () => {

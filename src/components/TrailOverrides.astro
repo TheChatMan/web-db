@@ -1,7 +1,7 @@
 ---
 import { formatDate } from "../lib/format.mjs";
 import { trailHref } from "../lib/paths.mjs";
-import { displayQuotes, countyOverrideModel, scopeLine, trailPageForRuleId } from "../lib/trail-rules.mjs";
+import { basisGroups, displayQuotes, countyOverrideModel, scopeLine, tableLines, trailPageForRuleId } from "../lib/trail-rules.mjs";
 
 const { countyName } = Astro.props;
 const model = countyOverrideModel(countyName);
@@ -16,26 +16,31 @@ function hrefFor(row) {
 {model && (
   <section class="trail-overrides" data-trail-overrides>
     <h2 class="sec">Trails here with different rules</h2>
-    <ul>
-      {model.official.map((row) => {
-        const href = hrefFor(row);
-        return (
-          <li data-trail-override={row.trail_id}>
-            <p class="trail-name">
-              {href ? <a href={href}>{row.name}</a> : row.name}
-            </p>
-            <p class="who">{row.manager}</p>
-            {row.rule_summary && <p>{row.rule_summary}</p>}
-            {displayQuotes(row).map((quote) => <q>{quote}</q>)}
-            <p data-trail-scope>{scope}</p>
-            <p class="meta">
-              <a href={row.source_url}>{row.source_label || "Source"}</a>
-              {" "}Checked {formatDate(row.checked)}.
-            </p>
-          </li>
-        );
-      })}
-    </ul>
+    {basisGroups(model.official).map((group) => (
+      <div data-trail-basis={group.basis ? "quote" : "none"}>
+        {group.basis && <q data-trail-basis-quote>{group.basis}</q>}
+        <ul>
+          {group.rows.map((row) => {
+            const href = hrefFor(row);
+            return (
+              <li data-trail-override={row.trail_id}>
+                <p class="trail-name">
+                  {href ? <a href={href}>{row.name}</a> : row.name}
+                </p>
+                <p class="who">{row.manager}</p>
+                {row.rule_summary && <p>{row.rule_summary}</p>}
+                {tableLines(row).map((line) => <p data-trail-table>{line}</p>)}
+                <p data-trail-scope>{scope}</p>
+                <p class="meta">
+                  <a href={row.source_url}>{row.source_label || "Source"}</a>
+                  {" "}Checked {formatDate(row.checked)}.
+                </p>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    ))}
     {model.stewards.length > 0 && (
       <div data-trail-stewards>
         <h3>Trail steward notes</h3>

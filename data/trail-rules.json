@@ -164,7 +164,7 @@
     "relation_counties": ["Waukesha"],
     "source_type": "official",
     "relation_to_county": "differs",
-    "rule_summary": "Class 1 and Class 3 motor-on is allowed, with a 15 mph limit. Class 2 is not named.",
+    "rule_summary": "Class 1 and Class 3: allowed with the motor on, 15 mph limit. Class 2: not listed by DNR.",
     "quote": "Glacial Drumlin State Trail | 52 | $ | ... | Yes |",
     "basis_quote": "Class 1 and Class 3 electric bicycles (defined in s. 340.01 (15ph), Wis. Stats.) are allowed on many bicycle trails, but must observe a 15-mile-per-hour speed limit.",
     "source_url": "https://dnr.wisconsin.gov/topic/parks/recreation/biking",

@@ -32,8 +32,39 @@ export function rowQuotes(row) {
   return quote ? [quote] : [];
 }
 
+function isPipeRow(quote) {
+  return String(quote || "").includes("|");
+}
+
+export function tableLines(row) {
+  const allowed = unique(
+    rowQuotes(row).filter(isPipeRow).map((quote) => {
+      const cells = quote.split("|").map((cell) => cell.trim()).filter(Boolean);
+      const last = cells[cells.length - 1];
+      return last === "Yes" || last === "No" ? last : "";
+    }),
+  );
+  return allowed.map((value) => `DNR trail table: e-bikes allowed: ${value}`);
+}
+
 export function displayQuotes(row) {
-  return unique([row.basis_quote, ...rowQuotes(row)]);
+  return unique([row.basis_quote, ...rowQuotes(row)]).filter((quote) => !isPipeRow(quote));
+}
+
+export function basisGroups(rows) {
+  const groups = [];
+  const index = new Map();
+  for (const row of rows) {
+    const basis = String(row.basis_quote || "").trim();
+    let group = index.get(basis);
+    if (!group) {
+      group = { basis, rows: [] };
+      index.set(basis, group);
+      groups.push(group);
+    }
+    group.rows.push(row);
+  }
+  return groups;
 }
 
 export function relationCounties(row) {

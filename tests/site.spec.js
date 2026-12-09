@@ -741,6 +741,11 @@ test("trail overrides render only for counties with a different official rule", 
   await expect(waukesha).toContainText("Class 1 ebikes only");
   await expect(waukesha).not.toContainText("Emma Carlin");
   await expect(waukesha).not.toContainText("Lake Country");
+  await expect(waukesha).not.toContainText("|");
+  await expect(waukesha.locator("[data-trail-override='TRL-0001'] [data-trail-table]")).toHaveText("DNR trail table: e-bikes allowed: No");
+  await expect(waukesha.locator("[data-trail-override='TRL-0007'] [data-trail-table]")).toHaveText("DNR trail table: e-bikes allowed: Yes");
+  await expect(waukesha.locator("[data-trail-override='TRL-0007']")).toContainText("Class 1 and Class 3: allowed with the motor on, 15 mph limit. Class 2: not listed by DNR.");
+  await expect(waukesha.locator("[data-trail-basis-quote]")).toHaveCount(2);
 
   await page.goto("/wi/milwaukee/");
   const milwaukee = page.locator("[data-trail-overrides]");
@@ -749,6 +754,9 @@ test("trail overrides render only for counties with a different official rule", 
   await expect(milwaukee.locator("[data-trail-scope]")).toHaveText("Managed by the Wisconsin DNR, so DNR rules apply here instead of Milwaukee County's rule.");
   await expect(milwaukee.locator("[data-steward-badge]")).toHaveCount(0);
   await expect(milwaukee).not.toContainText("Oak Leaf");
+  await expect(milwaukee).not.toContainText("|");
+  await expect(milwaukee.locator("[data-trail-table]")).toHaveText("DNR trail table: e-bikes allowed: Yes");
+  await expect(milwaukee.locator("[data-trail-basis-quote]")).toHaveCount(1);
 
   for (const slug of ["adams", "jefferson", "walworth", "dane"]) {
     await page.goto(`/wi/${slug}/`);
