@@ -1,0 +1,38 @@
+---
+import { displayQuotes, trailPageModel } from "../lib/trail-rules.mjs";
+
+const { ruleId, pageName } = Astro.props;
+const model = trailPageModel(ruleId, pageName);
+---
+
+{model && (model.aliasLine || model.scope || model.countyQuote || model.supplements.length || model.stewards.length) && (
+  <section class="trail-note" data-trail-note>
+    {model.aliasLine && <p data-trail-aliases>{model.aliasLine}</p>}
+    {model.scope && <p data-trail-scope>{model.scope}</p>}
+    {model.countyQuote && (
+      <p data-trail-counties>
+        <q>{model.countyQuote}</q>
+        {" "}
+        <a href={model.countySourceUrl}>{model.countySourceLabel}</a>
+      </p>
+    )}
+    {model.supplements.map((item) => (
+      <p data-trail-supplement>
+        <q>{item.quote}</q>
+        {" "}
+        <a href={item.source_url}>{item.source_label || "Source"}</a>
+      </p>
+    ))}
+    {model.stewards.map((row) => (
+      <div data-steward-badge>
+        <p class="steward-badge">Trail steward rule (not law)</p>
+        <p class="trail-name">{row.name}</p>
+        <p class="who">{row.manager}</p>
+        {displayQuotes(row).map((quote) => <q>{quote}</q>)}
+        <p class="meta">
+          <a href={row.source_url}>{row.source_label || "Source"}</a>
+        </p>
+      </div>
+    ))}
+  </section>
+)}

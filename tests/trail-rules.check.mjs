@@ -1,0 +1,69 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { readFileSync } from "node:fs";
+import { basisGroups, countyOverrideModel, extraSearchRows, tableLines, trailPageForRuleId, trailPageModel, trailRules } from "../src/lib/trail-rules.mjs";
+
+function ids(model) {
+  return model ? model.official.map((row) => row.trail_id) : [];
+}
+
+test("override boxes follow verified stricter or differs rows", () => {
+  assert.deepEqual(ids(countyOverrideModel("Waukesha County")), ["TRL-0001", "TRL-0007"]);
+  assert.deepEqual(ids(countyOverrideModel("Milwaukee County")), ["TRL-0008"]);
+  assert.deepEqual(ids(countyOverrideModel("Sheboygan County")), ["TRL-0002"]);
+  assert.deepEqual(ids(countyOverrideModel("Fond du Lac County")), ["TRL-0002"]);
+  assert.deepEqual(ids(countyOverrideModel("Washington County")), ["TRL-0002"]);
+  assert.equal(countyOverrideModel("Adams County"), null);
+  assert.equal(countyOverrideModel("Dane County"), null);
+  assert.equal(countyOverrideModel("Jefferson County"), null);
+  assert.equal(countyOverrideModel("Walworth County"), null);
+});
+
+test("steward notes stay labeled and unverified rows stay hidden", () => {
+  const waukesha = countyOverrideModel("Waukesha County");
+  assert.deepEqual(waukesha.stewards.map((row) => row.trail_id), ["TRL-0003S"]);
+  assert.equal(waukesha.official.some((row) => row.trail_id === "TRL-0003"), false);
+  assert.equal(countyOverrideModel("Washington County").stewards.length, 0);
+  assert.equal(countyOverrideModel("Milwaukee County").stewards.length, 0);
+});
+
+test("Emma Carlin and John Muir resolve to the Southern Unit page", () => {
+  const page = trailPageForRuleId("DNR-T-068");
+  assert.match(page.href, /kettle-moraine-state-forest-southern-unit/);
+  const model = trailPageModel("DNR-T-068", page.name);
+  assert.equal(model.aliasLine, "Includes Emma Carlin and John Muir trails.");
+  assert.match(model.scope, /instead of the county rule/);
+  assert.doesNotMatch(model.scope, /Jefferson|Walworth/);
+  assert.equal(model.countyQuote, "");
+  assert.match(model.supplements[0].quote, /state trail pass is required for riders 16 years of age and older/);
+  const rows = extraSearchRows([]);
+  for (const label of ["Emma Carlin", "John Muir"]) {
+    const hit = rows.find((row) => row[0] === label);
+    assert.equal(hit[1], page.href);
+  }
+});
+
+test("reader lines use the table Yes or No and keep the raw row in the file", () => {
+  const raw = readFileSync(new URL("../data/trail-rules.json", import.meta.url), "utf8");
+  assert.match(raw, /Kettle Moraine State Forest - Lapham Peak \| 5 \| -- \| No \|/);
+  assert.match(raw, /Glacial Drumlin State Trail \| 52 \| \$ \| \.\.\. \| Yes \|/);
+  const byId = Object.fromEntries(trailRules.map((row) => [row.trail_id, row]));
+  assert.deepEqual(tableLines(byId["TRL-0001"]), ["DNR trail table: e-bikes allowed: No"]);
+  assert.deepEqual(tableLines(byId["TRL-0002"]), ["DNR trail table: e-bikes allowed: No"]);
+  assert.deepEqual(tableLines(byId["TRL-0007"]), ["DNR trail table: e-bikes allowed: Yes"]);
+  assert.deepEqual(tableLines(byId["TRL-0008"]), ["DNR trail table: e-bikes allowed: Yes"]);
+  assert.equal(byId["TRL-0007"].rule_summary, "Class 1 and Class 3: allowed with the motor on, 15 mph limit. Class 2: not listed by DNR.");
+  const groups = basisGroups(countyOverrideModel("Waukesha County").official);
+  assert.equal(groups.length, 2);
+  assert.equal(groups[0].rows.length, 1);
+  assert.equal(groups[1].rows.length, 1);
+  assert.notEqual(groups[0].basis, groups[1].basis);
+});
+
+test("Northern Unit names its three property counties", () => {
+  const page = trailPageForRuleId("DNR-T-067");
+  const model = trailPageModel("DNR-T-067", page.name);
+  assert.equal(model.aliasLine, "Includes Greenbush, New Fane, and Lake to Lake trails.");
+  assert.match(model.scope, /Sheboygan, Fond du Lac, and Washington/);
+  assert.match(model.countyQuote, /across Sheboygan, Fond du Lac and Washington Counties/);
+});

@@ -5,6 +5,7 @@ import AnswerBanner from "../../../../components/AnswerBanner.astro";
 import ClassPicker from "../../../../components/ClassPicker.astro";
 import RuleCard from "../../../../components/RuleCard.astro";
 import ShareActions from "../../../../components/ShareActions.astro";
+import TrailNote from "../../../../components/TrailNote.astro";
 import VerifiedStamp from "../../../../components/VerifiedStamp.astro";
 import { formatDate } from "../../../../lib/format.mjs";
 import { trailModel } from "../../../../lib/place.mjs";
@@ -58,6 +59,7 @@ const description = `Class ${classId} on ${label}: ${banner.headline}. ${banner.
       <h1>Class {classId}: {label}</h1>
       <VerifiedStamp date={view.verified} label="Last verified" />
     </div>
+    <TrailNote ruleId={record.rule.rule_id} pageName={label} />
     <ClassPicker current={classId} base={canonical} how="/how-we-verify/#classes" />
     <AnswerBanner banner={banner} place={record.name} big />
     <ShareActions payload={{

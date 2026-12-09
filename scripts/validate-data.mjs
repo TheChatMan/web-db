@@ -5,6 +5,8 @@ import { mapClasses } from "../src/lib/classes.mjs";
 import { DISCLAIMER } from "../src/lib/copy.mjs";
 import { answerLine } from "../src/lib/answers.mjs";
 import { classBanner } from "../src/lib/banner.mjs";
+import trailRules from "../data/trail-rules.json" with { type: "json" };
+import { trailRecords } from "../src/lib/trails.mjs";
 import {
   GROUP_ORDER,
   ON_FILE_IDS,
@@ -163,8 +165,53 @@ for (const rule of rules) {
 }
 
 const dashHits = [];
-walkStrings({ counties, rules, sources, changelog }, "data", dashHits);
+walkStrings({ counties, rules, sources, changelog, trailRules }, "data", dashHits);
 if (dashHits.length) fail(`dashes in data: ${dashHits.slice(0, 12).join(", ")}`);
+
+const sourceTypes = new Set(["official", "steward"]);
+const relations = new Set(["stricter", "differs", "matches", "unverified"]);
+const statuses = new Set(["verified", "unverified", "steward-only"]);
+const countyShorts = new Set(counties.map((county) => shortName(county.county_name)));
+const trailIds = new Set(trailRecords().map((record) => record.rule.rule_id));
+const seenTrailIds = new Set();
+if (!Array.isArray(trailRules) || !trailRules.length) fail("trail-rules.json needs at least one row");
+for (const row of trailRules) {
+  const id = row.trail_id || "trail";
+  if (!row.trail_id || seenTrailIds.has(row.trail_id)) fail(`trail id ${id} is missing or duplicated`);
+  seenTrailIds.add(row.trail_id);
+  for (const field of ["name", "aliases", "manager", "counties", "source_type", "relation_to_county", "rule_summary", "source_url", "checked", "status", "site_page"]) {
+    if (!(field in row)) fail(`${id} missing ${field}`);
+  }
+  if (!sourceTypes.has(row.source_type)) fail(`${id} bad source_type`);
+  if (!relations.has(row.relation_to_county)) fail(`${id} bad relation_to_county`);
+  if (!statuses.has(row.status)) fail(`${id} bad status`);
+  if (!Array.isArray(row.aliases) || !Array.isArray(row.counties)) fail(`${id} aliases and counties must be arrays`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(String(row.checked || ""))) fail(`${id} checked date is not YYYY-MM-DD`);
+  if (row.site_page && !trailIds.has(row.site_page)) fail(`${id} site_page ${row.site_page} is not a trail page`);
+  for (const county of [...row.counties, ...(row.relation_counties || [])]) {
+    if (!countyShorts.has(county)) fail(`${id} unknown county ${county}`);
+  }
+  if (Array.isArray(row.relation_counties)) {
+    for (const county of row.relation_counties) {
+      if (!row.counties.includes(county)) fail(`${id} relation county ${county} is not in counties`);
+    }
+  }
+  const quotes = [...(Array.isArray(row.quotes) ? row.quotes : []), row.quote].filter((quote) => String(quote || "").trim());
+  if (row.status !== "unverified" && !quotes.length) fail(`${id} needs a quote`);
+  if (row.status !== "unverified" && !httpUrl(row.source_url)) fail(`${id} source_url is not http(s)`);
+  if (row.status === "verified" && row.source_type !== "official") fail(`${id} verified rows are official`);
+  if (row.status === "steward-only" && row.source_type !== "steward") fail(`${id} steward rows use source_type steward`);
+  if (row.source_type === "steward" && (row.relation_to_county === "stricter" || row.relation_to_county === "differs")) {
+    fail(`${id} steward row cannot use a legal override relation`);
+  }
+  if ((row.county_quote && !httpUrl(row.county_source_url)) || (row.county_source_url && !row.county_quote)) {
+    fail(`${id} county quote and county source must be set together`);
+  }
+  for (const item of row.supplements || []) {
+    if (!String(item.quote || "").trim() || !httpUrl(item.source_url)) fail(`${id} supplement needs a quote and http(s) source`);
+  }
+}
+if (/wheel\s*&\s*sprocket/i.test(JSON.stringify(trailRules))) fail("trail rules name a retailer");
 
 const email = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i;
 const phone = /\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b/;
