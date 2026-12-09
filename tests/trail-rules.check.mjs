@@ -53,6 +53,7 @@ test("reader lines use the table Yes or No and keep the raw row in the file", ()
   assert.deepEqual(tableLines(byId["TRL-0007"]), ["DNR trail table: e-bikes allowed: Yes"]);
   assert.deepEqual(tableLines(byId["TRL-0008"]), ["DNR trail table: e-bikes allowed: Yes"]);
   assert.equal(byId["TRL-0007"].rule_summary, "Class 1 and Class 3: allowed with the motor on, 15 mph limit. Class 2: not listed by DNR.");
+  assert.equal(byId["TRL-0008"].rule_summary, "Class 1 and Class 3 motor-on is allowed, with a 15 mph limit. Class 2: not listed by DNR.");
   const groups = basisGroups(countyOverrideModel("Waukesha County").official);
   assert.equal(groups.length, 2);
   assert.equal(groups[0].rows.length, 1);
