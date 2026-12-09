@@ -5,6 +5,7 @@ import RuleCard from "../../../../components/RuleCard.astro";
 import AnswerBanner from "../../../../components/AnswerBanner.astro";
 import ClassPicker from "../../../../components/ClassPicker.astro";
 import ShareActions from "../../../../components/ShareActions.astro";
+import TrailNote from "../../../../components/TrailNote.astro";
 import VerifiedStamp from "../../../../components/VerifiedStamp.astro";
 import { formatDate } from "../../../../lib/format.mjs";
 import { trailModel } from "../../../../lib/place.mjs";
@@ -57,6 +58,7 @@ const places = trailCounties(record.rule);
       <h1>{label}</h1>
       <VerifiedStamp date={view.verified} label="Last verified" />
     </div>
+    <TrailNote ruleId={record.rule.rule_id} pageName={label} />
     <ClassPicker current="1" base={path} how="/how-we-verify/#classes" />
     <AnswerBanner banner={banner} place={record.name} big />
     <ShareActions payload={{

@@ -1,0 +1,59 @@
+---
+import { formatDate } from "../lib/format.mjs";
+import { trailHref } from "../lib/paths.mjs";
+import { displayQuotes, countyOverrideModel, scopeLine, trailPageForRuleId } from "../lib/trail-rules.mjs";
+
+const { countyName } = Astro.props;
+const model = countyOverrideModel(countyName);
+const scope = model ? scopeLine([model.short]) : "";
+
+function hrefFor(row) {
+  const page = trailPageForRuleId(row.site_page);
+  return page ? trailHref(page.slug) : "";
+}
+---
+
+{model && (
+  <section class="trail-overrides" data-trail-overrides>
+    <h2 class="sec">Trails here with different rules</h2>
+    <ul>
+      {model.official.map((row) => {
+        const href = hrefFor(row);
+        return (
+          <li data-trail-override={row.trail_id}>
+            <p class="trail-name">
+              {href ? <a href={href}>{row.name}</a> : row.name}
+            </p>
+            <p class="who">{row.manager}</p>
+            {row.rule_summary && <p>{row.rule_summary}</p>}
+            {displayQuotes(row).map((quote) => <q>{quote}</q>)}
+            <p data-trail-scope>{scope}</p>
+            <p class="meta">
+              <a href={row.source_url}>{row.source_label || "Source"}</a>
+              {" "}Checked {formatDate(row.checked)}.
+            </p>
+          </li>
+        );
+      })}
+    </ul>
+    {model.stewards.length > 0 && (
+      <div data-trail-stewards>
+        <h3>Trail steward notes</h3>
+        <ul>
+          {model.stewards.map((row) => (
+            <li data-trail-steward={row.trail_id}>
+              <p class="steward-badge" data-steward-badge>Trail steward rule (not law)</p>
+              <p class="trail-name">{row.name}</p>
+              <p class="who">{row.manager}</p>
+              {displayQuotes(row).map((quote) => <q>{quote}</q>)}
+              <p class="meta">
+                <a href={row.source_url}>{row.source_label || "Source"}</a>
+                {" "}Checked {formatDate(row.checked)}.
+              </p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+  </section>
+)}

@@ -4,6 +4,7 @@ import { DISCLAIMER, SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
 import ShareActions from "./ShareActions.astro";
+import TrailOverrides from "./TrailOverrides.astro";
 import VerifiedStamp from "./VerifiedStamp.astro";
 import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { formatDate } from "../lib/format.mjs";
@@ -90,6 +91,7 @@ const payload = {
   ))}
 </ul>
 <ShareActions payload={payload} />
+<TrailOverrides countyName={county.county_name} />
 <h2 class="sec">The rules, with sources</h2>
 <div class="rules">
   {localGroups.map((group) => {

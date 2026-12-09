@@ -45,8 +45,8 @@
 .t-a .a-ic{border:3px solid var(--shadow)}
 .t-a .btn{border-color:var(--shadow);box-shadow:3px 3px 0 var(--shadow);font-weight:800}.t-a .btn.ghost{background:var(--surf)}.t-a .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--shadow)}
 .t-a .btn.gold{background:var(--accent);color:var(--accent-ink)}
-.t-a .stats div,.t-a .mapcard,.t-a .rule,.t-a .panel{border-color:var(--shadow);box-shadow:3px 3px 0 var(--shadow)}
-[data-mode=dark].t-a .stats div,[data-mode=dark].t-a .mapcard,[data-mode=dark].t-a .rule,[data-mode=dark].t-a .panel{border-color:#050807;box-shadow:4px 4px 0 #050807}
+.t-a .stats div,.t-a .mapcard,.t-a .rule,.t-a .panel,.t-a .trail-overrides{border-color:var(--shadow);box-shadow:3px 3px 0 var(--shadow)}
+[data-mode=dark].t-a .stats div,[data-mode=dark].t-a .mapcard,[data-mode=dark].t-a .rule,[data-mode=dark].t-a .panel,[data-mode=dark].t-a .trail-overrides{border-color:#050807;box-shadow:4px 4px 0 #050807}
 .t-a .stats b{font-size:36px}
 .t-a .tabbar{background:var(--hdr);border-top:0}.t-a .tabbar a{color:color-mix(in srgb,var(--hdr-ink) 78%,transparent)}.t-a .tabbar a.on{color:var(--accent)}
 .t-a .sec,.t-a .chead h1,.t-a .sh-h h2{text-transform:uppercase}.t-a .chead h1{font-size:46px}
