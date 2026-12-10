@@ -872,10 +872,25 @@ html[data-mode="dark"] .donate-qr img {
     min-width: 0;
     min-height: 0;
     padding: 0;
-    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
   }
-  .s-map .mapcard.big { min-height: 0; }
-  .s-map .wimap.full { width: 100%; height: auto; max-height: none; }
+  .s-map .mapcard.big {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .s-map .wimap.full {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+  }
   .s-map .sheet {
     grid-column: 3;
     grid-row: 2 / span 2;
