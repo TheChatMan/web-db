@@ -680,6 +680,42 @@ test("footer social links, contact form, and wide map columns", async ({ page })
     expect(hit.map).toContain("mapwrap");
     expect(hit.list).toContain("map-list");
     expect(hit.sheet).toContain("sheet");
+    const mapFit = await page.locator(".mapwrap").evaluate((el) => {
+      const style = getComputedStyle(el);
+      const wrap = el.getBoundingClientRect();
+      const note = el.querySelector("#map-class-note").getBoundingClientRect();
+      const legend = el.querySelector(".legend").getBoundingClientRect();
+      let minX = Infinity;
+      let minY = Infinity;
+      let maxX = -Infinity;
+      let maxY = -Infinity;
+      for (const path of el.querySelectorAll(".wimap path")) {
+        const box = path.getBoundingClientRect();
+        if (box.width < 0.5 && box.height < 0.5) continue;
+        minX = Math.min(minX, box.left);
+        minY = Math.min(minY, box.top);
+        maxX = Math.max(maxX, box.right);
+        maxY = Math.max(maxY, box.bottom);
+      }
+      const inside = (top, right, bottom, left, host) => top >= host.top - 1 && right <= host.right + 1 && bottom <= host.bottom + 1 && left >= host.left - 1;
+      return {
+        overflow: style.overflowY,
+        scrolls: el.scrollHeight > el.clientHeight + 2,
+        stateInside: inside(minY, maxX, maxY, minX, wrap),
+        legendInside: inside(legend.top, legend.right, legend.bottom, legend.left, wrap),
+        noteInside: inside(note.top, note.right, note.bottom, note.left, wrap),
+        stateInView: minY >= 0 && maxY <= window.innerHeight + 1,
+        noteInView: note.top >= 0 && note.bottom <= window.innerHeight + 1,
+      };
+    });
+    expect(mapFit.overflow).not.toBe("auto");
+    expect(mapFit.overflow).not.toBe("scroll");
+    expect(mapFit.scrolls).toBe(false);
+    expect(mapFit.stateInside).toBe(true);
+    expect(mapFit.legendInside).toBe(true);
+    expect(mapFit.noteInside).toBe(true);
+    expect(mapFit.stateInView).toBe(true);
+    expect(mapFit.noteInView).toBe(true);
   }
 
   async function expectStacked() {
