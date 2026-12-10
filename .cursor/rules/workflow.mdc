@@ -1,0 +1,12 @@
+---
+description: Scope, verify, and release limits
+alwaysApply: true
+---
+
+Read AGENTS.md and follow it.
+
+- Touch only files the task names.
+- Do not edit `public/CNAME`, the workflow deploy config, or secrets.
+- Run `scripts/verify` once at the end of a change. `npm run verify` is the same command.
+- If the same check fails twice, stop and report. Do not keep retrying.
+- Never merge. Never deploy.

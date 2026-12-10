@@ -1,0 +1,67 @@
+# US eBike Database
+
+Static Astro site for Wisconsin e-bike rules. Read this before editing.
+
+## Site map
+
+- `data/`: snapshot the site builds from. `scripts/validate-data.mjs` checks row counts and the sha256 of the canonical JSON. Do not edit the snapshot by hand. See `data/README.md`.
+  - `counties.json`, `rules.json`, `sources.json`, `changelog.json`: hashed snapshot.
+  - `trail-rules.json`: trail overrides. Not part of the snapshot hash. County pages, trail pages, and search read it. A new row does not need a code change. Fields include `trail_id`, `name`, `aliases`, `manager`, `counties`, `source_type`, `relation_to_county`, `rule_summary`, `quote` or `quotes`, `source_url`, `checked`, `status`, `site_page`. Optional `county_quote` only when an official page names the county.
+  - `county-paths.json`, `wi-counties.geojson`, `wi-counties-s.json`: county map. Regenerate paths with `npm run map` only when replacing the geojson.
+  - `contributors.json`: moderated handles. Not hashed.
+- `src/pages/`: routes. Home `index.astro` (`/`). Wisconsin map `wi/index.astro` (`/wi/`). County `wi/[county]/index.astro` (`/wi/milwaukee/`) and class `wi/[county]/[klass].astro` (`/wi/milwaukee/c2/`). State and DNR `wi/state-law.astro`. Trails `wi/trail/[slug]/`. Parks `wi/park/[slug]/`. `county/[slug].astro` and `state.astro` are refresh redirects. Also about, changelog, contact, contributors, how-we-verify, sources, report-error, support, pro, progress, offline, thanks, 404, `sitemap.xml.js`, `og/[...slug].png.ts`.
+- `src/components/`: page UI. County answer `CountyView.astro`, rules `RuleCard.astro`, trail boxes `TrailOverrides.astro`, map `CountyMap.astro`.
+- `src/lib/`: loaders and page models. Trail copy `trail-rules.mjs`. Paths and the live origin `paths.mjs`.
+- `src/layouts/Base.astro`: document shell, nav, content security policy.
+- `src/styles/`: `global.css`, `base.css`, `site.css`, `theme.css`, `tokens.css`. Breakpoints sit at 720, 900, and 1200.
+- `public/`: `CNAME`, icons, fonts, `manifest.webmanifest`, client scripts in `public/scripts/`.
+- `scripts/`: `validate-data.mjs`, `check-budget.mjs`, `generate-assets.mjs`, `generate-sw.mjs`, `generate-county-map.mjs`, `verify`.
+- `tests/`: `headlines.check.mjs` and `trail-rules.check.mjs` (`node:test`, part of validate). `site.spec.js` is Playwright.
+- `design/contrast.py`: contrast check. Fonts and `design/states.json` live beside it.
+- `docs/DESIGN.md`: design notes.
+- `astro.config.mjs`: `site` is `https://ebike.chatman.solutions`, `trailingSlash` always, styles not inlined.
+- `playwright.config.js`: base URL `http://127.0.0.1:4321`, web server `npm run preview`.
+- `lighthouserc.cjs`: Lighthouse CI against `dist/`.
+- `.github/workflows/site.yml`: the `site` workflow.
+
+## Commands
+
+Node 22, from the workflow. Install with `npm ci`.
+
+There is no `dev` script. Serve a build with `npm run preview` (`astro preview --host 127.0.0.1 --port 4321`).
+
+- `npm run validate`: `node scripts/validate-data.mjs` and `node --test tests/headlines.check.mjs tests/trail-rules.check.mjs`.
+- `npm run contrast`: `python3 design/contrast.py`. The workflow runs this on its own. `prebuild` runs it again.
+- `npm run build`: `prebuild` (validate-data, contrast, generate-assets), then `astro build`, `node scripts/generate-sw.mjs`, `node scripts/validate-data.mjs --dist`, `node scripts/check-budget.mjs`.
+- `npm test`: `playwright test`. The workflow installs the browser first: `npx playwright install --with-deps chromium`.
+- `npm run lhci`: `lhci autorun`.
+- `npm run map`: `node scripts/generate-county-map.mjs`.
+- `scripts/verify` and `npm run verify`: validate, contrast, build, HTML checks, internal link checks, then screenshots. The log and PNGs go to `test-results/verify/` (already covered by the `test-results/` gitignore). Stdout is one PASS or FAIL line per stage, then a final PASS or FAIL. Screenshot stage needs the Playwright Chromium install above. It does not use the network.
+
+## Deploy
+
+GitHub Pages via the `site` workflow. Pull requests run the `check` job only. The `deploy` job runs after `check` only on a push to `main`. The live site is https://ebike.chatman.solutions (`astro.config.mjs` `site`, `public/CNAME`).
+
+## Do not touch
+
+- `public/CNAME`
+- Workflow deploy config (the `deploy` job, Pages permissions, the main-only Pages artifact)
+- Data source URLs or quotes, unless the task is about them
+- Anything secret
+
+## Content
+
+- Every public fact must be 100% accurate and traceable to an official source in the data file. Flag anything unverifiable instead of publishing it.
+- No em dashes.
+- No AI-sounding filler or markers.
+- Nothing political.
+- No personal email or home address.
+- Mobile-first, small bundle, no heavy dependencies.
+- No secrets in client code. Sanitize input.
+
+## Lessons
+
+- PR CI runs `check` only. Deploy runs after merge to `main`.
+- Trail wording should stay consistent across entries (e.g. `Class 2: not listed by DNR`).
+- Counties are linked to a trail only when an official DNR page names that county.
+- The forms backend is a Google Apps Script web app. It takes urlencoded POSTs and redirects. Clients must follow redirects and must not force the method on the redirect (`curl -L` without `-X POST`).
