@@ -676,5 +676,11 @@
     "rule_id": "WAL-001; WAL-002; WAL-003; WAL-004; RIC-001; RIC-002; RIC-003; JUN-002; BUR-002",
     "change": "Municode read 2026-12-08. WAL-001 through WAL-003, RIC-001 through RIC-003, and JUN-002 are verified and show Rule checked. WAL-004 still rests on the county email and shows no badge. BUR-002 now cites s. 38-21(12) with Res. 2017-21 and Res. 2021-31. Its ATV ban stays unverified, so that row shows no badge.",
     "source": "Municode texts opened 2026-12-08"
+  },
+  {
+    "date": "2026-12-09",
+    "rule_id": "WAL-004; BUR-002; POL-003",
+    "change": "WAL-004 cites Walworth County Public Works Committee minutes from 2026-10-19 (item 8a) and 2026-07-20 (item 9b) and shows Rule checked. BUR-002 cites s. 38-21(12) plus the county park-rules page; item p is labeled an official agency page, not ordinance text, and shows no Rule checked badge. POL-003 cites Polk Co. Code ss. 26-49(15) and 26-27(d)(7) and shows Rule checked.",
+    "source": "Owner-approved master sheet, checked 2026-12-09"
   }
 ]

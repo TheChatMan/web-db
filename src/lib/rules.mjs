@@ -1,4 +1,4 @@
-export const ON_FILE_IDS = ["VER-003", "WPC-002", "MAR-003", "WAL-004"];
+export const ON_FILE_IDS = ["VER-003", "WPC-002", "MAR-003"];
 export const ON_FILE = new Set(ON_FILE_IDS);
 export const PLACEHOLDER_IDS = ["WTO-001", "HOB-001", "FRE-001", "GFD-001"];
 export const PENDING_SHORT = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
