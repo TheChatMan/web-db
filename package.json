@@ -9,6 +9,7 @@
     "build": "astro build && node scripts/generate-sw.mjs && node scripts/validate-data.mjs --dist && node scripts/check-budget.mjs",
     "preview": "astro preview --host 127.0.0.1 --port 4321",
     "test": "playwright test",
+    "verify": "node scripts/verify",
     "lhci": "lhci autorun",
     "map": "node scripts/generate-county-map.mjs"
   },

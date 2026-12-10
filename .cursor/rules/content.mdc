@@ -1,0 +1,13 @@
+---
+description: Public content and security rules
+alwaysApply: true
+---
+
+Read AGENTS.md and follow it.
+
+- Every public fact must be 100% accurate and traceable to an official source in the data file. Flag anything unverifiable instead of publishing it.
+- No em dashes. No AI-sounding filler or markers. Nothing political.
+- No personal email or home address.
+- Mobile-first. Keep the bundle small. Do not add heavy dependencies.
+- No secrets in client code. Sanitize input.
+- Do not change data source URLs or quotes unless the task is about them.
