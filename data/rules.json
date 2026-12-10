@@ -1821,13 +1821,13 @@
     "county": "Burnett",
     "applies_to": "all (not named)",
     "location_type": "county park (Class 1 recreation areas)",
-    "rule_summary": "s. 38-21(12) (Res. 2017-21, 9-21-2017; Res. 2021-31, 10-21-2021). The ATV, UTV, ORV, and motorcycle ban is on the county park rules page only. It is not ordinance text.",
+    "rule_summary": "Class 1 recreation areas (county parks and boat landings): s. 38-21(12) bars operating any motor vehicle other than licensed street legal vehicles within a recreation area boundary without written permission from the administrator. UNVERIFIED as ordinance text: the county park-rules page also lists a ban on ATVs, UTVs, ORVs, motorcycles and other off-trail motorized vehicles in county parks and boat landings (item p); it is not in the codified ordinance.",
     "allowed": "Unknown",
     "conditions": "",
-    "citation": "Burnett Co. Code s. 38-21(12) (Res. 2017-21, 9-21-2017; Res. 2021-31, 10-21-2021)",
-    "source_url": "https://library.municode.com/wi/burnett_county/codes/code_of_ordinances?nodeId=CD_ORD_CH38PAREFO_ARTIIREAR_S38-21CL1REARRU",
+    "citation": "Ordinance: Burnett Co. Code s. 38-21(12) (Res. 2017-21, 9-21-2017; Res. 2021-31, 10-21-2021). ATV/UTV/ORV/motorcycle clause: county park-rules page (official agency page), not found in codified ordinance; s. 38-21(12) limits recreation areas to licensed street-legal vehicles",
+    "source_url": "https://www.burnettcountywi.gov/200/Park-Rules-and-Regulations",
     "effective_date": "",
-    "last_verified_date": "2026-12-08",
+    "last_verified_date": "2026-12-09",
     "needs_verification": true
   },
   {
@@ -3127,14 +3127,13 @@
     "county": "Polk",
     "applies_to": "all vehicles (e-bikes not named)",
     "location_type": "county parks; county forest roads and trails",
-    "rule_summary": "s. 26-49(15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" The county forestry page confirms a 25 mph limit on county forest roads and trails. The subsection number for that 25 mph limit is not confirmed.",
+    "rule_summary": "s. 26-49(15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-27(d)(7): \"The speed limit on all designated county forest roads and trails is 25 mph.\"",
     "allowed": "Unknown (speed limits only; e-bikes not named)",
-    "conditions": "15 mph in parks unless posted; 25 mph on forest roads and trails",
-    "citation": "Polk Co. Code s. 26-49(15); Polk County forestry page",
-    "source_url": "https://www.polkcountywi.gov/government/divisions_and_departments/environmental_services_division/forestry/forestry.php",
+    "conditions": "15 mph in parks unless posted; 25 mph on forest roads/trails",
+    "citation": "Polk Co. Code ss. 26-49(15), 26-27(d)(7)",
+    "source_url": "https://library.municode.com/wi/polk_county/codes/code_of_ordinances?nodeId=COOR_CH26PARE_ARTIIIPAUSRE_S26-49USRE",
     "effective_date": "2021-08-17",
-    "last_verified_date": "2026-12-08",
-    "needs_verification": true
+    "last_verified_date": "2026-12-09"
   },
   {
     "rule_id": "WAL-002",
@@ -3383,14 +3382,13 @@
     "county": "Walworth",
     "applies_to": "Class 1, Class 2, Class 3",
     "location_type": "county parks and trails",
-    "rule_summary": "Walworth County has no adopted ordinance that specifically regulates Class 1, Class 2, or Class 3 e-bikes on county parks or trails. County staff could not confirm any pending e-bike ordinance. Existing bicycle rules (s. 16-12 and ch. 42) still apply; the White River State Trail is operated under a DNR memorandum of understanding (see WAL-001 and WAL-003).",
+    "rule_summary": "Walworth County has no adopted ordinance that specifically regulates Class 1, Class 2, or Class 3 e-bikes on county parks or trails. County Public Works Committee minutes: on 2026-07-20 it asked for an e-bike ordinance to be drafted; on 2026-10-19 it deferred action until the State provides further direction. Existing bicycle rules (s. 16-12 and ch. 42) still apply; the White River State Trail is operated under a DNR memorandum of understanding (see WAL-001 and WAL-003).",
     "allowed": "N/A (no e-bike-specific ordinance)",
     "conditions": "",
-    "citation": "Official statement of Walworth County Public Works; no e-bike-specific ordinance adopted",
-    "source_url": "",
+    "citation": "Walworth Co. Public Works Committee minutes 2026-10-19 (item 8a) and 2026-07-20 (item 9b); Walworth Co. Code of Ordinances (Municode, codified through Ord. 1402-05/26) has no e-bike text; no e-bike ordinance adopted",
+    "source_url": "https://www.co.walworth.wi.us/AgendaCenter/ViewFile/Minutes/_10192026-2413",
     "effective_date": "",
-    "last_verified_date": "2026-12-08",
-    "needs_verification": true
+    "last_verified_date": "2026-12-09"
   },
   {
     "rule_id": "BRO-002",

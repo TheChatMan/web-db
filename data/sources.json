@@ -310,9 +310,9 @@
   {
     "source_name": "Burnett County Park Rules",
     "url": "https://www.burnettcountywi.gov/200/Park-Rules-and-Regulations",
-    "type": "County policy page",
-    "last_checked": "2026-12-08 link only; text needs verification",
-    "quoted_text": ""
+    "type": "official agency page",
+    "last_checked": "2026-12-09",
+    "quoted_text": "Item p (official agency page, not ordinance text): ban on ATVs, UTVs, ORVs, motorcycles and other off-trail motorized vehicles in county parks and boat landings. Not found in the codified ordinance."
   },
   {
     "source_name": "Burnett County Code of Ordinances page (Municode link)",
@@ -373,9 +373,9 @@
   {
     "source_name": "Polk County Code ch. 26 (Municode)",
     "url": "https://library.municode.com/wi/polk_county/codes/code_of_ordinances?nodeId=COOR_CH26PARE_ARTIIIPAUSRE_S26-49USRE",
-    "type": "County ordinance",
-    "last_checked": "search excerpt only",
-    "quoted_text": ""
+    "type": "ordinance (codified)",
+    "last_checked": "2026-12-09",
+    "quoted_text": "s. 26-49(15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-27(d)(7): \"The speed limit on all designated county forest roads and trails is 25 mph.\""
   },
   {
     "source_name": "Racine County Code (Municode)",
@@ -1143,9 +1143,9 @@
   {
     "source_name": "Polk Co. Code ch. 26 s. 26-49 (Municode, through Res. 26-26)",
     "url": "https://library.municode.com/wi/polk_county/codes/code_of_ordinances?nodeId=COOR_CH26PARE_ARTIIIPAUSRE_S26-49USRE",
-    "type": "County ordinance / code",
-    "last_checked": "2026-11-30",
-    "quoted_text": "s. 26-49(18): \"No person shall drive any motorized vehicles such as cars, trucks, or go-carts, on any trail at any time or operate off-road motorcycles on a designated trail.\" (15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-1: \"Off-highway motorcycle does not include an electric bicycle as defined under Wis. Stats. § 340.01(15ph).\""
+    "type": "ordinance (codified)",
+    "last_checked": "2026-12-09",
+    "quoted_text": "s. 26-49(15): \"No person shall operate any vehicle in a county park in excess of 15 miles per hour unless otherwise posted.\" s. 26-27(d)(7): \"The speed limit on all designated county forest roads and trails is 25 mph.\" s. 26-49(18): \"No person shall drive any motorized vehicles such as cars, trucks, or go-carts, on any trail at any time or operate off-road motorcycles on a designated trail.\" s. 26-1: \"Off-highway motorcycle does not include an electric bicycle as defined under Wis. Stats. § 340.01(15ph).\""
   },
   {
     "source_name": "Buffalo Co. Traffic Ordinance 65-10-XX",
@@ -1311,9 +1311,9 @@
   {
     "source_name": "Polk County forestry page",
     "url": "https://www.polkcountywi.gov/government/divisions_and_departments/environmental_services_division/forestry/forestry.php",
-    "type": "County policy page",
-    "last_checked": "2026-12-08 link only; text needs verification",
-    "quoted_text": "25 mph limit confirmed on the forestry page. Subsection number not confirmed."
+    "type": "county corroboration",
+    "last_checked": "2026-12-09",
+    "quoted_text": "County corroboration of the 25 mph limit on designated county forest roads and trails. The ordinance text is s. 26-27(d)(7)."
   },
   {
     "source_name": "Walworth County ordinances index",
@@ -1354,7 +1354,21 @@
     "source_name": "Burnett Co. Code s. 38-21(12) (Res. 2017-21; Res. 2021-31)",
     "url": "https://library.municode.com/wi/burnett_county/codes/code_of_ordinances?nodeId=CD_ORD_CH38PAREFO_ARTIIREAR_S38-21CL1REARRU",
     "type": "County ordinance / code",
-    "last_checked": "2026-12-08",
-    "quoted_text": "Section history: Res. 2017-21 (9-21-2017) and Res. 2021-31 (10-21-2021). The ATV, UTV, ORV, and motorcycle ban is not in this ordinance text."
+    "last_checked": "2026-12-09",
+    "quoted_text": "s. 38-21(12) bars operating any motor vehicle other than licensed street legal vehicles within a recreation area boundary without written permission from the administrator. Section history: Res. 2017-21 (9-21-2017) and Res. 2021-31 (10-21-2021). The ATV, UTV, ORV, and motorcycle ban is not in this ordinance text."
+  },
+  {
+    "source_name": "Walworth Co. Public Works Committee minutes 2026-10-19",
+    "url": "https://www.co.walworth.wi.us/AgendaCenter/ViewFile/Minutes/_10192026-2413",
+    "type": "official county committee minutes",
+    "last_checked": "2026-12-09",
+    "quoted_text": ""
+  },
+  {
+    "source_name": "Walworth Co. Public Works Committee minutes 2026-07-20",
+    "url": "https://www.co.walworth.wi.us/AgendaCenter/ViewFile/Minutes/_07202026-2411",
+    "type": "official county committee minutes",
+    "last_checked": "2026-12-09",
+    "quoted_text": ""
   }
 ]

@@ -217,9 +217,13 @@ test("on-file rules use the staff statement label and placeholder citations stay
   await page.goto("/wi/walworth/");
   const wal = page.locator("#WAL-004");
   await expect(wal).toBeVisible();
-  await expect(wal).toContainText("Source: written statement from county staff, on file");
-  await expect(wal).not.toContainText("Rule checked");
-  await expect(wal.getByText("Needs verification")).toBeVisible();
+  await expect(wal).not.toContainText("Source: written statement from county staff, on file");
+  await expect(wal).toContainText("Rule checked");
+  await expect(wal.getByText("Needs verification")).toHaveCount(0);
+  await expect(wal.locator("a[data-source-link]")).toHaveAttribute(
+    "href",
+    "https://www.co.walworth.wi.us/AgendaCenter/ViewFile/Minutes/_10192026-2413",
+  );
   await expect(page.locator("#WAL-001")).toContainText("Rule checked");
   await expect(page.locator("#WAL-002")).toContainText("Rule checked");
   await expect(page.locator("#WAL-003")).toContainText("Rule checked");

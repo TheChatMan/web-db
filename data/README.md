@@ -2,12 +2,12 @@
 
 The source of truth is the master sheet. This folder is a snapshot. Refresh it by exporting the sheet again. Do not put the sheet ID in this repo, and do not edit these files by hand.
 
-The December 6, 2026 export is stored here, with December 8, 2026 corrections for the Winnebago Ch. 19 dates, the Buffalo County ordinance index link, and a site polish round, pretty-printed:
+The December 6, 2026 export is stored here, with December 8, 2026 corrections for the Winnebago Ch. 19 dates, the Buffalo County ordinance index link, and a site polish round, and December 9, 2026 corrections for WAL-004, BUR-002, and POL-003, pretty-printed:
 
 - `counties.json`: 72 counties
 - `rules.json`: 229 rules
-- `sources.json`: 194 sources
-- `changelog.json`: 113 changelog rows
+- `sources.json`: 196 sources
+- `changelog.json`: 114 changelog rows
 
 `scripts/validate-data.mjs` checks those row counts and the sha256 of each file's canonical JSON (the same bytes as the minified export).
 
