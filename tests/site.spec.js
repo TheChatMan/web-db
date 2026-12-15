@@ -2,8 +2,10 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { readFileSync } from "node:fs";
+import { countyMatrix } from "../src/components/county-matrix.mjs";
 import { DISCLAIMER as disclaimer } from "../src/lib/copy.mjs";
-import { slugify } from "../src/lib/rules.mjs";
+import { rules as ruleRows } from "../src/lib/data.mjs";
+import { pageModel, slugify } from "../src/lib/rules.mjs";
 
 const counties = JSON.parse(readFileSync(new URL("../data/counties.json", import.meta.url), "utf8"));
 const pending = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
@@ -48,7 +50,24 @@ test("share falls back to copy when canShare is missing", async ({ page, context
   await expect(page.getByRole("link", { name: "Download image" })).toBeVisible();
 });
 
-test("every county page renders, with citations and the disclaimer", async ({ page }) => {
+const MATRIX_LABELS = new Set([
+  "Yes",
+  "No",
+  "Mixed",
+  "Yes, with limits",
+  "State law applies",
+  "See the conditions",
+  "No clear local yes or no",
+  "Read the rules",
+  "Pending verification",
+]);
+
+function pdfPageCount(bytes) {
+  const text = Buffer.from(bytes).toString("latin1");
+  return (text.match(/\/Type\s*\/Page(?!s)/g) || []).length;
+}
+
+test("every county page renders, with citations, the disclaimer, and the glance matrix", async ({ page }) => {
   test.setTimeout(180000);
   expect(counties).toHaveLength(72);
   for (const county of counties) {
@@ -57,6 +76,28 @@ test("every county page renders, with citations and the disclaimer", async ({ pa
     expect(response?.status(), slug).toBeLessThan(400);
     await expect(page.getByRole("heading", { level: 1 })).toContainText(county.county_name);
     await expect(page.getByText(disclaimer).first()).toBeVisible();
+    const matrix = page.locator("[data-county-matrix]");
+    await expect(matrix).toBeVisible();
+    await expect(matrix.locator("tbody tr")).toHaveCount(3);
+    await expect(matrix.getByRole("columnheader", { name: "Roads" })).toBeVisible();
+    await expect(matrix.getByRole("columnheader", { name: "Trails/parks" })).toBeVisible();
+    await expect(matrix.getByRole("columnheader", { name: "Notes" })).toBeVisible();
+    const expectedRows = countyMatrix(pageModel(county, ruleRows));
+    for (const classId of ["1", "2", "3"]) {
+      const row = matrix.locator(`tr[data-class="${classId}"]`);
+      await expect(row.getByRole("rowheader", { name: `Class ${classId}` })).toBeVisible();
+      for (const col of ["roads", "trails"]) {
+        const text = (await row.locator(`[data-col="${col}"]`).innerText()).trim();
+        expect(MATRIX_LABELS.has(text), `${slug} class ${classId} ${col}: ${text}`).toBeTruthy();
+      }
+      const expected = expectedRows.find((item) => item.classId === classId);
+      const note = row.locator(`[data-col="notes"]`);
+      await expect(note).toHaveText(expected.notes.text);
+      if (expected.notes.href) {
+        await expect(note.locator("a")).toHaveAttribute("href", expected.notes.href);
+      }
+    }
+    await expect(page.getByRole("button", { name: "Print / Save as PDF" })).toBeVisible();
     const rules = page.locator("[data-rule]:not([hidden])");
     const count = await rules.count();
     expect(count, slug).toBeGreaterThan(0);
@@ -75,6 +116,11 @@ test("pending counties show pending verification and no county answer", async ({
     await page.goto(`/wi/${slugify(`${name} County`)}/`);
     await expect(page.getByText("Pending verification").first()).toBeVisible();
     await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+    const cells = page.locator("[data-county-matrix] [data-col]");
+    await expect(cells).toHaveCount(9);
+    for (let index = 0; index < 9; index += 1) {
+      await expect(cells.nth(index)).toHaveText("Pending verification");
+    }
     await expect(page.locator('meta[name="googlebot"]')).toHaveAttribute("content", /noindex/);
     await expect(page.getByRole("heading", { level: 2, name: "State", exact: true })).toBeVisible();
     await expect(page.getByRole("heading", { level: 2, name: "DNR", exact: true })).toBeVisible();
@@ -213,7 +259,7 @@ test("axe is clean on every page type", async ({ page }) => {
 
 test("on-file rules use the staff statement label and placeholder citations stay off the page", async ({ page }) => {
   await page.goto("/wi/vernon/");
-  await expect(page.getByText("Source: written statement from county staff, on file")).toBeVisible();
+  await expect(page.locator("[data-source-onfile]")).toHaveText("Source: written statement from county staff, on file");
   await page.goto("/wi/walworth/");
   const wal = page.locator("#WAL-004");
   await expect(wal).toBeVisible();
@@ -231,6 +277,64 @@ test("on-file rules use the staff statement label and placeholder citations stay
     await page.goto(`/wi/${slug}/`);
     await expect(page.locator(`#${id}`)).toHaveCount(0);
   }
+});
+
+test("glance matrix fits a phone and the print sheet is one letter page", async ({ page }) => {
+  test.setTimeout(120000);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/wi/waukesha/", { waitUntil: "load" });
+  await page.evaluate(() => (document.fonts ? document.fonts.ready : null));
+  const matrix = page.locator("[data-county-matrix]");
+  await expect(matrix).toBeVisible();
+  const fit = await matrix.evaluate((el) => {
+    const rect = el.getBoundingClientRect();
+    const width = document.documentElement.clientWidth;
+    return {
+      table: el.scrollWidth - el.clientWidth,
+      right: rect.right - width,
+      left: rect.left,
+      page: document.documentElement.scrollWidth - width,
+    };
+  });
+  expect(fit.table).toBeLessThanOrEqual(1);
+  expect(fit.right).toBeLessThanOrEqual(1);
+  expect(fit.left).toBeGreaterThanOrEqual(-1);
+  expect(fit.page).toBeLessThanOrEqual(1);
+  const button = page.getByRole("button", { name: "Print / Save as PDF" });
+  await expect(button).toBeVisible();
+  const markup = await button.evaluate((el) => el.outerHTML);
+  expect(markup).not.toMatch(/onclick/i);
+
+  async function letterPages(path) {
+    await page.goto(path, { waitUntil: "load" });
+    await page.emulateMedia({ media: "print" });
+    await expect(page.locator(".logo")).toBeHidden();
+    await expect(page.locator(".tabbar")).toBeHidden();
+    await expect(page.locator(".foot")).toBeHidden();
+    await expect(page.locator("[data-print]")).toBeHidden();
+    await expect(page.locator("[data-print-qr] svg")).toBeVisible();
+    await expect(page.locator("[data-print-map] svg")).toBeVisible();
+    const paint = await page.locator("[data-print-map] path").evaluate((el) => {
+      const style = getComputedStyle(el);
+      return { fill: style.fill, stroke: style.stroke };
+    });
+    expect(paint.stroke).not.toBe("none");
+    expect(paint.fill).not.toBe("rgb(32, 55, 49)");
+    await expect(page.locator("[data-print-sources]")).toBeVisible();
+    await expect(page.locator("[data-print-checked]")).toBeVisible();
+    await expect(page.locator("[data-county-matrix]")).toBeVisible();
+    const pdf = await page.pdf({
+      format: "Letter",
+      printBackground: true,
+      preferCSSPageSize: true,
+      margin: { top: "0", right: "0", bottom: "0", left: "0" },
+    });
+    await page.emulateMedia({ media: "screen" });
+    return pdfPageCount(pdf);
+  }
+
+  expect(await letterPages("/wi/waukesha/")).toBe(1);
+  expect(await letterPages("/wi/brown/")).toBe(1);
 });
 
 test("old county paths redirect and offline page loads with the network off", async ({ page, context }) => {
