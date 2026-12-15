@@ -94,7 +94,7 @@ const payload = {
 </ul>
 <ShareActions payload={payload} />
 <TrailOverrides countyName={county.county_name} />
-<h2 class="sec">The rules, with sources</h2>
+<h2 class="sec" id="the-rules">The rules, with sources</h2>
 <div class="rules">
   {localGroups.map((group) => {
     const items = model.groups[group].filter(applies);

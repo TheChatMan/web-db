@@ -7,9 +7,11 @@ import { GROUP_ORDER, groupName, sourceMode } from "../lib/rules.mjs";
  * Glance cells for one county page.
  * Roads and Trails/parks use location_type with the same tests as places() in answers.mjs.
  * The words are classBanner headlines. A bucket with no record is "Pending verification".
- * County and DNR headlines that clash become "Mixed".
- * Notes stays "Pending verification" unless that clash is the note. conditions is not
- * collapsed into one cell, because a class usually has more than one conditions value.
+ * County and DNR headlines that clash become "Mixed" in those columns.
+ * Notes quotes conditions. No records, or no conditions text, is "Pending verification".
+ * One distinct conditions value is that text, clipped near 60 characters.
+ * More than one is "Varies by location (N rules)" and links to the rule list.
+ * A county/DNR clash prefixes "Check both: ".
  */
 
 const ROAD = /(?<!off-)road|highway|street|roadway/i;
@@ -67,20 +69,62 @@ function reconcile(parts, classId) {
   return fromBanner(union, classId);
 }
 
-function notesFor(local, dnr, classId) {
-  if (!local.length || !dnr.length) return PENDING;
+function clipCondition(value) {
+  const text = String(value || "").replace(/\s+/g, " ").trim();
+  if (text.length <= 60) return text;
+  const slice = text.slice(0, 60);
+  const cut = slice.lastIndexOf(" ");
+  const base = (cut >= 40 ? slice.slice(0, cut) : slice).replace(/[.,;:]+$/, "").trimEnd();
+  return `${base}...`;
+}
+
+function countyDnrClash(local, dnr, classId) {
+  if (!local.length || !dnr.length) return false;
   const countyH = classBanner(String(classId), local, false, []).headline;
   const dnrH = classBanner(String(classId), dnr, false, []).headline;
-  if (!countyH || !dnrH || SOFT.has(countyH) || SOFT.has(dnrH) || countyH === dnrH) return PENDING;
-  if (reconcile([local, dnr], classId).text === "Mixed") return MIXED;
-  return PENDING;
+  if (!countyH || !dnrH || SOFT.has(countyH) || SOFT.has(dnrH) || countyH === dnrH) return false;
+  return reconcile([local, dnr], classId).text === "Mixed";
+}
+
+function notesFor(rows, classId) {
+  const local = rows.filter((rule) => groupName(rule) !== "DNR" && groupName(rule) !== "State");
+  const dnr = rows.filter((rule) => groupName(rule) === "DNR");
+  const scoped = [...local, ...dnr];
+  if (!scoped.length) return { text: PENDING.text, key: "pend", href: "", title: "" };
+  const values = [];
+  for (const rule of scoped) {
+    const text = String(rule.conditions || "").replace(/\s+/g, " ").trim();
+    if (text && !values.includes(text)) values.push(text);
+  }
+  let body = PENDING.text;
+  let href = "";
+  let title = "";
+  if (values.length === 1) {
+    title = values[0];
+    body = clipCondition(values[0]);
+    if (body === title) title = "";
+  } else if (values.length > 1) {
+    body = `Varies by location (${scoped.length} rules)`;
+    href = "#the-rules";
+  }
+  const clash = countyDnrClash(local, dnr, classId);
+  const text = clash && body !== PENDING.text ? `Check both: ${body}` : body;
+  let key = "note";
+  if (text === PENDING.text) key = "pend";
+  else if (clash) key = "cond";
+  return { text, key, href, title };
 }
 
 export function countyMatrix(model) {
   const shown = Object.values(model.groups).flat();
   return ["1", "2", "3"].map((classId) => {
     if (model.pending) {
-      return { classId, roads: PENDING, trails: PENDING, notes: PENDING };
+      return {
+        classId,
+        roads: PENDING,
+        trails: PENDING,
+        notes: { text: PENDING.text, key: "pend", href: "", title: "" },
+      };
     }
     const rows = forClass(shown, classId);
     const place = (bucket) => reconcile(splitSides(rows.filter((rule) => inBucket(rule, bucket))), classId);
@@ -88,11 +132,7 @@ export function countyMatrix(model) {
       classId,
       roads: place("road"),
       trails: place("trail"),
-      notes: notesFor(
-        rows.filter((rule) => groupName(rule) !== "DNR" && groupName(rule) !== "State"),
-        rows.filter((rule) => groupName(rule) === "DNR"),
-        classId,
-      ),
+      notes: notesFor(rows, classId),
     };
   });
 }

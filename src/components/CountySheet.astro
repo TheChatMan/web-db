@@ -57,7 +57,13 @@ function outline(countySlug) {
           <th scope="row">Class {row.classId}</th>
           <td class={`st-${row.roads.key}`} data-col="roads">{row.roads.text}</td>
           <td class={`st-${row.trails.key}`} data-col="trails">{row.trails.text}</td>
-          <td class={`st-${row.notes.key}`} data-col="notes">{row.notes.text}</td>
+          <td class:list={[row.notes.key === "pend" && "st-pend", row.notes.key === "cond" && "st-cond"]} data-col="notes">
+            {row.notes.href ? (
+              <a href={row.notes.href}>{row.notes.text}</a>
+            ) : row.notes.title ? (
+              <span title={row.notes.title}>{row.notes.text}</span>
+            ) : row.notes.text}
+          </td>
         </tr>
       ))}
     </tbody>
@@ -73,7 +79,7 @@ function outline(countySlug) {
     <div class="sheet-map print-only" data-print-map>
       <svg viewBox={shape.viewBox} role="img" aria-label={county.county_name}>
         <title>{county.county_name}</title>
-        <path d={shape.d}></path>
+        <path d={shape.d} fill="#f3f3f3" stroke="#1a1a1a" stroke-width="1.25" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path>
       </svg>
     </div>
   )}

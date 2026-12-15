@@ -71,6 +71,7 @@
 .glance td.st-no { background: var(--no-bg); color: var(--no-ink); }
 .glance td.st-cond { background: var(--cond-bg); color: var(--cond-ink); }
 .glance td.st-pend { background: var(--pend-bg); color: var(--pend-ink); }
+.glance td a { color: inherit; }
 
 .glance col,
 .glance th:first-child,
@@ -151,7 +152,13 @@
 
   .sheet-map { grid-area: map; }
   .sheet-map svg { display: block; width: 1.45in; height: 1.45in; }
-  .sheet-map path { fill: #203731; }
+  .sheet-map path {
+    fill: #f3f3f3 !important;
+    stroke: #1a1a1a !important;
+    stroke-width: 1.25px;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
 
   .glance {
     grid-area: matrix;

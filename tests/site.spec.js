@@ -2,8 +2,10 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { readFileSync } from "node:fs";
+import { countyMatrix } from "../src/components/county-matrix.mjs";
 import { DISCLAIMER as disclaimer } from "../src/lib/copy.mjs";
-import { slugify } from "../src/lib/rules.mjs";
+import { rules as ruleRows } from "../src/lib/data.mjs";
+import { pageModel, slugify } from "../src/lib/rules.mjs";
 
 const counties = JSON.parse(readFileSync(new URL("../data/counties.json", import.meta.url), "utf8"));
 const pending = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
@@ -80,12 +82,19 @@ test("every county page renders, with citations, the disclaimer, and the glance 
     await expect(matrix.getByRole("columnheader", { name: "Roads" })).toBeVisible();
     await expect(matrix.getByRole("columnheader", { name: "Trails/parks" })).toBeVisible();
     await expect(matrix.getByRole("columnheader", { name: "Notes" })).toBeVisible();
+    const expectedRows = countyMatrix(pageModel(county, ruleRows));
     for (const classId of ["1", "2", "3"]) {
       const row = matrix.locator(`tr[data-class="${classId}"]`);
       await expect(row.getByRole("rowheader", { name: `Class ${classId}` })).toBeVisible();
-      for (const col of ["roads", "trails", "notes"]) {
+      for (const col of ["roads", "trails"]) {
         const text = (await row.locator(`[data-col="${col}"]`).innerText()).trim();
         expect(MATRIX_LABELS.has(text), `${slug} class ${classId} ${col}: ${text}`).toBeTruthy();
+      }
+      const expected = expectedRows.find((item) => item.classId === classId);
+      const note = row.locator(`[data-col="notes"]`);
+      await expect(note).toHaveText(expected.notes.text);
+      if (expected.notes.href) {
+        await expect(note.locator("a")).toHaveAttribute("href", expected.notes.href);
       }
     }
     await expect(page.getByRole("button", { name: "Print / Save as PDF" })).toBeVisible();
@@ -305,6 +314,12 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
     await expect(page.locator("[data-print]")).toBeHidden();
     await expect(page.locator("[data-print-qr] svg")).toBeVisible();
     await expect(page.locator("[data-print-map] svg")).toBeVisible();
+    const paint = await page.locator("[data-print-map] path").evaluate((el) => {
+      const style = getComputedStyle(el);
+      return { fill: style.fill, stroke: style.stroke };
+    });
+    expect(paint.stroke).not.toBe("none");
+    expect(paint.fill).not.toBe("rgb(32, 55, 49)");
     await expect(page.locator("[data-print-sources]")).toBeVisible();
     await expect(page.locator("[data-print-checked]")).toBeVisible();
     await expect(page.locator("[data-county-matrix]")).toBeVisible();
