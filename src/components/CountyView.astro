@@ -1,5 +1,6 @@
 ---
 import AnswerBanner from "./AnswerBanner.astro";
+import CountySheet from "./CountySheet.astro";
 import { DISCLAIMER, SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
@@ -60,6 +61,7 @@ const payload = {
   </h1>
   <VerifiedStamp pending={model.pending} date={verified} label="County last verified" />
 </div>
+<CountySheet view={view} />
 <p class="scope">{SCOPE}</p>
 <p class="meta">{county.county_seat} is the county seat.</p>
 <div class="mobpick">

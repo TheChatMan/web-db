@@ -1,0 +1,101 @@
+---
+import { sources } from "../lib/data.mjs";
+import { formatDate } from "../lib/format.mjs";
+import { mapFills } from "../lib/place.mjs";
+import { countyHref, SITE } from "../lib/paths.mjs";
+import { qrMarkup } from "../lib/qr.mjs";
+import { countyMatrix, sheetSources } from "./county-matrix.mjs";
+import "../styles/print.css";
+
+const { view } = Astro.props;
+const { county, model, slug, verified } = view;
+const rows = countyMatrix(model);
+const list = sheetSources(model, sources);
+const pageUrl = new URL(countyHref(slug), Astro.site || SITE).href;
+const qr = await qrMarkup(pageUrl);
+const checked = !model.pending && verified
+  ? `County last verified ${formatDate(verified)}`
+  : "Pending verification";
+const shape = outline(slug);
+
+function outline(countySlug) {
+  const row = mapFills().find((item) => item.slug === countySlug);
+  if (!row || !row.d) return null;
+  const nums = [...String(row.d).matchAll(/(-?\d+\.?\d*),(-?\d+\.?\d*)/g)].map((match) => [
+    Number(match[1]),
+    Number(match[2]),
+  ]);
+  if (!nums.length) return null;
+  const xs = nums.map((pair) => pair[0]);
+  const ys = nums.map((pair) => pair[1]);
+  const minX = Math.min(...xs);
+  const minY = Math.min(...ys);
+  const width = Math.max(...xs) - minX;
+  const height = Math.max(...ys) - minY;
+  const pad = Math.max(width, height) * 0.08 || 4;
+  return {
+    d: row.d,
+    viewBox: `${minX - pad} ${minY - pad} ${width + pad * 2} ${height + pad * 2}`,
+  };
+}
+---
+
+<section class="print-sheet" data-print-sheet>
+  <table class="glance" data-county-matrix>
+    <caption>At a glance</caption>
+    <thead>
+      <tr>
+        <th scope="col">Class</th>
+        <th scope="col">Roads</th>
+        <th scope="col">Trails/<wbr>parks</th>
+        <th scope="col">Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((row) => (
+        <tr data-class={row.classId}>
+          <th scope="row">Class {row.classId}</th>
+          <td class={`st-${row.roads.key}`} data-col="roads">{row.roads.text}</td>
+          <td class={`st-${row.trails.key}`} data-col="trails">{row.trails.text}</td>
+          <td class={`st-${row.notes.key}`} data-col="notes">{row.notes.text}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  <div class="sheet-id print-only">
+    <div>
+      <p class="sheet-name">{county.county_name}</p>
+      <p class="sheet-date" data-print-checked>{checked}</p>
+    </div>
+    <div class="sheet-qr" data-print-qr set:html={qr} />
+  </div>
+  {shape && (
+    <div class="sheet-map print-only" data-print-map>
+      <svg viewBox={shape.viewBox} role="img" aria-label={county.county_name}>
+        <title>{county.county_name}</title>
+        <path d={shape.d}></path>
+      </svg>
+    </div>
+  )}
+  <div class="sheet-sources print-only">
+    <h2>Sources</h2>
+    <ul data-print-sources>
+      {list.map((item) => (
+        <li>
+          {item.href ? <a href={item.href}>{item.name}</a> : item.name}
+        </li>
+      ))}
+    </ul>
+  </div>
+  <p class="sheet-actions no-print">
+    <button type="button" class="btn ghost" data-print>Print / Save as PDF</button>
+  </p>
+</section>
+
+<script>
+  for (const button of document.querySelectorAll("[data-print]")) {
+    button.addEventListener("click", () => {
+      window.print();
+    });
+  }
+</script>
