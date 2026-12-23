@@ -33,10 +33,14 @@ export function neighbors(slug) {
   };
 }
 
+function bannerRules(model) {
+  return (model.local || []).filter((rule) => rule.jurisdiction_level !== "Municipality");
+}
+
 export function countyModel(county) {
   const model = pageModel(county, rules);
   const slug = slugify(county.county_name);
-  const classes = ["1", "2", "3"].map((id) => classBanner(id, model.local, model.pending, model.groups.DNR));
+  const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model), model.pending, model.groups.DNR));
   const shown = Object.values(model.groups).flat();
   return {
     county,
@@ -81,7 +85,7 @@ export function mapFills() {
     const county = byFips.get(fips);
     const pending = !county || county.research_status === "In progress";
     const model = county ? pageModel(county, rules) : { local: [], pending: true, groups: {} };
-    const classes = ["1", "2", "3"].map((id) => classBanner(id, model.local, pending, model.groups.DNR));
+    const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model), pending, model.groups.DNR));
     return {
       fips,
       short: county ? shortName(county.county_name) : short,
