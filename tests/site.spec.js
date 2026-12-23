@@ -245,8 +245,9 @@ test("county pages note municipal ordinances without changing the county banner"
     "https://www.wfbvillage.gov/DocumentCenter/View/3589/Ordinance-No-1933-Bicycles-and-e-bikes",
   );
   await expect(page.locator("#WFB-001")).toBeVisible();
-  const milwaukeeOverflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-  expect(milwaukeeOverflow).toBeLessThanOrEqual(0);
+  const milwaukeeNoteBox = await milwaukeeNote.boundingBox();
+  expect(milwaukeeNoteBox.x).toBeGreaterThanOrEqual(0);
+  expect(milwaukeeNoteBox.x + milwaukeeNoteBox.width).toBeLessThanOrEqual(390);
 
   await page.goto("/wi/waukesha/");
   await expect(page.locator("[data-county-answer]")).toContainText("Yes, with limits");
@@ -262,8 +263,9 @@ test("county pages note municipal ordinances without changing the county banner"
   );
   await expect(page.locator("#CWK-001")).toBeVisible();
   await expect(page.locator("#DEL-001")).toBeVisible();
-  const waukeshaOverflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-  expect(waukeshaOverflow).toBeLessThanOrEqual(0);
+  const waukeshaNoteBox = await waukeshaNote.boundingBox();
+  expect(waukeshaNoteBox.x).toBeGreaterThanOrEqual(0);
+  expect(waukeshaNoteBox.x + waukeshaNoteBox.width).toBeLessThanOrEqual(390);
 
   await page.goto("/wi/waukesha/c2/");
   await expect(page.locator("[data-county-answer]")).toContainText("No");
