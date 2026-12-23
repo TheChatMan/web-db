@@ -24,6 +24,14 @@ Static Astro site for Wisconsin e-bike rules. Read this before editing.
 - `lighthouserc.cjs`: Lighthouse CI against `dist/`.
 - `.github/workflows/site.yml`: the `site` workflow.
 
+## Find code efficiently
+
+- Start with this file's site map and the brief's "Read first" list.
+- Use `rg` for the symbol or route, then open only matching files and their direct imports, callers, and tests.
+- Never list or read the whole repo.
+- Before editing, check what calls or imports the code being changed.
+- If finding the code takes more than ~10 file reads, stop and report instead of scanning further.
+
 ## Commands
 
 Node 22, from the workflow. Install with `npm ci`.
