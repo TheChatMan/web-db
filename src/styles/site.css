@@ -352,6 +352,68 @@ main {
   gap: 8px 16px;
 }
 
+.foot-disclosure {
+  max-width: 42em;
+}
+
+.foot-disclosure a {
+  font-weight: 600;
+}
+
+.home-counties {
+  padding: 8px 16px 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.home-counties h2 {
+  margin: 0 0 10px;
+}
+
+.home-counties ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.home-counties a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--surf);
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 720px) {
+  .home-counties ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .home-counties {
+    padding: 8px 40px 32px;
+  }
+
+  .home-counties ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .home-counties ul {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
 @media (min-width: 900px) {
   html { scroll-padding-bottom: 0; }
   body,

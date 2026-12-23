@@ -28,7 +28,7 @@ const label = payload.kind === "progress" ? "Share this milestone" : "Share my a
   </button>
   <p class="toast" data-toast hidden>
     <span data-toast-text aria-live="polite"></span>
-    <a data-download hidden download="ebike-answer.png">Download image</a>
+    <a data-download hidden download="ebike-answer.png" href={payload.url}>Download image</a>
   </p>
 </div>
 <noscript>

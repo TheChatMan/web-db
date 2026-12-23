@@ -10,7 +10,8 @@ import VerifiedStamp from "../../../../components/VerifiedStamp.astro";
 import { formatDate } from "../../../../lib/format.mjs";
 import { trailModel } from "../../../../lib/place.mjs";
 import { countyHref, parkHref, trailHref } from "../../../../lib/paths.mjs";
-import { crumbList, jsonLd, webPage } from "../../../../lib/schema.mjs";
+import { crumbList, faq, jsonLd, webPage } from "../../../../lib/schema.mjs";
+import { trailPageDescription } from "../../../../lib/seo.mjs";
 import { hubForRule, hubRecords, segmentLabel, trailCounties, trailRecords } from "../../../../lib/trails.mjs";
 
 export function getStaticPaths() {
@@ -30,7 +31,7 @@ const label = segmentLabel(record.rule);
 const hub = hubForRule(record.rule.rule_id);
 const siblings = hub ? hubRecords(hub).filter((item) => item.rule.rule_id !== record.rule.rule_id) : [];
 const title = `${label} | US eBike Database`;
-const description = `${label}: ${banner.headline}. ${banner.detail}`;
+const description = trailPageDescription(label, record.name, banner);
 const places = trailCounties(record.rule);
 ---
 
@@ -47,6 +48,10 @@ const places = trailCounties(record.rule);
       { name: label, url },
     ]),
     webPage({ url, name: title, description, dateModified: view.verified || undefined }),
+    faq(view.classes.map((item) => ({
+      question: `Can I ride a Class ${item.classId} e-bike on ${label}?`,
+      answer: item.line,
+    }))),
   ])}
   active="counties"
   place="trail"
