@@ -3,7 +3,7 @@ description: Scope, verify, and release limits
 alwaysApply: true
 ---
 
-Read AGENTS.md and follow it.
+Read AGENTS.md and follow it. Find code using the "Find code efficiently" section in AGENTS.md.
 
 - Touch only files the task names.
 - Do not edit `public/CNAME`, the workflow deploy config, or secrets.
