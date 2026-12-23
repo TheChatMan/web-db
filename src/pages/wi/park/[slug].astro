@@ -4,7 +4,7 @@ import { DISCLAIMER } from "../../../lib/copy.mjs";
 import { formatDate } from "../../../lib/format.mjs";
 import { trailModel } from "../../../lib/place.mjs";
 import { parkHref, trailHref } from "../../../lib/paths.mjs";
-import { crumbList, jsonLd, webPage } from "../../../lib/schema.mjs";
+import { crumbList, faq, jsonLd, webPage } from "../../../lib/schema.mjs";
 import { PARK_HUBS, hubRecords, segmentLabel } from "../../../lib/trails.mjs";
 
 export function getStaticPaths() {
@@ -38,6 +38,10 @@ const description = `${hub.title} has more than one DNR bicycle-trail row. Each 
       { name: hub.title, url },
     ]),
     webPage({ url, name: title, description }),
+    faq(segments.map(({ label, view }) => ({
+      question: `What e-bike rules apply on ${label}?`,
+      answer: view.classes.map((item) => `Class ${item.classId}: ${item.headline}. ${item.detail}`).join(" "),
+    }))),
   ])}
   active="counties"
 >

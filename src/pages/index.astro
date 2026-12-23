@@ -4,10 +4,14 @@ import { SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "../components/ClassPicker.astro";
 import StateTiles from "../components/StateTiles.astro";
 import Icon from "../components/Icon.astro";
+import { counties } from "../lib/data.mjs";
 import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
-import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
+import { countyHref } from "../lib/paths.mjs";
+import { slugify } from "../lib/rules.mjs";
+import { crumbList, jsonLd, ORG_ID, webPage } from "../lib/schema.mjs";
 
 const totals = verifiedTotals();
+const countyRows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
 const title = "Can I ride here? Wisconsin e-bike rules | US eBike Database";
 const description = "Look up Class 1, 2, and 3 e-bike rules for every Wisconsin county, with the citation, the source, and the date each rule was last checked.";
 const url = new URL("/", Astro.site).href;
@@ -19,6 +23,7 @@ const graph = [
     name: "US eBike Database",
     url,
     description,
+    publisher: { "@id": ORG_ID },
   },
 ];
 ---
@@ -58,6 +63,16 @@ const graph = [
     <h2>State law is the baseline</h2>
     <p>Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} Wisconsin counties are verified.</p>
     <p><a class="btn" href="/wi/">See the map</a> <a class="btn ghost" href="/wi/state-law/">State and DNR rules</a></p>
+  </section>
+  <section class="home-counties" aria-labelledby="home-counties-heading">
+    <h2 id="home-counties-heading">Wisconsin counties</h2>
+    <ul>
+      {countyRows.map((county) => (
+        <li>
+          <a href={countyHref(slugify(county.county_name))}>{county.county_name}</a>
+        </li>
+      ))}
+    </ul>
   </section>
   <noscript><p>JavaScript is off. The map lists every county.</p></noscript>
 </Base>
