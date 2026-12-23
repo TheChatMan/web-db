@@ -80,7 +80,7 @@ const mapData = await readJson("county-paths.json");
 
 const snapshots = [
   ["counties.json", counties, 72, "458a4a6fef3f6bdbc1c75c0cc6de9e4112001ac34b901f4e2312d6088786f392"],
-  ["rules.json", rules, 229, "d88335d7c7b00429f5c46939fda500dec6d822e811cc0a9b02fdb7599077b6ae"],
+  ["rules.json", rules, 231, "e56b39a50e0bbf1fac72437d05a1825748b0b3637907333b81a62aedf52ee2b3"],
   ["sources.json", sources, 196, "1582de1816565bbb6692ee139b2b2a83e4dae77e53d0cbaf0d77bf6637ebdace"],
   ["changelog.json", changelog, 114, "b97b3aac0254726854a507bb9e72c2d3467b240a9e183b96f13963d9a40da8de"],
 ];

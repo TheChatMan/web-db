@@ -3434,5 +3434,35 @@
     "source_url": "https://www.co.calumet.wi.us/DocumentCenter/View/9723/Code-of-Ordinances",
     "effective_date": "",
     "last_verified_date": "2026-12-06"
+  },
+  {
+    "rule_id": "WFB-001",
+    "jurisdiction_level": "Municipality",
+    "jurisdiction_name": "Village of Whitefish Bay",
+    "county": "Milwaukee",
+    "applies_to": "Class 1, Class 2, Class 3 e-bikes",
+    "location_type": "sidewalks",
+    "rule_summary": "Ord. 1933, passed and adopted Dec 7, 2026, repeals and recreates s. 6-34. s. 6-34(C)(2): \"No person may operate a bicycle, electric bicycle, or electric scooter on any sidewalk in Whitefish Bay\" except children 12 and under on non-electric bicycles. s. 6-34(C)(1): e-bikes and e-scooters are regulated like human-powered bicycles except as otherwise specified. Police may impound an e-bike operated in violation when necessary for public safety (s. 6-34(E)(2)). Effective \"from and after its passage and posting\"; posting date not shown on the signed ordinance.",
+    "allowed": "No (sidewalks)",
+    "conditions": "Sidewalk ban applies to e-bikes at any age. Exception is only for non-electric bicycles ridden by children 12 and under.",
+    "citation": "Village of Whitefish Bay Ord. 1933, s. 6-34(C)(1)-(2), s. 6-34(E)(2), Section Five",
+    "source_url": "https://www.wfbvillage.gov/DocumentCenter/View/3589/Ordinance-No-1933-Bicycles-and-e-bikes",
+    "effective_date": "On passage and posting (passed 2026-12-07; posting date not shown)",
+    "last_verified_date": "2026-12-21"
+  },
+  {
+    "rule_id": "CWK-001",
+    "jurisdiction_level": "Municipality",
+    "jurisdiction_name": "City of Waukesha",
+    "county": "Waukesha",
+    "applies_to": "Electric bicycles (state classes); powered vehicles",
+    "location_type": "streets, sidewalks, trails",
+    "rule_summary": "Ord. 2026-13, passed Dec 1, 2026, published 12/14/2026, effective the day after publication. s. 7.051: a resident may not operate an electric bicycle on a public right-of-way unless it is registered with the Police Department and bears a current city license sticker. s. 7.052(1): powered vehicles, including e-bikes, are prohibited on public sidewalks and pedestrian ways, except e-bikes may use trails and paths expressly intended for bicycles, and children 12 and under may ride e-bikes on sidewalks at up to 5 mph. s. 7.054(5): riders under 18 must wear a CPSC-certified bicycle helmet. s. 7.052(3): powered bicycles outside Class 1-3 are prohibited on streets unless registered and licensed by the state DOT and operated by a licensed driver. Not a Waukesha County rule.",
+    "allowed": "Conditional",
+    "conditions": "Resident registration and license sticker; sidewalk ban with child and signed-trail exceptions; helmet under 18",
+    "citation": "City of Waukesha Ord. 2026-13, ss. 7.050-7.058",
+    "source_url": "https://www.waukesha-wi.gov/Document_Center/Government/Clerk-Treasurer/Recently%20Passed%20Ordinances/2026/Ord.%202026-13%20Regarding%20Bicylces,%20Electric%20Bicycles,%20Scooters,%20Electric%20Scooters,%20and%20Similar%20Vehicles.pdf",
+    "effective_date": "2026-12-15 (day after publication dated 12/14/2026)",
+    "last_verified_date": "2026-12-21"
   }
 ]
