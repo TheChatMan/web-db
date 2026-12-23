@@ -17,12 +17,12 @@ function classes(name) {
   return countyModel(county).classes;
 }
 
-test("Milwaukee headlines follow the Whitefish Bay sidewalk ban", () => {
+test("Milwaukee headlines ignore out-of-class rows", () => {
   for (const banner of classes("Milwaukee County")) {
-    assert.equal(banner.headline, "No");
-    assert.equal(banner.key, "no");
+    assert.equal(banner.headline, "Yes, with limits");
+    assert.notEqual(banner.key, "no");
     assert.match(banner.line, /conditional on trails and parks/);
-    assert.match(banner.line, /not allowed on other local places/);
+    assert.doesNotMatch(banner.line, /not allowed/);
   }
 });
 
@@ -36,13 +36,13 @@ test("Brown class 2 does not treat every trail as default state law", () => {
   assert.match(two.line, /default state law covers/);
 });
 
-test("Waukesha classes 2 and 3 are Mixed with the city ordinance", () => {
+test("Waukesha classes 2 and 3 stay No", () => {
   const [one, two, three] = classes("Waukesha County");
   assert.equal(one.headline, "Yes, with limits");
-  assert.equal(two.headline, "Mixed");
-  assert.equal(two.key, "cond");
-  assert.equal(three.headline, "Mixed");
-  assert.equal(three.key, "cond");
+  assert.equal(two.headline, "No");
+  assert.equal(two.key, "no");
+  assert.equal(three.headline, "No");
+  assert.equal(three.key, "no");
 });
 
 test("St. Croix class 3 is No", () => {
