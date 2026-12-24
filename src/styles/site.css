@@ -592,6 +592,17 @@ main {
   margin: 0 auto;
 }
 
+.county-browse {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.county-browse .go {
+  width: 100%;
+  min-height: 44px;
+}
+
 .home-counties h2,
 .live-states h2 {
   margin: 0 0 10px;
@@ -626,6 +637,15 @@ main {
   .live-states ul,
   .us-map-live {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .county-browse {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+
+  .county-browse .go {
+    width: auto;
   }
 }
 

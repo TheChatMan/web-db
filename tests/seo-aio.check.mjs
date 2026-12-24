@@ -152,6 +152,15 @@ test("homepage copy stays compact at multi-state scale", () => {
   assert.doesNotMatch(home, /state and \{state\.agency_label\} rules/);
   assert.doesNotMatch(home, /are verified\./);
   assert.match(home, /id="browse-states"/);
+  assert.match(home, /id="live-states"/);
+  assert.match(home, /Browse live states/);
+  assert.match(home, /id="counties"/);
+  assert.match(home, /Browse counties by state/);
+  assert.match(home, /id="browse-counties-state"/);
+  assert.match(home, /Open state counties/);
+  assert.doesNotMatch(home, /extraLive/);
+  assert.doesNotMatch(home, /counties-\$\{state\.code\}/);
+  assert.doesNotMatch(home, /Browse all \$\{/);
   assert.match(home, /href="\/progress\/"/);
   assert.match(layout, /\/map\//);
   assert.match(layout, /\/#browse-states/);

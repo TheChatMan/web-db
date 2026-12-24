@@ -4,8 +4,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { readFileSync } from "node:fs";
 import { countyMatrix } from "../src/components/county-matrix.mjs";
 import { DISCLAIMER as disclaimer } from "../src/lib/copy.mjs";
-import { rules as ruleRows } from "../src/lib/data.mjs";
+import { rules as ruleRows, stateData } from "../src/lib/data.mjs";
 import { pageModel, slugify } from "../src/lib/rules.mjs";
+import { liveStates, unitPlural } from "../src/lib/states.mjs";
 
 const counties = JSON.parse(readFileSync(new URL("../data/states/wi/counties.json", import.meta.url), "utf8"));
 const pending = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
@@ -858,6 +859,11 @@ test("homepage stays compact and mobile Map and Counties leave the top of /", as
   await expect(page).toHaveURL(/\/#browse-states$/);
   await expect(page.locator("#browse-states")).toBeInViewport();
   await expect(page.getByRole("heading", { name: "Live states" })).toBeInViewport();
+  await expect(page.locator("section.home-counties")).toHaveCount(1);
+  await expect(page.locator("#counties")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Browse counties by state" })).toBeVisible();
+  await expect(page.locator("#browse-counties-state")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Open state counties" })).toBeVisible();
   const browseAfter = await page.locator("#browse-states").evaluate((el) => el.getBoundingClientRect().top);
   expect(browseAfter).toBeLessThan(browseBefore);
   expect(browseAfter).toBeLessThan(200);
@@ -1966,23 +1972,68 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await expectClean(page);
 });
 
+test("homepage stays compact with one county browse dropdown", async ({ page }) => {
+  const live = liveStates();
+  for (const [width, height] of [[390, 844], [1280, 900]]) {
+    await page.setViewportSize({ width, height });
+    await page.goto("/");
+    await expect(page.locator("#browse-states")).toHaveCount(1);
+    await expect(page.locator("section.home-counties")).toHaveCount(1);
+    await expect(page.locator("#live-states-directory")).toBeVisible();
+    expect(await page.locator("#live-states-directory").evaluate((el) => el.open)).toBe(false);
+    await expect(page.locator("#county-directory")).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Browse counties by state" })).toBeVisible();
+    const select = page.locator("#browse-counties-state");
+    await expect(select).toBeVisible();
+    await expect(select.locator("option")).toHaveCount(live.length + 1);
+    await expect(select.locator("option", { hasText: "Wisconsin (72 counties)" })).toHaveCount(1);
+    await expect(select.locator("option", { hasText: "Alaska (30 boroughs)" })).toHaveCount(1);
+    const homeHtml = await page.content();
+    expect(homeHtml).not.toContain('href="/wi/waukesha/"');
+    expect(homeHtml).not.toContain("Browse all 72 Wisconsin counties");
+    for (const state of live) {
+      expect(homeHtml).toContain(`href="/${state.code}/"`);
+      const count = stateData(state.code).counties.length;
+      expect(homeHtml).toContain(`${state.name} (${count} ${unitPlural(state.jurisdiction_unit, true)})`);
+    }
+    const pageHeight = await page.evaluate(() => document.documentElement.scrollHeight);
+    expect(pageHeight).toBeLessThan(2800);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(overflow).toBeLessThanOrEqual(1);
+  }
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ }).click();
+  await expect(page).toHaveURL(/\/#browse-states$/);
+  await expect(page.locator("#browse-states")).toBeInViewport();
+  await expect(page.locator("#browse-counties-state")).toBeInViewport();
+  await expectClean(page);
+
+  await page.locator("#browse-counties-state").selectOption("/wi/#counties");
+  await expect(page).toHaveURL(/\/wi\/#counties$/);
+  await expect(page.locator("#counties")).toBeVisible();
+  await expect(page.locator("#county-directory")).toBeVisible();
+  expect(await page.locator("#county-directory").evaluate((el) => el.open)).toBe(true);
+
+  await page.goto("/");
+  await page.locator("#browse-counties-state").evaluate((el) => {
+    el.value = "/ak/#counties";
+  });
+  await page.getByRole("button", { name: "Open state counties" }).click();
+  await expect(page).toHaveURL(/\/ak\/#counties$/);
+  await expect(page.getByText("Browse all 30 Alaska boroughs")).toBeVisible();
+});
+
 test("A-Z county directory stays collapsed and keeps every county link in the HTML", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
-  const homeDir = page.locator("#county-directory");
-  await expect(homeDir).toBeVisible();
-  expect(await homeDir.evaluate((el) => el.open)).toBe(false);
   await expect(page.locator("#live-states-directory")).toBeVisible();
   expect(await page.locator("#live-states-directory").evaluate((el) => el.open)).toBe(false);
+  await expect(page.locator("#county-directory")).toHaveCount(0);
   const homeHtml = await page.content();
-  for (const county of counties) {
-    expect(homeHtml).toContain(`href="/wi/${slugify(county.county_name)}/"`);
-  }
-  await homeDir.locator("summary").click();
-  expect(await homeDir.evaluate((el) => el.open)).toBe(true);
-  await expect(homeDir.getByRole("link", { name: "Waukesha County" })).toBeVisible();
-  await homeDir.getByRole("link", { name: "W", exact: true }).click();
-  await expect(page.locator("#county-directory-letter-W")).toBeVisible();
+  expect(homeHtml).toContain('href="/wi/"');
+  expect(homeHtml).toContain('href="/ak/"');
   await expectClean(page);
 
   await page.goto("/wi/");
@@ -1994,7 +2045,19 @@ test("A-Z county directory stays collapsed and keeps every county link in the HT
   }
   await mapDir.locator("summary").click();
   await expect(mapDir.getByRole("link", { name: /Waukesha County/ })).toBeVisible();
+  await mapDir.getByRole("link", { name: "W", exact: true }).click();
+  await expect(page.locator("#county-directory-letter-W")).toBeVisible();
   await expectClean(page);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   expect(overflow).toBeLessThanOrEqual(1);
+
+  await page.goto("/ak/");
+  const akDir = page.locator("#county-directory");
+  expect(await akDir.evaluate((el) => el.open)).toBe(false);
+  await expect(page.getByText("Browse all 30 Alaska boroughs")).toBeVisible();
+  const akHtml = await page.content();
+  for (const county of stateData("ak").counties) {
+    expect(akHtml).toContain(`href="/ak/${slugify(county.county_name, "Borough")}/"`);
+  }
+  await expectClean(page);
 });
