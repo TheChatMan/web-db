@@ -1,0 +1,60 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 39,
+      "sha256": "78a4eabb7426828e72045bd44f4e4668a12842cd851a09269ede9034a06e5362"
+    },
+    "rules.json": {
+      "rows": 30,
+      "sha256": "d6d64ad34bf2d47e5439a0ed6cb850ee497ab2b5908fa0a27ef0d4f92f0d17f1"
+    },
+    "sources.json": {
+      "rows": 28,
+      "sha256": "3f235d5a6a0c3d2d92b2103900cbe42adf3f4c9044306038d276a148482979f5"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "ab736852d02b11b78bb0a1c24b7c2b9960d16ec56c5ef5360c702c69a035f717"
+    }
+  },
+  "verified": 4,
+  "pending": [
+    "Adams",
+    "Asotin",
+    "Benton",
+    "Chelan",
+    "Clallam",
+    "Clark",
+    "Columbia",
+    "Cowlitz",
+    "Douglas",
+    "Ferry",
+    "Franklin",
+    "Garfield",
+    "Grant",
+    "Grays Harbor",
+    "Island",
+    "Jefferson",
+    "Kitsap",
+    "Kittitas",
+    "Klickitat",
+    "Lewis",
+    "Lincoln",
+    "Mason",
+    "Okanogan",
+    "Pacific",
+    "Pend Oreille",
+    "San Juan",
+    "Skagit",
+    "Skamania",
+    "Stevens",
+    "Thurston",
+    "Wahkiakum",
+    "Walla Walla",
+    "Whatcom",
+    "Whitman",
+    "Yakima"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

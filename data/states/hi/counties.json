@@ -1,0 +1,47 @@
+[
+ {
+  "county_name": "Hawaii County",
+  "fips_code": "15001",
+  "county_seat": "Hilo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.vrl.hawaiicounty.gov/other-services/bicycle-registration",
+  "ordinance_host": "Pending county ordinance lookup (Hawaii County Vehicle Registration bicycle registration page restates the state registration fees only)"
+ },
+ {
+  "county_name": "Honolulu County",
+  "fips_code": "15003",
+  "county_seat": "Honolulu",
+  "county_website_url": "https://www.honolulu.gov/",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://hnldoc.ehawaii.gov/hnldoc/document-download?id=28916",
+  "ordinance_host": "City and County of Honolulu Ordinance 26-21 (Bill 41 (2026), CD1, FD1), Revised Ordinances of Honolulu Chapter 15"
+ },
+ {
+  "county_name": "Kalawao County",
+  "fips_code": "15005",
+  "county_seat": "Kalaupapa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://hidot.hawaii.gov/administration/new-law-enacted-to-improve-electric-bicycle-safety/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kauai County",
+  "fips_code": "15007",
+  "county_seat": "Lihue",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/42674541",
+  "ordinance_host": "Kauai County Code 1987 Section 16-16.8 (Ordinance No. 1183, November 12, 2025), published on eCode360"
+ },
+ {
+  "county_name": "Maui County",
+  "fips_code": "15009",
+  "county_seat": "Wailuku",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mauicounty.legistar.com/View.ashx?M=F&ID=15093029&GUID=76AE4589-0B13-4E5A-AE2D-6925BDE7BDED&G=E71DEF67-B5BD-48E0-B187-94BEDF37B05F",
+  "ordinance_host": "Pending county ordinance lookup (Bill 16 (2026) on low-speed electric bicycles showed status Agenda Ready in committee, no final action found)"
+ }
+]

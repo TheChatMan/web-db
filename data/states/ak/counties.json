@@ -1,0 +1,272 @@
+[
+ {
+  "county_name": "Aleutians East Borough",
+  "fips_code": "02013",
+  "county_seat": "Sand Point",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Aleutians West Census Area",
+  "fips_code": "02016",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Anchorage Municipality",
+  "fips_code": "02020",
+  "county_seat": "Anchorage",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/49349446",
+  "ordinance_host": "Anchorage Municipal Code 9.04.010 and 9.38 (eCode360), as amended by AO 2024-51(S), 7-30-2024"
+ },
+ {
+  "county_name": "Bethel Census Area",
+  "fips_code": "02050",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Bristol Bay Borough",
+  "fips_code": "02060",
+  "county_seat": "Naknek",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Chugach Census Area",
+  "fips_code": "02063",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Copper River Census Area",
+  "fips_code": "02066",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Denali Borough",
+  "fips_code": "02068",
+  "county_seat": "Healy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Dillingham Census Area",
+  "fips_code": "02070",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Fairbanks North Star Borough",
+  "fips_code": "02090",
+  "county_seat": "Fairbanks",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Haines Borough",
+  "fips_code": "02100",
+  "county_seat": "Haines",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Hoonah-Angoon Census Area",
+  "fips_code": "02105",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Juneau City and Borough",
+  "fips_code": "02110",
+  "county_seat": "Juneau",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://juneau.org/index.php?gf-download=2026%2F12%2FOrd2026-45am-E-motos-citywide.pdf&form-id=22&field-id=11&entry-id=128424&hash=7b16cd732b166269826c1485a5df64bc90dc2988d893a95b74107c87ca52efd4",
+  "ordinance_host": "City and Borough of Juneau Ordinance Serial No. 2026-45(am), adopted November 16, 2026"
+ },
+ {
+  "county_name": "Kenai Peninsula Borough",
+  "fips_code": "02122",
+  "county_seat": "Soldotna",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Ketchikan Gateway Borough",
+  "fips_code": "02130",
+  "county_seat": "Ketchikan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Kodiak Island Borough",
+  "fips_code": "02150",
+  "county_seat": "Kodiak",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Kusilvak Census Area",
+  "fips_code": "02158",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Lake and Peninsula Borough",
+  "fips_code": "02164",
+  "county_seat": "King Salmon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Matanuska-Susitna Borough",
+  "fips_code": "02170",
+  "county_seat": "Palmer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Nome Census Area",
+  "fips_code": "02180",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "North Slope Borough",
+  "fips_code": "02185",
+  "county_seat": "Utqiagvik",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Northwest Arctic Borough",
+  "fips_code": "02188",
+  "county_seat": "Kotzebue",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Petersburg Borough",
+  "fips_code": "02195",
+  "county_seat": "Petersburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Prince of Wales-Hyder Census Area",
+  "fips_code": "02198",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Sitka City and Borough",
+  "fips_code": "02220",
+  "county_seat": "Sitka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Skagway Municipality",
+  "fips_code": "02230",
+  "county_seat": "Skagway",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Southeast Fairbanks Census Area",
+  "fips_code": "02240",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Wrangell City and Borough",
+  "fips_code": "02275",
+  "county_seat": "Wrangell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Yakutat City and Borough",
+  "fips_code": "02282",
+  "county_seat": "Yakutat",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ },
+ {
+  "county_name": "Yukon-Koyukuk Census Area",
+  "fips_code": "02290",
+  "county_seat": "None (census area, unorganized borough)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.90.990&secEnd=28.90.990",
+  "ordinance_host": "Pending borough or census area ordinance lookup"
+ }
+]

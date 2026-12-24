@@ -1,0 +1,160 @@
+[
+ {
+  "trail_id": "TRL-CA-001",
+  "name": "American River Parkway Trail",
+  "aliases": [
+   "Jedediah Smith Memorial Trail"
+  ],
+  "manager": "Sacramento County Regional Parks",
+  "counties": [
+   "Sacramento"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Sacramento County states Class 3 e-bikes are not permitted in Regional Parks facilities, including the American River Parkway and Dry Creek Parkway trails. A 2026 enforcement release says Class 3 e-bikes are prohibited on the American River Parkway Trail and all trail users must comply with the posted 15 mph speed limit.",
+  "quote": "Class 3 e-bikes are prohibited on the American River Parkway Trail",
+  "source_url": "https://www.saccounty.gov/content/saccounty/us/en/articles/2026-articles/park-rangers-conduct-targeted-e-bike-enforcement-operation-on-am.html",
+  "source_label": "Sacramento County, Park Rangers Conduct Targeted E-Bike Enforcement Operation on American River Parkway",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CA-CO-005",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-CA-002",
+  "name": "Monterey Bay Coastal Recreation Trail",
+  "aliases": [
+   "Monterey Recreation Trail"
+  ],
+  "manager": "City of Monterey (city portion)",
+  "counties": [
+   "Monterey"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The City of Monterey states all classes of electric bicycles as defined by CVC 312.5 are permitted on all Class I multiuse paths such as the Monterey Recreation Trail, and that this change allowing Class 3 bikes went into effect January 1, 2024 with AB 1909. Motorized bicycles, mopeds and motorized scooters are still not permitted. The trail passes through several jurisdictions.",
+  "quote": "All Classes of Electric Bicycles, as defined by California Vehicle Code Section 312.5, are permitted on all Class I Multiuse Paths such as the Monterey Recreation Trail.",
+  "source_url": "https://monterey.org/your_city_hall/departments/parks_and_recreation/parks/monterey_bay_coastal_rec_trail.php",
+  "source_label": "City of Monterey, Monterey Bay Coastal Rec Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-CA-003",
+  "name": "Golden Gate Bridge sidewalks",
+  "aliases": [
+   "Golden Gate Bridge bike route"
+  ],
+  "manager": "Golden Gate Bridge, Highway and Transportation District",
+  "counties": [
+   "San Francisco",
+   "Marin"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The Golden Gate Bridge District states all classes of eBikes are allowed on the Bridge and expected to adhere to rules for cyclists, including a 15 mph bicycle speed limit on Bridge sidewalks and 5 mph around the towers.",
+  "quote": "All classes of eBikes are allowed on the Bridge and expected to adhere to rules for cyclists.",
+  "source_url": "https://www.goldengate.org/bikes-ggb/",
+  "source_label": "Golden Gate Bridge District, Bikes and Pedestrians",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-CA-004",
+  "name": "Point Reyes National Seashore bike trails",
+  "aliases": [],
+  "manager": "Point Reyes National Seashore (NPS)",
+  "counties": [
+   "Marin"
+  ],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "Only Class 1 e-bikes are permitted where traditional bikes are allowed; Class 2 and Class 3 e-bikes are prohibited. Bicycles and Class 1 e-bikes are permitted only on listed trails.",
+  "quote": "Only class I e-bikes are permitted; class II and class III e-bikes are prohibited.",
+  "source_url": "https://www.nps.gov/pore/planyourvisit/biking.htm",
+  "source_label": "NPS Point Reyes National Seashore, Bicycle Riding",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CA-NPS-006",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-CA-005",
+  "name": "Golden Gate National Recreation Area designated e-bike routes",
+  "aliases": [
+   "Fort Baker Bay Trail",
+   "Crissy Field Promenade"
+  ],
+  "manager": "Golden Gate National Recreation Area (NPS)",
+  "counties": [
+   "Marin",
+   "San Francisco",
+   "San Mateo"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The GGNRA compendium designates routes where electric bicycles are allowed, including park roads open to motor vehicles and listed trails, and lists routes closed to e-bikes or open with restrictions. E-bike speed limit in developed areas is 15 mph.",
+  "quote": "The use of electric bicycles is allowed on the following routes and areas, which are also designated as open to bicycles under 36 CFR 4.30",
+  "source_url": "https://www.nps.gov/goga/learn/management/superintendents-compendium.htm",
+  "source_label": "NPS Golden Gate NRA, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CA-NPS-007",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-CA-006",
+  "name": "Marvin Braude Bike Trail",
+  "aliases": [
+   "The Strand",
+   "LA County Beach Bike Path"
+  ],
+  "manager": "Los Angeles County Beaches and Harbors; maintained mostly by LA County Public Works",
+  "counties": [
+   "Los Angeles"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Los Angeles County describes the Marvin Braude Bike Trail as a 22-mile paved bicycle path between Will Rogers State Beach and Torrance Beach. The county page does not state an e-bike rule, and no official e-bike rule for the trail was found in this pass.",
+  "quote": "",
+  "source_url": "https://beaches.lacounty.gov/la-county-beach-bike-path/",
+  "source_label": "LA County Beaches and Harbors, LA County Beach Bike Path",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-CA-007",
+  "name": "San Francisco Bay Trail",
+  "aliases": [
+   "Bay Trail"
+  ],
+  "manager": "Multiple local agencies; regional planning by the Metropolitan Transportation Commission",
+  "counties": [
+   "Alameda",
+   "Contra Costa",
+   "Marin",
+   "San Francisco",
+   "San Mateo",
+   "Santa Clara",
+   "Solano",
+   "Sonoma",
+   "Napa"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The East Bay Regional Park District lists the San Francisco Bay Regional Trail among paved trails where Class 2 e-bikes are permitted, and allows Class 1 e-bikes on trails where regular bikes are allowed. Other Bay Trail segments are managed by other agencies whose e-bike rules were not checked in this pass.",
+  "quote": "Class II electric bicycles (e-bikes) Permitted on paved trails:",
+  "source_url": "https://www.ebparks.org/recreation/biking",
+  "source_label": "East Bay Regional Park District, Biking (e-bikes)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CA-CO-001",
+  "supplements": []
+ }
+]

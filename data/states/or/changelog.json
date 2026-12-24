@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "OR-ST-001..007",
+  "change": "Initial entry of Oregon electric assisted bicycle law: ORS 801.258 class definitions as amended by 2024 HB 4103 (Oregon Laws 2024 chapter 12, effective January 1, 2025), ORS 807.020(15) age 16, ORS 814.405 status, ORS 814.410(1)(e) sidewalk ban, ORS 814.485 helmet rule. 2025 HB 3626 did not pass.",
+  "source": "oregonlegislature.gov; olis.oregonlegislature.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "OR-OPRD-001..006",
+  "change": "Initial entry of OPRD rules: OAR 736-010-0015 and 736-010-0026 (effective July 1, 2025), ocean shore OAR 736-021-0065 and 736-021-0060, OPRD e-bike page site limits, Historic Columbia River Highway State Trail, and Banks-Vernonia State Trail (FAQ text predates July 1, 2025 rules).",
+  "source": "secure.sos.state.or.us; stateparks.oregon.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "OR-NPS-001..004; OR-USFS-001..004; OR-BLM-001",
+  "change": "Initial entry of federal land rules. John Day Fossil Beds compendium page was in progress and is marked Unverified. Mt. Hood NF biking page had no e-bike statement; Rogue River-Siskiyou NF page had only general text.",
+  "source": "nps.gov; fs.usda.gov; blm.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "OR-CO-001; OR-MU-001..003",
+  "change": "Initial entry of the Hood River County Forestry Department e-bike policy and notices for Portland Parks and Recreation, Bend Park and Recreation District, and City of Bend.",
+  "source": "hoodrivercounty.gov; portland.gov; bendparksandrec.org; bendoregon.gov"
+ }
+]

@@ -44,7 +44,7 @@ function bannerRules(model, state) {
   return (model.local || []).filter((rule) => {
     if (rule.jurisdiction_level === "Municipality") return false;
     // Agency rows (parks, federal lands) stay off the county banner for states added after Illinois.
-    if ((state?.code === "mi" || state?.code === "mn" || state?.code === "in" || state?.code === "ia" || state?.code === "oh" || state?.code === "mo" || state?.code === "ne" || state?.code === "nd" || state?.code === "sd" || state?.code === "ks" || state?.code === "co" || state?.code === "ut" || state?.code === "az" || state?.code === "mt" || state?.code === "id" || state?.code === "wy" || state?.code === "nv" || state?.code === "nm") && rule.jurisdiction_level === "Agency") return false;
+    if ((state?.code === "mi" || state?.code === "mn" || state?.code === "in" || state?.code === "ia" || state?.code === "oh" || state?.code === "mo" || state?.code === "ne" || state?.code === "nd" || state?.code === "sd" || state?.code === "ks" || state?.code === "co" || state?.code === "ut" || state?.code === "az" || state?.code === "mt" || state?.code === "id" || state?.code === "wy" || state?.code === "nv" || state?.code === "nm" || state?.code === "wa" || state?.code === "or" || state?.code === "ca" || state?.code === "ak" || state?.code === "hi") && rule.jurisdiction_level === "Agency") return false;
     return true;
   });
 }

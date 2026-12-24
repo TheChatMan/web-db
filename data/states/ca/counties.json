@@ -1,0 +1,524 @@
+[
+ {
+  "county_name": "Alameda County",
+  "fips_code": "06001",
+  "county_seat": "Oakland",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ebparks.org/recreation/biking",
+  "ordinance_host": "East Bay Regional Park District biking page (e-bike rules adopted September 2023, Ordinance 38 Section 409.8); regional park district covering Alameda and Contra Costa"
+ },
+ {
+  "county_name": "Alpine County",
+  "fips_code": "06003",
+  "county_seat": "Markleeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Amador County",
+  "fips_code": "06005",
+  "county_seat": "Jackson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Butte County",
+  "fips_code": "06007",
+  "county_seat": "Oroville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calaveras County",
+  "fips_code": "06009",
+  "county_seat": "San Andreas",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Colusa County",
+  "fips_code": "06011",
+  "county_seat": "Colusa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Contra Costa County",
+  "fips_code": "06013",
+  "county_seat": "Martinez",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ebparks.org/recreation/biking",
+  "ordinance_host": "East Bay Regional Park District biking page (e-bike rules adopted September 2023, Ordinance 38 Section 409.8); regional park district covering Alameda and Contra Costa"
+ },
+ {
+  "county_name": "Del Norte County",
+  "fips_code": "06015",
+  "county_seat": "Crescent City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "El Dorado County",
+  "fips_code": "06017",
+  "county_seat": "Placerville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fresno County",
+  "fips_code": "06019",
+  "county_seat": "Fresno",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Glenn County",
+  "fips_code": "06021",
+  "county_seat": "Willows",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Humboldt County",
+  "fips_code": "06023",
+  "county_seat": "Eureka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Imperial County",
+  "fips_code": "06025",
+  "county_seat": "El Centro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Inyo County",
+  "fips_code": "06027",
+  "county_seat": "Independence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kern County",
+  "fips_code": "06029",
+  "county_seat": "Bakersfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kings County",
+  "fips_code": "06031",
+  "county_seat": "Hanford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lake County",
+  "fips_code": "06033",
+  "county_seat": "Lakeport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lassen County",
+  "fips_code": "06035",
+  "county_seat": "Susanville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Los Angeles County",
+  "fips_code": "06037",
+  "county_seat": "Los Angeles",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madera County",
+  "fips_code": "06039",
+  "county_seat": "Madera",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marin County",
+  "fips_code": "06041",
+  "county_seat": "San Rafael",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.marincounty.gov/departments/executive/climate-and-sustainability/sustainability/electrify-marin/electric-transportation/micromobility/e-bike-laws-know",
+  "ordinance_host": "Marin County E-bike laws to know page (County-maintained pathways, Class 3 on bike paths, AB 1778 Class 2 pilot) and Marin County Parks rules (Open Space District lands)"
+ },
+ {
+  "county_name": "Mariposa County",
+  "fips_code": "06043",
+  "county_seat": "Mariposa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mendocino County",
+  "fips_code": "06045",
+  "county_seat": "Ukiah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Merced County",
+  "fips_code": "06047",
+  "county_seat": "Merced",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Modoc County",
+  "fips_code": "06049",
+  "county_seat": "Alturas",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mono County",
+  "fips_code": "06051",
+  "county_seat": "Bridgeport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monterey County",
+  "fips_code": "06053",
+  "county_seat": "Salinas",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16111/1403003/pdf",
+  "ordinance_host": "County of Monterey Ordinance No. 5441 amending Chapter 14.12 (electric bicycle use in County parks), adopted December 2025"
+ },
+ {
+  "county_name": "Napa County",
+  "fips_code": "06055",
+  "county_seat": "Napa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nevada County",
+  "fips_code": "06057",
+  "county_seat": "Nevada City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orange County",
+  "fips_code": "06059",
+  "county_seat": "Santa Ana",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ocparks.com/e-bikes",
+  "ordinance_host": "OC Parks e-bikes page (County regional bikeways and unpaved trails in regional and wilderness parks)"
+ },
+ {
+  "county_name": "Placer County",
+  "fips_code": "06061",
+  "county_seat": "Auburn",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Plumas County",
+  "fips_code": "06063",
+  "county_seat": "Quincy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Riverside County",
+  "fips_code": "06065",
+  "county_seat": "Riverside",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sacramento County",
+  "fips_code": "06067",
+  "county_seat": "Sacramento",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.saccounty.gov/content/saccounty/us/en/articles/2026-articles/back-to-school-season-brings-more-young-riders-to-local-trails-k.html",
+  "ordinance_host": "Sacramento County Regional Parks articles (Class 3 e-bikes not permitted in Regional Parks facilities, including American River Parkway and Dry Creek Parkway trails)"
+ },
+ {
+  "county_name": "San Benito County",
+  "fips_code": "06069",
+  "county_seat": "Hollister",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "San Bernardino County",
+  "fips_code": "06071",
+  "county_seat": "San Bernardino",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "San Diego County",
+  "fips_code": "06073",
+  "county_seat": "San Diego",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.sdparks.org/content/dam/sdparks/en/pdf/BrochuresMiscellaneous/E-Bike%20Fact%20Sheet%202025.pdf",
+  "ordinance_host": "County of San Diego Department of Parks and Recreation Electric Bike Fact Sheet (2025)"
+ },
+ {
+  "county_name": "San Francisco County",
+  "fips_code": "06075",
+  "county_seat": "San Francisco",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "San Joaquin County",
+  "fips_code": "06077",
+  "county_seat": "Stockton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "San Luis Obispo County",
+  "fips_code": "06079",
+  "county_seat": "San Luis Obispo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "San Mateo County",
+  "fips_code": "06081",
+  "county_seat": "Redwood City",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.openspace.org/where-to-go/what-to-do/biking",
+  "ordinance_host": "Midpeninsula Regional Open Space District biking page (e-bike rules for Midpen preserves in San Mateo and Santa Clara counties); San Mateo County Parks rules page does not state an e-bike rule"
+ },
+ {
+  "county_name": "Santa Barbara County",
+  "fips_code": "06083",
+  "county_seat": "Santa Barbara",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Santa Clara County",
+  "fips_code": "06085",
+  "county_seat": "San Jose",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://parks.santaclaracounty.gov/things-do/hike-and-ride/bike-county-parks",
+  "ordinance_host": "Santa Clara County Parks, Bike in County parks (e-bike rules chart: Class 1 and 2 allowed, Class 3 prohibited)"
+ },
+ {
+  "county_name": "Santa Cruz County",
+  "fips_code": "06087",
+  "county_seat": "Santa Cruz",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shasta County",
+  "fips_code": "06089",
+  "county_seat": "Redding",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sierra County",
+  "fips_code": "06091",
+  "county_seat": "Downieville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Siskiyou County",
+  "fips_code": "06093",
+  "county_seat": "Yreka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Solano County",
+  "fips_code": "06095",
+  "county_seat": "Fairfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sonoma County",
+  "fips_code": "06097",
+  "county_seat": "Santa Rosa",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://parks.sonomacounty.ca.gov/play/biking",
+  "ordinance_host": "Sonoma County Regional Parks biking page (Class 1 e-bikes allowed wherever conventional bicycles are allowed unless posted)"
+ },
+ {
+  "county_name": "Stanislaus County",
+  "fips_code": "06099",
+  "county_seat": "Modesto",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sutter County",
+  "fips_code": "06101",
+  "county_seat": "Yuba City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tehama County",
+  "fips_code": "06103",
+  "county_seat": "Red Bluff",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Trinity County",
+  "fips_code": "06105",
+  "county_seat": "Weaverville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tulare County",
+  "fips_code": "06107",
+  "county_seat": "Visalia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tuolumne County",
+  "fips_code": "06109",
+  "county_seat": "Sonora",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ventura County",
+  "fips_code": "06111",
+  "county_seat": "Ventura",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yolo County",
+  "fips_code": "06113",
+  "county_seat": "Woodland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yuba County",
+  "fips_code": "06115",
+  "county_seat": "Marysville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

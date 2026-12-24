@@ -1,0 +1,128 @@
+[
+  {
+    "trail_id": "TRL-WA-001",
+    "name": "Palouse to Cascades State Park Trail",
+    "aliases": [
+      "John Wayne Pioneer Trail"
+    ],
+    "manager": "Washington State Parks and Recreation Commission",
+    "counties": [],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Listed by Washington State Parks among long-distance trails where Class 1 and Class 3 pedal-assist e-bikes are allowed. Class 2 is not listed. The State Parks trail pages did not name e-bikes; counties left empty because the info sheet does not name counties.",
+    "quote": "Class 1 and Class 3 pedal-assist e-bikes are allowed on State Park non-motorized long-distance trails.",
+    "source_url": "https://parks.wa.gov/sites/default/files/2024-02/WA%20State%20Parks%20E-bike%20Info%20Sheet%20(1).pdf",
+    "source_label": "Washington State Parks E-bike Information Sheet",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "WA-SP-002"
+  },
+  {
+    "trail_id": "TRL-WA-002",
+    "name": "Spokane River Centennial State Park Trail",
+    "aliases": [
+      "Centennial Trail (Spokane)"
+    ],
+    "manager": "Washington State Parks and Recreation Commission",
+    "counties": [
+      "Spokane"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "State Parks lists it among long-distance trails where Class 1 and Class 3 pedal-assist e-bikes are allowed. Spokane County Parks prohibits Class 2 on county parks but allows Class 1 and 3 pedal assist where approved. Managers differ, so riders should follow the signs of the managing agency on each segment.",
+    "quote": "Spokane River Centennial State Park Trail (37-mile trail in Spokane)",
+    "source_url": "https://parks.wa.gov/sites/default/files/2024-02/WA%20State%20Parks%20E-bike%20Info%20Sheet%20(1).pdf",
+    "source_label": "Washington State Parks E-bike Information Sheet",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "WA-SP-002"
+  },
+  {
+    "trail_id": "TRL-WA-003",
+    "name": "Burke-Gilman Trail",
+    "aliases": [
+      "Burke Gilman"
+    ],
+    "manager": "City of Seattle (Seattle Parks and Recreation) and King County Parks",
+    "counties": [
+      "King"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "King County Code 7.12.315 allows Class 1 and 2 e-bikes and prohibits Class 3 on trails and pathways in park areas. Seattle Parks multi-use trail policy allows micro-mobility devices with motors of 750 W or less limited to 20 mph assistance. Neither allows Class 3.",
+    "quote": "A person shall not operate a Class 3 electric-assisted bicycle on any trails or pathways within park areas.",
+    "source_url": "https://aqua.kingcounty.gov/council/clerk/code/10_Title_7.htm",
+    "source_label": "King County Code 7.12.315",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "WA-CO-001",
+    "supplements": [
+      {
+        "quote": "Micro-mobility devices are allowed on multi-use trails under the following considerations: (a) they have electric motors that are 750 watts or less and have a motor governor that limits electric assistance at or below 20 miles per hour",
+        "source_url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/PoliciesPlanning/Multi-Use%20Trail%20Policy.pdf",
+        "source_label": "Seattle Parks and Recreation Policy 7.11.3"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-WA-004",
+    "name": "Centennial Trail (Snohomish County)",
+    "aliases": [
+      "Centennial Regional Trail"
+    ],
+    "manager": "Snohomish County Parks",
+    "counties": [
+      "Snohomish"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Snohomish County Parks allows Class 1 and Class 2 e-bikes on the Centennial Regional Trail shared-use path; Class 3 is not permitted on a shared-use path.",
+    "quote": "Class 1 and Class 2 electric-assist bicycles can operate on a shared-use regional trail path (Centennial Regional Trail, Interurban Regional Trail, and Whitehorse Regional Trail or any part of a highway designated for the use of bicycles.",
+    "source_url": "https://www.snohomishcountywa.gov/1263",
+    "source_label": "Snohomish County Parks Rules, Policies, and Regulations",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "WA-CO-003"
+  },
+  {
+    "trail_id": "TRL-WA-005",
+    "name": "Olympic Discovery Trail",
+    "aliases": [
+      "ODT"
+    ],
+    "manager": "Multi-jurisdictional (Clallam County, Jefferson County, cities)",
+    "counties": [
+      "Clallam",
+      "Jefferson"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "The Olympic Discovery Trail steward site says no motorized vehicles are allowed aside from electric assisted bikes and wheelchairs. No class is named, and no county-level e-bike rule was verified for Clallam or Jefferson County. Clallam County Code 23.03.170 prohibits motorized vehicles on ODT portions off county road shoulders but does not name e-bikes.",
+    "quote": "No motorized vehicles, aside from electric assisted bikes and wheelchairs.",
+    "source_url": "https://olympicdiscoverytrail.org/explore/trail-etiquette/",
+    "source_label": "Olympic Discovery Trail, Trail Etiquette",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-WA-006",
+    "name": "Spruce Railroad Trail",
+    "aliases": [
+      "Olympic Discovery Trail Spruce Railroad section"
+    ],
+    "manager": "National Park Service (Olympic National Park)",
+    "counties": [
+      "Clallam"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Olympic National Park allows pedal-assist e-bikes on the Spruce Railroad Trail but prohibits Class 3 e-bikes there.",
+    "quote": "Class 3 e-bikes are prohibited from operating on the Spruce Railroad Trail.",
+    "source_url": "https://www.nps.gov/olym/learn/management/superintendent-s-compendium.htm",
+    "source_label": "Olympic National Park Superintendent's Compendium",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "WA-NPS-001"
+  }
+]

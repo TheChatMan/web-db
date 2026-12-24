@@ -5,10 +5,10 @@ export const PENDING_SHORT = ["Barron", "Iron", "Menominee", "Sawyer", "Trempeal
 export const GROUP_ORDER = ["State", "DNR", "Agency", "County", "Municipality", "Trail/Tribal"];
 export const ORDINANCE_FIELD = "code_of_ordinances_url (WSLL list, not individually verified)";
 
+const BOROUGH_SUFFIXES = [" City and Borough", " Census Area", " Municipality", " Borough"];
+
 export function slugify(countyName, unit = "County") {
-  const suffix = new RegExp(` ${unit}$`, "i");
-  return String(countyName || "")
-    .replace(suffix, "")
+  return shortName(countyName, unit)
     .toLowerCase()
     .replace(/['’.']/g, "")
     .replace(/[^a-z0-9]+/g, "-")
@@ -16,8 +16,15 @@ export function slugify(countyName, unit = "County") {
 }
 
 export function shortName(countyName, unit = "County") {
+  const name = String(countyName || "");
+  if (unit === "Borough") {
+    for (const suffix of BOROUGH_SUFFIXES) {
+      if (name.toLowerCase().endsWith(suffix.toLowerCase())) return name.slice(0, -suffix.length);
+    }
+    return name;
+  }
   const suffix = new RegExp(` ${unit}$`, "i");
-  return String(countyName || "").replace(suffix, "");
+  return name.replace(suffix, "");
 }
 
 export function isPendingStatus(status) {
