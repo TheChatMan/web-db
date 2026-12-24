@@ -1,5 +1,6 @@
 ---
 import AnswerBanner from "./AnswerBanner.astro";
+import CountySheet from "./CountySheet.astro";
 import { DISCLAIMER } from "../lib/copy.mjs";
 import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
@@ -70,6 +71,7 @@ const payload = {
   </h1>
   <VerifiedStamp pending={model.pending} date={verified} label="County last verified" />
 </div>
+<CountySheet view={view} />
 <p class="scope">Covers Wisconsin state law, DNR lands and county rules. A city or village ordinance may be in effect in parts of the county. Check local signs.</p>
 <p class="meta">{county.county_seat} is the county seat.</p>
 <div class="mobpick">
@@ -118,7 +120,7 @@ const payload = {
 </ul>
 <ShareActions payload={payload} />
 <TrailOverrides countyName={county.county_name} />
-<h2 class="sec">The rules, with sources</h2>
+<h2 class="sec" id="the-rules">The rules, with sources</h2>
 <div class="rules">
   {localGroups.map((group) => {
     const items = model.groups[group].filter(applies);

@@ -19,6 +19,7 @@
     "@playwright/test": "1.65.2",
     "@resvg/resvg-js": "2.6.2",
     "astro": "7.4.14",
+    "qrcode": "1.5.4",
     "satori": "0.64.3"
   }
 }
