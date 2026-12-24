@@ -1,0 +1,42 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 21,
+      "sha256": "f89cd3910148898eacd83efff1257a6abe4b8cc591a03562fa97e60e29caa048"
+    },
+    "rules.json": {
+      "rows": 19,
+      "sha256": "06abe94801178dd3ee375e66854d9b6b18c528dab811d263320753576c1fa55f"
+    },
+    "sources.json": {
+      "rows": 29,
+      "sha256": "73b5bcc72c5cf890cdf0116cc84c46c0eb56cb85c3eaece6c48d974ca679884b"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "83951d59beb8c27bc94743751066d36938469d68ba7138043e6c525c17ee81df"
+    }
+  },
+  "verified": 4,
+  "pending": [
+    "Atlantic",
+    "Burlington",
+    "Camden",
+    "Cape May",
+    "Cumberland",
+    "Essex",
+    "Gloucester",
+    "Hudson",
+    "Hunterdon",
+    "Mercer",
+    "Middlesex",
+    "Ocean",
+    "Passaic",
+    "Salem",
+    "Somerset",
+    "Sussex",
+    "Warren"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

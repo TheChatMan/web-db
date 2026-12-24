@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "PA-ST-001..007",
+  "change": "Initial entry of Pennsylvania pedalcycle with electric assist law: 75 Pa.C.S. section 102 (single definition: not more than 100 pounds, not more than 750 watts, not more than 20 mph on motor only; no three-class system), section 3501, section 3514 (operator 16 or older, Act 154 of 2014), section 3510 (helmet under 12), section 3508 (sidewalks), PennDOT PUB 944 (no license, registration or insurance). 2026 HB 2703 (three-class definition) remains in House Transportation; HB 1633 (scooters) passed the House and is in Senate Transportation.",
+  "source": "palegis.us; lowerpaxton-pa.gov (PennDOT PUB 944)"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "PA-DCNR-001; PA-PGC-001; PA-USFS-001; PA-NPS-001..003",
+  "change": "Initial entry of DCNR e-bike policy (revised January 7, 2026), Game Commission land regulations (no e-bike-specific text), Allegheny National Forest (e-bikes managed as motorized), NPS Delaware Water Gap NRA, Gettysburg NMP and Allegheny Portage Railroad NHS.",
+  "source": "pa.gov; pacodeandbulletin.gov; fs.usda.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "PA-CO-001..002; PA-MU-001; (counties)",
+  "change": "Montgomery County (Ordinance 25-2, August 14, 2025) and York County (Heritage Rail Trail Class 1 only) set to Verified on county-level park rules. Other 65 counties In progress. Doylestown Borough Ordinance 2026-12 recorded as a municipal notice in Bucks County, which stays In progress.",
+  "source": "montgomerycountypa.gov; yorkcountypa.gov; ecode360.com"
+ }
+]

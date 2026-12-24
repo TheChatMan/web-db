@@ -1,0 +1,88 @@
+[
+ {
+  "trail_id": "TRL-MA-001",
+  "name": "Cape Cod National Seashore bike trails (Nauset, Head of the Meadow, Province Lands)",
+  "aliases": [
+   "Nauset Bicycle Trail",
+   "Head of the Meadow Bike Trail",
+   "Province Lands Bike Trail"
+  ],
+  "manager": "National Park Service, Cape Cod National Seashore",
+  "counties": [
+   "Barnstable"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes with fully operable pedals and a motor of less than 750 watts are allowed where traditional bicycles are allowed, including the three seashore bike trails; riders using only motor power without pedaling are not permitted on bike trails. Barnstable County has no verified county-level e-bike rule.",
+  "quote": "are allowed where traditional bicycles are allowed in Cape Cod National Seashore",
+  "source_url": "https://www.nps.gov/caco/planyourvisit/biking-at-cape-cod-national-seashore.htm",
+  "source_label": "NPS Cape Cod National Seashore, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MA-NPS-001"
+ },
+ {
+  "trail_id": "TRL-MA-002",
+  "name": "Battle Road Trail",
+  "aliases": [
+   "Minute Man NHP Battle Road Trail"
+  ],
+  "manager": "National Park Service, Minute Man National Historical Park",
+  "counties": [
+   "Middlesex"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes are allowed where traditional bicycles are allowed, must utilize pedaling, and the bicycle speed limit on the trails is 10 mph. Middlesex County has no verified county-level e-bike rule.",
+  "quote": "The speed limit for bicycle on the above trails is 10mph.",
+  "source_url": "https://www.nps.gov/thingstodo/bike-the-battle-road-trail.htm",
+  "source_label": "NPS, Bike The Battle Road Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MA-NPS-002"
+ },
+ {
+  "trail_id": "TRL-MA-003",
+  "name": "DCR improved trails and rail trails (including Cape Cod Rail Trail, Norwottuck Rail Trail and Charles River paths)",
+  "aliases": [
+   "Cape Cod Rail Trail",
+   "Norwottuck Rail Trail"
+  ],
+  "manager": "Massachusetts Department of Conservation and Recreation",
+  "counties": [
+   "Barnstable",
+   "Hampshire",
+   "Suffolk",
+   "Middlesex"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Under 302 CMR 12.12, Class 1 electric bicycles are permitted on improved DCR trails of eight feet in width or greater; Class 2 and Class 3 electric bicycles are permitted only where vehicular traffic is permitted and in bicycle lanes on DCR roadways. DCR may prohibit bicycles and e-bikes in specific areas by posting. No county-level e-bike rule is verified in these counties.",
+  "quote": "on improved DCR trails of eight feet in width or greater;",
+  "source_url": "https://www.sec.state.ma.us/reg_pub/pdf/300/302012.pdf",
+  "source_label": "302 CMR 12.00 (Secretary of the Commonwealth PDF)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MA-DCR-001"
+ },
+ {
+  "trail_id": "TRL-MA-004",
+  "name": "Nantucket multi-use paths",
+  "aliases": [
+   "Nantucket side paths"
+  ],
+  "manager": "Town of Nantucket",
+  "counties": [
+   "Nantucket"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Town of Nantucket allows Class 1 and Class 2 e-bikes on its paths, requires helmets for everyone, sets a 20 mph path speed limit and prohibits Class 3 from side paths. This is a town rule; Nantucket County stays In progress.",
+  "quote": "Class 1 and Class 2 e-bikes are allowed on our paths.",
+  "source_url": "https://nantucket-ma.gov/3127/E-Bike-Stickers",
+  "source_label": "Town of Nantucket, e-Bikes",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MA-MU-003"
+ }
+]

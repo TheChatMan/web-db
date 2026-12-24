@@ -1,0 +1,198 @@
+[
+ {
+  "trail_id": "TRL-NY-001",
+  "name": "Empire State Trail",
+  "aliases": [
+   "EST"
+  ],
+  "manager": "Multiple owners, coordinated by New York State",
+  "counties": [
+   "Albany"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Empire State Trail safety page says Class I and Class II e-bikes are allowed on roads posted at 30 mph or less, but on off-road trails e-bikes are allowed only when approved by the state or local government entity that owns the trail. The trail is open dawn to dusk.",
+  "quote": "on off-road trails E-Bikes are allowed only when approved by the state or local government entity that owns the trail.",
+  "source_url": "https://empiretrail.ny.gov/trail-safety",
+  "source_label": "Empire State Trail, Trail Safety",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-ST-004"
+ },
+ {
+  "trail_id": "TRL-NY-002",
+  "name": "Albany-Hudson Electric Trail",
+  "aliases": [
+   "AHET"
+  ],
+  "manager": "Hudson River Valley Greenway",
+  "counties": [
+   "Columbia",
+   "Rensselaer"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Class 1 and Class 2 e-bikes are authorized on off-road sections of the AHET; Class 3 e-bikes and two-wheeled electric scooters are prohibited. Open dawn to dusk.",
+  "quote": "Class 3 E-Bikes and two-wheeled Electric Scooters (“E-Scooters”) are prohibited on the AHET trail.",
+  "source_url": "https://hudsongreenway.ny.gov/ahet-e-bikes-policy",
+  "source_label": "Hudson River Valley Greenway, AHET E-Bikes Policy",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-HRVG-001"
+ },
+ {
+  "trail_id": "TRL-NY-003",
+  "name": "Canalway Trail (Erie Canalway Trail)",
+  "aliases": [
+   "Erie Canalway Trail",
+   "Canalway Trail System"
+  ],
+  "manager": "New York State Canal Corporation",
+  "counties": [
+   "Albany"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Class 1 and 2 e-bikes with fully operative pedals are permitted on Canal Corporation trails; Class 3 e-bikes and e-scooters are prohibited; maximum trail speed 15 mph.",
+  "quote": "No Class 3 E-bikes (those that provide peddle assist propulsion beyond 20 MPH)",
+  "source_url": "https://www.canals.ny.gov/Recreation-and-Events/Cycling-and-Paddling",
+  "source_label": "NYS Canals, Trail Visits, Cycling & Paddling",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-CANAL-001"
+ },
+ {
+  "trail_id": "TRL-NY-004",
+  "name": "New York State Parks trails and boardwalks",
+  "aliases": [
+   "State park trails"
+  ],
+  "manager": "New York State Office of Parks, Recreation and Historic Preservation",
+  "counties": [
+   "Albany"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Under OPR-POL-032 (effective 06/04/2026), Class 1 and 2 e-bikes may use boardwalks and paved or improved trails at up to 15 mph; Class 1 only on unimproved natural surface trails; Class 3 prohibited at all OPRHP facilities. Applies to state park trails such as Walkway Over the Hudson State Historic Park unless a site posts otherwise.",
+  "quote": "Class 3 electric bicycles are strictly prohibited at all OPRHP facilities",
+  "source_url": "https://parks.ny.gov/sites/default/files/OPRHPPolicyBicyclesElectricAssist.pdf",
+  "source_label": "OPRHP Policy OPR-POL-032",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-OPR-001"
+ },
+ {
+  "trail_id": "TRL-NY-005",
+  "name": "Remsen-Lake Placid Travel Corridor",
+  "aliases": [
+   "Adirondack Rail Trail corridor"
+  ],
+  "manager": "New York State Department of Environmental Conservation",
+  "counties": [
+   "Oneida",
+   "Herkimer",
+   "Hamilton",
+   "Essex",
+   "Franklin"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DEC prohibits off-road e-bike use on Forest Preserve and state forest lands, with the exception of the Remsen-Lake Placid Travel Corridor where only class 1 e-bikes are allowed.",
+  "quote": "The exception is the Remsen-Lake Placid Travel Corridor where only class 1 E-bikes are allowed.",
+  "source_url": "https://dec.ny.gov/things-to-do/biking",
+  "source_label": "NYSDEC, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-DEC-001"
+ },
+ {
+  "trail_id": "TRL-NY-006",
+  "name": "Gateway National Recreation Area paths",
+  "aliases": [
+   "Jamaica Bay greenways"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Kings",
+   "Queens",
+   "Richmond"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Class 1 and Class 2 e-bikes are allowed on routes open to traditional bicycles throughout Gateway; bikes are not allowed in undeveloped areas such as beaches.",
+  "quote": "Class 1 and Class 2 E-bikes are also allowed on routes open to traditional bicycles throughout Gateway.",
+  "source_url": "https://www.nps.gov/gate/planyourvisit/bicycling.htm",
+  "source_label": "NPS Gateway NRA, Bicycling",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-NPS-001"
+ },
+ {
+  "trail_id": "TRL-NY-007",
+  "name": "Fire Island National Seashore routes",
+  "aliases": [
+   "Fire Island"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Suffolk"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes are allowed where traditional bicycles are allowed, including park roadways and ocean beaches; not on boardwalks, marina areas or the Otis Pike High Dune Wilderness; throttle-only movement prohibited except where public motor vehicles are allowed.",
+  "quote": "E-Bikes are allowed in Fire Island National Seashore where traditional bicycles are allowed.",
+  "source_url": "https://home.nps.gov/fiis/learn/management/upload/FIIS-Compendium-Update-9-10-26-Website-PDF.pdf",
+  "source_label": "NPS Fire Island NS, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-NPS-002"
+ },
+ {
+  "trail_id": "TRL-NY-008",
+  "name": "NYC park drives and greenways",
+  "aliases": [
+   "Hudson River Greenway (NYC sections)",
+   "Central Park drives",
+   "Prospect Park drives"
+  ],
+  "manager": "New York City Department of Parks and Recreation",
+  "counties": [
+   "Bronx",
+   "Kings",
+   "New York",
+   "Queens",
+   "Richmond"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "NYC Parks pilot allows e-bikes on park drives and greenways from June 20, 2023 through December 31, 2026 as posted. NYC DOT sets a 15 mph e-bike speed limit citywide.",
+  "quote": "During the pilot, e-bikes are allowed to be operated on New York City park drives and greenways.",
+  "source_url": "https://www.nyc.gov/parks/ebikes",
+  "source_label": "NYC Parks Electric Micromobility Pilot",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-CO-002"
+ },
+ {
+  "trail_id": "TRL-NY-009",
+  "name": "Westchester County Trailway and Bronx River Pathway",
+  "aliases": [
+   "North County Trailway",
+   "South County Trailway",
+   "Andrew P. O'Rourke Westchester County Trailway"
+  ],
+  "manager": "Westchester County Parks",
+  "counties": [
+   "Westchester"
+  ],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "Westchester County Parks lists both paved paths with \"No motorized vehicles/e-bikes.\"",
+  "quote": "No motorized vehicles/e-bikes.",
+  "source_url": "https://parks.westchestergov.com/trailways",
+  "source_label": "Westchester County Parks, Trailways for Hiking and Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NY-CO-005"
+ }
+]

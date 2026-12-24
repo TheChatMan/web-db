@@ -1,0 +1,191 @@
+[
+ {
+  "county_name": "Atlantic County",
+  "fips_code": "34001",
+  "county_seat": "Mays Landing",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bergen County",
+  "fips_code": "34003",
+  "county_seat": "Hackensack",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://bergencountynj.gov/wp-content/uploads/2026/08/Parks-System-Rules-Regulations-2026.pdf",
+  "ordinance_host": "Bergen County Parks System Rules and Regulations (2026): no motor-driven vehicle or device, including electric-powered devices with a helper motor, on any path, multi-use or shared-use path, sidewalk or designated pedestrian path unless authorized"
+ },
+ {
+  "county_name": "Burlington County",
+  "fips_code": "34005",
+  "county_seat": "Mount Holly",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Camden County",
+  "fips_code": "34007",
+  "county_seat": "Camden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cape May County",
+  "fips_code": "34009",
+  "county_seat": "Cape May Court House",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cumberland County",
+  "fips_code": "34011",
+  "county_seat": "Bridgeton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Essex County",
+  "fips_code": "34013",
+  "county_seat": "Newark",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gloucester County",
+  "fips_code": "34015",
+  "county_seat": "Woodbury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hudson County",
+  "fips_code": "34017",
+  "county_seat": "Jersey City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hunterdon County",
+  "fips_code": "34019",
+  "county_seat": "Flemington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mercer County",
+  "fips_code": "34021",
+  "county_seat": "Trenton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Middlesex County",
+  "fips_code": "34023",
+  "county_seat": "New Brunswick",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monmouth County",
+  "fips_code": "34025",
+  "county_seat": "Freehold",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.monmouth.nj.us/documents/132/general-rules-and-regs-january-2024-web.pdf",
+  "ordinance_host": "Monmouth County Board of Recreation Commissioners Rules and Regulations (adopted January 22, 2024, Resolution R-24-1-22=56): class I and class II electric, pedal-assisted bicycles excepted from the ban on motorized vehicles on trails"
+ },
+ {
+  "county_name": "Morris County",
+  "fips_code": "34027",
+  "county_seat": "Morristown",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.morrisparks.net/wp-content/uploads/2026/07/Policy-Bicycling-revised-01-24-22.pdf",
+  "ordinance_host": "Morris County Park Commission Bicycling Policy (revised January 24, 2022, Resolution 18-22): low-speed electric bicycles (Classes 1 and 2) permitted where regular bicycles are permitted; motorized bicycles not on trails and walkways"
+ },
+ {
+  "county_name": "Ocean County",
+  "fips_code": "34029",
+  "county_seat": "Toms River",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Passaic County",
+  "fips_code": "34031",
+  "county_seat": "Paterson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Salem County",
+  "fips_code": "34033",
+  "county_seat": "Salem",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Somerset County",
+  "fips_code": "34035",
+  "county_seat": "Somerville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sussex County",
+  "fips_code": "34037",
+  "county_seat": "Newton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "34039",
+  "county_seat": "Elizabeth",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ucnj.org/outreach/ban-on-e-bikes-and-e-scooters-in-union-county-parks/",
+  "ordinance_host": "County of Union, Ban on E-Bikes and E-Scooters in Union County Parks (Executive Order 2025-01, October 1, 2025)"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "34041",
+  "county_seat": "Belvidere",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

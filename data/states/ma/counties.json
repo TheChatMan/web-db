@@ -1,0 +1,128 @@
+[
+ {
+  "county_name": "Barnstable County",
+  "fips_code": "25001",
+  "county_seat": "Barnstable",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Berkshire County",
+  "fips_code": "25003",
+  "county_seat": "Pittsfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bristol County",
+  "fips_code": "25005",
+  "county_seat": "Fall River / New Bedford / Taunton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dukes County",
+  "fips_code": "25007",
+  "county_seat": "Edgartown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Essex County",
+  "fips_code": "25009",
+  "county_seat": "Lawrence / Newburyport / Salem",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "25011",
+  "county_seat": "Greenfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hampden County",
+  "fips_code": "25013",
+  "county_seat": "Springfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hampshire County",
+  "fips_code": "25015",
+  "county_seat": "Northampton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Middlesex County",
+  "fips_code": "25017",
+  "county_seat": "Cambridge / Lowell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nantucket County",
+  "fips_code": "25019",
+  "county_seat": "Nantucket",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Norfolk County",
+  "fips_code": "25021",
+  "county_seat": "Dedham",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Plymouth County",
+  "fips_code": "25023",
+  "county_seat": "Brockton / Plymouth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Suffolk County",
+  "fips_code": "25025",
+  "county_seat": "Boston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Worcester County",
+  "fips_code": "25027",
+  "county_seat": "Fitchburg / Worcester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter85/Section11B3~4",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

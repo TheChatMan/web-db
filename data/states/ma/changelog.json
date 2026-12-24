@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "MA-ST-001..008",
+  "change": "Initial entry of Massachusetts electric bicycle law: M.G.L. c. 90, section 1 (Class 1 and Class 2 only, 750 watts or less, 20 mph; no Class 3 definition), M.G.L. c. 85, section 11B 3/4 (bicycle rights, sidewalk ban, bike path and natural surface trail provisions, labeling), helmet for riders 16 or younger under section 11B(2)(iii), not a motor vehicle. Enacted by St. 2022, c. 176 (emergency law approved August 10, 2022). S.3168 (Class 3 and micromobility, effective January 1, 2028 if enacted) is in Senate Ways and Means; S.3077 went to a study order.",
+  "source": "malegislature.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "MA-DCR-001; MA-NPS-001..002",
+  "change": "Initial entry of DCR 302 CMR 12.12 (Class 1 on improved DCR trails 8 feet or wider; Class 2 and 3 only where vehicles are allowed), NPS Cape Cod National Seashore and Minute Man NHP Battle Road Trail.",
+  "source": "sec.state.ma.us; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "MA-MU-001..003; (counties)",
+  "change": "All 14 counties In progress: no county-level e-bike rule verified (most Massachusetts county governments are abolished or limited). Boston, Cambridge and Nantucket recorded as municipal notices.",
+  "source": "boston.gov; cambridgema.gov; nantucket-ma.gov; ecode360.com"
+ }
+]
