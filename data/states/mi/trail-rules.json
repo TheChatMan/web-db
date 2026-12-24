@@ -1,0 +1,208 @@
+[
+  {
+    "trail_id": "TRL-MI-001",
+    "name": "Mackinac Island State Park",
+    "aliases": [
+      "Mackinac Island"
+    ],
+    "manager": "Mackinac Island State Park Commission",
+    "counties": [
+      "Mackinac"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "E-bikes are forbidden without authorization; permitted Class 1 electric assist bicycles/tricycles for persons with disabilities, and City-permitted Class 2 e-tricycles, are allowed.",
+    "quote": "State law currently forbids the use of e-bikes within Mackinac Island State Park and the City of Mackinac Island without authorization from those respective entities.",
+    "source_url": "https://www.mackinacparks.com/visit/plan/e-bikes/",
+    "source_label": "Mackinac State Historic Parks, E-Bikes",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-002",
+    "name": "Paint Creek Trail",
+    "aliases": [
+      "Paint Creek Trailways"
+    ],
+    "manager": "Paint Creek Trailways Commission",
+    "counties": [
+      "Oakland"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Class 1 and Class 2 e-bikes allowed for everyone; Class 3 prohibited for general use. All three classes allowed under the trail's OPDMD policy for mobility disabilities. Oakland County Parks itself allows Class 1 only.",
+    "quote": "The Paint Creek Trailways Commission will continue to allow Class 1 electric bicycle use for everyone on the Paint Creek Trail, and Opts-in to allow Class 2 electric bicycle use for everyone on the Paint Creek Trail. Class 3 electric bicycles are still prohibited for general use.",
+    "source_url": "https://paintcreektrail.org/media/11b47737-8655-412f-a644-0bd04335814c/Ap63KQ/Policies/Paint-Creek-Trail-Electric-Bicycle-Use-Policy.pdf?download=false",
+    "source_label": "Paint Creek Trailways Commission, Electric Bicycle Use on the Paint Creek Trail Policy (adopted 2018-04-17)",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-003",
+    "name": "Macomb Orchard Trail",
+    "aliases": [
+      "Macomb Orchard Trail Linear Park"
+    ],
+    "manager": "Macomb Orchard Trail Commission (Macomb County)",
+    "counties": [
+      "Macomb"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Class 1 e-bikes allowed; the Commission also allows Class 2 e-bikes; Class 3 prohibited for general use. Labeled e-bikes; 10 mph maximum.",
+    "quote": "In accordance with the State law, Class 1 Electric Bicycles will continue to be allowed for use for everyone on the Macomb Orchard Trail. The Macomb Orchard Trail Commission also allows Class 2 Electric Bicycles and Class 3 Electric Bicycles are still prohibited for general use.",
+    "source_url": "https://www.macombgov.org/sites/default/files/files/2024-07/Macomb%20Orchard%20Trail%20E-Bike%20Policy.pdf",
+    "source_label": "Macomb County, Macomb Orchard Trail E-Bike Policy (amended 2021-12-07)",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-004",
+    "name": "Polly Ann Trail",
+    "aliases": [],
+    "manager": "Polly Ann Trail Management Council (PATMC)",
+    "counties": [
+      "Oakland"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "matches",
+    "rule_summary": "Trail rules list Class 1 e-bikes as allowed, with a 15 mph speed limit and motorized vehicles prohibited except mobility devices for disabled persons.",
+    "quote": "Class 1 E-Bike allowed",
+    "source_url": "https://pollyanntrail.org/trail-rules-and-etiquette/",
+    "source_label": "Polly Ann Trail, Trail Rules and Etiquette",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-005",
+    "name": "Maple Hill Trail",
+    "aliases": [
+      "Maple Hill Mountain Bike Trail"
+    ],
+    "manager": "Kalamazoo County Parks",
+    "counties": [
+      "Kalamazoo"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "No power assisted bike or e-bike allowed on the Maple Hill Trail (mountain bike trail).",
+    "quote": "No person shall operate a power assisted bike, e-bike, ATV, ORV, or similar motorized device on the trail.",
+    "source_url": "https://www.kalcounty.gov/DocumentCenter/View/1260/Mountain-Bike-Trail-Rules-PDF",
+    "source_label": "Kalamazoo County Parks, Maple Hill Trail Rules",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-006",
+    "name": "Sleeping Bear Heritage Trail",
+    "aliases": [
+      "SBHT"
+    ],
+    "manager": "National Park Service (Sleeping Bear Dunes National Lakeshore)",
+    "counties": [
+      "Benzie",
+      "Leelanau"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "E-bikes allowed where traditional bicycles are allowed; using the electric motor to move an e-bike without pedaling is prohibited except where public motor vehicles are allowed.",
+    "quote": "E-bikes are allowed in Sleeping Bear Dunes National Lakeshore where traditional bicycles are allowed. E-bikes are prohibited where traditional bicycles are prohibited. Except where use of motor vehicles by the public is allowed, using the electric motor to move an e-bike without pedaling is prohibited.",
+    "source_url": "https://www.nps.gov/slbe/planyourvisit/bicycling.htm",
+    "source_label": "NPS Sleeping Bear Dunes, Bicycling in the Lakeshore",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-007",
+    "name": "Hiawatha National Forest Biking Trails",
+    "aliases": [
+      "Bruno's Run",
+      "Pine Marten Run",
+      "Valley Spur"
+    ],
+    "manager": "USDA Forest Service (Hiawatha National Forest)",
+    "counties": [
+      "Alger",
+      "Chippewa",
+      "Delta",
+      "Mackinac",
+      "Marquette",
+      "Schoolcraft"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "Non-motorized biking trails are not open to e-bikes; e-bikes may use roads and trails open to motorized use per the MVUM.",
+    "quote": "Please note that our biking trails are designated non-motorized. In keeping with agency direction, non-motorized trails are not open to eBikes.",
+    "source_url": "https://www.fs.usda.gov/r09/hiawatha/recreation/opportunities/biking",
+    "source_label": "Hiawatha National Forest, Biking and E-Biking",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-008",
+    "name": "Pere Marquette Rail-Trail",
+    "aliases": [
+      "Pere Marquette Rail Trail"
+    ],
+    "manager": "Friends of the Pere Marquette Rail-Trail (steward)",
+    "counties": [
+      "Midland"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "Friends' FAQ says class-one e-bikes only; class-two and class-three not allowed. Steward source only; no county or DNR rule confirmed.",
+    "quote": "Yes, but class-one e-bikes only; class-two and class-three e-bikes are not allowed.",
+    "source_url": "https://www.peremarquetterailtrail.org/frequently-asked-questions/",
+    "source_label": "Friends of the Pere Marquette Rail-Trail FAQ",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-009",
+    "name": "Border-to-Border Trail",
+    "aliases": [
+      "B2B Trail"
+    ],
+    "manager": "Washtenaw County Parks and Recreation Commission (trail site)",
+    "counties": [
+      "Washtenaw"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "Trail FAQ says e-bikes are allowed in accordance with local and state laws, typically Class 1. Not a definitive county rule; Washtenaw County kept In progress.",
+    "quote": "E-Bikes are allowed on the trail in accordance with local and state laws. Typically this means that Class-1 e-bikes are allowed.",
+    "source_url": "https://b2btrail.org/about-b2b/",
+    "source_label": "Border-to-Border Trail, About B2B Trail FAQ",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MI-010",
+    "name": "Burchfield Park Dirt School",
+    "aliases": [
+      "Dirt School"
+    ],
+    "manager": "Ingham County Parks",
+    "counties": [
+      "Ingham"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "All e-bikes (Class 1, 2 and 3) are prohibited at Dirt School in Burchfield Park.",
+    "quote": "All e-bikes including Class 1, 2, & 3 and other e-moto bikes or motorized conveyances at Dirt School located at Burchfield Park",
+    "source_url": "https://parks.ingham.org/things_to_do/bike_hike_walk.php",
+    "source_label": "Ingham County Parks, Bike Hike Walk",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  }
+]

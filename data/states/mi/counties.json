@@ -1,0 +1,749 @@
+[
+  {
+    "county_name": "Alcona County",
+    "fips_code": "26001",
+    "county_seat": "Harrisville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Alger County",
+    "fips_code": "26003",
+    "county_seat": "Munising",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Allegan County",
+    "fips_code": "26005",
+    "county_seat": "Allegan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Alpena County",
+    "fips_code": "26007",
+    "county_seat": "Alpena",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Antrim County",
+    "fips_code": "26009",
+    "county_seat": "Bellaire",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Arenac County",
+    "fips_code": "26011",
+    "county_seat": "Standish",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Baraga County",
+    "fips_code": "26013",
+    "county_seat": "L'Anse",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Barry County",
+    "fips_code": "26015",
+    "county_seat": "Hastings",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bay County",
+    "fips_code": "26017",
+    "county_seat": "Bay City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Benzie County",
+    "fips_code": "26019",
+    "county_seat": "Beulah",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Berrien County",
+    "fips_code": "26021",
+    "county_seat": "St. Joseph",
+    "county_website_url": "https://www.berriencounty.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.berriencounty.org/429/Park-Rules-Ordinance-PDF",
+    "ordinance_host": "Berrien County Parks (Ordinance 8)"
+  },
+  {
+    "county_name": "Branch County",
+    "fips_code": "26023",
+    "county_seat": "Coldwater",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Calhoun County",
+    "fips_code": "26025",
+    "county_seat": "Marshall",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cass County",
+    "fips_code": "26027",
+    "county_seat": "Cassopolis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Charlevoix County",
+    "fips_code": "26029",
+    "county_seat": "Charlevoix",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cheboygan County",
+    "fips_code": "26031",
+    "county_seat": "Cheboygan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chippewa County",
+    "fips_code": "26033",
+    "county_seat": "Sault Ste. Marie",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clare County",
+    "fips_code": "26035",
+    "county_seat": "Harrison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clinton County",
+    "fips_code": "26037",
+    "county_seat": "St. Johns",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Crawford County",
+    "fips_code": "26039",
+    "county_seat": "Grayling",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Delta County",
+    "fips_code": "26041",
+    "county_seat": "Escanaba",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dickinson County",
+    "fips_code": "26043",
+    "county_seat": "Iron Mountain",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Eaton County",
+    "fips_code": "26045",
+    "county_seat": "Charlotte",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Emmet County",
+    "fips_code": "26047",
+    "county_seat": "Petoskey",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Genesee County",
+    "fips_code": "26049",
+    "county_seat": "Flint",
+    "county_website_url": "https://geneseecountyparks.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://geneseecountyparks.org/wp-content/uploads/2023/06/2022-Park-Rules-FINAL-for-website.pdf",
+    "ordinance_host": "Genesee County Parks and Recreation Commission"
+  },
+  {
+    "county_name": "Gladwin County",
+    "fips_code": "26051",
+    "county_seat": "Gladwin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gogebic County",
+    "fips_code": "26053",
+    "county_seat": "Bessemer",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grand Traverse County",
+    "fips_code": "26055",
+    "county_seat": "Traverse City",
+    "county_website_url": "https://gtcountymi.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://gtcountymi.gov/DocumentCenter/View/21216/GTCPR-Park-Rules",
+    "ordinance_host": "Grand Traverse County Parks and Recreation Commission"
+  },
+  {
+    "county_name": "Gratiot County",
+    "fips_code": "26057",
+    "county_seat": "Ithaca",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hillsdale County",
+    "fips_code": "26059",
+    "county_seat": "Hillsdale",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Houghton County",
+    "fips_code": "26061",
+    "county_seat": "Houghton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Huron County",
+    "fips_code": "26063",
+    "county_seat": "Bad Axe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ingham County",
+    "fips_code": "26065",
+    "county_seat": "Mason",
+    "county_website_url": "https://parks.ingham.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://parks.ingham.org/things_to_do/bike_hike_walk.php",
+    "ordinance_host": "Ingham County Parks"
+  },
+  {
+    "county_name": "Ionia County",
+    "fips_code": "26067",
+    "county_seat": "Ionia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Iosco County",
+    "fips_code": "26069",
+    "county_seat": "Tawas City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Iron County",
+    "fips_code": "26071",
+    "county_seat": "Crystal Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Isabella County",
+    "fips_code": "26073",
+    "county_seat": "Mt. Pleasant",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "26075",
+    "county_seat": "Jackson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kalamazoo County",
+    "fips_code": "26077",
+    "county_seat": "Kalamazoo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kalkaska County",
+    "fips_code": "26079",
+    "county_seat": "Kalkaska",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kent County",
+    "fips_code": "26081",
+    "county_seat": "Grand Rapids",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://content.govdelivery.com/accounts/KENTCOMI/bulletins/427e235",
+    "ordinance_host": "Kent County Parks"
+  },
+  {
+    "county_name": "Keweenaw County",
+    "fips_code": "26083",
+    "county_seat": "Eagle River",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "26085",
+    "county_seat": "Baldwin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lapeer County",
+    "fips_code": "26087",
+    "county_seat": "Lapeer",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Leelanau County",
+    "fips_code": "26089",
+    "county_seat": "Suttons Bay Township",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lenawee County",
+    "fips_code": "26091",
+    "county_seat": "Adrian",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Livingston County",
+    "fips_code": "26093",
+    "county_seat": "Howell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Luce County",
+    "fips_code": "26095",
+    "county_seat": "Newberry",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mackinac County",
+    "fips_code": "26097",
+    "county_seat": "St. Ignace",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Macomb County",
+    "fips_code": "26099",
+    "county_seat": "Mt. Clemens",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Manistee County",
+    "fips_code": "26101",
+    "county_seat": "Manistee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marquette County",
+    "fips_code": "26103",
+    "county_seat": "Marquette",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mason County",
+    "fips_code": "26105",
+    "county_seat": "Ludington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mecosta County",
+    "fips_code": "26107",
+    "county_seat": "Big Rapids",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Menominee County",
+    "fips_code": "26109",
+    "county_seat": "Menominee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Midland County",
+    "fips_code": "26111",
+    "county_seat": "Midland",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Missaukee County",
+    "fips_code": "26113",
+    "county_seat": "Lake City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Monroe County",
+    "fips_code": "26115",
+    "county_seat": "Monroe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montcalm County",
+    "fips_code": "26117",
+    "county_seat": "Stanton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montmorency County",
+    "fips_code": "26119",
+    "county_seat": "Atlanta",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Muskegon County",
+    "fips_code": "26121",
+    "county_seat": "Muskegon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Newaygo County",
+    "fips_code": "26123",
+    "county_seat": "White Cloud",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Oakland County",
+    "fips_code": "26125",
+    "county_seat": "Pontiac",
+    "county_website_url": "https://www.oaklandcountymi.gov/community/oakland-county-parks",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://cdn.oaklandcountymi.gov/oakland-sitefinity-prod/docs/default-source/parks-recreation-docs/get-involved/resources/rules-regulations/ebikes-in-the-parks.pdf?sfvrsn=84f26f64_0",
+    "ordinance_host": "Oakland County Parks"
+  },
+  {
+    "county_name": "Oceana County",
+    "fips_code": "26127",
+    "county_seat": "Hart",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ogemaw County",
+    "fips_code": "26129",
+    "county_seat": "West Branch",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ontonagon County",
+    "fips_code": "26131",
+    "county_seat": "Ontonagon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Osceola County",
+    "fips_code": "26133",
+    "county_seat": "Reed City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Oscoda County",
+    "fips_code": "26135",
+    "county_seat": "Mio",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Otsego County",
+    "fips_code": "26137",
+    "county_seat": "Gaylord",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ottawa County",
+    "fips_code": "26139",
+    "county_seat": "Grand Haven",
+    "county_website_url": "https://miottawa.org/parks/",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://miottawa.org/parks/rules/",
+    "ordinance_host": "Ottawa County Parks and Recreation Commission"
+  },
+  {
+    "county_name": "Presque Isle County",
+    "fips_code": "26141",
+    "county_seat": "Rogers City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Roscommon County",
+    "fips_code": "26143",
+    "county_seat": "Roscommon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Saginaw County",
+    "fips_code": "26145",
+    "county_seat": "Saginaw",
+    "county_website_url": "https://www.saginawcountymi.gov/departments/parks-recreation/",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.saginawcountymi.gov/media/ex2lj5qo/park-rules-draft-2025.pdf",
+    "ordinance_host": "Saginaw County Parks and Recreation Commission"
+  },
+  {
+    "county_name": "Sanilac County",
+    "fips_code": "26151",
+    "county_seat": "Sandusky",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Schoolcraft County",
+    "fips_code": "26153",
+    "county_seat": "Manistique",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Shiawassee County",
+    "fips_code": "26155",
+    "county_seat": "Corunna",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "St. Clair County",
+    "fips_code": "26147",
+    "county_seat": "Port Huron",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "St. Joseph County",
+    "fips_code": "26149",
+    "county_seat": "Centreville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Tuscola County",
+    "fips_code": "26157",
+    "county_seat": "Caro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Van Buren County",
+    "fips_code": "26159",
+    "county_seat": "Paw Paw",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washtenaw County",
+    "fips_code": "26161",
+    "county_seat": "Ann Arbor",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wayne County",
+    "fips_code": "26163",
+    "county_seat": "Detroit",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wexford County",
+    "fips_code": "26165",
+    "county_seat": "Cadillac",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-662a",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

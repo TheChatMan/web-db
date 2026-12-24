@@ -2,7 +2,7 @@ export const ON_FILE_IDS = ["VER-003", "WPC-002", "MAR-003"];
 export const ON_FILE = new Set(ON_FILE_IDS);
 export const PLACEHOLDER_IDS = ["WTO-001", "HOB-001", "FRE-001", "GFD-001"];
 export const PENDING_SHORT = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
-export const GROUP_ORDER = ["State", "DNR", "County", "Municipality", "Trail/Tribal"];
+export const GROUP_ORDER = ["State", "DNR", "Agency", "County", "Municipality", "Trail/Tribal"];
 export const ORDINANCE_FIELD = "code_of_ordinances_url (WSLL list, not individually verified)";
 
 export function slugify(countyName, unit = "County") {
@@ -74,9 +74,16 @@ export function groupName(rule, state) {
   const prefix = state?.agency_name_prefix || "Wisconsin DNR";
   if (level === "State") return "State";
   if (level === "Agency" && name.startsWith(prefix)) return "DNR";
+  if (level === "Agency") return "Agency";
   if (level === "County") return "County";
   if (level === "Municipality") return "Municipality";
   return "Trail/Tribal";
+}
+
+function ruleAppliesHere(rule, short) {
+  const field = countiesInField(rule.county);
+  if (!field.length || field.includes("Statewide")) return true;
+  return field.includes(short);
 }
 
 export function pageModel(county, rules, state) {
@@ -87,10 +94,15 @@ export function pageModel(county, rules, state) {
   const agencyPrefix = state?.agency_rule_prefix || "WI-DNR-";
   const trailPrefix = state?.trail_rule_prefix || "DNR-T-";
   const stateRules = shown.filter((rule) => groupName(rule, state) === "State");
-  const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith(agencyPrefix));
+  const dnrGeneral = shown.filter((rule) => (
+    String(rule.rule_id).startsWith(agencyPrefix)
+    && groupName(rule, state) === "DNR"
+    && ruleAppliesHere(rule, short)
+  ));
   const groups = {
     State: stateRules,
     DNR: dnrGeneral,
+    Agency: [],
     County: [],
     Municipality: [],
     "Trail/Tribal": [],
@@ -99,13 +111,19 @@ export function pageModel(county, rules, state) {
     (rule) => String(rule.rule_id).startsWith(trailPrefix) && ruleTouchesCounty(rule, short),
   );
   groups.DNR = [...dnrGeneral, ...trails];
+  const placed = new Set(groups.DNR.map((rule) => rule.rule_id));
   for (const rule of shown) {
-    if (!ruleTouchesCounty(rule, short)) continue;
+    if (placed.has(rule.rule_id)) continue;
     const group = groupName(rule, state);
+    if (group === "Agency") {
+      if (!ruleAppliesHere(rule, short)) continue;
+    } else if (!ruleTouchesCounty(rule, short)) {
+      continue;
+    }
     if (group === "State" || group === "DNR") continue;
     if (pending && group === "County") continue;
     groups[group].push(rule);
   }
-  const local = pending ? [] : [...groups.County, ...groups.Municipality, ...groups["Trail/Tribal"]];
+  const local = pending ? [] : [...groups.County, ...groups.Agency, ...groups.Municipality, ...groups["Trail/Tribal"]];
   return { pending, short, groups, local };
 }

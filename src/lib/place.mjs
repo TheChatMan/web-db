@@ -40,15 +40,20 @@ export function neighbors(slug, code) {
   };
 }
 
-function bannerRules(model) {
-  return (model.local || []).filter((rule) => rule.jurisdiction_level !== "Municipality");
+function bannerRules(model, state) {
+  return (model.local || []).filter((rule) => {
+    if (rule.jurisdiction_level === "Municipality") return false;
+    // Michigan agency rows (metroparks, parks, federal lands) stay off the county banner.
+    if (state?.code === "mi" && rule.jurisdiction_level === "Agency") return false;
+    return true;
+  });
 }
 
 export function countyModel(county, code) {
   const { state, rules } = pack(code);
   const model = pageModel(county, rules, state);
   const slug = slugify(county.county_name, state.jurisdiction_unit);
-  const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model), model.pending, model.groups.DNR));
+  const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model, state), model.pending, model.groups.DNR));
   const shown = Object.values(model.groups).flat();
   return {
     county,
@@ -96,7 +101,7 @@ export function mapFills(code) {
     const county = byFips.get(fips);
     const pending = !county || county.research_status === "In progress";
     const model = county ? pageModel(county, rules, state) : { local: [], pending: true, groups: {} };
-    const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model), pending, model.groups.DNR));
+    const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model, state), pending, model.groups.DNR));
     return {
       fips,
       short: county ? shortName(county.county_name, state.jurisdiction_unit) : short,
