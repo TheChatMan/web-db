@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "NM-ST-001..009",
+    "change": "Initial entry of New Mexico electric-assisted bicycle law from 2023 SB 69 (Laws 2023, ch. 93, effective July 1, 2023): three-class definition (66-1-4.5(A)), motor vehicle and off-highway motor vehicle exclusions, registration exception (66-3-1(A)(12)), labels and standards (66-3-708), path operation, Class 3 age 16, and natural surface trail carve-out (66-3-709), plus Child Helmet Safety Act helmet rule for minors (32A-24-2, 32A-24-3). A scan of 2024 to 2026 Legislature bill pages for later e-bike amendments was not completed in this pass.",
+    "source": "nmlegis.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "NM-CO-001..002",
+    "change": "Initial entry of county-level rules: Santa Fe County Code Chapter 92 and Incorporated County of Los Alamos trail policy (Class 1 only).",
+    "source": "ecode360.com; losalamosnm.us"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "NM-MU-001; NM-MRGCD-001",
+    "change": "Initial entry of City of Albuquerque O-24-14 (Municipality notice) and MRGCD October 2024 e-bike resolution amendment for Paseo del Bosque and Alameda Drain paved trails.",
+    "source": "cabq.gov; mrgcd.com"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "NM-USFS-001..002; NM-BLM-001",
+    "change": "Initial entry of federal land rules: USFS national policy, Gila National Forest, and BLM national FAQ. No NPS unit rule and no New Mexico State Parks e-bike rule verified in this pass.",
+    "source": "fs.usda.gov; blm.gov"
+  }
+]

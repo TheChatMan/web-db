@@ -1,0 +1,209 @@
+[
+ {
+  "county_name": "Albany County",
+  "fips_code": "56001",
+  "county_seat": "Laramie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Big Horn County",
+  "fips_code": "56003",
+  "county_seat": "Basin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Campbell County",
+  "fips_code": "56005",
+  "county_seat": "Gillette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carbon County",
+  "fips_code": "56007",
+  "county_seat": "Rawlins",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Converse County",
+  "fips_code": "56009",
+  "county_seat": "Douglas",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crook County",
+  "fips_code": "56011",
+  "county_seat": "Sundance",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fremont County",
+  "fips_code": "56013",
+  "county_seat": "Lander",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Goshen County",
+  "fips_code": "56015",
+  "county_seat": "Torrington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hot Springs County",
+  "fips_code": "56017",
+  "county_seat": "Thermopolis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnson County",
+  "fips_code": "56019",
+  "county_seat": "Buffalo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Laramie County",
+  "fips_code": "56021",
+  "county_seat": "Cheyenne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "56023",
+  "county_seat": "Kemmerer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Natrona County",
+  "fips_code": "56025",
+  "county_seat": "Casper",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Niobrara County",
+  "fips_code": "56027",
+  "county_seat": "Lusk",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Park County",
+  "fips_code": "56029",
+  "county_seat": "Cody",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Platte County",
+  "fips_code": "56031",
+  "county_seat": "Wheatland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sheridan County",
+  "fips_code": "56033",
+  "county_seat": "Sheridan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sublette County",
+  "fips_code": "56035",
+  "county_seat": "Pinedale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sweetwater County",
+  "fips_code": "56037",
+  "county_seat": "Green River",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Teton County",
+  "fips_code": "56039",
+  "county_seat": "Jackson",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.tetoncountywy.gov/DocumentCenter/View/8359/Title-8-Pathways?bidId=",
+  "ordinance_host": "Teton County Title 8, Pathways (adopted December 4, 2018, effective January 1, 2019)"
+ },
+ {
+  "county_name": "Uinta County",
+  "fips_code": "56041",
+  "county_seat": "Evanston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washakie County",
+  "fips_code": "56043",
+  "county_seat": "Worland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Weston County",
+  "fips_code": "56045",
+  "county_seat": "Newcastle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

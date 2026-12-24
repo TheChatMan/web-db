@@ -1,0 +1,108 @@
+[
+ {
+  "trail_id": "TRL-ID-001",
+  "name": "Trail of the Coeur d'Alenes",
+  "aliases": [
+   "Coeur d'Alene Trail"
+  ],
+  "manager": "Idaho Department of Parks and Recreation",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "IDPR lists bicycling including Class 1 and 2 e-bikes as an allowed use. Class 3 is not listed. County list left empty because the IDPR page does not name counties.",
+  "quote": "Walking, in-line skating, bicycling (including Class 1 and 2 E-bikes), skateboarding, Nordic skiing and snowshoeing.",
+  "source_url": "https://parksandrecreation.idaho.gov/state-park/trail-of-the-coeur-dalenes/",
+  "source_label": "IDPR, Trail of the Coeur d'Alenes",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ID-IDPR-002"
+ },
+ {
+  "trail_id": "TRL-ID-002",
+  "name": "Coeur d'Alene Parkway",
+  "aliases": [
+   "North Idaho Centennial Trail (parkway portion)"
+  ],
+  "manager": "Idaho Department of Parks and Recreation",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "IDPR says Class 1 and 2 e-bikes are allowed on the trail. Class 3 is not listed.",
+  "quote": "Class 1 and 2 E-Bikes are allowed on the trail.",
+  "source_url": "https://parksandrecreation.idaho.gov/state-park/coeur-dalene-parkway/",
+  "source_label": "IDPR, Coeur d'Alene Parkway",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ID-IDPR-003"
+ },
+ {
+  "trail_id": "TRL-ID-003",
+  "name": "Ashton-Tetonia Trail",
+  "aliases": [
+   "Ashton to Tetonia Trail"
+  ],
+  "manager": "Idaho Department of Parks and Recreation",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "IDPR says Class 3 e-bikes are not permitted on the trail. Class 1 and 2 are not addressed on the page.",
+  "quote": "Class 3 e-bikes, electric dirt bikes, ATVs, OHVs, & vehicles are not permitted on the trail.",
+  "source_url": "https://parksandrecreation.idaho.gov/state-park/ashton-to-tetonia-trail/",
+  "source_label": "IDPR, Ashton-Tetonia Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ID-IDPR-004"
+ },
+ {
+  "trail_id": "TRL-ID-004",
+  "name": "Boise River Greenbelt",
+  "aliases": [
+   "Greenbelt"
+  ],
+  "manager": "Ada County Parks and Waterways; cities of Boise and Garden City",
+  "counties": [
+   "Ada"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Ada County Ordinance 974 says e-bikes are permitted on the Greenbelt and names no class. The City of Boise says Class 3 e-bikes are not allowed on the Boise River Greenbelt within Boise.",
+  "quote": "E-bikes are prohibited on the foothill trails. E-bikes are permitted on the Greenbelt.",
+  "source_url": "https://apps.adacounty.id.gov/adafilebrowse/OpenDocument.aspx?name=boccagendas&doc=%5C2024%5C07%20july%5C07-02-24_ord._974_mngmt_of_speed_on_greenbelt.pdf",
+  "source_label": "Ada County Ordinance No. 974",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ID-CO-001",
+  "supplements": [
+   {
+    "quote": "In Boise, Class 3 E-bikes that can reach speeds of 28 miles per hour are not allowed on the Boise River Greenbelt, on sidewalks, or in crosswalks.",
+    "source_url": "https://www.cityofboise.org/e-mobility/"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-ID-005",
+  "name": "Wood River Trail",
+  "aliases": [
+   "Wood River Trail multi-use path"
+  ],
+  "manager": "Blaine County; cities of Hailey, Ketchum, and Sun Valley; maintained with Blaine County Recreation District",
+  "counties": [
+   "Blaine"
+  ],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "Blaine County Ordinance 2022-05 excepts e-bikes with fully operable pedals and a motor of no more than 750 watts from the motorized vehicle ban on designated paved recreational pathways, provided the e-bike is operated at no more than 20 mph. BCRD says Hailey, Ketchum, Sun Valley, and Blaine County have all passed e-bike ordinances; Hailey and Ketchum ordinance text was not readable in this sprint.",
+  "quote": "Electric-assisted bicycles (E-bikes) with fully operable pedals and an electric motor of no more than 750 watts, provided the electric-assisted bicycle is operated at no more than 20 miles per hour",
+  "source_url": "https://bcrd.org/wp-content/uploads/2023/03/Blaine-Co-869243.pdf",
+  "source_label": "Blaine County Ordinance No. 2022-05 (BCRD copy)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ID-CO-002",
+  "supplements": [
+   {
+    "quote": "The cities of Hailey, Ketchum, and Sun Valley, along with Blaine County, have all passed ordinances related to e-bikes.",
+    "source_url": "https://bcrd.org/summer-trails/our-summer-trails/wood-river-trail-ebike/"
+   }
+  ]
+ }
+]

@@ -145,6 +145,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-ut.xml");
   expect(index).toContain("/sitemap-az.xml");
   expect(index).toContain("/sitemap-mt.xml");
+  expect(index).toContain("/sitemap-id.xml");
+  expect(index).toContain("/sitemap-wy.xml");
+  expect(index).toContain("/sitemap-nv.xml");
+  expect(index).toContain("/sitemap-nm.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -318,6 +322,22 @@ test("axe is clean on every page type", async ({ page }) => {
     "/mt/missoula/",
     "/mt/beaverhead/",
     "/mt/state-law/",
+    "/id/",
+    "/id/ada/",
+    "/id/adams/",
+    "/id/state-law/",
+    "/wy/",
+    "/wy/teton/",
+    "/wy/albany/",
+    "/wy/state-law/",
+    "/nv/",
+    "/nv/clark/",
+    "/nv/carson-city/",
+    "/nv/state-law/",
+    "/nm/",
+    "/nm/santa-fe/",
+    "/nm/bernalillo/",
+    "/nm/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -371,7 +391,7 @@ test("on-file rules use the staff statement label and placeholder citations stay
 });
 
 test("glance matrix fits a phone and the print sheet is one letter page", async ({ page }) => {
-  test.setTimeout(120000);
+  test.setTimeout(180000);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/wi/waukesha/", { waitUntil: "load" });
   await page.evaluate(() => (document.fonts ? document.fonts.ready : null));
@@ -445,6 +465,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/ut/wasatch/")).toBe(1);
   expect(await letterPages("/az/maricopa/")).toBe(1);
   expect(await letterPages("/mt/missoula/")).toBe(1);
+  expect(await letterPages("/id/ada/")).toBe(1);
+  expect(await letterPages("/wy/teton/")).toBe(1);
+  expect(await letterPages("/nv/clark/")).toBe(1);
+  expect(await letterPages("/nm/santa-fe/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1491,6 +1515,102 @@ test("Montana Missoula and Beaverhead pages render verified rules", async ({ pag
   await page.goto("/mt/state-law/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("State and FWP");
   await expect(page.getByText("MCA 61-8-102(7)").first()).toBeVisible();
+});
+
+test("Idaho Ada and Adams pages render verified rules", async ({ page }) => {
+  await page.goto("/id/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Idaho");
+  await expectClean(page);
+
+  await page.goto("/id/ada/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Ada County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#ID-CO-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-ID-004']")).toContainText("Greenbelt");
+
+  await page.goto("/id/adams/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adams County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/id/blaine/");
+  await expect(page.locator("#ID-CO-002")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-ID-005']")).toContainText("Wood River");
+
+  await page.goto("/id/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Idaho Code 49-106").first()).toBeVisible();
+});
+
+test("Wyoming Teton and Albany pages render verified rules", async ({ page }) => {
+  await page.goto("/wy/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Wyoming");
+  await expectClean(page);
+
+  await page.goto("/wy/teton/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Teton County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#WY-CO-001")).toBeVisible();
+
+  await page.goto("/wy/albany/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Albany County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/wy/laramie/");
+  await expect(page.locator("[data-trail-override='TRL-WY-003']")).toContainText("Greenway");
+
+  await page.goto("/wy/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("W.S. 31-1-101").first()).toBeVisible();
+});
+
+test("Nevada Clark and Carson City pages render verified rules", async ({ page }) => {
+  await page.goto("/nv/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Nevada");
+  await expectClean(page);
+
+  await page.goto("/nv/clark/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Clark County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NV-CO-001")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("Henderson");
+
+  await page.goto("/nv/carson-city/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Carson City");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/nv/washoe/");
+  await expect(page.locator("#NV-CO-002")).toBeVisible();
+
+  await page.goto("/nv/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and NDSP");
+  await expect(page.getByText("NRS 484B.017").first()).toBeVisible();
+});
+
+test("New Mexico Santa Fe and Bernalillo pages render verified rules", async ({ page }) => {
+  await page.goto("/nm/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New Mexico");
+  await expectClean(page);
+
+  await page.goto("/nm/santa-fe/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Santa Fe County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NM-CO-001")).toBeVisible();
+
+  await page.goto("/nm/bernalillo/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Bernalillo County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-trail-override='TRL-NM-001']")).toContainText("Paseo del Bosque");
+
+  await page.goto("/nm/los-alamos/");
+  await expect(page.locator("#NM-CO-002")).toBeVisible();
+
+  await page.goto("/nm/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and NMSP");
+  await expect(page.getByText("NMSA 1978, 66-1-4.5(A)").first()).toBeVisible();
 });
 
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {

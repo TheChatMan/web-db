@@ -1,0 +1,155 @@
+[
+ {
+  "county_name": "Carson City",
+  "fips_code": "32510",
+  "county_seat": "Carson City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Churchill County",
+  "fips_code": "32001",
+  "county_seat": "Fallon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clark County",
+  "fips_code": "32003",
+  "county_seat": "Las Vegas",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.clarkcountynv.gov/government/departments/administrative_services/e-bike-regulations",
+  "ordinance_host": "Clark County e-bike regulations page and Ordinance No. 5241 (effective May 21, 2025), unincorporated Clark County"
+ },
+ {
+  "county_name": "Douglas County",
+  "fips_code": "32005",
+  "county_seat": "Minden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elko County",
+  "fips_code": "32007",
+  "county_seat": "Elko",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Esmeralda County",
+  "fips_code": "32009",
+  "county_seat": "Goldfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Eureka County",
+  "fips_code": "32011",
+  "county_seat": "Eureka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Humboldt County",
+  "fips_code": "32013",
+  "county_seat": "Winnemucca",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lander County",
+  "fips_code": "32015",
+  "county_seat": "Battle Mountain",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "32017",
+  "county_seat": "Pioche",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lyon County",
+  "fips_code": "32019",
+  "county_seat": "Yerington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mineral County",
+  "fips_code": "32021",
+  "county_seat": "Hawthorne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nye County",
+  "fips_code": "32023",
+  "county_seat": "Tonopah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pershing County",
+  "fips_code": "32027",
+  "county_seat": "Lovelock",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Storey County",
+  "fips_code": "32029",
+  "county_seat": "Virginia City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washoe County",
+  "fips_code": "32031",
+  "county_seat": "Reno",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.washoecounty.gov/parks/trails/rules_etiquette/bikes_motorized_vehicles.php",
+  "ordinance_host": "Washoe County Regional Parks and Open Space, Bikes & Motorized Vehicles, E-Bike Rules"
+ },
+ {
+  "county_name": "White Pine County",
+  "fips_code": "32033",
+  "county_seat": "Ely",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.nv.us/NRS/NRS-484A.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

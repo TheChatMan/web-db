@@ -1,0 +1,47 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 23,
+      "sha256": "c626bcb61b66e1d4fd74136fb72af25a16f144860b31c84feeb103e94dcb4617"
+    },
+    "rules.json": {
+      "rows": 16,
+      "sha256": "82186deb095f0d7523c0b3b5280be0d21da12ccadb119c7e10671380d84dc5da"
+    },
+    "sources.json": {
+      "rows": 15,
+      "sha256": "f6318eaeb80596302259f92abeaf6a6a389967a480ff9a77801a2bb4d6ebd2cc"
+    },
+    "changelog.json": {
+      "rows": 5,
+      "sha256": "e2a6c043280d62b12241190a2ec57742d01db3c4d410b66afe0289fa6fd3e610"
+    }
+  },
+  "verified": 1,
+  "pending": [
+    "Albany",
+    "Big Horn",
+    "Campbell",
+    "Carbon",
+    "Converse",
+    "Crook",
+    "Fremont",
+    "Goshen",
+    "Hot Springs",
+    "Johnson",
+    "Laramie",
+    "Lincoln",
+    "Natrona",
+    "Niobrara",
+    "Park",
+    "Platte",
+    "Sheridan",
+    "Sublette",
+    "Sweetwater",
+    "Uinta",
+    "Washakie",
+    "Weston"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

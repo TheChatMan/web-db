@@ -154,6 +154,33 @@ test("Missoula shows the Bitterroot Trail note and Flathead shows Going-to-the-S
   assert.match(flathead.official[0].rule_summary, /Going-to-the-Sun Road/);
 });
 
+test("Ada shows the Boise River Greenbelt note and Blaine shows the Wood River Trail", () => {
+  const ada = countyOverrideModel("Ada County", "id");
+  assert.deepEqual(ids(ada), ["TRL-ID-004"]);
+  assert.match(ada.official[0].quote, /E-bikes are permitted on the Greenbelt/);
+  const blaine = countyOverrideModel("Blaine County", "id");
+  assert.deepEqual(ids(blaine), ["TRL-ID-005"]);
+  assert.match(blaine.official[0].rule_summary, /no more than 20 mph/);
+});
+
+test("Laramie shows the Cheyenne Greenway note and Teton matching rows are not override boxes", () => {
+  const laramie = countyOverrideModel("Laramie County", "wy");
+  assert.deepEqual(ids(laramie), ["TRL-WY-003"]);
+  assert.match(laramie.official[0].quote, /Class 1 and 2 E-Bikes/);
+  assert.equal(countyOverrideModel("Teton County", "wy"), null);
+});
+
+test("Clark River Mountains matching rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Clark County", "nv"), null);
+});
+
+test("Bernalillo shows the Paseo del Bosque note and Santa Fe matching row is not an override box", () => {
+  const bernalillo = countyOverrideModel("Bernalillo County", "nm");
+  assert.deepEqual(ids(bernalillo), ["TRL-NM-001"]);
+  assert.match(bernalillo.official[0].rule_summary, /Paseo del Bosque/);
+  assert.equal(countyOverrideModel("Santa Fe County", "nm"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);
