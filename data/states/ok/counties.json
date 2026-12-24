@@ -1,0 +1,695 @@
+[
+ {
+  "county_name": "Adair County",
+  "fips_code": "40001",
+  "county_seat": "Stilwell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Alfalfa County",
+  "fips_code": "40003",
+  "county_seat": "Cherokee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Atoka County",
+  "fips_code": "40005",
+  "county_seat": "Atoka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Beaver County",
+  "fips_code": "40007",
+  "county_seat": "Beaver",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Beckham County",
+  "fips_code": "40009",
+  "county_seat": "Sayre",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Blaine County",
+  "fips_code": "40011",
+  "county_seat": "Watonga",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bryan County",
+  "fips_code": "40013",
+  "county_seat": "Durant",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Caddo County",
+  "fips_code": "40015",
+  "county_seat": "Anadarko",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Canadian County",
+  "fips_code": "40017",
+  "county_seat": "El Reno",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carter County",
+  "fips_code": "40019",
+  "county_seat": "Ardmore",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cherokee County",
+  "fips_code": "40021",
+  "county_seat": "Tahlequah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Choctaw County",
+  "fips_code": "40023",
+  "county_seat": "Hugo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cimarron County",
+  "fips_code": "40025",
+  "county_seat": "Boise City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cleveland County",
+  "fips_code": "40027",
+  "county_seat": "Norman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coal County",
+  "fips_code": "40029",
+  "county_seat": "Coalgate",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Comanche County",
+  "fips_code": "40031",
+  "county_seat": "Lawton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cotton County",
+  "fips_code": "40033",
+  "county_seat": "Walters",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Craig County",
+  "fips_code": "40035",
+  "county_seat": "Vinita",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Creek County",
+  "fips_code": "40037",
+  "county_seat": "Sapulpa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Custer County",
+  "fips_code": "40039",
+  "county_seat": "Arapaho",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Delaware County",
+  "fips_code": "40041",
+  "county_seat": "Jay",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dewey County",
+  "fips_code": "40043",
+  "county_seat": "Taloga",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ellis County",
+  "fips_code": "40045",
+  "county_seat": "Arnett",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Garfield County",
+  "fips_code": "40047",
+  "county_seat": "Enid",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Garvin County",
+  "fips_code": "40049",
+  "county_seat": "Pauls Valley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grady County",
+  "fips_code": "40051",
+  "county_seat": "Chickasha",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "40053",
+  "county_seat": "Medford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greer County",
+  "fips_code": "40055",
+  "county_seat": "Mangum",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harmon County",
+  "fips_code": "40057",
+  "county_seat": "Hollis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harper County",
+  "fips_code": "40059",
+  "county_seat": "Buffalo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Haskell County",
+  "fips_code": "40061",
+  "county_seat": "Stigler",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hughes County",
+  "fips_code": "40063",
+  "county_seat": "Holdenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "40065",
+  "county_seat": "Altus",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "40067",
+  "county_seat": "Waurika",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnston County",
+  "fips_code": "40069",
+  "county_seat": "Tishomingo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kay County",
+  "fips_code": "40071",
+  "county_seat": "Newkirk",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kingfisher County",
+  "fips_code": "40073",
+  "county_seat": "Kingfisher",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kiowa County",
+  "fips_code": "40075",
+  "county_seat": "Hobart",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Latimer County",
+  "fips_code": "40077",
+  "county_seat": "Wilburton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Le Flore County",
+  "fips_code": "40079",
+  "county_seat": "Poteau",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "40081",
+  "county_seat": "Chandler",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Logan County",
+  "fips_code": "40083",
+  "county_seat": "Guthrie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Love County",
+  "fips_code": "40085",
+  "county_seat": "Marietta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Major County",
+  "fips_code": "40093",
+  "county_seat": "Fairview",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "40095",
+  "county_seat": "Madill",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mayes County",
+  "fips_code": "40097",
+  "county_seat": "Pryor",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McClain County",
+  "fips_code": "40087",
+  "county_seat": "Purcell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McCurtain County",
+  "fips_code": "40089",
+  "county_seat": "Idabel",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McIntosh County",
+  "fips_code": "40091",
+  "county_seat": "Eufaula",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Murray County",
+  "fips_code": "40099",
+  "county_seat": "Sulphur",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Muskogee County",
+  "fips_code": "40101",
+  "county_seat": "Muskogee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Noble County",
+  "fips_code": "40103",
+  "county_seat": "Perry",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nowata County",
+  "fips_code": "40105",
+  "county_seat": "Nowata",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Okfuskee County",
+  "fips_code": "40107",
+  "county_seat": "Okemah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oklahoma County",
+  "fips_code": "40109",
+  "county_seat": "Oklahoma City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Okmulgee County",
+  "fips_code": "40111",
+  "county_seat": "Okmulgee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Osage County",
+  "fips_code": "40113",
+  "county_seat": "Pawhuska",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ottawa County",
+  "fips_code": "40115",
+  "county_seat": "Miami",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pawnee County",
+  "fips_code": "40117",
+  "county_seat": "Pawnee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Payne County",
+  "fips_code": "40119",
+  "county_seat": "Stillwater",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pittsburg County",
+  "fips_code": "40121",
+  "county_seat": "McAlester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pontotoc County",
+  "fips_code": "40123",
+  "county_seat": "Ada",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pottawatomie County",
+  "fips_code": "40125",
+  "county_seat": "Shawnee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pushmataha County",
+  "fips_code": "40127",
+  "county_seat": "Antlers",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Roger Mills County",
+  "fips_code": "40129",
+  "county_seat": "Cheyenne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rogers County",
+  "fips_code": "40131",
+  "county_seat": "Claremore",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Seminole County",
+  "fips_code": "40133",
+  "county_seat": "Wewoka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sequoyah County",
+  "fips_code": "40135",
+  "county_seat": "Sallisaw",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stephens County",
+  "fips_code": "40137",
+  "county_seat": "Duncan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Texas County",
+  "fips_code": "40139",
+  "county_seat": "Guymon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tillman County",
+  "fips_code": "40141",
+  "county_seat": "Frederick",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tulsa County",
+  "fips_code": "40143",
+  "county_seat": "Tulsa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wagoner County",
+  "fips_code": "40145",
+  "county_seat": "Wagoner",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "40147",
+  "county_seat": "Bartlesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washita County",
+  "fips_code": "40149",
+  "county_seat": "Cordell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Woods County",
+  "fips_code": "40151",
+  "county_seat": "Alva",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Woodward County",
+  "fips_code": "40153",
+  "county_seat": "Woodward",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=81890",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

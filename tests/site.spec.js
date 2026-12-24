@@ -167,6 +167,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-la.xml");
   expect(index).toContain("/sitemap-ms.xml");
   expect(index).toContain("/sitemap-ar.xml");
+  expect(index).toContain("/sitemap-md.xml");
+  expect(index).toContain("/sitemap-ok.xml");
+  expect(index).toContain("/sitemap-de.xml");
+  expect(index).toContain("/sitemap-wv.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -430,6 +434,27 @@ test("axe is clean on every page type", async ({ page }) => {
     "/ar/arkansas/",
     "/ar/garland/",
     "/ar/state-law/",
+    "/md/",
+    "/md/montgomery/",
+    "/md/baltimore/",
+    "/md/baltimore-city/",
+    "/md/allegany/",
+    "/md/state-law/",
+    "/ok/",
+    "/ok/oklahoma/",
+    "/ok/adair/",
+    "/ok/tulsa/",
+    "/ok/state-law/",
+    "/de/",
+    "/de/new-castle/",
+    "/de/kent/",
+    "/de/sussex/",
+    "/de/state-law/",
+    "/wv/",
+    "/wv/kanawha/",
+    "/wv/barbour/",
+    "/wv/ohio/",
+    "/wv/state-law/",
     "/progress/",
     "/map/",
     "/how-we-verify/",
@@ -579,6 +604,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/la/orleans/")).toBe(1);
   expect(await letterPages("/ms/hinds/")).toBe(1);
   expect(await letterPages("/ar/benton/")).toBe(1);
+  expect(await letterPages("/md/montgomery/")).toBe(1);
+  expect(await letterPages("/ok/oklahoma/")).toBe(1);
+  expect(await letterPages("/de/new-castle/")).toBe(1);
+  expect(await letterPages("/wv/kanawha/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -2216,6 +2245,120 @@ test("Arkansas Benton and Arkansas County pages render municipal notices", async
   await page.goto("/ar/state-law/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
   await expect(page.getByText("Ark. Code Ann. 27-51-1701 and 27-51-1702").first()).toBeVisible();
+});
+
+test("Maryland Baltimore County and Baltimore city keep distinct slugs", async ({ page }) => {
+  await page.goto("/md/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Maryland");
+  await expectClean(page);
+
+  await page.goto("/md/montgomery/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Montgomery County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#MD-CO-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-MD-003']")).toContainText("Chesapeake and Ohio Canal Towpath");
+  await expect(page.locator("[data-trail-override='TRL-MD-004']")).toContainText("Capital Crescent Trail");
+
+  await page.goto("/md/baltimore/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Baltimore County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/md/baltimore-city/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Baltimore city");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#MD-CO-004")).toBeVisible();
+
+  await page.goto("/md/allegany/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Allegany County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/md/prince-georges/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Prince George's County");
+  await expect(page.locator("#MD-CO-002")).toBeVisible();
+
+  await page.goto("/md/anne-arundel/");
+  await expect(page.locator("#MD-CO-003")).toBeVisible();
+
+  await page.goto("/md/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and Maryland DNR");
+  await expect(page.getByText("Md. Code, Transportation section 11-117.1").first()).toBeVisible();
+});
+
+test("Oklahoma Oklahoma County and Adair pages render municipal notices", async ({ page }) => {
+  await page.goto("/ok/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Oklahoma");
+  await expectClean(page);
+
+  await page.goto("/ok/oklahoma/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Oklahoma County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#OK-MU-001")).toBeVisible();
+
+  await page.goto("/ok/adair/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adair County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ok/tulsa/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Tulsa County");
+  await expect(page.locator("#OK-AG-001")).toBeVisible();
+
+  await page.goto("/ok/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("47 O.S. 1-104").first()).toBeVisible();
+});
+
+test("Delaware New Castle and Kent pages render pending counties", async ({ page }) => {
+  await page.goto("/de/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Delaware");
+  await expectClean(page);
+
+  await page.goto("/de/new-castle/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New Castle County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#DE-NPS-001")).toBeVisible();
+
+  await page.goto("/de/kent/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Kent County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/de/sussex/");
+  await expect(page.locator("#DE-MUN-001")).toBeVisible();
+
+  await page.goto("/de/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("21 Del. C. 101(18)").first()).toBeVisible();
+});
+
+test("West Virginia Kanawha and Barbour pages render pending counties", async ({ page }) => {
+  await page.goto("/wv/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("West Virginia");
+  await expectClean(page);
+
+  await page.goto("/wv/kanawha/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Kanawha County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/wv/barbour/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Barbour County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/wv/ohio/");
+  await expect(page.locator("#WV-MU-001")).toBeVisible();
+
+  await page.goto("/wv/fayette/");
+  await expect(page.locator("#WV-NPS-001")).toBeVisible();
+
+  await page.goto("/wv/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("W. Va. Code 17C-1-70").first()).toBeVisible();
 });
 
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {

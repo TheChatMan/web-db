@@ -1,0 +1,117 @@
+[
+ {
+  "trail_id": "TRL-OK-001",
+  "name": "River Parks trails (Tulsa)",
+  "aliases": [
+   "River Parks Trail",
+   "Riverside trails"
+  ],
+  "manager": "River Parks Authority",
+  "counties": [
+   "Tulsa"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "River Parks rules allow Class 1 and 2 e-bikes only, with fully operable pedals, and do not allow Class 3 e-bikes. Speed limit 20 mph unless otherwise posted. Tulsa County has no verified county-level e-bike rule, so the relation to a county rule is unverified.",
+  "quote": "Class 1 & 2 E-bikes ONLY and MUST have fully operable pedals",
+  "source_url": "https://www.riverparks.org/park-info",
+  "source_label": "River Parks Authority, Park Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OK-AG-001",
+  "supplements": [
+   {
+    "quote": "No class 3 E-bikes",
+    "source_url": "https://www.riverparks.org/park-info",
+    "source_label": "River Parks Authority, Park Rules"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-OK-002",
+  "name": "Katy Trail (Tulsa to Sand Springs)",
+  "aliases": [
+   "M.K. & T. (Katy) Trail"
+  ],
+  "manager": "River Parks Authority",
+  "counties": [
+   "Tulsa"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The River Parks FAQ names the M.K. & T. (Katy) Trail to Sand Springs as part of River Parks, whose rules allow Class 1 and 2 e-bikes only and no Class 3.",
+  "quote": "Some sections of M.K. & T. (Katy) Trail to Sand Springs are lit.",
+  "source_url": "https://www.riverparks.org/park-info",
+  "source_label": "River Parks Authority, Park Info FAQ",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OK-AG-001"
+ },
+ {
+  "trail_id": "TRL-OK-003",
+  "name": "Turkey Mountain Urban Wilderness Area",
+  "aliases": [
+   "Turkey Mountain"
+  ],
+  "manager": "River Parks Authority",
+  "counties": [
+   "Tulsa"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Turkey Mountain page lists trail rules (cyclists yield to pedestrians, helmets strongly encouraged) but does not mention e-bikes. The River Parks rules allow Class 1 and 2 e-bikes only on trails, but that page does not name Turkey Mountain, so this trail row is unverified.",
+  "quote": "Helmets strongly encouraged",
+  "source_url": "https://www.riverparks.org/turkey-mountain",
+  "source_label": "River Parks Authority, Turkey Mountain",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": null
+ },
+ {
+  "trail_id": "TRL-OK-004",
+  "name": "Oklahoma River Trails (Oklahoma City)",
+  "aliases": [
+   "Oklahoma River Trail"
+  ],
+  "manager": "City of Oklahoma City Parks",
+  "counties": [
+   "Oklahoma"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The City of Oklahoma City Trails page lists the Oklahoma River Trails and says Class 1, Class 2 and Class 3 electric bicycles are permitted on OKC Parks multi-use trails. City notice only; Oklahoma County stays In progress.",
+  "quote": "Class 1 electric bicycles: Pedal-assist only, and motor assistance stops at 20 mph.",
+  "source_url": "https://www.okc.gov/Community-Recreation/OKC-Parks/Trails",
+  "source_label": "City of Oklahoma City, Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OK-MU-001",
+  "supplements": [
+   {
+    "quote": "OKC Parks trails are multi-use, meaning they are designed for shared use by pedestrians, bicyclists, and other authorized non-motorized users.",
+    "source_url": "https://www.okc.gov/Community-Recreation/OKC-Parks/Trails",
+    "source_label": "City of Oklahoma City, Trails"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-OK-005",
+  "name": "Chickasaw National Recreation Area trails",
+  "aliases": [
+   "Platt Historic District trails"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Murray"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes are allowed where traditional bicycles are allowed. Bicycles are allowed on all trails except as posted, and are closed on the Bromide Hill Trail and east of the Travertine Nature Center.",
+  "quote": "E-bikes are prohibited where traditional bicycles are prohibited.",
+  "source_url": "https://www.nps.gov/chic/learn/management/compendium.htm",
+  "source_label": "Chickasaw National Recreation Area Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OK-NPS-001"
+ }
+]

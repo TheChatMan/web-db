@@ -1,0 +1,218 @@
+[
+ {
+  "county_name": "Allegany County",
+  "fips_code": "24001",
+  "county_seat": "Cumberland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Anne Arundel County",
+  "fips_code": "24003",
+  "county_seat": "Annapolis",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.aacounty.org/police-department/community-outreach/electric-bicycles-and-electric-motorcycles-know-law",
+  "ordinance_host": "Anne Arundel County Police Department, Electric Bicycles and Electric Motorcycles: Know the Law (county regional trails: all three classes permitted; interior park trails and natural surface paths restricted)"
+ },
+ {
+  "county_name": "Baltimore County",
+  "fips_code": "24005",
+  "county_seat": "Towson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Baltimore city",
+  "fips_code": "24510",
+  "county_seat": "Baltimore",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/31/38-18",
+  "ordinance_host": "Baltimore City Code Article 31, Subtitle 38 Dockless Vehicles, section 38-18 Unlawful operations of e-bike or e-scooter (Ord. 19-251)"
+ },
+ {
+  "county_name": "Calvert County",
+  "fips_code": "24009",
+  "county_seat": "Prince Frederick",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Caroline County",
+  "fips_code": "24011",
+  "county_seat": "Denton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "24013",
+  "county_seat": "Westminster",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cecil County",
+  "fips_code": "24015",
+  "county_seat": "Elkton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Charles County",
+  "fips_code": "24017",
+  "county_seat": "La Plata",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dorchester County",
+  "fips_code": "24019",
+  "county_seat": "Cambridge",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Frederick County",
+  "fips_code": "24021",
+  "county_seat": "Frederick",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Garrett County",
+  "fips_code": "24023",
+  "county_seat": "Oakland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harford County",
+  "fips_code": "24025",
+  "county_seat": "Bel Air",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Howard County",
+  "fips_code": "24027",
+  "county_seat": "Ellicott City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kent County",
+  "fips_code": "24029",
+  "county_seat": "Chestertown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "24031",
+  "county_seat": "Rockville",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://montgomeryplanningboard.org/wp-content/uploads/2026/05/EBike_Natural-Surface-Trail_26-0521FINAL.pdf",
+  "ordinance_host": "M-NCPPC Montgomery County Park Directive MC-26-001, E-Bike Policy for Natural Surface Trails (effective June 18, 2026); Montgomery Parks news release June 22, 2026 (Class 1 only on park trails)"
+ },
+ {
+  "county_name": "Prince George's County",
+  "fips_code": "24033",
+  "county_seat": "Upper Marlboro",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.pgparks.com/wp-content/uploads/2023/10/EBike-Scooter-Park-Directive-Final.pdf",
+  "ordinance_host": "M-NCPPC Prince George's County Park Directive PG-23-01, E-Bike and E-Scooter Policy for Park Trails (hard surface trails listed in Exhibit A)"
+ },
+ {
+  "county_name": "Queen Anne's County",
+  "fips_code": "24035",
+  "county_seat": "Centreville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Somerset County",
+  "fips_code": "24039",
+  "county_seat": "Princess Anne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Mary's County",
+  "fips_code": "24037",
+  "county_seat": "Leonardtown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Talbot County",
+  "fips_code": "24041",
+  "county_seat": "Easton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "24043",
+  "county_seat": "Hagerstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wicomico County",
+  "fips_code": "24045",
+  "county_seat": "Salisbury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Worcester County",
+  "fips_code": "24047",
+  "county_seat": "Snow Hill",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "DE-ST-001..009",
+  "change": "Initial entry of Delaware electric bicycle law: 21 Del. C. 101(18) three-class definition (motor of 750 watts or less), 21 Del. C. 4198P (rights and duties of bicyclists, no license or registration, labeling, paths and sidewalks, Class 3 age 16, Class 3 helmets), 4198K (helmets under 18), 4196A (Delaware Yield). Enacted by HB 19 of the 151st GA (83 Del. Laws, c. 505, signed October 27, 2022). 2026 HS 1 for HB 439 (85 Del. Laws, c. 532) is a marketing and moped act and did not change e-bike operation.",
+  "source": "delcode.delaware.gov; legis.delaware.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "DE-NPS-001..002; DE-DSP-001",
+  "change": "Initial entry of NPS First State National Historical Park proposed bicycling rule (July 30, 2026) and Delaware State Parks (no e-bike rule verified; 7 DE Admin. Code 9201 text not readable).",
+  "source": "federalregister.gov; destateparks.com"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "(counties); DE-MUN-001",
+  "change": "All 3 counties set to In progress. No verified county-level e-bike rule. Rehoboth Beach bicycle code (amended November 21, 2025) recorded as a municipal notice only; Sussex County not flipped. Kent and New Castle County websites returned HTTP 403 to curl, so county_website_url left blank.",
+  "source": "ecode360.com; sussexcountyde.gov"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "MD-ST-001..008",
+  "change": "Initial entry of Maryland electric bicycle law: Transportation sections 11-117.1 (three classes, motor rated 750 watts or less), 11-104 (bicycle includes electric bicycle), 21-1205.2 (where allowed, paths, Class 3 age 16 on public highways), 22-420 (labels and equipment), 21-1207.1 (helmet under 16), 21-1103 and 21-1202 (sidewalks), from 2019 HB 939 (Chapter 63), effective October 1, 2019. No enacted e-bike statute change found in 2020 through 2026; 2025 SB 14 withdrawn; 2026 SB 743 workgroup bill did not pass.",
+  "source": "mgaleg.maryland.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "MD-DNR-001..002; MD-NPS-001..003",
+  "change": "Initial entry of DNR COMAR 08.01.10 (effective May 25, 2026: Class 1 only on designated trails on DNR lands), DNR Statewide Park Policies, NPS C&O Canal NHP, Assateague Island National Seashore and Antietam National Battlefield (no e-bike-specific text).",
+  "source": "regs.maryland.gov; dnr.maryland.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "MD-CO-001..004; MD-MU-001; (counties)",
+  "change": "Montgomery (MC-26-001, June 18, 2026), Prince George's (PG-23-01), Anne Arundel and Baltimore city (24510, independent city) set to Verified on county-level or county-equivalent rules. Other 20 county equivalents In progress. Ocean City boardwalk rule recorded as a municipal notice in Worcester County, which stays In progress. Howard County CB 49-2021 (introduced) mentions electronic bikes, but the current county code could not be read (code host timed out), so Howard stays In progress.",
+  "source": "montgomeryplanningboard.org; montgomeryparks.org; pgparks.com; aacounty.org; codes.baltimorecity.gov; oceancitymd.gov"
+ }
+]

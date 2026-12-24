@@ -1,0 +1,29 @@
+[
+ {
+  "county_name": "Kent County",
+  "fips_code": "10001",
+  "county_seat": "Dover",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://delcode.delaware.gov/title21/c041/sc12/index.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "New Castle County",
+  "fips_code": "10003",
+  "county_seat": "Wilmington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://delcode.delaware.gov/title21/c041/sc12/index.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sussex County",
+  "fips_code": "10005",
+  "county_seat": "Georgetown",
+  "county_website_url": "https://sussexcountyde.gov/",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://delcode.delaware.gov/title21/c041/sc12/index.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

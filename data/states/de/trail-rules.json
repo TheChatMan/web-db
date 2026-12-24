@@ -1,0 +1,48 @@
+[
+ {
+  "trail_id": "TRL-DE-001",
+  "name": "Brandywine Valley unit trails, First State National Historical Park",
+  "aliases": [
+   "First State NHP Brandywine Valley"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "New Castle"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Per the NPS proposed rule of July 30, 2026, trails open to traditional bicycles are open to Class 1 and Class 3 e-bikes, and Class 2 e-bikes are not allowed on the trail network. Proposed rule; final rule not checked.",
+  "quote": "Class 1 and class 3 electric bicycles are allowed in the same locations where traditional bicycles are allowed.",
+  "source_url": "https://www.federalregister.gov/documents/2026/07/30/2026-15406/first-state-national-historical-park-bicycling",
+  "source_label": "Federal Register, First State National Historical Park; Bicycling (proposed rule)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "DE-NPS-001",
+  "supplements": [
+   {
+    "quote": "Class 2 electric bicycles are not allowed on the trail network.",
+    "source_url": "https://www.federalregister.gov/documents/2026/07/30/2026-15406/first-state-national-historical-park-bicycling",
+    "source_label": "Federal Register, First State National Historical Park; Bicycling (proposed rule)"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-DE-002",
+  "name": "Junction and Breakwater Trail",
+  "aliases": [
+   "J&B Trail"
+  ],
+  "manager": "Delaware State Parks (DNREC)",
+  "counties": [
+   "Sussex"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "No official page stating an e-bike rule for this trail was verified in this sprint. State law 21 Del. C. 4198P(g) allows e-bikes where bicycles are allowed unless the managing authority restricts them.",
+  "source_url": "https://www.destateparks.com/policies-and-regulations/",
+  "source_label": "Delaware State Parks, Policies and Regulations",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "DE-DSP-001"
+ }
+]

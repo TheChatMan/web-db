@@ -1,0 +1,122 @@
+[
+ {
+  "trail_id": "TRL-WV-001",
+  "name": "Greenbrier River Trail",
+  "aliases": [
+   "GRT"
+  ],
+  "manager": "West Virginia State Parks (WVDNR)",
+  "counties": [
+   "Pocahontas",
+   "Greenbrier",
+   "Summers"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The trail page mentions electric bicycle helmets for riders under 15 but gives no e-bike class rule; \"Class 1, 2, and 3 bicycle tires\" refers to tires. State law applies: Class 3 may not use a trail unless the managing state agency expressly permits it.",
+  "quote": "a person under 15 years of age who is an operator or passenger on an electric bicycle must wear a properly fitted and fastened helmet.",
+  "source_url": "https://wvstateparks.com/parks/greenbrier-river-trail/activities/",
+  "source_label": "West Virginia State Parks, Activities at Greenbrier River Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "WV-DNR-002"
+ },
+ {
+  "trail_id": "TRL-WV-002",
+  "name": "North Bend Rail Trail",
+  "aliases": [
+   "NBRT"
+  ],
+  "manager": "West Virginia State Parks (WVDNR)",
+  "counties": [
+   "Wood",
+   "Ritchie",
+   "Doddridge",
+   "Harrison"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The trail activities page describes biking but does not mention e-bikes. State law applies.",
+  "quote": "The ever-popular North Bend Rail Trail runs from Parkersburg at its western point to Clarksburg at its eastern end.",
+  "source_url": "https://wvstateparks.com/parks/north-bend-rail-trail/activities/",
+  "source_label": "West Virginia State Parks, Activities at North Bend Rail Trail",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "WV-DNR-003"
+ },
+ {
+  "trail_id": "TRL-WV-003",
+  "name": "Stone Cliff Trail (New River Gorge National Park and Preserve)",
+  "aliases": [
+   "Stonecliff Trail"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Fayette"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The only trail in the park open for e-bike use; Class 1 and Class 2 only, with class label or documentation.",
+  "quote": "The Stone Cliff Trail is the only trail open for e-bike use. Only Class 1 and Class 2 e-bikes may be used on the trail.",
+  "source_url": "https://www.nps.gov/neri/learn/management/superintendents-compendium.htm",
+  "source_label": "NPS New River Gorge NPP, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "WV-NPS-001",
+  "supplements": [
+   {
+    "quote": "E-bikes are ONLY permitted on the Stonecliff Trail.",
+    "source_url": "https://www.nps.gov/neri/planyourvisit/bicycling.htm",
+    "source_label": "NPS New River Gorge NPP, Bicycling"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-WV-004",
+  "name": "Mon River Rail-Trail (including Caperton Trail)",
+  "aliases": [
+   "Mon River Trail",
+   "Caperton Trail"
+  ],
+  "manager": "Mon River Trails Conservancy",
+  "counties": [
+   "Monongalia",
+   "Marion"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "Trail rules allow only non-motorized forms of transportation except emergency and maintenance vehicles, and do not mention e-bikes.",
+  "quote": "Only non-motorized forms of transportation are allowed with the exception of emergency and maintenance vehicles.",
+  "source_url": "https://montrails.org/trail-rules-tips/",
+  "source_label": "Mon River Trails Conservancy, Trail Rules and Tips",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "WV-AG-001"
+ },
+ {
+  "trail_id": "TRL-WV-005",
+  "name": "Hatfield-McCoy Trails",
+  "aliases": [
+   "Hatfield-McCoy Trail System"
+  ],
+  "manager": "Hatfield-McCoy Regional Recreation Authority",
+  "counties": [
+   "Boone",
+   "Logan",
+   "McDowell",
+   "Mercer",
+   "Mingo",
+   "Wayne",
+   "Wyoming"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Rules require a user permit for all drivers and passengers and do not mention e-bikes.",
+  "quote": "User permit required for all drivers and passengers",
+  "source_url": "https://trailsheaven.com/about-the-trails/trail-rules-regulations/",
+  "source_label": "Hatfield-McCoy Trails, Trail Rules and Regulations",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "WV-AG-002"
+ }
+]

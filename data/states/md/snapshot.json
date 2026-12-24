@@ -1,0 +1,45 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 24,
+      "sha256": "9dc55597de5d274b594305b4919f9f26f7a8ac0c43e26cb430ac7a38215a931c"
+    },
+    "rules.json": {
+      "rows": 18,
+      "sha256": "87dc1622390b108dea12ec86d05df1f8a4ed3b49b9a93e5a997a132afeb2994c"
+    },
+    "sources.json": {
+      "rows": 28,
+      "sha256": "2e6a9c5ce8abe87d3fb043df62a174b959962da4a649eace73cc2fe143e6caa7"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "a15312b5b9fe15e69da5fe4ef4d3f5830f4b82f196c0531bc0a080eee4eb88f7"
+    }
+  },
+  "verified": 4,
+  "pending": [
+    "Allegany",
+    "Baltimore",
+    "Calvert",
+    "Caroline",
+    "Carroll",
+    "Cecil",
+    "Charles",
+    "Dorchester",
+    "Frederick",
+    "Garrett",
+    "Harford",
+    "Howard",
+    "Kent",
+    "Queen Anne's",
+    "Somerset",
+    "St. Mary's",
+    "Talbot",
+    "Washington",
+    "Wicomico",
+    "Worcester"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

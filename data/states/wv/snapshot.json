@@ -1,0 +1,80 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 55,
+      "sha256": "f55a617019eaa455868ca95c156c7c7bae76d1dc0444e6c20e0bec7c15822083"
+    },
+    "rules.json": {
+      "rows": 20,
+      "sha256": "3172e35ae0501dc5869c700d0cae9b7ab6160f925db79742abeb1ec35fe5f0ad"
+    },
+    "sources.json": {
+      "rows": 27,
+      "sha256": "20ec2ccadc791458e66ecf7319c44e46d2d9d04071607a6897fcf1ce53aac54d"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "263a564fc8ef5a03f744783b477b7cb812d82fbbe9575f88e67acaf2dfd4e0cf"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Barbour",
+    "Berkeley",
+    "Boone",
+    "Braxton",
+    "Brooke",
+    "Cabell",
+    "Calhoun",
+    "Clay",
+    "Doddridge",
+    "Fayette",
+    "Gilmer",
+    "Grant",
+    "Greenbrier",
+    "Hampshire",
+    "Hancock",
+    "Hardy",
+    "Harrison",
+    "Jackson",
+    "Jefferson",
+    "Kanawha",
+    "Lewis",
+    "Lincoln",
+    "Logan",
+    "Marion",
+    "Marshall",
+    "Mason",
+    "McDowell",
+    "Mercer",
+    "Mineral",
+    "Mingo",
+    "Monongalia",
+    "Monroe",
+    "Morgan",
+    "Nicholas",
+    "Ohio",
+    "Pendleton",
+    "Pleasants",
+    "Pocahontas",
+    "Preston",
+    "Putnam",
+    "Raleigh",
+    "Randolph",
+    "Ritchie",
+    "Roane",
+    "Summers",
+    "Taylor",
+    "Tucker",
+    "Tyler",
+    "Upshur",
+    "Wayne",
+    "Webster",
+    "Wetzel",
+    "Wirt",
+    "Wood",
+    "Wyoming"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}
