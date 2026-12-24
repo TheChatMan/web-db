@@ -1,0 +1,137 @@
+[
+  {
+    "county_name": "Apache County",
+    "fips_code": "04001",
+    "county_seat": "St. Johns",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cochise County",
+    "fips_code": "04003",
+    "county_seat": "Bisbee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Coconino County",
+    "fips_code": "04005",
+    "county_seat": "Flagstaff",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gila County",
+    "fips_code": "04007",
+    "county_seat": "Globe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Graham County",
+    "fips_code": "04009",
+    "county_seat": "Safford",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Greenlee County",
+    "fips_code": "04011",
+    "county_seat": "Clifton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "La Paz County",
+    "fips_code": "04012",
+    "county_seat": "Parker",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Maricopa County",
+    "fips_code": "04013",
+    "county_seat": "Phoenix",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.maricopa.gov/7990/ORDINANCE-P-38",
+    "ordinance_host": "Maricopa County Ordinance P-38, E-Bicycle Usage Within Maricopa County (adopted November 4, 2026)"
+  },
+  {
+    "county_name": "Mohave County",
+    "fips_code": "04015",
+    "county_seat": "Kingman",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://parks.mohave.gov/code-of-conduct/",
+    "ordinance_host": "Mohave County Parks, Code of Conduct"
+  },
+  {
+    "county_name": "Navajo County",
+    "fips_code": "04017",
+    "county_seat": "Holbrook",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pima County",
+    "fips_code": "04019",
+    "county_seat": "Tucson",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.pima.gov/content/news/county-to-permit-electric-bicycles-on-the-loop",
+    "ordinance_host": "Pima County news release, County to permit electric bicycles on The Loop (December 9, 2026)"
+  },
+  {
+    "county_name": "Pinal County",
+    "fips_code": "04021",
+    "county_seat": "Florence",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Santa Cruz County",
+    "fips_code": "04023",
+    "county_seat": "Nogales",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Yavapai County",
+    "fips_code": "04025",
+    "county_seat": "Prescott",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Yuma County",
+    "fips_code": "04027",
+    "county_seat": "Yuma",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.azleg.gov/ars/28/00819.htm",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

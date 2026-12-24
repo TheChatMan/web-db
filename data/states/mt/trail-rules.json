@@ -1,0 +1,103 @@
+[
+  {
+    "trail_id": "TRL-MT-001",
+    "name": "Going-to-the-Sun Road",
+    "aliases": [
+      "Going to the Sun Road",
+      "GTTSR"
+    ],
+    "manager": "National Park Service, Glacier National Park",
+    "counties": [
+      "Flathead",
+      "Glacier"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Bicycles are allowed only on paved roads, unpaved roads, and multi-use paths unless otherwise posted. E-bikes are allowed where traditional bicycles are allowed (except the Flathead Ranger Station Trail); the electric motor may not move an e-bike without pedaling except where public motor vehicles are allowed. Peak season: the Apgar to Logan Pass section is closed to bicycle use from when Going-to-the-Sun Road opens fully to vehicles through September 27, eastbound (Apgar to Logan Pass) between 12 pm and 6 pm and westbound (Logan Pass to Apgar) between 3 pm and 6 pm.",
+    "quote": "From when Going-to-the-Sun Road is fully open to vehicles though September 27, bicycles are prohibited from Apgar to Logan Pass going eastbound between 12 pm and 6 pm.",
+    "source_url": "https://www.nps.gov/glac/planyourvisit/bicycling.htm",
+    "source_label": "NPS Glacier National Park, Bicycling",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MT-NPS-001",
+    "supplements": [
+      {
+        "quote": "E-bikes are allowed in Glacier National Park where traditional bicycles are allowed with the exception of the Flathead Ranger Station Trail.",
+        "source_url": "https://www.nps.gov/glac/learn/management/compendium.htm",
+        "source_label": "Glacier National Park 2026 Superintendent's Compendium"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-MT-002",
+    "name": "Bitterroot Trail",
+    "aliases": [
+      "Bitterroot Branch Trail"
+    ],
+    "manager": "City of Missoula Parks and Recreation",
+    "counties": [
+      "Missoula"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Missoula Municipal Code lists the Bitterroot Trail among Primary Commuter Trails, where Class 1 and Class 2 electrically assisted bicycles may be operated. The City's August 2019 FAQ says Class 3 e-bikes are prohibited, and lists a 20 mph maximum bicycle speed on commuter trails except where otherwise posted.",
+    "quote": "Class 1 and class 2 electrically assisted bicycles, as defined in Section 10.02.094 MMC, may be operated upon Primary Commuter Trails.",
+    "source_url": "https://ecode360.com/51624388",
+    "source_label": "Missoula Municipal Code Chapter 12.40, City Parks (eCode360)",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MT-MU-001",
+    "supplements": [
+      {
+        "quote": "Class 3 e-bikes are prohibited.",
+        "source_url": "https://www.ci.missoula.mt.us/DocumentCenter/View/50586/2019-08-13-Ebikes-In-The-City-FAQ",
+        "source_label": "City of Missoula, E-Bikes on Missoula Streets and Commuter Trails FAQ (August 2019)"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-MT-003",
+    "name": "Whitefish Trail",
+    "aliases": [],
+    "manager": "Whitefish Legacy Partners (steward); trail crosses State of Montana trust lands managed by DNRC",
+    "counties": [
+      "Flathead"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "Whitefish Legacy Partners says e-bikes are not allowed on the Whitefish Trail because they are considered motorized vehicles by the State of Montana and trails on State Land are non-motorized, with an exception that Class 1 (pedal assist) e-bikes are allowed on the new 3 miles of Whitefish Trail on Whitefish Mountain Resort property. DNRC's official trust lands page confirms e-bikes are considered motorized vehicles for recreational use of trust lands and are allowed on public roads and roads signed open by DNRC. Steward-published trail rule.",
+    "quote": "Simply stated, e-bikes are not allowed on the Whitefish Trail because they are considered motorized vehicles by the State of Montana, and trails on State Land are non-motorized by law.",
+    "source_url": "https://www.whitefishlegacy.org/e-bikes-faq",
+    "source_label": "Whitefish Legacy Partners, E-Bikes FAQ",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": "MT-DNRC-001",
+    "supplements": [
+      {
+        "quote": "Electric Bikes, aka peddle assist bikes, are considered to be motorized vehicles within the context of recreational use of trust lands.",
+        "source_url": "https://dnrc.mt.gov/trustland/public-use/BikesandEbikes",
+        "source_label": "DNRC Trust Lands, Bikes and E-Bikes"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-MT-004",
+    "name": "Marshall Mountain Park trails",
+    "aliases": [
+      "Marshall Mountain"
+    ],
+    "manager": "Missoula County Parks, Trails & Recreation",
+    "counties": [
+      "Missoula"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Missoula County says e-bikes of any class are not allowed on the trails at Marshall Mountain, and that motorized use, including e-bikes, is not permitted in the park.",
+    "quote": "E-bikes of any class are not allowed on the trails at Marshall Mountain.",
+    "source_url": "https://www.missoulacounty.gov/departments/parks-trails-recreation/marshall-mountain-park/park-rules-faqs/",
+    "source_label": "Missoula County, Marshall Mountain Park Rules & FAQs",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MT-CO-001"
+  }
+]

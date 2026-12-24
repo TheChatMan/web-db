@@ -1,0 +1,506 @@
+[
+  {
+    "county_name": "Beaverhead County",
+    "fips_code": "30001",
+    "county_seat": "Dillon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Big Horn County",
+    "fips_code": "30003",
+    "county_seat": "Hardin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Blaine County",
+    "fips_code": "30005",
+    "county_seat": "Chinook",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Broadwater County",
+    "fips_code": "30007",
+    "county_seat": "Townsend",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carbon County",
+    "fips_code": "30009",
+    "county_seat": "Red Lodge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carter County",
+    "fips_code": "30011",
+    "county_seat": "Ekalaka",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cascade County",
+    "fips_code": "30013",
+    "county_seat": "Great Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chouteau County",
+    "fips_code": "30015",
+    "county_seat": "Fort Benton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Custer County",
+    "fips_code": "30017",
+    "county_seat": "Miles City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Daniels County",
+    "fips_code": "30019",
+    "county_seat": "Scobey",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dawson County",
+    "fips_code": "30021",
+    "county_seat": "Glendive",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Deer Lodge County",
+    "fips_code": "30023",
+    "county_seat": "Anaconda",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup (consolidated city-county government: Anaconda-Deer Lodge)"
+  },
+  {
+    "county_name": "Fallon County",
+    "fips_code": "30025",
+    "county_seat": "Baker",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fergus County",
+    "fips_code": "30027",
+    "county_seat": "Lewistown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Flathead County",
+    "fips_code": "30029",
+    "county_seat": "Kalispell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gallatin County",
+    "fips_code": "30031",
+    "county_seat": "Bozeman",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Garfield County",
+    "fips_code": "30033",
+    "county_seat": "Jordan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Glacier County",
+    "fips_code": "30035",
+    "county_seat": "Cut Bank",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Golden Valley County",
+    "fips_code": "30037",
+    "county_seat": "Ryegate",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Granite County",
+    "fips_code": "30039",
+    "county_seat": "Philipsburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hill County",
+    "fips_code": "30041",
+    "county_seat": "Havre",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "30043",
+    "county_seat": "Boulder",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Judith Basin County",
+    "fips_code": "30045",
+    "county_seat": "Stanford",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "30047",
+    "county_seat": "Polson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lewis and Clark County",
+    "fips_code": "30049",
+    "county_seat": "Helena",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Liberty County",
+    "fips_code": "30051",
+    "county_seat": "Chester",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "30053",
+    "county_seat": "Libby",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Madison County",
+    "fips_code": "30057",
+    "county_seat": "Virginia City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McCone County",
+    "fips_code": "30055",
+    "county_seat": "Circle",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Meagher County",
+    "fips_code": "30059",
+    "county_seat": "White Sulphur Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mineral County",
+    "fips_code": "30061",
+    "county_seat": "Superior",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Missoula County",
+    "fips_code": "30063",
+    "county_seat": "Missoula",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.missoulacounty.gov/departments/parks-trails-recreation/marshall-mountain-park/park-rules-faqs/",
+    "ordinance_host": "Missoula County Parks, Trails & Recreation, Marshall Mountain Park Rules & FAQs (county park rule: no e-bikes)"
+  },
+  {
+    "county_name": "Musselshell County",
+    "fips_code": "30065",
+    "county_seat": "Roundup",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Park County",
+    "fips_code": "30067",
+    "county_seat": "Livingston",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Petroleum County",
+    "fips_code": "30069",
+    "county_seat": "Winnett",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Phillips County",
+    "fips_code": "30071",
+    "county_seat": "Malta",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pondera County",
+    "fips_code": "30073",
+    "county_seat": "Conrad",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Powder River County",
+    "fips_code": "30075",
+    "county_seat": "Broadus",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Powell County",
+    "fips_code": "30077",
+    "county_seat": "Deer Lodge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Prairie County",
+    "fips_code": "30079",
+    "county_seat": "Terry",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ravalli County",
+    "fips_code": "30081",
+    "county_seat": "Hamilton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Richland County",
+    "fips_code": "30083",
+    "county_seat": "Sidney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Roosevelt County",
+    "fips_code": "30085",
+    "county_seat": "Wolf Point",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rosebud County",
+    "fips_code": "30087",
+    "county_seat": "Forsyth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sanders County",
+    "fips_code": "30089",
+    "county_seat": "Thompson Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sheridan County",
+    "fips_code": "30091",
+    "county_seat": "Plentywood",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Silver Bow County",
+    "fips_code": "30093",
+    "county_seat": "Butte",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup (consolidated city-county government: Butte-Silver Bow)"
+  },
+  {
+    "county_name": "Stillwater County",
+    "fips_code": "30095",
+    "county_seat": "Columbus",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sweet Grass County",
+    "fips_code": "30097",
+    "county_seat": "Big Timber",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Teton County",
+    "fips_code": "30099",
+    "county_seat": "Choteau",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Toole County",
+    "fips_code": "30101",
+    "county_seat": "Shelby",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Treasure County",
+    "fips_code": "30103",
+    "county_seat": "Hysham",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Valley County",
+    "fips_code": "30105",
+    "county_seat": "Glasgow",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wheatland County",
+    "fips_code": "30107",
+    "county_seat": "Harlowton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wibaux County",
+    "fips_code": "30109",
+    "county_seat": "Wibaux",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Yellowstone County",
+    "fips_code": "30111",
+    "county_seat": "Billings",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://archive.legmt.gov/bills/mca/title_0610/chapter_0080/part_0010/section_0020/0610-0080-0010-0020.html",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

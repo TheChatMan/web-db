@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "AZ-ST-001..007",
+    "change": "Initial entry of Arizona statewide electric bicycle law: definition and classes (A.R.S. 28-101(29)), vehicle exclusion (28-101(90)), rights, exemptions, labeling, path rules (28-819), and local authority (28-627(A)(14)). Legislature bill lists for 2023 to 2027 show bicycle speed bills SB1008 and SB1073 (2026), both held and not enacted; no enacted 2024 to 2026 change to 28-819 found.",
+    "source": "azleg.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "AZ-ASP-001",
+    "change": "Initial entry of Arizona State Parks and Trails FAQ: electrically assisted mountain bikes treated as motorized, allowed only on state park roadways and designated motorized trails.",
+    "source": "azstateparks.com"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "AZ-USFS-001..003; AZ-NPS-001..005; AZ-BLM-001",
+    "change": "Initial entry of federal land rules: USFS national policy, Prescott NF, Coronado NF, NPS Grand Canyon (compendium June 16, 2026), Saguaro, Petrified Forest, Glen Canyon, Lake Mead, and BLM national FAQ.",
+    "source": "fs.usda.gov; nps.gov; blm.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "AZ-CO-001..004",
+    "change": "Initial entry of county rules: Maricopa County Ordinance P-38 (adopted November 4, 2026), Maricopa County Parks e-bike policy, Pima County Loop change effective January 1, 2027, Mohave County Parks trail rule. Maricopa, Pima, and Mohave marked Verified; other 12 counties In progress.",
+    "source": "maricopa.gov; maricopacountyparks.net; pima.gov; parks.mohave.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "AZ-MU-001..006",
+    "change": "Initial entry of city notices: Phoenix, Scottsdale, Tucson, Tempe, Mesa, Flagstaff.",
+    "source": "Official city publications"
+  }
+]

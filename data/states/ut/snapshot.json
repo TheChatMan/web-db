@@ -1,0 +1,53 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 29,
+      "sha256": "637daa04eb6744ac6433e473a1016ea32488710111eeae19fb9c6cdda1fff65a"
+    },
+    "rules.json": {
+      "rows": 26,
+      "sha256": "c3f461b68531832805e54fce32f9d11d35a1745772600cdae7e615e78163f9d7"
+    },
+    "sources.json": {
+      "rows": 36,
+      "sha256": "00e3a6deccc54aa4cad65abed76143f1ab6b522f5b18291628a2d2ff581ef145"
+    },
+    "changelog.json": {
+      "rows": 5,
+      "sha256": "1a1131be89b31c4aad07e2f9ed88ccafc43ba89430f0eeb4380a2db1e3279b75"
+    }
+  },
+  "verified": 1,
+  "pending": [
+    "Beaver",
+    "Box Elder",
+    "Cache",
+    "Carbon",
+    "Daggett",
+    "Davis",
+    "Duchesne",
+    "Emery",
+    "Garfield",
+    "Grand",
+    "Iron",
+    "Juab",
+    "Kane",
+    "Millard",
+    "Morgan",
+    "Piute",
+    "Rich",
+    "Salt Lake",
+    "San Juan",
+    "Sanpete",
+    "Sevier",
+    "Summit",
+    "Tooele",
+    "Uintah",
+    "Utah",
+    "Washington",
+    "Wayne",
+    "Weber"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

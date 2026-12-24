@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "MT-ST-001..007",
+    "change": "Initial entry of Montana electrically assisted bicycle law from the Montana Code Annotated 2025 (archive.legmt.gov). Single-tier definition at 61-8-102(7) (two tandem wheels; 170 lb rider; 20 mph); bicycle includes electrically assisted bicycle (61-8-102(2)); motor vehicle exclusion 61-1-101(41)(b); bicycle operation 61-8-602, 61-8-605, 61-8-608; equipment 61-8-607; local authority 61-8-103 and 61-12-101(1)(h). No three-class system in the 2025 MCA.",
+    "source": "archive.legmt.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MT-FWP-001; MT-DNRC-001",
+    "change": "Initial entry of Montana State Parks Public Use Rules (ARM 12.8.815 nonmotorized vehicles) and DNRC state trust lands e-bike policy.",
+    "source": "myfwp.mt.gov; dnrc.mt.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MT-NPS-001..003",
+    "change": "Initial entry of Glacier National Park (2026 Compendium and Bicycling page), Yellowstone National Park (Bicycling page), and Bighorn Canyon NRA (Compendium) e-bike rules. Little Bighorn Battlefield NM 2025 Compendium has no bicycle or e-bike provision.",
+    "source": "nps.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MT-USFS-001..005; MT-BLM-001",
+    "change": "Initial entry of Forest Service national, Flathead, Lolo, Custer Gallatin, and Helena-Lewis and Clark e-bike rules, and BLM national e-bike guidance. Bitterroot NF biking page does not state an e-bike rule, so the national rule applies.",
+    "source": "fs.usda.gov; blm.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MT-CO-001; MT-MU-001",
+    "change": "Initial entry of Missoula County Marshall Mountain Park no-e-bike rule (county Verified) and City of Missoula e-bike code (Municipality notice).",
+    "source": "missoulacounty.gov; ecode360.com; missoula.gov"
+  }
+]

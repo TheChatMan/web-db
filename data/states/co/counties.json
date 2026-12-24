@@ -1,0 +1,578 @@
+[
+  {
+    "county_name": "Adams County",
+    "fips_code": "08001",
+    "county_seat": "Brighton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Alamosa County",
+    "fips_code": "08003",
+    "county_seat": "Alamosa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Arapahoe County",
+    "fips_code": "08005",
+    "county_seat": "Littleton",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://files.arapahoeco.gov/Open%20Space/current%20projects/Revised%20OS%20Rules%20and%20Regulations%20Final%20adopted%2012-10-24.pdf",
+    "ordinance_host": "Arapahoe County Open Spaces Rules and Regulations (adopted Dec. 10, 2024)"
+  },
+  {
+    "county_name": "Archuleta County",
+    "fips_code": "08007",
+    "county_seat": "Pagosa Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Baca County",
+    "fips_code": "08009",
+    "county_seat": "Springfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bent County",
+    "fips_code": "08011",
+    "county_seat": "Las Animas",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Boulder County",
+    "fips_code": "08013",
+    "county_seat": "Boulder",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://bouldercounty.gov/open-space/management/e-bikes/",
+    "ordinance_host": "Boulder County Parks & Open Space, E-bikes on Open Space"
+  },
+  {
+    "county_name": "Broomfield County",
+    "fips_code": "08014",
+    "county_seat": "Broomfield",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.broomfield.org/4159/E-Bikes-in-the-CCOB-Parks-and-Trails-Sys",
+    "ordinance_host": "City and County of Broomfield, E-Bikes in the CCOB Parks and Trails System"
+  },
+  {
+    "county_name": "Chaffee County",
+    "fips_code": "08015",
+    "county_seat": "Salida",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cheyenne County",
+    "fips_code": "08017",
+    "county_seat": "Cheyenne Wells",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clear Creek County",
+    "fips_code": "08019",
+    "county_seat": "Georgetown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Conejos County",
+    "fips_code": "08021",
+    "county_seat": "Conejos",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Costilla County",
+    "fips_code": "08023",
+    "county_seat": "San Luis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Crowley County",
+    "fips_code": "08025",
+    "county_seat": "Ordway",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Custer County",
+    "fips_code": "08027",
+    "county_seat": "Westcliffe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Delta County",
+    "fips_code": "08029",
+    "county_seat": "Delta",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Denver County",
+    "fips_code": "08031",
+    "county_seat": "Denver",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Urban-Parks-Trails/Trails/Trail-Safety-Rules-and-Etiquette",
+    "ordinance_host": "City and County of Denver Parks & Recreation, Trail Safety, Rules and Etiquette"
+  },
+  {
+    "county_name": "Dolores County",
+    "fips_code": "08033",
+    "county_seat": "Dove Creek",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "08035",
+    "county_seat": "Castle Rock",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.douglasco.gov/parks-trails-building-grounds/faqs/",
+    "ordinance_host": "Douglas County Parks, Trails, Building Grounds FAQ, e-bike guidance"
+  },
+  {
+    "county_name": "Eagle County",
+    "fips_code": "08037",
+    "county_seat": "Eagle",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "El Paso County",
+    "fips_code": "08041",
+    "county_seat": "Colorado Springs",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://parks.elpasoco.com/",
+    "ordinance_host": "El Paso County Parks, e-bike safety reminder"
+  },
+  {
+    "county_name": "Elbert County",
+    "fips_code": "08039",
+    "county_seat": "Kiowa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fremont County",
+    "fips_code": "08043",
+    "county_seat": "Canon City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Garfield County",
+    "fips_code": "08045",
+    "county_seat": "Glenwood Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gilpin County",
+    "fips_code": "08047",
+    "county_seat": "Central City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grand County",
+    "fips_code": "08049",
+    "county_seat": "Hot Sulphur Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gunnison County",
+    "fips_code": "08051",
+    "county_seat": "Gunnison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hinsdale County",
+    "fips_code": "08053",
+    "county_seat": "Lake City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Huerfano County",
+    "fips_code": "08055",
+    "county_seat": "Walsenburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "08057",
+    "county_seat": "Walden",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "08059",
+    "county_seat": "Golden",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.jeffco.us/3618/e-bikes",
+    "ordinance_host": "Jefferson County Parks & Open Space, e-bikes policy"
+  },
+  {
+    "county_name": "Kiowa County",
+    "fips_code": "08061",
+    "county_seat": "Eads",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kit Carson County",
+    "fips_code": "08063",
+    "county_seat": "Burlington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "La Plata County",
+    "fips_code": "08067",
+    "county_seat": "Durango",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "08065",
+    "county_seat": "Leadville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Larimer County",
+    "fips_code": "08069",
+    "county_seat": "Fort Collins",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.larimer.gov/naturalresources/e-bike-study",
+    "ordinance_host": "Larimer County Natural Resources, E-bike Study results (Class 1 and 2 on paved trails)"
+  },
+  {
+    "county_name": "Las Animas County",
+    "fips_code": "08071",
+    "county_seat": "Trinidad",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "08073",
+    "county_seat": "Hugo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Logan County",
+    "fips_code": "08075",
+    "county_seat": "Sterling",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mesa County",
+    "fips_code": "08077",
+    "county_seat": "Grand Junction",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mineral County",
+    "fips_code": "08079",
+    "county_seat": "Creede",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Moffat County",
+    "fips_code": "08081",
+    "county_seat": "Craig",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montezuma County",
+    "fips_code": "08083",
+    "county_seat": "Cortez",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montrose County",
+    "fips_code": "08085",
+    "county_seat": "Montrose",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Morgan County",
+    "fips_code": "08087",
+    "county_seat": "Fort Morgan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Otero County",
+    "fips_code": "08089",
+    "county_seat": "La Junta",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ouray County",
+    "fips_code": "08091",
+    "county_seat": "Ouray",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Park County",
+    "fips_code": "08093",
+    "county_seat": "Fairplay",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Phillips County",
+    "fips_code": "08095",
+    "county_seat": "Holyoke",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pitkin County",
+    "fips_code": "08097",
+    "county_seat": "Aspen",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.pitkincounty.com/1514/E-Biking-in-Pitkin-County",
+    "ordinance_host": "Pitkin County Open Space and Trails, E-Biking in Pitkin County"
+  },
+  {
+    "county_name": "Prowers County",
+    "fips_code": "08099",
+    "county_seat": "Lamar",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pueblo County",
+    "fips_code": "08101",
+    "county_seat": "Pueblo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rio Blanco County",
+    "fips_code": "08103",
+    "county_seat": "Meeker",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rio Grande County",
+    "fips_code": "08105",
+    "county_seat": "Del Norte",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Routt County",
+    "fips_code": "08107",
+    "county_seat": "Steamboat Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Saguache County",
+    "fips_code": "08109",
+    "county_seat": "Saguache",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "San Juan County",
+    "fips_code": "08111",
+    "county_seat": "Silverton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "San Miguel County",
+    "fips_code": "08113",
+    "county_seat": "Telluride",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sedgwick County",
+    "fips_code": "08115",
+    "county_seat": "Julesburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Summit County",
+    "fips_code": "08117",
+    "county_seat": "Breckenridge",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.summitcountyco.gov/services/community_development/open_space_trails/rules___regulations/recreational_pathway.php",
+    "ordinance_host": "Summit County Recreational Pathways Regulations of 2025 (BOCC Resolution 2025-40)"
+  },
+  {
+    "county_name": "Teller County",
+    "fips_code": "08119",
+    "county_seat": "Cripple Creek",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "08121",
+    "county_seat": "Akron",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Weld County",
+    "fips_code": "08123",
+    "county_seat": "Greeley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Yuma County",
+    "fips_code": "08125",
+    "county_seat": "Wray",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

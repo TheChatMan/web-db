@@ -1,0 +1,263 @@
+[
+ {
+  "county_name": "Beaver County",
+  "fips_code": "49001",
+  "county_seat": "Beaver",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Box Elder County",
+  "fips_code": "49003",
+  "county_seat": "Brigham City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cache County",
+  "fips_code": "49005",
+  "county_seat": "Logan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carbon County",
+  "fips_code": "49007",
+  "county_seat": "Price",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Daggett County",
+  "fips_code": "49009",
+  "county_seat": "Manila",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Davis County",
+  "fips_code": "49011",
+  "county_seat": "Farmington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Duchesne County",
+  "fips_code": "49013",
+  "county_seat": "Duchesne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Emery County",
+  "fips_code": "49015",
+  "county_seat": "Castle Dale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Garfield County",
+  "fips_code": "49017",
+  "county_seat": "Panguitch",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grand County",
+  "fips_code": "49019",
+  "county_seat": "Moab",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Iron County",
+  "fips_code": "49021",
+  "county_seat": "Parowan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Juab County",
+  "fips_code": "49023",
+  "county_seat": "Nephi",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kane County",
+  "fips_code": "49025",
+  "county_seat": "Kanab",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Millard County",
+  "fips_code": "49027",
+  "county_seat": "Fillmore",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morgan County",
+  "fips_code": "49029",
+  "county_seat": "Morgan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Piute County",
+  "fips_code": "49031",
+  "county_seat": "Junction",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rich County",
+  "fips_code": "49033",
+  "county_seat": "Randolph",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Salt Lake County",
+  "fips_code": "49035",
+  "county_seat": "Salt Lake City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "San Juan County",
+  "fips_code": "49037",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sanpete County",
+  "fips_code": "49039",
+  "county_seat": "Manti",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sevier County",
+  "fips_code": "49041",
+  "county_seat": "Richfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Summit County",
+  "fips_code": "49043",
+  "county_seat": "Coalville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tooele County",
+  "fips_code": "49045",
+  "county_seat": "Tooele",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Uintah County",
+  "fips_code": "49047",
+  "county_seat": "Vernal",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Utah County",
+  "fips_code": "49049",
+  "county_seat": "Provo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wasatch County",
+  "fips_code": "49051",
+  "county_seat": "Heber City",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.wasatchcounty.gov/359/Wasatch-County-E-Bike-Regulations",
+  "ordinance_host": "Wasatch County E-Bike Regulations (county ordinance adopted August 2025)"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "49053",
+  "county_seat": "St. George",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "49055",
+  "county_seat": "Loa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Weber County",
+  "fips_code": "49057",
+  "county_seat": "Ogden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]
