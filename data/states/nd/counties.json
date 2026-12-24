@@ -1,0 +1,479 @@
+[
+ {
+  "county_name": "Adams County",
+  "fips_code": "38001",
+  "county_seat": "Hettinger",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Barnes County",
+  "fips_code": "38003",
+  "county_seat": "Valley City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benson County",
+  "fips_code": "38005",
+  "county_seat": "Minnewaukan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Billings County",
+  "fips_code": "38007",
+  "county_seat": "Medora",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bottineau County",
+  "fips_code": "38009",
+  "county_seat": "Bottineau",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bowman County",
+  "fips_code": "38011",
+  "county_seat": "Bowman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Burke County",
+  "fips_code": "38013",
+  "county_seat": "Bowbells",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Burleigh County",
+  "fips_code": "38015",
+  "county_seat": "Bismarck",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cass County",
+  "fips_code": "38017",
+  "county_seat": "Fargo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cavalier County",
+  "fips_code": "38019",
+  "county_seat": "Langdon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dickey County",
+  "fips_code": "38021",
+  "county_seat": "Ellendale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Divide County",
+  "fips_code": "38023",
+  "county_seat": "Crosby",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dunn County",
+  "fips_code": "38025",
+  "county_seat": "Manning",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Eddy County",
+  "fips_code": "38027",
+  "county_seat": "New Rockford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Emmons County",
+  "fips_code": "38029",
+  "county_seat": "Linton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Foster County",
+  "fips_code": "38031",
+  "county_seat": "Carrington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Golden Valley County",
+  "fips_code": "38033",
+  "county_seat": "Beach",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grand Forks County",
+  "fips_code": "38035",
+  "county_seat": "Grand Forks",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "38037",
+  "county_seat": "Carson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Griggs County",
+  "fips_code": "38039",
+  "county_seat": "Cooperstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hettinger County",
+  "fips_code": "38041",
+  "county_seat": "Mott",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kidder County",
+  "fips_code": "38043",
+  "county_seat": "Steele",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "LaMoure County",
+  "fips_code": "38045",
+  "county_seat": "LaMoure",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Logan County",
+  "fips_code": "38047",
+  "county_seat": "Napoleon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McHenry County",
+  "fips_code": "38049",
+  "county_seat": "Towner",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McIntosh County",
+  "fips_code": "38051",
+  "county_seat": "Ashley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McKenzie County",
+  "fips_code": "38053",
+  "county_seat": "Watford City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McLean County",
+  "fips_code": "38055",
+  "county_seat": "Washburn",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mercer County",
+  "fips_code": "38057",
+  "county_seat": "Stanton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morton County",
+  "fips_code": "38059",
+  "county_seat": "Mandan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mountrail County",
+  "fips_code": "38061",
+  "county_seat": "Stanley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nelson County",
+  "fips_code": "38063",
+  "county_seat": "Lakota",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oliver County",
+  "fips_code": "38065",
+  "county_seat": "Center",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pembina County",
+  "fips_code": "38067",
+  "county_seat": "Cavalier",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pierce County",
+  "fips_code": "38069",
+  "county_seat": "Rugby",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ramsey County",
+  "fips_code": "38071",
+  "county_seat": "Devils Lake",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ransom County",
+  "fips_code": "38073",
+  "county_seat": "Lisbon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Renville County",
+  "fips_code": "38075",
+  "county_seat": "Mohall",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Richland County",
+  "fips_code": "38077",
+  "county_seat": "Wahpeton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rolette County",
+  "fips_code": "38079",
+  "county_seat": "Rolla",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sargent County",
+  "fips_code": "38081",
+  "county_seat": "Forman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sheridan County",
+  "fips_code": "38083",
+  "county_seat": "McClusky",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sioux County",
+  "fips_code": "38085",
+  "county_seat": "Fort Yates",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Slope County",
+  "fips_code": "38087",
+  "county_seat": "Amidon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stark County",
+  "fips_code": "38089",
+  "county_seat": "Dickinson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Steele County",
+  "fips_code": "38091",
+  "county_seat": "Finley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stutsman County",
+  "fips_code": "38093",
+  "county_seat": "Jamestown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Towner County",
+  "fips_code": "38095",
+  "county_seat": "Cando",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Traill County",
+  "fips_code": "38097",
+  "county_seat": "Hillsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Walsh County",
+  "fips_code": "38099",
+  "county_seat": "Grafton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ward County",
+  "fips_code": "38101",
+  "county_seat": "Minot",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wells County",
+  "fips_code": "38103",
+  "county_seat": "Fessenden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Williams County",
+  "fips_code": "38105",
+  "county_seat": "Williston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ndlegis.gov/cencode/t39c10-1.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

@@ -43,8 +43,8 @@ export function neighbors(slug, code) {
 function bannerRules(model, state) {
   return (model.local || []).filter((rule) => {
     if (rule.jurisdiction_level === "Municipality") return false;
-    // Michigan, Minnesota, Indiana, Iowa, and Ohio agency rows (parks, federal lands) stay off the county banner.
-    if ((state?.code === "mi" || state?.code === "mn" || state?.code === "in" || state?.code === "ia" || state?.code === "oh") && rule.jurisdiction_level === "Agency") return false;
+    // Agency rows (parks, federal lands) stay off the county banner for states added after Illinois.
+    if ((state?.code === "mi" || state?.code === "mn" || state?.code === "in" || state?.code === "ia" || state?.code === "oh" || state?.code === "mo" || state?.code === "ne" || state?.code === "nd" || state?.code === "sd" || state?.code === "ks") && rule.jurisdiction_level === "Agency") return false;
     return true;
   });
 }

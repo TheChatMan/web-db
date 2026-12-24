@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "ND-ST-001..006",
+  "change": "Initial entry of North Dakota statewide electric bicycle law (NDCC 39-01-01(19), 39-10.1-09). Three classes and 750 W or fewer from 2021 HB 1148. 2025 session laws chapter 375 amended the off-highway vehicle definition in 39-29-01 to exclude electric bicycles; no 2025 change to 39-10.1-09 found.",
+  "source": "ndlegis.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ND-PRD-001..002",
+  "change": "Initial entry of NDPRD notes: NDAC 58-02-08 park use rules and the NDPRD Biking page publish no e-bike class rule; Pembina Gorge multi-use trail Class 1, 2, 3 refers to OHV classes.",
+  "source": "ndlegis.gov; parkrec.nd.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ND-USFS-001..002; ND-NPS-001..002",
+  "change": "Initial entry of federal land rules: Dakota Prairie Grasslands Maah Daah Hey and Buffalo Gap trails prohibit e-bikes; NPS compendiums for Theodore Roosevelt NP and Knife River Indian Villages NHS. Fort Union Trading Post NHS compendium page showed \"Page In-Progress\" and was not entered.",
+  "source": "fs.usda.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ND-MU-001..002",
+  "change": "Initial entry of city notices: Mandan Ordinance 1489 (approved September 1, 2026) and Bismarck Ordinance 6680 action (September 8, 2026, final text unconfirmed). All 53 counties In progress; no county-level e-bike rule found.",
+  "source": "City of Mandan and City of Bismarck CivicClerk records"
+ }
+]
