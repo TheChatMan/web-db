@@ -1,0 +1,75 @@
+[
+  {
+    "trail_id": "TRL-OH-001",
+    "name": "Ohio & Erie Canal Towpath Trail",
+    "aliases": [
+      "Towpath Trail",
+      "Ohio & Erie Canalway Towpath"
+    ],
+    "manager": "Ohio & Erie Canalway (segments managed by NPS Cuyahoga Valley National Park and local park districts)",
+    "counties": [
+      "Cuyahoga",
+      "Summit",
+      "Stark",
+      "Tuscarawas"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "The Ohio & Erie Canalway trail etiquette page says Class 1 and 2 e-bikes are permitted on the Towpath Trail and asks riders to stay up to date on guidelines from park partners. Inside Cuyahoga Valley National Park, the Superintendent's Compendium designates the Towpath for bicycle and class 1 and 2 e-bike use and bars Class 3 on trails open to traditional bicycles (OH-NPS-001). Cleveland Metroparks and Summit Metro Parks also allow Class 1 and 2 on their multipurpose trails.",
+    "quote": "Class 1 & 2 e-bikes are permitted on the Towpath Trail.",
+    "source_url": "https://www.ohioanderiecanalway.com/explore/the-towpath-trail/trail-preserve-etiquette",
+    "source_label": "Ohio & Erie Canalway, Trail & Preserve Etiquette",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "OH-NPS-001",
+    "supplements": [
+      {
+        "quote": "Class 1 and 2 e-bikes are allowed on the Towpath Trail and other locations where traditional bicycles are allowed.",
+        "source_url": "https://www.nps.gov/cuva/planyourvisit/bike.htm"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-OH-002",
+    "name": "Kokosing Gap Trail",
+    "aliases": [
+      "Kokosing Gap Trail to Mohican Valley Trail"
+    ],
+    "manager": "Kokosing Gap Trail (official trail site)",
+    "counties": [
+      "Knox"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "The official Kokosing Gap Trail site states that motor vehicles are not permitted and that electric bicycles and wheelchairs are allowed. No class distinction is stated. Knox County is In progress.",
+    "quote": "Motor vehicles are not permitted. Electric bicycles and wheelchairs are allowed.",
+    "source_url": "http://www.kokosinggaptrail.org/",
+    "source_label": "Kokosing Gap Trail official site, trail rules",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-OH-003",
+    "name": "Little Miami Scenic Trail (Little Miami State Park segment)",
+    "aliases": [
+      "Little Miami Scenic Trail"
+    ],
+    "manager": "Ohio DNR Division of Parks and Watercraft (Little Miami State Park); steward page by NIA",
+    "counties": [
+      "Hamilton",
+      "Clermont",
+      "Warren",
+      "Greene"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "The NIA trail rules page says that from Avoca Park in Cincinnati to Hedges Rd. north of Spring Valley the Little Miami Scenic Trail is a state park, and that Class 1 and Class 2 e-bikes are allowed on paved or gravel trails specifically intended to accommodate bicycles, maximum speed 20 mph. This mirrors the ODNR state park policy. The ODNR property page could not be loaded (404) in this pass, so the row is steward-only.",
+    "quote": "Class 1 and Class 2 e-bikes are allowed on paved or gravel trails specifically intended to accommodate bicycles. Maximum speed 20 mph.",
+    "source_url": "https://www.niadventure.org/nia-basics/trail-rules",
+    "source_label": "NIA (Little Miami trail steward site), Trail Rules",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": ""
+  }
+]

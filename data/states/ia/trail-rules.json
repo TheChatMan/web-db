@@ -1,0 +1,48 @@
+[
+  {
+    "trail_id": "TRL-IA-001",
+    "name": "Dickinson County Trails (Spine Trail and paved trail system)",
+    "aliases": [
+      "Iowa Great Lakes Spine Trail",
+      "Dickinson County Trails Board trails"
+    ],
+    "manager": "Dickinson County Trails Board",
+    "counties": [
+      "Dickinson"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Low-speed electric bicycles meeting Iowa Code 321.1(36A) are allowed on Dickinson County Trails and must be operated in compliance with Iowa Code 321.235B. Maximum speed on Dickinson County Trails is 20 mph. Motorized bicycles or any vehicle operated with a gas engine are not allowed. This differs from the Dickinson County Conservation Board rule, which prohibits throttle-equipped e-bikes on Conservation Board property.",
+    "quote": "Low-speed electric bicycles are allowed on Dickinson County Trails and are defined by classification numbers in Iowa Code section 321.1, subsection 36A.",
+    "source_url": "https://dickinsoncountytrails.com/wp-content/uploads/2025/04/2025-Updated-E-Bikes-Policy.pdf",
+    "source_label": "Dickinson County Trails Board Policy for Use of Trails & Power-Driven Mobility Devices (2025 update)",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "",
+    "supplements": [
+      {
+        "quote": "This does not include the paved trail system managed by the Dickinson County Trails Board. This regulation only applies to Conservation Board parks and properties, including Sherwood Forest Park and the paved trails within it (managed by Conservation Board).",
+        "source_url": "https://dickinsoncountyconservationboard.com/2026/09/04/new-dccb-ebike-regulation-in-place/"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-IA-002",
+    "name": "Saylorville Multiuse Trail (Neal Smith Trail area)",
+    "aliases": [
+      "Saylorville Multi-Use Trail"
+    ],
+    "manager": "Iowa DNR (federal property, 571 IAC ch 66)",
+    "counties": [
+      "Polk"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "571 IAC 66.4(1) prohibits motor vehicles and snowmobiles on the hard-surfaced multiuse trail except where signs authorize such use. No e-bike specific rule is published in chapter 66. Polk County Conservation separately allows qualifying electric bikes on its paved recreation trails (IA-CO-001).",
+    "source_url": "https://www.legis.iowa.gov/docs/iac/chapter/571.66.pdf",
+    "source_label": "571 IAC Chapter 66, Saylorville Multiuse Trail",
+    "checked": "2026-12-24",
+    "status": "unverified",
+    "site_page": ""
+  }
+]

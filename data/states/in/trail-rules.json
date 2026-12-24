@@ -1,0 +1,125 @@
+[
+ {
+  "trail_id": "TRL-IN-001",
+  "name": "Pumpkinvine Nature Trail",
+  "aliases": [
+   "Pumpkinvine Trail"
+  ],
+  "manager": "Goshen Parks & Recreation, Middlebury Park Department, Elkhart County Parks, Town of Shipshewana (coordinated by Pumpkinvine Trails Coalition)",
+  "counties": [
+   "Elkhart",
+   "LaGrange"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "Pumpkinvine Trails Coalition electric bicycle policy: Class 1 and Class 2 allowed on the trail; Class 3 not allowed. Trail speed limit 15 mph. Trail-level rule published by the coalition; not a county ordinance, so Elkhart and LaGrange counties stay In progress.",
+  "quote": "Class 1 Allowed on Trail ... Class 2 Allowed on Trail ... Class 3 NOT allowed on Trail",
+  "source_url": "https://pumpkinvine.org/the-trail/",
+  "source_label": "Pumpkinvine Trails Coalition, The Trail",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-IN-002",
+  "name": "B-Line Trail",
+  "aliases": [
+   "Bloomington B-Line"
+  ],
+  "manager": "City of Bloomington Parks and Recreation",
+  "counties": [
+   "Monroe"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "City trail: motorized vehicles except pedal-assist electric bikes and motorized mobility devices are not permitted on the B-Line or other Bloomington Parks and Recreation trails; bicycles and similar vehicles with electric motors permitted on trails at a maximum of 20 mph. City-level rule; Monroe County stays In progress.",
+  "quote": "Motorized vehicles, except pedal-assist electric bikes and motorized mobility devices, are not permitted on the B-Line or on any other Bloomington Parks and Recreation trail.",
+  "source_url": "https://bloomington.in.gov/parks/trails/b-line-trail",
+  "source_label": "City of Bloomington, B-Line Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "IN-MU-002"
+ },
+ {
+  "trail_id": "TRL-IN-003",
+  "name": "Fort Wayne city trails (Rivergreenway network, city segments)",
+  "aliases": [
+   "Rivergreenway"
+  ],
+  "manager": "City of Fort Wayne",
+  "counties": [
+   "Allen"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "City summary of updated trail and sidewalk ordinance: electric devices permitted on trails and sidewalks if under 32 inches wide, under 150 pounds, and 750 watts or less. Fort Wayne Trails notes Fort Wayne and Allen County rules differ, including exclusion of Class 3 e-bikes in the county (steward statement, not verified against a county ordinance). Allen County stays In progress.",
+  "quote": "Under the new ordinance, electric devices are permitted on trails and sidewalks if they are under 32 inches wide, weigh less than 150 pounds, and are powered by 750 watts or less",
+  "source_url": "https://engage.cityoffortwayne.org/trail-and-sidewalk-ordinance-update",
+  "source_label": "City of Fort Wayne, Trail and sidewalk ordinance update",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "IN-MU-001"
+ },
+ {
+  "trail_id": "TRL-IN-004",
+  "name": "Indiana Dunes National Park paved shared-use trails (Marquette Greenway, Dunes Kankakee Trail, Porter Brickyard Trail, Portage Lakefront Trail, Oak Savannah Trail)",
+  "aliases": [
+   "Marquette Greenway",
+   "Oak Savannah Trail",
+   "Dunes Kankakee Trail"
+  ],
+  "manager": "National Park Service, Indiana Dunes National Park",
+  "counties": [
+   "Lake",
+   "Porter",
+   "LaPorte"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "NPS: bicycles and e-bikes permitted on these designated paved shared-use trails within the park; 15 mph park-wide limit; no motor-only propulsion except where motor vehicles are allowed. Porter County Parks trails prohibit e-bikes.",
+  "quote": "bicycles and e-bikes are permitted only on park roads, parking areas, and on the following designated paved shared-use trails: Marquette Greenway. Dunes Kankakee Trail. Porter Brickyard Trail. Portage Lakefront Trail. Oak Savannah Trail.",
+  "source_url": "https://www.nps.gov/indu/planyourvisit/biking.htm",
+  "source_label": "Indiana Dunes National Park, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "IN-NPS-001"
+ },
+ {
+  "trail_id": "TRL-IN-005",
+  "name": "Hoosier National Forest mountain bike trails",
+  "aliases": [
+   "Hoosier NF trails"
+  ],
+  "manager": "USDA Forest Service",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "E-bikes are classified as motor vehicles by the Forest Service and are only allowed where motor vehicles are allowed; prohibited on non-motorized trails.",
+  "quote": "They are prohibited on non-motorized trails.",
+  "source_url": "https://www.fs.usda.gov/r09/hoosier/recreation/opportunities/biking",
+  "source_label": "Hoosier National Forest, Biking and E-Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "IN-USFS-001"
+ },
+ {
+  "trail_id": "TRL-IN-006",
+  "name": "George Rogers Clark NHP levee trail",
+  "aliases": [
+   "Levee trail"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Knox"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Bicycles and electric bicycles are permitted on the levee trail below the floodwall adjacent to the river, and on park roads and parking areas open to public motor vehicles.",
+  "quote": "On the levee trail, located below the floodwall and adjacent to the river.",
+  "source_url": "https://www.nps.gov/gero/learn/management/lawsandpolicies.htm",
+  "source_label": "George Rogers Clark National Historical Park Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "IN-NPS-003"
+ }
+]

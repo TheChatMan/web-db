@@ -1,0 +1,830 @@
+[
+ {
+  "county_name": "Adams County",
+  "fips_code": "18001",
+  "county_seat": "Decatur",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Allen County",
+  "fips_code": "18003",
+  "county_seat": "Fort Wayne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bartholomew County",
+  "fips_code": "18005",
+  "county_seat": "Columbus",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benton County",
+  "fips_code": "18007",
+  "county_seat": "Fowler",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Blackford County",
+  "fips_code": "18009",
+  "county_seat": "Hartford City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boone County",
+  "fips_code": "18011",
+  "county_seat": "Lebanon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Brown County",
+  "fips_code": "18013",
+  "county_seat": "Nashville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "18015",
+  "county_seat": "Delphi",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cass County",
+  "fips_code": "18017",
+  "county_seat": "Logansport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clark County",
+  "fips_code": "18019",
+  "county_seat": "Jeffersonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "18021",
+  "county_seat": "Brazil",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clinton County",
+  "fips_code": "18023",
+  "county_seat": "Frankfort",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crawford County",
+  "fips_code": "18025",
+  "county_seat": "English",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Daviess County",
+  "fips_code": "18027",
+  "county_seat": "Washington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "DeKalb County",
+  "fips_code": "18033",
+  "county_seat": "Auburn",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dearborn County",
+  "fips_code": "18029",
+  "county_seat": "Lawrenceburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Decatur County",
+  "fips_code": "18031",
+  "county_seat": "Greensburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Delaware County",
+  "fips_code": "18035",
+  "county_seat": "Muncie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dubois County",
+  "fips_code": "18037",
+  "county_seat": "Jasper",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elkhart County",
+  "fips_code": "18039",
+  "county_seat": "Goshen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fayette County",
+  "fips_code": "18041",
+  "county_seat": "Connersville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Floyd County",
+  "fips_code": "18043",
+  "county_seat": "New Albany",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fountain County",
+  "fips_code": "18045",
+  "county_seat": "Covington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "18047",
+  "county_seat": "Brookville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fulton County",
+  "fips_code": "18049",
+  "county_seat": "Rochester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gibson County",
+  "fips_code": "18051",
+  "county_seat": "Princeton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "18053",
+  "county_seat": "Marion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "18055",
+  "county_seat": "Bloomfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hamilton County",
+  "fips_code": "18057",
+  "county_seat": "Noblesville",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://hamiltoncounty.in.gov/418/Parks-Rules-and-Hours",
+  "ordinance_host": "Hamilton County Parks and Recreation (Parks Rules and Hours, E-Bikes section)"
+ },
+ {
+  "county_name": "Hancock County",
+  "fips_code": "18059",
+  "county_seat": "Greenfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harrison County",
+  "fips_code": "18061",
+  "county_seat": "Corydon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hendricks County",
+  "fips_code": "18063",
+  "county_seat": "Danville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Henry County",
+  "fips_code": "18065",
+  "county_seat": "New Castle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Howard County",
+  "fips_code": "18067",
+  "county_seat": "Kokomo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Huntington County",
+  "fips_code": "18069",
+  "county_seat": "Huntington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "18071",
+  "county_seat": "Brownstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jasper County",
+  "fips_code": "18073",
+  "county_seat": "Rensselaer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jay County",
+  "fips_code": "18075",
+  "county_seat": "Portland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "18077",
+  "county_seat": "Madison",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jennings County",
+  "fips_code": "18079",
+  "county_seat": "Vernon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnson County",
+  "fips_code": "18081",
+  "county_seat": "Franklin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Knox County",
+  "fips_code": "18083",
+  "county_seat": "Vincennes",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kosciusko County",
+  "fips_code": "18085",
+  "county_seat": "Warsaw",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "LaGrange County",
+  "fips_code": "18087",
+  "county_seat": "LaGrange",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "LaPorte County",
+  "fips_code": "18091",
+  "county_seat": "La Porte",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lake County",
+  "fips_code": "18089",
+  "county_seat": "Crown Point",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lakecountyparks.com/242/Rules-Regulations",
+  "ordinance_host": "Lake County Parks and Recreation (Rules & Regulations, Vehicles & E-Bikes)"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "18093",
+  "county_seat": "Bedford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "18095",
+  "county_seat": "Anderson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "18097",
+  "county_seat": "Indianapolis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "18099",
+  "county_seat": "Plymouth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Martin County",
+  "fips_code": "18101",
+  "county_seat": "Shoals",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Miami County",
+  "fips_code": "18103",
+  "county_seat": "Peru",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "18105",
+  "county_seat": "Bloomington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "18107",
+  "county_seat": "Crawfordsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morgan County",
+  "fips_code": "18109",
+  "county_seat": "Martinsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Newton County",
+  "fips_code": "18111",
+  "county_seat": "Kentland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Noble County",
+  "fips_code": "18113",
+  "county_seat": "Albion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ohio County",
+  "fips_code": "18115",
+  "county_seat": "Rising Sun",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orange County",
+  "fips_code": "18117",
+  "county_seat": "Paoli",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Owen County",
+  "fips_code": "18119",
+  "county_seat": "Spencer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Parke County",
+  "fips_code": "18121",
+  "county_seat": "Rockville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "18123",
+  "county_seat": "Tell City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pike County",
+  "fips_code": "18125",
+  "county_seat": "Petersburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Porter County",
+  "fips_code": "18127",
+  "county_seat": "Valparaiso",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.portercountyparks.org/about",
+  "ordinance_host": "Porter County Parks and Recreation (About, Park Rules / Information)"
+ },
+ {
+  "county_name": "Posey County",
+  "fips_code": "18129",
+  "county_seat": "Mount Vernon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pulaski County",
+  "fips_code": "18131",
+  "county_seat": "Winamac",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Putnam County",
+  "fips_code": "18133",
+  "county_seat": "Greencastle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Randolph County",
+  "fips_code": "18135",
+  "county_seat": "Winchester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ripley County",
+  "fips_code": "18137",
+  "county_seat": "Versailles",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rush County",
+  "fips_code": "18139",
+  "county_seat": "Rushville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Scott County",
+  "fips_code": "18143",
+  "county_seat": "Scottsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shelby County",
+  "fips_code": "18145",
+  "county_seat": "Shelbyville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Spencer County",
+  "fips_code": "18147",
+  "county_seat": "Rockport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Joseph County",
+  "fips_code": "18141",
+  "county_seat": "South Bend",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Starke County",
+  "fips_code": "18149",
+  "county_seat": "Knox",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Steuben County",
+  "fips_code": "18151",
+  "county_seat": "Angola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sullivan County",
+  "fips_code": "18153",
+  "county_seat": "Sullivan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Switzerland County",
+  "fips_code": "18155",
+  "county_seat": "Vevay",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tippecanoe County",
+  "fips_code": "18157",
+  "county_seat": "Lafayette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tipton County",
+  "fips_code": "18159",
+  "county_seat": "Tipton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "18161",
+  "county_seat": "Liberty",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Vanderburgh County",
+  "fips_code": "18163",
+  "county_seat": "Evansville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Vermillion County",
+  "fips_code": "18165",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Vigo County",
+  "fips_code": "18167",
+  "county_seat": "Terre Haute",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wabash County",
+  "fips_code": "18169",
+  "county_seat": "Wabash",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "18171",
+  "county_seat": "Williamsport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warrick County",
+  "fips_code": "18173",
+  "county_seat": "Boonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "18175",
+  "county_seat": "Salem",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "18177",
+  "county_seat": "Richmond",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wells County",
+  "fips_code": "18179",
+  "county_seat": "Bluffton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "White County",
+  "fips_code": "18181",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Whitley County",
+  "fips_code": "18183",
+  "county_seat": "Columbia City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

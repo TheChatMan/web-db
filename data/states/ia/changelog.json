@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "IA-ST-001..008",
+    "change": "Initial entry of Iowa statewide low-speed electric bicycle law (Iowa Code 321.1(36A), 321.1(40)(c), 321.235B, 321.236(10), 350.5). Iowa Code 2027 text (published November 2026) lists only 2021 Acts, ch 125 in the 321.235B history, so no later amendment is shown.",
+    "source": "legis.iowa.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "IA-DNR-001..002",
+    "change": "Initial entry of Iowa DNR state park bicycle rule and Saylorville multiuse trail rule. No DNR e-bike class rule was found in DNR pages or 571 IAC chapters 51, 61, 66, 67.",
+    "source": "iowadnr.gov; legis.iowa.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "IA-NPS-001..002",
+    "change": "Initial entry of NPS e-bike rules for Effigy Mounds National Monument and Herbert Hoover National Historic Site. USFWS refuge pages (Neal Smith, DeSoto, Upper Mississippi River) publish no e-bike rule. USACE pages for Saylorville Lake, Lake Red Rock, and Coralville Lake returned HTTP 403 to automated fetch or showed no e-bike rule.",
+    "source": "nps.gov; fws.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "IA-CO-001..004",
+    "change": "Initial entry of 4 verified county conservation board rules (Polk, Clinton, Story, Dickinson) and 2 trail rows. 95 counties In progress.",
+    "source": "Official county conservation board and trail board publications"
+  }
+]
