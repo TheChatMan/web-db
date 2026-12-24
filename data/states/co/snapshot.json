@@ -1,0 +1,79 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 64,
+      "sha256": "cb8cd57a6c7047dd422ffff68c07ed0ed35c24ca5a799fada2d19057d5b95a07"
+    },
+    "rules.json": {
+      "rows": 30,
+      "sha256": "5a55fb0e59039d34d6c2878efed3b555c8468e52bc1a5a3511d5e884dbe3aec5"
+    },
+    "sources.json": {
+      "rows": 25,
+      "sha256": "d74842f6330d5d78dab3e610560edb8b093ba663925d561840225024123ef359"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "23c257fe6ba8b602b5f5e4d473ce9eeb74b5f5c2e09c228f5d79c1c75d241a3d"
+    }
+  },
+  "verified": 10,
+  "pending": [
+    "Adams",
+    "Alamosa",
+    "Archuleta",
+    "Baca",
+    "Bent",
+    "Chaffee",
+    "Cheyenne",
+    "Clear Creek",
+    "Conejos",
+    "Costilla",
+    "Crowley",
+    "Custer",
+    "Delta",
+    "Dolores",
+    "Eagle",
+    "Elbert",
+    "Fremont",
+    "Garfield",
+    "Gilpin",
+    "Grand",
+    "Gunnison",
+    "Hinsdale",
+    "Huerfano",
+    "Jackson",
+    "Kiowa",
+    "Kit Carson",
+    "La Plata",
+    "Lake",
+    "Las Animas",
+    "Lincoln",
+    "Logan",
+    "Mesa",
+    "Mineral",
+    "Moffat",
+    "Montezuma",
+    "Montrose",
+    "Morgan",
+    "Otero",
+    "Ouray",
+    "Park",
+    "Phillips",
+    "Prowers",
+    "Pueblo",
+    "Rio Blanco",
+    "Rio Grande",
+    "Routt",
+    "Saguache",
+    "San Juan",
+    "San Miguel",
+    "Sedgwick",
+    "Teller",
+    "Washington",
+    "Weld",
+    "Yuma"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

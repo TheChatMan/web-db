@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "CO-ST-001..008",
+    "change": "Initial entry of Colorado electrical assisted bicycle law from the Colorado Revised Statutes 2026 Title 42 printout (olls.info, linked from leg.colorado.gov statute hosting). Definition and three classes at 42-1-102(28.5); HB 25-1197 (effective August 6, 2025) excluded modified or easily reconfigured vehicles and added multiple mode electrical assisted bicycle, sales disclosures, and battery certification (42-4-221). Path, Class 3 age, and helmet rules at 42-4-1412(14) and (15) (HB 17-1151). 2026 amendments to 42-4-1412 touched only subsection (13) (crash reports).",
+    "source": "olls.info; leg.colorado.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "CO-CPW-001..002",
+    "change": "Initial entry of Colorado Parks and Wildlife e-bike guidance for state parks, state wildlife areas, and state trust lands.",
+    "source": "cpw.state.co.us"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "CO-NPS-001..005; CO-USFS-001..004; CO-BLM-001",
+    "change": "Initial entry of federal land rules: NPS compendia for Rocky Mountain, Mesa Verde, Great Sand Dunes, Black Canyon of the Gunnison, and Colorado National Monument; USFS White River, Pike-San Isabel, San Juan, and Arapaho and Roosevelt biking pages; BLM national e-bike page.",
+    "source": "nps.gov; fs.usda.gov; blm.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "CO-CO-001..010",
+    "change": "Initial entry of county-level rules for Boulder, Jefferson, Larimer, Douglas, Arapahoe, El Paso, Summit, and Pitkin counties and the consolidated City and County of Denver and City and County of Broomfield. Eagle County stays In progress because its ECO Trails FAQ defers to state law rather than stating a county rule. Mesa County parks page showed no county e-bike rule.",
+    "source": "county websites"
+  }
+]

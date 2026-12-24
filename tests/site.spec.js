@@ -141,6 +141,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-nd.xml");
   expect(index).toContain("/sitemap-sd.xml");
   expect(index).toContain("/sitemap-ks.xml");
+  expect(index).toContain("/sitemap-co.xml");
+  expect(index).toContain("/sitemap-ut.xml");
+  expect(index).toContain("/sitemap-az.xml");
+  expect(index).toContain("/sitemap-mt.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -298,6 +302,22 @@ test("axe is clean on every page type", async ({ page }) => {
     "/ks/johnson/",
     "/ks/sedgwick/",
     "/ks/state-law/",
+    "/co/",
+    "/co/denver/",
+    "/co/adams/",
+    "/co/state-law/",
+    "/ut/",
+    "/ut/wasatch/",
+    "/ut/beaver/",
+    "/ut/state-law/",
+    "/az/",
+    "/az/maricopa/",
+    "/az/apache/",
+    "/az/state-law/",
+    "/mt/",
+    "/mt/missoula/",
+    "/mt/beaverhead/",
+    "/mt/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -421,6 +441,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/nd/burleigh/")).toBe(1);
   expect(await letterPages("/sd/minnehaha/")).toBe(1);
   expect(await letterPages("/ks/johnson/")).toBe(1);
+  expect(await letterPages("/co/denver/")).toBe(1);
+  expect(await letterPages("/ut/wasatch/")).toBe(1);
+  expect(await letterPages("/az/maricopa/")).toBe(1);
+  expect(await letterPages("/mt/missoula/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1372,6 +1396,103 @@ test("Kansas Johnson and Sedgwick pages render verified rules", async ({ page })
   await expect(page.getByText("K.S.A. 8-1489").first()).toBeVisible();
 });
 
+test("Colorado Denver and Adams pages render verified rules", async ({ page }) => {
+  await page.goto("/co/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Colorado");
+  await expectClean(page);
+
+  await page.goto("/co/denver/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Denver County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#CO-CO-009")).toBeVisible();
+
+  await page.goto("/co/adams/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adams County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/co/boulder/");
+  await expect(page.locator("[data-trail-override='TRL-CO-001']")).toContainText("U.S. 36");
+
+  await page.goto("/co/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and CPW");
+  await expect(page.getByText("C.R.S. 42-1-102(28.5)").first()).toBeVisible();
+});
+
+test("Utah Wasatch and Beaver pages render verified rules", async ({ page }) => {
+  await page.goto("/ut/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Utah");
+  await expectClean(page);
+
+  await page.goto("/ut/wasatch/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Wasatch County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#UT-CO-001")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("Park City");
+
+  await page.goto("/ut/beaver/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Beaver County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ut/washington/");
+  await expect(page.locator("[data-trail-override='TRL-UT-001']")).toContainText("Pa'rus");
+
+  await page.goto("/ut/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Utah Code 41-6a-102").first()).toBeVisible();
+});
+
+test("Arizona Maricopa and Apache pages render verified rules", async ({ page }) => {
+  await page.goto("/az/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Arizona");
+  await expectClean(page);
+
+  await page.goto("/az/maricopa/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Maricopa County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#AZ-CO-001")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Phoenix");
+
+  await page.goto("/az/apache/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Apache County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/az/pima/");
+  await expect(page.locator("#AZ-CO-003")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Tucson");
+
+  await page.goto("/az/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and ASPT");
+  await expect(page.getByText("A.R.S. 28-101(29)").first()).toBeVisible();
+});
+
+test("Montana Missoula and Beaverhead pages render verified rules", async ({ page }) => {
+  await page.goto("/mt/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Montana");
+  await expectClean(page);
+
+  await page.goto("/mt/missoula/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Missoula County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#MT-CO-001")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Missoula");
+  await expect(page.locator("[data-trail-override='TRL-MT-002']")).toContainText("Bitterroot");
+
+  await page.goto("/mt/beaverhead/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Beaverhead County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/mt/flathead/");
+  await expect(page.locator("[data-trail-override='TRL-MT-001']")).toContainText("Going-to-the-Sun");
+
+  await page.goto("/mt/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and FWP");
+  await expect(page.getByText("MCA 61-8-102(7)").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1469,6 +1590,26 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await expect(page).toHaveURL(/\/ks\/johnson\/c1\/$/);
 
   await context.setGeolocation({ latitude: 39.7392, longitude: -104.9903 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/co\/denver\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 40.7608, longitude: -111.8910 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/ut\/salt-lake\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 33.4484, longitude: -112.0740 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/az\/maricopa\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 46.8721, longitude: -113.9940 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/mt\/missoula\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 47.6062, longitude: -122.3321 });
   await page.goto("/wi/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");

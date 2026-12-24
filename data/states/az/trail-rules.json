@@ -1,0 +1,99 @@
+[
+  {
+    "trail_id": "TRL-AZ-001",
+    "name": "Chuck Huckelberry Loop",
+    "aliases": [
+      "The Loop",
+      "Pima County Loop"
+    ],
+    "manager": "Pima County",
+    "counties": [
+      "Pima"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "The About The Loop guidelines list 'No motorized vehicles or devices allowed' and note the Board of Supervisors vote on December 8, 2026 to allow Class 1 and Class 2 e-bikes on The Loop beginning January 1, 2027, with Class 3 still prohibited. The Loop runs along the Santa Cruz River, Rillito River, Pantano Wash, Julian Wash, and Canada del Oro, more than 138 miles. Neighboring jurisdictions including Tucson, Marana, and Oro Valley permit e-bikes on parts of The Loop within their purview.",
+    "quote": "No motorized vehicles or devices allowed (ADA accessibility and official vehicles are exempt) Please note: The Pima County Board of Supervisors voted 5-0 at its Dec. 8 meeting to allow Class 1 and Class 2 electric bicycles, or e-bikes, on The Loop beginning Jan. 1, 2027. The County will continue to prohibit Class 3 e-bikes.",
+    "source_url": "https://www.pima.gov/about-the-loop",
+    "source_label": "Pima County, About The Loop",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "AZ-CO-003",
+    "supplements": [
+      {
+        "quote": "The Pima County Board of Supervisors voted 5-0 at its Dec. 8 meeting to allow Class 1 and Class 2 electric bicycles, or e-bikes, on The Loop beginning Jan. 1, 2027.",
+        "source_url": "https://www.pima.gov/content/news/county-to-permit-electric-bicycles-on-the-loop"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-AZ-002",
+    "name": "Maricopa Trail",
+    "aliases": [
+      "Maricopa County Regional Trail"
+    ],
+    "manager": "Maricopa County Parks and Recreation",
+    "counties": [
+      "Maricopa"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "The Maricopa Trail FAQ says the trail is open to non-motorized uses including hiking, trail running, mountain biking, and horseback riding, and that the trail is for non-motorized use only. The FAQ does not mention e-bikes. The county parks e-bike policy (FAQ, effective January 1, 2019) allows Class 1 and Class 2 on bicycle and multi-use trails unless restricted by park management, but does not name the Maricopa Trail, so how the two statements apply to e-bikes on this trail is not confirmed.",
+    "quote": "No. The Maricopa Trail is for non-motorized use only.",
+    "source_url": "https://www.maricopacountyparks.net/park-locator/maricopa-trail/trail-information/faqs/",
+    "source_label": "Maricopa County Parks and Recreation, Maricopa Trail FAQs",
+    "checked": "2026-12-24",
+    "status": "unverified",
+    "site_page": "AZ-CO-002",
+    "supplements": [
+      {
+        "quote": "Class 1 and Class 2 e-bikes are allowed on bicycle and multi-use trails, unless otherwise restricted by park management",
+        "source_url": "https://www.maricopacountyparks.net/faq/"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-AZ-003",
+    "name": "Prescott Circle Trail",
+    "aliases": [],
+    "manager": "Prescott National Forest",
+    "counties": [
+      "Yavapai"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "Prescott National Forest states that e-bikes are not allowed on the Forest's non-motorized trails, including the Prescott Circle Trail. Yavapai County has no verified county-level e-bike rule.",
+    "quote": "E-bikes are not allowed on the Forest's non-motorized trails (including the Prescott Circle Trail).",
+    "source_url": "https://www.fs.usda.gov/r03/prescott/recreation/opportunities/biking",
+    "source_label": "Prescott National Forest, Biking and E-Biking",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "AZ-USFS-002"
+  },
+  {
+    "trail_id": "TRL-AZ-004",
+    "name": "Flagstaff Urban Trail System (FUTS)",
+    "aliases": [
+      "FUTS"
+    ],
+    "manager": "City of Flagstaff",
+    "counties": [
+      "Coconino"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "Flagstaff City Code allows Class 1 and Class 2 e-bikes on paved and unpaved FUTS trails and does not allow Class 3 e-bikes on FUTS trails. The city map says e-bikes are not allowed on the Nate Avery Trail in Buffalo Park or on any section of the Arizona Trail through Flagstaff. Coconino County has no verified county-level e-bike rule.",
+    "quote": "Class 1 and 2 E-bikes are allowed on FUTS trails and sidewalks, but class 3 E-bikes (pedal assist, up to 28 mph) are not.",
+    "source_url": "https://www.flagstaff.az.gov/DocumentCenter/View/8549/Flagstaff-Urban-Trails-and-Bikeways-Map---Back?bidId=",
+    "source_label": "City of Flagstaff, Urban Trails and Bikeways Map (back side)",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "AZ-MU-006",
+    "supplements": [
+      {
+        "quote": "E-bikes are not allowed on the Nate Avery Trail in Buffalo Park, or on any section of the Arizona Trail through Flagstaff.",
+        "source_url": "https://www.flagstaff.az.gov/DocumentCenter/View/8549/Flagstaff-Urban-Trails-and-Bikeways-Map---Back?bidId="
+      }
+    ]
+  }
+]

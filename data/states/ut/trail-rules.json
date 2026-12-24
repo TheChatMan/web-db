@@ -1,0 +1,159 @@
+[
+ {
+  "trail_id": "TRL-UT-001",
+  "name": "Pa'rus Trail",
+  "aliases": [
+   "Parus Trail"
+  ],
+  "manager": "National Park Service (Zion National Park)",
+  "counties": [
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "The Pa'rus Trail is a multi-use path open to bicycles. Only Class 1 pedal-assist e-bikes are allowed in Zion National Park, in the same locations as regular bicycles. Speed limit 15 mph.",
+  "quote": "Only Class 1 pedal-assist E-bikes are allowed in Zion National Park.",
+  "source_url": "https://www.nps.gov/zion/planyourvisit/bicycling.htm",
+  "source_label": "NPS Zion National Park, Bicycling",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "UT-NPS-001"
+ },
+ {
+  "trail_id": "TRL-UT-002",
+  "name": "Bryce Canyon Shared-Use Path",
+  "aliases": [
+   "Bryce Canyon Shared Use Path"
+  ],
+  "manager": "National Park Service (Bryce Canyon National Park)",
+  "counties": [
+   "Garfield"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Class I and II e-bikes are allowed on the path; Class III e-bikes are not. Using the electric motor to move an e-bike without pedaling is prohibited on the path.",
+  "quote": "Class I and II e-bikes are allowed on the path; Class III e-bikes are not.",
+  "source_url": "https://www.nps.gov/places/000/bryce-canyon-shared-use-path.htm",
+  "source_label": "NPS Bryce Canyon Shared Use Path",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "UT-NPS-004"
+ },
+ {
+  "trail_id": "TRL-UT-003",
+  "name": "Jordanelle Perimeter Trail",
+  "aliases": [
+   "Jordanelle State Park Perimeter Trail"
+  ],
+  "manager": "Utah Division of State Parks (Jordanelle State Park)",
+  "counties": [
+   "Wasatch"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Class 1 and Class 2 e-bikes are allowed on the Perimeter Trail at Jordanelle State Park. The county ordinance bars Class II and III on soft-surface trails, so paved sections match the county rule.",
+  "quote": "Class 1 and Class 2 e-bikes are allowed on the Perimeter Trail at Jordanelle State Park.",
+  "source_url": "https://stateparks.utah.gov/parks/jordanelle/",
+  "source_label": "Jordanelle State Park, park rules and regulations",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "UT-SP-002"
+ },
+ {
+  "trail_id": "TRL-UT-004",
+  "name": "Snow Canyon State Park bike trails",
+  "aliases": [
+   "Whiptail Trail",
+   "West Canyon"
+  ],
+  "manager": "Utah Division of State Parks (Snow Canyon State Park)",
+  "counties": [
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Snow Canyon State Park says e-bikes are allowed and all posted speed limits apply. Bikes may ride Snow Canyon Drive, the paved Whiptail trail, and West Canyon, and Paradise Canyon trails except the interior Gila trail; bikes are not allowed on the Johnson Canyon trail. No e-bike classes are named.",
+  "quote": "Are e-bikes allowed? YES . All posted speed limits apply.",
+  "source_url": "https://stateparks.utah.gov/parks/snow-canyon/",
+  "source_label": "Snow Canyon State Park, Biking in the park",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "UT-SP-001"
+ },
+ {
+  "trail_id": "TRL-UT-005",
+  "name": "Snyderville Basin Trail System",
+  "aliases": [
+   "Basin Recreation trails"
+  ],
+  "manager": "Snyderville Basin Special Recreation District (Basin Recreation)",
+  "counties": [
+   "Summit"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "E-bikes are allowed on commuter, multi-use pathways (paved or soft-surface trails 8 feet or wider) with a 15 mph speed limit, and are not permitted on singletrack except Class 1 riders age 65 or older or persons with mobility disabilities.",
+  "quote": "E-bikes are allowed on commuter, multi-use pathways defined as paved or soft-surface trails 8 feet or wider.",
+  "source_url": "https://basinrecreationutah.gov/explore/e-bikes/",
+  "source_label": "Basin Recreation, E-bikes",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "UT-BASIN-001"
+ },
+ {
+  "trail_id": "TRL-UT-006",
+  "name": "BLM Moab Field Office mountain bike trails",
+  "aliases": [
+   "Moab Brand Trails",
+   "Klondike Bluffs",
+   "Navajo Rocks"
+  ],
+  "manager": "Bureau of Land Management (Moab Field Office)",
+  "counties": [
+   "Grand",
+   "San Juan"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "As of March 1, 2026, nearly 200 miles of listed mountain bike trails are available to Class 1 e-bikers; several named trails remain closed to e-bikes.",
+  "quote": "As of March 1, 2026 , nearly 200 miles of mountain bike trails will be available for use by Class 1 e-bikers.",
+  "source_url": "https://www.blm.gov/e-bikes-moab-field-office",
+  "source_label": "BLM Moab Field Office, E-Bikes",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "UT-BLM-001"
+ },
+ {
+  "trail_id": "TRL-UT-007",
+  "name": "Jordan River Parkway Trail",
+  "aliases": [
+   "Jordan River Trail",
+   "Jordan River Parkway"
+  ],
+  "manager": "Jordan River Commission (coordination only); segments managed by local jurisdictions",
+  "counties": [
+   "Salt Lake",
+   "Utah",
+   "Davis"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Jordan River Commission says only Class 1 e-bikes are permitted on the Jordan River Parkway Trail. However, the Commission's About page says it has no regulatory or maintenance authority for the corridor, and segments are maintained by different jurisdictions. Salt Lake City's December 1, 2026 ordinance allows Class 1, 2, and 3 e-bikes on City-managed paved-surface trails, naming the Jordan River Parkway. Status unverified pending each segment manager's rule.",
+  "quote": "The only type of e-bike permitted on the Jordan River Parkway Trail is a Class 1 e-bike.",
+  "source_url": "https://jordanrivercommission.gov/activity/on-the-trail/bicycling/",
+  "source_label": "Jordan River Commission, Bicycling",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "UT-MU-002",
+  "supplements": [
+   {
+    "quote": "The Commission has no regulatory or maintenance authority for the Jordan River corridor.",
+    "source_url": "https://jordanrivercommission.gov/about/"
+   },
+   {
+    "quote": "Class 1, 2, and 3 e-bikes permitted on paved-surface trails",
+    "source_url": "https://www.slc.gov/blog/2026/12/02/salt-lake-city-clarifies-e-bike-rules-on-trails-to-improve-safety/"
+   }
+  ]
+ }
+]

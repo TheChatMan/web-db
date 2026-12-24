@@ -1,0 +1,80 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 56,
+      "sha256": "7ddac7ab9b9e34e5ecccf2be429119324019e454d4df7b803603db255e73afab"
+    },
+    "rules.json": {
+      "rows": 20,
+      "sha256": "cc0e7a000d251d6012ad3db2825cdb8c2f44e5a627a6c4023287dffa3a5cfc7c"
+    },
+    "sources.json": {
+      "rows": 28,
+      "sha256": "53d10e9a3eca43d67bd69d7f4f4536ccd1a6f5a017d8682f0b857af4c721e046"
+    },
+    "changelog.json": {
+      "rows": 5,
+      "sha256": "98d3dd93a3a748fff26fac011d39a831dc360f47e9c5862ffb5032d806f626a9"
+    }
+  },
+  "verified": 1,
+  "pending": [
+    "Beaverhead",
+    "Big Horn",
+    "Blaine",
+    "Broadwater",
+    "Carbon",
+    "Carter",
+    "Cascade",
+    "Chouteau",
+    "Custer",
+    "Daniels",
+    "Dawson",
+    "Deer Lodge",
+    "Fallon",
+    "Fergus",
+    "Flathead",
+    "Gallatin",
+    "Garfield",
+    "Glacier",
+    "Golden Valley",
+    "Granite",
+    "Hill",
+    "Jefferson",
+    "Judith Basin",
+    "Lake",
+    "Lewis and Clark",
+    "Liberty",
+    "Lincoln",
+    "Madison",
+    "McCone",
+    "Meagher",
+    "Mineral",
+    "Musselshell",
+    "Park",
+    "Petroleum",
+    "Phillips",
+    "Pondera",
+    "Powder River",
+    "Powell",
+    "Prairie",
+    "Ravalli",
+    "Richland",
+    "Roosevelt",
+    "Rosebud",
+    "Sanders",
+    "Sheridan",
+    "Silver Bow",
+    "Stillwater",
+    "Sweet Grass",
+    "Teton",
+    "Toole",
+    "Treasure",
+    "Valley",
+    "Wheatland",
+    "Wibaux",
+    "Yellowstone"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

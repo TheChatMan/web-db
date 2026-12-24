@@ -1,0 +1,37 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 15,
+      "sha256": "37cab06721ebac1c13e2ca4f56d30403a76bb82374cec91b414ff1ba864d0443"
+    },
+    "rules.json": {
+      "rows": 27,
+      "sha256": "6d3b02e1eef29a46215d683adac9034587a62ceea5edbf0925965ac006e2d460"
+    },
+    "sources.json": {
+      "rows": 28,
+      "sha256": "f7cfcc371a3f36c370801d4d1f614255407ba9dab1f99d5706a28b6ba77fb44b"
+    },
+    "changelog.json": {
+      "rows": 5,
+      "sha256": "06cda82e6d73d3d228ef6cd65910b59f10657ad24321800e5b0ef461e7a0c007"
+    }
+  },
+  "verified": 3,
+  "pending": [
+    "Apache",
+    "Cochise",
+    "Coconino",
+    "Gila",
+    "Graham",
+    "Greenlee",
+    "La Paz",
+    "Navajo",
+    "Pinal",
+    "Santa Cruz",
+    "Yavapai",
+    "Yuma"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

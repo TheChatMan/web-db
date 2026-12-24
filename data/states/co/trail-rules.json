@@ -1,0 +1,121 @@
+[
+  {
+    "trail_id": "TRL-CO-001",
+    "name": "U.S. 36 Bikeway",
+    "aliases": [
+      "US 36 Bikeway"
+    ],
+    "manager": "Boulder County Parks & Open Space",
+    "counties": [
+      "Boulder"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Boulder County lists the U.S. 36 Bikeway among trails where Class 1 and 2 e-bikes are allowed and notes that Class 3 e-bikes are allowed there.",
+    "quote": "U.S. 36 Bikeway (class 3 e-bikes are allowed)",
+    "source_url": "https://bouldercounty.gov/open-space/management/e-bikes/",
+    "source_label": "Boulder County, E-bikes on Open Space",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "CO-CO-001"
+  },
+  {
+    "trail_id": "TRL-CO-002",
+    "name": "Rio Grande Trail",
+    "aliases": [],
+    "manager": "Pitkin County Open Space and Trails",
+    "counties": [
+      "Pitkin"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Pitkin County lists the Rio Grande Trail among the paved and soft-surface/crusher-fine trails where Class 1 e-bikes are permitted; Class 2 and Class 3 are prohibited on Pitkin County Open Space and Trails.",
+    "quote": "Class 1 e-bikes are also permitted on the following paved and soft-surface/crusher-fine trails: Rio Grande Trail",
+    "source_url": "https://www.pitkincounty.com/1514/E-Biking-in-Pitkin-County",
+    "source_label": "Pitkin County, E-Biking in Pitkin County",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "CO-CO-008"
+  },
+  {
+    "trail_id": "TRL-CO-003",
+    "name": "Summit County Recpath",
+    "aliases": [
+      "Summit County Recreational Pathway"
+    ],
+    "manager": "Summit County Open Space and Trails",
+    "counties": [
+      "Summit"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Under the 2025 Recreational Pathways Regulations, Class 2, 3 or unclassified electric assisted bicycles are Motorized Vehicles prohibited on the Recpath, while Class 1 is excluded from that definition.",
+    "quote": "No person shall operate a Motorized Vehicle on the Recpath except as specifically provided herein.",
+    "source_url": "https://www.summitcountyco.gov/services/community_development/open_space_trails/rules___regulations/recreational_pathway.php",
+    "source_label": "Summit County Recreational Pathways Regulations",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "CO-CO-007"
+  },
+  {
+    "trail_id": "TRL-CO-004",
+    "name": "Rock Island Regional Trail",
+    "aliases": [],
+    "manager": "El Paso County Parks",
+    "counties": [
+      "El Paso"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "El Paso County names the Rock Island Regional Trail as a county trail where new signs clarify the e-bike rules: Class 1 and 2 allowed on primary and secondary County trails up to 20 mph; Class 3 not permitted.",
+    "quote": "New signs being installed along county trails, such as the Rock Island Regional Trail, are helping clarify those rules",
+    "source_url": "https://parks.elpasoco.com/",
+    "source_label": "El Paso County Parks",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "CO-CO-006"
+  },
+  {
+    "trail_id": "TRL-CO-005",
+    "name": "Coal Creek Trail, LoBo Trail, Rock Creek Trail",
+    "aliases": [
+      "Coal Creek Trail",
+      "LoBo Trail",
+      "Rock Creek Trail"
+    ],
+    "manager": "Boulder County Parks & Open Space",
+    "counties": [
+      "Boulder"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Boulder County lists these regional trails among places where Class 1 and 2 e-bikes are allowed (LoBo Trail except a signed area near Twin Lakes); Class 3 only on the U.S. 36 Bikeway.",
+    "quote": "Class 1 and 2 e-bikes are allowed on the following parks and trails:",
+    "source_url": "https://bouldercounty.gov/open-space/management/e-bikes/",
+    "source_label": "Boulder County, E-bikes on Open Space",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "CO-CO-001"
+  },
+  {
+    "trail_id": "TRL-CO-006",
+    "name": "Vail Pass Trail (upper sections on National Forest land)",
+    "aliases": [
+      "Vail Pass"
+    ],
+    "manager": "Eagle County ECO Trails (county FAQ); USDA Forest Service",
+    "counties": [
+      "Eagle",
+      "Summit"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "Eagle County ECO Trails FAQ: e-bikes are not currently allowed on National Forest Service Land, which includes the upper sections of the Vail Pass Trail. The FAQ text is dated as of February 2020 for its BLM statement; confirm current Forest Service designations.",
+    "quote": "E-bikes are not currently allowed on National Forest Service Land, which includes the upper sections of the Vail Pass Trail.",
+    "source_url": "https://www.eaglecounty.us/departments___services/eco_trails/rules___etiquette.php",
+    "source_label": "Eagle County ECO Trails, Rules and Etiquette",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  }
+]

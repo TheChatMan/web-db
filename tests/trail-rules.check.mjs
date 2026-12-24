@@ -129,6 +129,31 @@ test("Brown shows the Aberdeen recreational trail note", () => {
   assert.match(model.official[0].quote, /pedal assisted E-bikes/);
 });
 
+test("Boulder shows the U.S. 36 Bikeway Class 3 note", () => {
+  const model = countyOverrideModel("Boulder County", "co");
+  assert.deepEqual(ids(model), ["TRL-CO-001"]);
+  assert.match(model.official[0].rule_summary, /Class 3 e-bikes are allowed/);
+});
+
+test("Washington shows the Zion Pa'rus Class 1 note", () => {
+  const model = countyOverrideModel("Washington County", "ut");
+  assert.deepEqual(ids(model), ["TRL-UT-001"]);
+  assert.match(model.official[0].quote, /Only Class 1 pedal-assist E-bikes/);
+});
+
+test("Pima Loop matching row is not an override box", () => {
+  assert.equal(countyOverrideModel("Pima County", "az"), null);
+});
+
+test("Missoula shows the Bitterroot Trail note and Flathead shows Going-to-the-Sun", () => {
+  const missoula = countyOverrideModel("Missoula County", "mt");
+  assert.deepEqual(ids(missoula), ["TRL-MT-002"]);
+  assert.match(missoula.official[0].quote, /Primary Commuter Trails/);
+  const flathead = countyOverrideModel("Flathead County", "mt");
+  assert.deepEqual(ids(flathead), ["TRL-MT-001"]);
+  assert.match(flathead.official[0].rule_summary, /Going-to-the-Sun Road/);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);
