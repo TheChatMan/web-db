@@ -1,0 +1,115 @@
+[
+ {
+  "trail_id": "TRL-MS-001",
+  "name": "Tanglefoot Trail",
+  "aliases": [
+   "Tanglefoot",
+   "GM&O Rails-to-Trails"
+  ],
+  "manager": "GM&O Rails-to-Trails Recreational District of North Mississippi",
+  "counties": [
+   "Union",
+   "Pontotoc",
+   "Chickasaw"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The trail rules effective March 13, 2026 permit Class 1 or Class 2 e-bikes, with battery power only, operators at least 16, and a 15 mph maximum. Permits or fees are not required. None of the three counties has a verified county-level e-bike rule, so the relation to a county rule is unverified.",
+  "quote": "Class 1 or Class 2 \"E-Bikes\" are permitted on the Trail.",
+  "source_url": "https://tanglefoottrail.com/about-us/rules-regulations/",
+  "source_label": "Tanglefoot Trail, Rules and Regulations",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MS-AG-001",
+  "supplements": [
+   {
+    "quote": "\"E-Bike\" operators shall be at least sixteen (16) years of age.",
+    "source_url": "https://tanglefoottrail.com/about-us/rules-regulations/",
+    "source_label": "Tanglefoot Trail, Rules and Regulations"
+   },
+   {
+    "quote": "Effective March 13, 2026 Special Use Permits or Fees for Electric Golf Carts and Class 1 and Class 2 E-Bikes are not required.",
+    "source_url": "https://tanglefoottrail.com/wp-content/uploads/Golf-Cart-E-Bike-Policies-effective-3-13-26-.pdf",
+    "source_label": "GM&O Rails-to-Trails Recreational District, Golf Cart and E-Bike Policies effective 3/13/2026"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-MS-002",
+  "name": "Longleaf Trace",
+  "aliases": [
+   "Longleaf Trace rail trail"
+  ],
+  "manager": "Pearl and Leaf Rivers Rails-to-Trails Recreational District",
+  "counties": [
+   "Forrest",
+   "Lamar",
+   "Jefferson Davis"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The trail rules page does not mention e-bikes. It bars petroleum-propelled vehicles except authorized vehicles and allows golf/electric carts only by special-use permit/decal.",
+  "quote": "No petroleum-propelled vehicles are permitted on the trail except emergency, maintenance, and patrol vehicles authorized by the district.",
+  "source_url": "https://www.longleaftrace.org/rules-etiquette",
+  "source_label": "Longleaf Trace, Rules and Etiquette",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "MS-AG-002"
+ },
+ {
+  "trail_id": "TRL-MS-003",
+  "name": "Chisha Foka Multi-Use Trail (Natchez Trace Parkway)",
+  "aliases": [
+   "Natchez Trace Parkway Multi-Use Trail",
+   "Chisha Foka trail"
+  ],
+  "manager": "National Park Service, Natchez Trace Parkway",
+  "counties": [
+   "Madison"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "NPS says electronic bicycles are allowed on the Natchez Trace Parkway where traditional bicycles are allowed. The Chisha Foka Multi-Use Trail page in Ridgeland lists bicyclists among trail users and says motorized vehicles are prohibited; the compendium lists cycling among designated uses but does not name e-bikes.",
+  "quote": "are allowed on the Natchez Trace Parkway where traditional bicycles are allowed.",
+  "source_url": "https://www.nps.gov/natr/planyourvisit/bicycle-safety-tips.htm",
+  "source_label": "NPS Natchez Trace Parkway, Bicycle Safety Tips",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MS-NPS-001",
+  "supplements": [
+   {
+    "quote": "Motorized vehicles are prohibited.",
+    "source_url": "https://www.nps.gov/natr/planyourvisit/chishafoka.htm",
+    "source_label": "NPS Natchez Trace Parkway, Chisha Foka Multi-Use Trail"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-MS-004",
+  "name": "Davis Bayou Live Oak Bicycle Route and Park Road bike lanes (Gulf Islands National Seashore)",
+  "aliases": [
+   "Live Oak Bicycle Route",
+   "Davis Bayou bike lanes"
+  ],
+  "manager": "National Park Service, Gulf Islands National Seashore",
+  "counties": [
+   "Jackson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Bicycles and e-bikes are allowed on the paved Live Oak Bicycle Route in the Davis Bayou Area and the paved bike lanes along Park Road in the Davis Bayou area, and on seashore roads and parking areas. All beaches and any other trail in Mississippi are closed to bicycle and e-bike traffic.",
+  "quote": "Bicycles and e-bikes are allowed on National Seashore roads and parking areas in addition to the following designated areas:",
+  "source_url": "https://www.nps.gov/guis/learn/management/compendium.htm",
+  "source_label": "NPS Gulf Islands National Seashore, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MS-NPS-002",
+  "supplements": [
+   {
+    "quote": "All beaches and any other trail in Florida and Mississippi are closed to bicycle and e-bike traffic.",
+    "source_url": "https://www.nps.gov/guis/learn/management/compendium.htm",
+    "source_label": "NPS Gulf Islands National Seashore, Superintendent's Compendium"
+   }
+  ]
+ }
+]

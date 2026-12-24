@@ -1,0 +1,677 @@
+[
+ {
+  "county_name": "Arkansas County",
+  "fips_code": "05001",
+  "county_seat": "DeWitt and Stuttgart",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ashley County",
+  "fips_code": "05003",
+  "county_seat": "Hamburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Baxter County",
+  "fips_code": "05005",
+  "county_seat": "Mountain Home",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benton County",
+  "fips_code": "05007",
+  "county_seat": "Bentonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boone County",
+  "fips_code": "05009",
+  "county_seat": "Harrison",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bradley County",
+  "fips_code": "05011",
+  "county_seat": "Warren",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calhoun County",
+  "fips_code": "05013",
+  "county_seat": "Hampton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "05015",
+  "county_seat": "Berryville and Eureka Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chicot County",
+  "fips_code": "05017",
+  "county_seat": "Lake Village",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clark County",
+  "fips_code": "05019",
+  "county_seat": "Arkadelphia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "05021",
+  "county_seat": "Corning and Piggott",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cleburne County",
+  "fips_code": "05023",
+  "county_seat": "Heber Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cleveland County",
+  "fips_code": "05025",
+  "county_seat": "Rison",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Columbia County",
+  "fips_code": "05027",
+  "county_seat": "Magnolia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Conway County",
+  "fips_code": "05029",
+  "county_seat": "Morrilton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Craighead County",
+  "fips_code": "05031",
+  "county_seat": "Jonesboro and Lake City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crawford County",
+  "fips_code": "05033",
+  "county_seat": "Van Buren",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crittenden County",
+  "fips_code": "05035",
+  "county_seat": "Marion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cross County",
+  "fips_code": "05037",
+  "county_seat": "Wynne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dallas County",
+  "fips_code": "05039",
+  "county_seat": "Fordyce",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Desha County",
+  "fips_code": "05041",
+  "county_seat": "Arkansas City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Drew County",
+  "fips_code": "05043",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Faulkner County",
+  "fips_code": "05045",
+  "county_seat": "Conway",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "05047",
+  "county_seat": "Ozark and Charleston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fulton County",
+  "fips_code": "05049",
+  "county_seat": "Salem",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Garland County",
+  "fips_code": "05051",
+  "county_seat": "Hot Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "05053",
+  "county_seat": "Sheridan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "05055",
+  "county_seat": "Paragould",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hempstead County",
+  "fips_code": "05057",
+  "county_seat": "Hope",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hot Spring County",
+  "fips_code": "05059",
+  "county_seat": "Malvern",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Howard County",
+  "fips_code": "05061",
+  "county_seat": "Nashville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Independence County",
+  "fips_code": "05063",
+  "county_seat": "Batesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Izard County",
+  "fips_code": "05065",
+  "county_seat": "Melbourne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "05067",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "05069",
+  "county_seat": "Pine Bluff",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnson County",
+  "fips_code": "05071",
+  "county_seat": "Clarksville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lafayette County",
+  "fips_code": "05073",
+  "county_seat": "Lewisville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "05075",
+  "county_seat": "Walnut Ridge",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lee County",
+  "fips_code": "05077",
+  "county_seat": "Marianna",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "05079",
+  "county_seat": "Star City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Little River County",
+  "fips_code": "05081",
+  "county_seat": "Ashdown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Logan County",
+  "fips_code": "05083",
+  "county_seat": "Booneville and Paris",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lonoke County",
+  "fips_code": "05085",
+  "county_seat": "Lonoke",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "05087",
+  "county_seat": "Huntsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "05089",
+  "county_seat": "Yellville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Miller County",
+  "fips_code": "05091",
+  "county_seat": "Texarkana",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mississippi County",
+  "fips_code": "05093",
+  "county_seat": "Blytheville and Osceola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "05095",
+  "county_seat": "Clarendon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "05097",
+  "county_seat": "Mount Ida",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nevada County",
+  "fips_code": "05099",
+  "county_seat": "Prescott",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Newton County",
+  "fips_code": "05101",
+  "county_seat": "Jasper",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ouachita County",
+  "fips_code": "05103",
+  "county_seat": "Camden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "05105",
+  "county_seat": "Perryville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Phillips County",
+  "fips_code": "05107",
+  "county_seat": "Helena",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pike County",
+  "fips_code": "05109",
+  "county_seat": "Murfreesboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Poinsett County",
+  "fips_code": "05111",
+  "county_seat": "Harrisburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Polk County",
+  "fips_code": "05113",
+  "county_seat": "Mena",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pope County",
+  "fips_code": "05115",
+  "county_seat": "Russellville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Prairie County",
+  "fips_code": "05117",
+  "county_seat": "Des Arc and DeValls Bluff",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pulaski County",
+  "fips_code": "05119",
+  "county_seat": "Little Rock",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Randolph County",
+  "fips_code": "05121",
+  "county_seat": "Pocahontas",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Saline County",
+  "fips_code": "05125",
+  "county_seat": "Benton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Scott County",
+  "fips_code": "05127",
+  "county_seat": "Waldron",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Searcy County",
+  "fips_code": "05129",
+  "county_seat": "Marshall",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sebastian County",
+  "fips_code": "05131",
+  "county_seat": "Fort Smith and Greenwood",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sevier County",
+  "fips_code": "05133",
+  "county_seat": "De Queen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sharp County",
+  "fips_code": "05135",
+  "county_seat": "Ash Flat",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Francis County",
+  "fips_code": "05123",
+  "county_seat": "Forrest City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stone County",
+  "fips_code": "05137",
+  "county_seat": "Mountain View",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "05139",
+  "county_seat": "El Dorado",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Van Buren County",
+  "fips_code": "05141",
+  "county_seat": "Clinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "05143",
+  "county_seat": "Fayetteville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "White County",
+  "fips_code": "05145",
+  "county_seat": "Searcy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Woodruff County",
+  "fips_code": "05147",
+  "county_seat": "Augusta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yell County",
+  "fips_code": "05149",
+  "county_seat": "Danville and Dardanelle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2Facts%2F2017R%2FPublic%2FACT956.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

@@ -1,0 +1,1082 @@
+[
+ {
+  "county_name": "Adair County",
+  "fips_code": "21001",
+  "county_seat": "Columbia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Allen County",
+  "fips_code": "21003",
+  "county_seat": "Scottsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Anderson County",
+  "fips_code": "21005",
+  "county_seat": "Lawrenceburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ballard County",
+  "fips_code": "21007",
+  "county_seat": "Wickliffe",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Barren County",
+  "fips_code": "21009",
+  "county_seat": "Glasgow",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bath County",
+  "fips_code": "21011",
+  "county_seat": "Owingsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bell County",
+  "fips_code": "21013",
+  "county_seat": "Pineville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boone County",
+  "fips_code": "21015",
+  "county_seat": "Burlington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bourbon County",
+  "fips_code": "21017",
+  "county_seat": "Paris",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boyd County",
+  "fips_code": "21019",
+  "county_seat": "Catlettsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boyle County",
+  "fips_code": "21021",
+  "county_seat": "Danville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bracken County",
+  "fips_code": "21023",
+  "county_seat": "Brooksville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Breathitt County",
+  "fips_code": "21025",
+  "county_seat": "Jackson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Breckinridge County",
+  "fips_code": "21027",
+  "county_seat": "Hardinsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bullitt County",
+  "fips_code": "21029",
+  "county_seat": "Shepherdsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Butler County",
+  "fips_code": "21031",
+  "county_seat": "Morgantown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Caldwell County",
+  "fips_code": "21033",
+  "county_seat": "Princeton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calloway County",
+  "fips_code": "21035",
+  "county_seat": "Murray",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Campbell County",
+  "fips_code": "21037",
+  "county_seat": "Alexandriaand Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carlisle County",
+  "fips_code": "21039",
+  "county_seat": "Bardwell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "21041",
+  "county_seat": "Carrollton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carter County",
+  "fips_code": "21043",
+  "county_seat": "Grayson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Casey County",
+  "fips_code": "21045",
+  "county_seat": "Liberty",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Christian County",
+  "fips_code": "21047",
+  "county_seat": "Hopkinsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clark County",
+  "fips_code": "21049",
+  "county_seat": "Winchester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "21051",
+  "county_seat": "Manchester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clinton County",
+  "fips_code": "21053",
+  "county_seat": "Albany",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crittenden County",
+  "fips_code": "21055",
+  "county_seat": "Marion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cumberland County",
+  "fips_code": "21057",
+  "county_seat": "Burkesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Daviess County",
+  "fips_code": "21059",
+  "county_seat": "Owensboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Edmonson County",
+  "fips_code": "21061",
+  "county_seat": "Brownsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elliott County",
+  "fips_code": "21063",
+  "county_seat": "Sandy Hook",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Estill County",
+  "fips_code": "21065",
+  "county_seat": "Irvine",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fayette County",
+  "fips_code": "21067",
+  "county_seat": "Lexington",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legistar1.granicus.com/Lexington/attachments/26dce173-1ff7-4740-a007-0a4211711250.pdf",
+  "ordinance_host": "Lexington-Fayette Ordinance No. 42-2019: e-bikes allowed on bicycle paths; no e-bikes on sidewalks; e-bike defined as up to 15 mph"
+ },
+ {
+  "county_name": "Fleming County",
+  "fips_code": "21069",
+  "county_seat": "Flemingsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Floyd County",
+  "fips_code": "21071",
+  "county_seat": "Prestonsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "21073",
+  "county_seat": "Frankfort",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fulton County",
+  "fips_code": "21075",
+  "county_seat": "Hickman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gallatin County",
+  "fips_code": "21077",
+  "county_seat": "Warsaw",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Garrard County",
+  "fips_code": "21079",
+  "county_seat": "Lancaster",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "21081",
+  "county_seat": "Williamstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Graves County",
+  "fips_code": "21083",
+  "county_seat": "Mayfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grayson County",
+  "fips_code": "21085",
+  "county_seat": "Leitchfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Green County",
+  "fips_code": "21087",
+  "county_seat": "Greensburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greenup County",
+  "fips_code": "21089",
+  "county_seat": "Greenup",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hancock County",
+  "fips_code": "21091",
+  "county_seat": "Hawesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hardin County",
+  "fips_code": "21093",
+  "county_seat": "Elizabethtown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harlan County",
+  "fips_code": "21095",
+  "county_seat": "Harlan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harrison County",
+  "fips_code": "21097",
+  "county_seat": "Cynthiana",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hart County",
+  "fips_code": "21099",
+  "county_seat": "Munfordville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Henderson County",
+  "fips_code": "21101",
+  "county_seat": "Henderson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Henry County",
+  "fips_code": "21103",
+  "county_seat": "New Castle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hickman County",
+  "fips_code": "21105",
+  "county_seat": "Clinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hopkins County",
+  "fips_code": "21107",
+  "county_seat": "Madisonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "21109",
+  "county_seat": "McKee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "21111",
+  "county_seat": "Louisville",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://codelibrary.amlegal.com/codes/louisvillemetro/latest/loukymetro/0-0-0-6876",
+  "ordinance_host": "Louisville Metro Code Chapter 74 (Ord. No. 157-2021): defines electric bicycle; sidewalk limits for riders 11 and older"
+ },
+ {
+  "county_name": "Jessamine County",
+  "fips_code": "21113",
+  "county_seat": "Nicholasville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnson County",
+  "fips_code": "21115",
+  "county_seat": "Paintsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kenton County",
+  "fips_code": "21117",
+  "county_seat": "Covington and Independence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Knott County",
+  "fips_code": "21119",
+  "county_seat": "Hindman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Knox County",
+  "fips_code": "21121",
+  "county_seat": "Barbourville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Larue County",
+  "fips_code": "21123",
+  "county_seat": "Hodgenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Laurel County",
+  "fips_code": "21125",
+  "county_seat": "London",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "21127",
+  "county_seat": "Louisa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lee County",
+  "fips_code": "21129",
+  "county_seat": "Beattyville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Leslie County",
+  "fips_code": "21131",
+  "county_seat": "Hyden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Letcher County",
+  "fips_code": "21133",
+  "county_seat": "Whitesburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lewis County",
+  "fips_code": "21135",
+  "county_seat": "Vanceburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "21137",
+  "county_seat": "Stanford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Livingston County",
+  "fips_code": "21139",
+  "county_seat": "Smithland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Logan County",
+  "fips_code": "21141",
+  "county_seat": "Russellville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lyon County",
+  "fips_code": "21143",
+  "county_seat": "Eddyville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "21151",
+  "county_seat": "Richmond",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Magoffin County",
+  "fips_code": "21153",
+  "county_seat": "Salyersville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "21155",
+  "county_seat": "Lebanon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "21157",
+  "county_seat": "Benton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Martin County",
+  "fips_code": "21159",
+  "county_seat": "Inez",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mason County",
+  "fips_code": "21161",
+  "county_seat": "Maysville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McCracken County",
+  "fips_code": "21145",
+  "county_seat": "Paducah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McCreary County",
+  "fips_code": "21147",
+  "county_seat": "Whitley City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McLean County",
+  "fips_code": "21149",
+  "county_seat": "Calhoun",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Meade County",
+  "fips_code": "21163",
+  "county_seat": "Brandenburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Menifee County",
+  "fips_code": "21165",
+  "county_seat": "Frenchburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mercer County",
+  "fips_code": "21167",
+  "county_seat": "Harrodsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Metcalfe County",
+  "fips_code": "21169",
+  "county_seat": "Edmonton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "21171",
+  "county_seat": "Tompkinsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "21173",
+  "county_seat": "Mount Sterling",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morgan County",
+  "fips_code": "21175",
+  "county_seat": "West Liberty",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Muhlenberg County",
+  "fips_code": "21177",
+  "county_seat": "Greenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nelson County",
+  "fips_code": "21179",
+  "county_seat": "Bardstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nicholas County",
+  "fips_code": "21181",
+  "county_seat": "Carlisle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ohio County",
+  "fips_code": "21183",
+  "county_seat": "Hartford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oldham County",
+  "fips_code": "21185",
+  "county_seat": "La Grange",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Owen County",
+  "fips_code": "21187",
+  "county_seat": "Owenton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Owsley County",
+  "fips_code": "21189",
+  "county_seat": "Booneville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pendleton County",
+  "fips_code": "21191",
+  "county_seat": "Falmouth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "21193",
+  "county_seat": "Hazard",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pike County",
+  "fips_code": "21195",
+  "county_seat": "Pikeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Powell County",
+  "fips_code": "21197",
+  "county_seat": "Stanton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pulaski County",
+  "fips_code": "21199",
+  "county_seat": "Somerset",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Robertson County",
+  "fips_code": "21201",
+  "county_seat": "Mount Olivet",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rockcastle County",
+  "fips_code": "21203",
+  "county_seat": "Mount Vernon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rowan County",
+  "fips_code": "21205",
+  "county_seat": "Morehead",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Russell County",
+  "fips_code": "21207",
+  "county_seat": "Jamestown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Scott County",
+  "fips_code": "21209",
+  "county_seat": "Georgetown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shelby County",
+  "fips_code": "21211",
+  "county_seat": "Shelbyville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Simpson County",
+  "fips_code": "21213",
+  "county_seat": "Franklin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Spencer County",
+  "fips_code": "21215",
+  "county_seat": "Taylorsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Taylor County",
+  "fips_code": "21217",
+  "county_seat": "Campbellsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Todd County",
+  "fips_code": "21219",
+  "county_seat": "Elkton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Trigg County",
+  "fips_code": "21221",
+  "county_seat": "Cadiz",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Trimble County",
+  "fips_code": "21223",
+  "county_seat": "Bedford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "21225",
+  "county_seat": "Morganfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "21227",
+  "county_seat": "Bowling Green",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "21229",
+  "county_seat": "Springfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "21231",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Webster County",
+  "fips_code": "21233",
+  "county_seat": "Dixon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Whitley County",
+  "fips_code": "21235",
+  "county_seat": "Williamsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wolfe County",
+  "fips_code": "21237",
+  "county_seat": "Campton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Woodford County",
+  "fips_code": "21239",
+  "county_seat": "Versailles",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57661",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

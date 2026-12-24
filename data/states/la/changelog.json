@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "LA-ST-001..010",
+  "change": "Initial entry of Louisiana electric-assisted bicycle law: R.S. 32:1(25) definition (motor of less than 750 watts, three classes), R.S. 32:204 (bicycle rights and duties, labeling, tampering, path access, Class three minimum age 12 and helmet), R.S. 32:199 (helmet under 12), and R.S. 32:232(3)(e) red light rule from Acts 2026, No. 951. No R.S. 32:204.1 exists in the official Title 32 table of contents.",
+  "source": "legis.la.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "LA-LSP-001..003",
+  "change": "Initial entry of Louisiana Office of State Parks Field Memorandum #2026-02 (July 1, 2026): Class one and two allowed on park roads and designated bike trails; Class three not allowed in State Parks; bicycles prohibited at State Historic Sites.",
+  "source": "crt.state.la.us"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "LA-NPS-001..003; LA-USFS-001..002",
+  "change": "Initial entry of federal land rules: NPS national e-bike regulation, Cane River Creole NHP compendium, Jean Lafitte NHP and Preserve and New Orleans Jazz NHP compendium (no e-bike mention), USFS national policy, and Kisatchie National Forest.",
+  "source": "nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "LA-MU-001",
+  "change": "Initial entry of municipal notice: City of Mandeville Ordinance 26-23 bans bicycle and electric bicycle use on Mandeville Trailhead property. Does not change the St. Tammany Parish banner.",
+  "source": "cityofmandeville.com"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "LA parishes",
+  "change": "All 64 parishes entered from Census 2020 FIPS. All 64 In progress; no parish-level e-bike ordinance verified from an official primary source in this pass.",
+  "source": "census.gov"
+ }
+]

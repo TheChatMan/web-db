@@ -1,0 +1,578 @@
+[
+ {
+  "county_name": "Acadia Parish",
+  "fips_code": "22001",
+  "county_seat": "Crowley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Allen Parish",
+  "fips_code": "22003",
+  "county_seat": "Oberlin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Ascension Parish",
+  "fips_code": "22005",
+  "county_seat": "Donaldsonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Assumption Parish",
+  "fips_code": "22007",
+  "county_seat": "Napoleonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Avoyelles Parish",
+  "fips_code": "22009",
+  "county_seat": "Marksville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Beauregard Parish",
+  "fips_code": "22011",
+  "county_seat": "DeRidder",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Bienville Parish",
+  "fips_code": "22013",
+  "county_seat": "Arcadia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Bossier Parish",
+  "fips_code": "22015",
+  "county_seat": "Benton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Caddo Parish",
+  "fips_code": "22017",
+  "county_seat": "Shreveport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Calcasieu Parish",
+  "fips_code": "22019",
+  "county_seat": "Lake Charles",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Caldwell Parish",
+  "fips_code": "22021",
+  "county_seat": "Columbia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Cameron Parish",
+  "fips_code": "22023",
+  "county_seat": "Cameron",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Catahoula Parish",
+  "fips_code": "22025",
+  "county_seat": "Harrisonburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Claiborne Parish",
+  "fips_code": "22027",
+  "county_seat": "Homer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Concordia Parish",
+  "fips_code": "22029",
+  "county_seat": "Vidalia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "De Soto Parish",
+  "fips_code": "22031",
+  "county_seat": "Mansfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "East Baton Rouge Parish",
+  "fips_code": "22033",
+  "county_seat": "Baton Rouge",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup. BREC Park Rules prohibit motorized vehicles in BREC parks but do not mention e-bikes"
+ },
+ {
+  "county_name": "East Carroll Parish",
+  "fips_code": "22035",
+  "county_seat": "Lake Providence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "East Feliciana Parish",
+  "fips_code": "22037",
+  "county_seat": "Clinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Evangeline Parish",
+  "fips_code": "22039",
+  "county_seat": "Ville Platte",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Franklin Parish",
+  "fips_code": "22041",
+  "county_seat": "Winnsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Grant Parish",
+  "fips_code": "22043",
+  "county_seat": "Colfax",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Iberia Parish",
+  "fips_code": "22045",
+  "county_seat": "New Iberia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Iberville Parish",
+  "fips_code": "22047",
+  "county_seat": "Plaquemine",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Jackson Parish",
+  "fips_code": "22049",
+  "county_seat": "Jonesboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson Davis Parish",
+  "fips_code": "22053",
+  "county_seat": "Jennings",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson Parish",
+  "fips_code": "22051",
+  "county_seat": "Gretna",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "LaSalle Parish",
+  "fips_code": "22059",
+  "county_seat": "Jena",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Lafayette Parish",
+  "fips_code": "22055",
+  "county_seat": "Lafayette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Lafourche Parish",
+  "fips_code": "22057",
+  "county_seat": "Thibodaux",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln Parish",
+  "fips_code": "22061",
+  "county_seat": "Ruston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Livingston Parish",
+  "fips_code": "22063",
+  "county_seat": "Livingston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Madison Parish",
+  "fips_code": "22065",
+  "county_seat": "Tallulah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Morehouse Parish",
+  "fips_code": "22067",
+  "county_seat": "Bastrop",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Natchitoches Parish",
+  "fips_code": "22069",
+  "county_seat": "Natchitoches",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Orleans Parish",
+  "fips_code": "22071",
+  "county_seat": "New Orleans",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup. City of New Orleans e-bike ordinance (Ord. Cal. No. 32,741, 2019) not verified from primary text in this pass"
+ },
+ {
+  "county_name": "Ouachita Parish",
+  "fips_code": "22073",
+  "county_seat": "Monroe",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Plaquemines Parish",
+  "fips_code": "22075",
+  "county_seat": "Pointe à la Hache",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Pointe Coupee Parish",
+  "fips_code": "22077",
+  "county_seat": "New Roads",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Rapides Parish",
+  "fips_code": "22079",
+  "county_seat": "Alexandria",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Red River Parish",
+  "fips_code": "22081",
+  "county_seat": "Coushatta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Richland Parish",
+  "fips_code": "22083",
+  "county_seat": "Rayville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Sabine Parish",
+  "fips_code": "22085",
+  "county_seat": "Many",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Bernard Parish",
+  "fips_code": "22087",
+  "county_seat": "Chalmette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Charles Parish",
+  "fips_code": "22089",
+  "county_seat": "Hahnville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Helena Parish",
+  "fips_code": "22091",
+  "county_seat": "Greensburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. James Parish",
+  "fips_code": "22093",
+  "county_seat": "Convent",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. John the Baptist Parish",
+  "fips_code": "22095",
+  "county_seat": "Edgard",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Landry Parish",
+  "fips_code": "22097",
+  "county_seat": "Opelousas",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Martin Parish",
+  "fips_code": "22099",
+  "county_seat": "St. Martinville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Mary Parish",
+  "fips_code": "22101",
+  "county_seat": "Franklin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "St. Tammany Parish",
+  "fips_code": "22103",
+  "county_seat": "Covington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup. City of Mandeville Ordinance 26-23 (adopted June 11, 2026) bans use of bicycles and electric bicycles on Mandeville Trailhead property only; municipal notice LA-MU-001"
+ },
+ {
+  "county_name": "Tangipahoa Parish",
+  "fips_code": "22105",
+  "county_seat": "Amite City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Tensas Parish",
+  "fips_code": "22107",
+  "county_seat": "St. Joseph",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Terrebonne Parish",
+  "fips_code": "22109",
+  "county_seat": "Houma",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Union Parish",
+  "fips_code": "22111",
+  "county_seat": "Farmerville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Vermilion Parish",
+  "fips_code": "22113",
+  "county_seat": "Abbeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Vernon Parish",
+  "fips_code": "22115",
+  "county_seat": "Leesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Washington Parish",
+  "fips_code": "22117",
+  "county_seat": "Franklinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Webster Parish",
+  "fips_code": "22119",
+  "county_seat": "Minden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "West Baton Rouge Parish",
+  "fips_code": "22121",
+  "county_seat": "Port Allen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "West Carroll Parish",
+  "fips_code": "22123",
+  "county_seat": "Oak Grove",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "West Feliciana Parish",
+  "fips_code": "22125",
+  "county_seat": "St. Francisville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ },
+ {
+  "county_name": "Winn Parish",
+  "fips_code": "22127",
+  "county_seat": "Winnfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legis.la.gov/legis/Law.aspx?d=88016",
+  "ordinance_host": "Pending parish ordinance lookup"
+ }
+]
