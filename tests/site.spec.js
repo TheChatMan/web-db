@@ -1036,7 +1036,8 @@ test("Michigan Oakland, Kent, and Mackinac pages render verified rules", async (
 
   await page.goto("/mi/mackinac/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Mackinac County");
-  await expect(page.locator("[data-county-answer]")).toContainText("Pending verification");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
   await expect(page.locator("[data-muni-note]")).toBeVisible();
   await expect(page.locator("[data-muni-note]")).toContainText("City of Mackinac Island");
   await expect(page.locator("#MI-DNR-005")).toBeVisible();
