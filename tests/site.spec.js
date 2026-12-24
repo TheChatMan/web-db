@@ -132,6 +132,7 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-wi.xml");
   expect(index).toContain("/sitemap-il.xml");
   expect(index).toContain("/sitemap-mi.xml");
+  expect(index).toContain("/sitemap-mn.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -245,6 +246,11 @@ test("axe is clean on every page type", async ({ page }) => {
     "/mi/kent/",
     "/mi/mackinac/",
     "/mi/state-law/",
+    "/mn/",
+    "/mn/dakota/",
+    "/mn/ramsey/",
+    "/mn/hennepin/",
+    "/mn/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -358,6 +364,8 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/il/will/")).toBe(1);
   expect(await letterPages("/mi/oakland/")).toBe(1);
   expect(await letterPages("/mi/kent/")).toBe(1);
+  expect(await letterPages("/mn/dakota/")).toBe(1);
+  expect(await letterPages("/mn/ramsey/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1047,6 +1055,42 @@ test("Michigan Oakland, Kent, and Mackinac pages render verified rules", async (
   await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
 });
 
+test("Minnesota Dakota, Ramsey, and Hennepin pages render verified rules", async ({ page }) => {
+  await page.goto("/mn/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Minnesota");
+  await expectClean(page);
+
+  await page.goto("/mn/dakota/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Dakota County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#MN-CO-002")).toBeVisible();
+  await expect(page.locator("#MN-NPS-003")).toBeVisible();
+
+  await page.goto("/mn/ramsey/");
+  await expect(page.locator("#MN-CO-003")).toBeVisible();
+
+  await page.goto("/mn/hennepin/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hennepin County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-muni-note]")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("Three Rivers Park District");
+  await expect(page.locator("#MN-MU-001")).toBeVisible();
+
+  await page.goto("/mn/goodhue/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-MN-010']")).toContainText("Cannon Valley Trail");
+  await expect(page.locator("[data-trail-override='TRL-MN-010']")).toContainText("Class 1 and Class 2");
+  await expect(page.locator("[data-trail-override='TRL-MN-010']")).toContainText("Class 3 e-bikes are not allowed");
+
+  await page.goto("/mn/st-louis/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Duluth");
+
+  await page.goto("/mn/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1097,6 +1141,11 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.goto("/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/mi\/oakland\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 44.9778, longitude: -93.2650 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/mn\/hennepin\/c1\/$/);
 
   await context.setGeolocation({ latitude: 39.7684, longitude: -86.1581 });
   await page.goto("/wi/");

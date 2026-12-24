@@ -90,7 +90,7 @@ function nationalHeader() {
     `- [Report a change](${absUrl("/report-error/")})`,
     "",
     `- Full URL list: ${absUrl("/sitemap.xml")}`,
-    live.length <= 3 ? `- Full text: ${absUrl("/llms-full.txt")}` : "",
+    `- Full text: ${absUrl("/llms-full.txt")}`,
     "",
   ].filter((line, index, rows) => line !== "" || rows[index - 1] !== "");
 }
@@ -173,9 +173,7 @@ export function llmsTxt() {
 }
 
 export function llmsFullTxt() {
-  const live = liveStates();
-  if (live.length > 3) return llmsTxt();
-  return live.map((state) => llmsStateFullTxt(state.code)).join("\n");
+  return liveStates().map((state) => llmsStateFullTxt(state.code)).join("\n");
 }
 
 export function llmsStateFullTxt(code = defaultState().code) {

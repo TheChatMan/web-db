@@ -21,14 +21,15 @@ function trailName(rule, state) {
   if (labeled && labeled !== agency && labeled !== state?.state_agency_name) return labeled;
   const loc = String(rule.location_type || "");
   const match = loc.match(/\(([^)]+)\)/);
-  return match ? match[1] : labeled || loc;
+  return match ? match[1] : loc || labeled;
 }
 
 export function trailRecords(code) {
-  const { state, rules } = pack(code);
+  const { state, rules, trailRules } = pack(code);
   const prefix = state.trail_rule_prefix || "DNR-T-";
+  const linked = new Set((trailRules || []).map((row) => row.site_page).filter(Boolean));
   const rows = rules
-    .filter((rule) => isDisplayable(rule) && String(rule.rule_id).startsWith(prefix))
+    .filter((rule) => isDisplayable(rule) && (String(rule.rule_id).startsWith(prefix) || linked.has(rule.rule_id)))
     .map((rule) => {
       const name = trailName(rule, state);
       return {

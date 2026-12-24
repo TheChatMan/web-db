@@ -1,0 +1,785 @@
+[
+  {
+    "county_name": "Aitkin County",
+    "fips_code": "27001",
+    "county_seat": "Aitkin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Anoka County",
+    "fips_code": "27003",
+    "county_seat": "Anoka",
+    "county_website_url": "https://www.anokacountymn.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.anokacountymn.gov/DocumentCenter/View/42683/2018-1-Parks-Ordinance-2024-Update-Regulating-the-Anoka-County-Park-System",
+    "ordinance_host": "Anoka County Parks (Ordinance 2018-01, amended and restated 2024-07-23)"
+  },
+  {
+    "county_name": "Becker County",
+    "fips_code": "27005",
+    "county_seat": "Detroit Lakes",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Beltrami County",
+    "fips_code": "27007",
+    "county_seat": "Bemidji",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Benton County",
+    "fips_code": "27009",
+    "county_seat": "Foley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Big Stone County",
+    "fips_code": "27011",
+    "county_seat": "Ortonville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Blue Earth County",
+    "fips_code": "27013",
+    "county_seat": "Mankato",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Brown County",
+    "fips_code": "27015",
+    "county_seat": "New Ulm",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carlton County",
+    "fips_code": "27017",
+    "county_seat": "Carlton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carver County",
+    "fips_code": "27019",
+    "county_seat": "Chaska",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cass County",
+    "fips_code": "27021",
+    "county_seat": "Walker",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chippewa County",
+    "fips_code": "27023",
+    "county_seat": "Montevideo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chisago County",
+    "fips_code": "27025",
+    "county_seat": "Center City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clay County",
+    "fips_code": "27027",
+    "county_seat": "Moorhead",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clearwater County",
+    "fips_code": "27029",
+    "county_seat": "Bagley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cook County",
+    "fips_code": "27031",
+    "county_seat": "Grand Marais",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cottonwood County",
+    "fips_code": "27033",
+    "county_seat": "Windom",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Crow Wing County",
+    "fips_code": "27035",
+    "county_seat": "Brainerd",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dakota County",
+    "fips_code": "27037",
+    "county_seat": "Hastings",
+    "county_website_url": "https://dakotacountymn.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://dakotacountymn.gov/parks/activities/bicycling",
+    "ordinance_host": "Dakota County Parks"
+  },
+  {
+    "county_name": "Dodge County",
+    "fips_code": "27039",
+    "county_seat": "Mantorville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "27041",
+    "county_seat": "Alexandria",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Faribault County",
+    "fips_code": "27043",
+    "county_seat": "Blue Earth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fillmore County",
+    "fips_code": "27045",
+    "county_seat": "Preston",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Freeborn County",
+    "fips_code": "27047",
+    "county_seat": "Albert Lea",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Goodhue County",
+    "fips_code": "27049",
+    "county_seat": "Red Wing",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grant County",
+    "fips_code": "27051",
+    "county_seat": "Elbow Lake",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hennepin County",
+    "fips_code": "27053",
+    "county_seat": "Minneapolis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Houston County",
+    "fips_code": "27055",
+    "county_seat": "Caledonia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hubbard County",
+    "fips_code": "27057",
+    "county_seat": "Park Rapids",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Isanti County",
+    "fips_code": "27059",
+    "county_seat": "Cambridge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Itasca County",
+    "fips_code": "27061",
+    "county_seat": "Grand Rapids",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "27063",
+    "county_seat": "Jackson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kanabec County",
+    "fips_code": "27065",
+    "county_seat": "Mora",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kandiyohi County",
+    "fips_code": "27067",
+    "county_seat": "Willmar",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kittson County",
+    "fips_code": "27069",
+    "county_seat": "Hallock",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Koochiching County",
+    "fips_code": "27071",
+    "county_seat": "International Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lac qui Parle County",
+    "fips_code": "27073",
+    "county_seat": "Madison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "27075",
+    "county_seat": "Two Harbors",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake of the Woods County",
+    "fips_code": "27077",
+    "county_seat": "Baudette",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Le Sueur County",
+    "fips_code": "27079",
+    "county_seat": "Le Center",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "27081",
+    "county_seat": "Ivanhoe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lyon County",
+    "fips_code": "27083",
+    "county_seat": "Marshall",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mahnomen County",
+    "fips_code": "27087",
+    "county_seat": "Mahnomen",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marshall County",
+    "fips_code": "27089",
+    "county_seat": "Warren",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Martin County",
+    "fips_code": "27091",
+    "county_seat": "Fairmont",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McLeod County",
+    "fips_code": "27085",
+    "county_seat": "Glencoe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Meeker County",
+    "fips_code": "27093",
+    "county_seat": "Litchfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mille Lacs County",
+    "fips_code": "27095",
+    "county_seat": "Milaca",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Morrison County",
+    "fips_code": "27097",
+    "county_seat": "Little Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mower County",
+    "fips_code": "27099",
+    "county_seat": "Austin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Murray County",
+    "fips_code": "27101",
+    "county_seat": "Slayton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Nicollet County",
+    "fips_code": "27103",
+    "county_seat": "St. Peter",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Nobles County",
+    "fips_code": "27105",
+    "county_seat": "Worthington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Norman County",
+    "fips_code": "27107",
+    "county_seat": "Ada",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Olmsted County",
+    "fips_code": "27109",
+    "county_seat": "Rochester",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Otter Tail County",
+    "fips_code": "27111",
+    "county_seat": "Fergus Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pennington County",
+    "fips_code": "27113",
+    "county_seat": "Thief River Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pine County",
+    "fips_code": "27115",
+    "county_seat": "Pine City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pipestone County",
+    "fips_code": "27117",
+    "county_seat": "Pipestone",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Polk County",
+    "fips_code": "27119",
+    "county_seat": "Crookston",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pope County",
+    "fips_code": "27121",
+    "county_seat": "Glenwood",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ramsey County",
+    "fips_code": "27123",
+    "county_seat": "Saint Paul",
+    "county_website_url": "https://www.ramseycountymn.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://assets.ramseycountymn.gov/files/2025-08/2022%20Parks%20and%20Recreation%20Ordinance.pdf",
+    "ordinance_host": "Ramsey County Parks and Recreation"
+  },
+  {
+    "county_name": "Red Lake County",
+    "fips_code": "27125",
+    "county_seat": "Red Lake Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Redwood County",
+    "fips_code": "27127",
+    "county_seat": "Redwood Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Renville County",
+    "fips_code": "27129",
+    "county_seat": "Olivia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rice County",
+    "fips_code": "27131",
+    "county_seat": "Faribault",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rock County",
+    "fips_code": "27133",
+    "county_seat": "Luverne",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Roseau County",
+    "fips_code": "27135",
+    "county_seat": "Roseau",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Scott County",
+    "fips_code": "27139",
+    "county_seat": "Shakopee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sherburne County",
+    "fips_code": "27141",
+    "county_seat": "Elk River",
+    "county_website_url": "https://www.co.sherburne.mn.us",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.co.sherburne.mn.us/DocumentCenter/View/10736/Ordinance-270---Park-Regulations-PDF",
+    "ordinance_host": "Sherburne County Parks (Ordinance 270, amended eff. 2025-08-05)"
+  },
+  {
+    "county_name": "Sibley County",
+    "fips_code": "27143",
+    "county_seat": "Gaylord",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "St. Louis County",
+    "fips_code": "27137",
+    "county_seat": "Duluth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stearns County",
+    "fips_code": "27145",
+    "county_seat": "St. Cloud",
+    "county_website_url": "https://www.stearnscountymn.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://content.civicplus.com/api/assets/30fc2417-c47c-4067-995d-72721ce59c68",
+    "ordinance_host": "Stearns County Parks (Trail Ordinance 594)"
+  },
+  {
+    "county_name": "Steele County",
+    "fips_code": "27147",
+    "county_seat": "Owatonna",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stevens County",
+    "fips_code": "27149",
+    "county_seat": "Morris",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Swift County",
+    "fips_code": "27151",
+    "county_seat": "Benson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Todd County",
+    "fips_code": "27153",
+    "county_seat": "Long Prairie",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Traverse County",
+    "fips_code": "27155",
+    "county_seat": "Wheaton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wabasha County",
+    "fips_code": "27157",
+    "county_seat": "Wabasha",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wadena County",
+    "fips_code": "27159",
+    "county_seat": "Wadena",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Waseca County",
+    "fips_code": "27161",
+    "county_seat": "Waseca",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "27163",
+    "county_seat": "Stillwater",
+    "county_website_url": "https://www.washingtoncountymn.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.washingtoncountymn.gov/DocumentCenter/View/14341/Parks-Ordinance-218-PDF",
+    "ordinance_host": "Washington County Parks (Parks Ordinance 218, Res. 2024-057)"
+  },
+  {
+    "county_name": "Watonwan County",
+    "fips_code": "27165",
+    "county_seat": "St. James",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wilkin County",
+    "fips_code": "27167",
+    "county_seat": "Breckenridge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Winona County",
+    "fips_code": "27169",
+    "county_seat": "Winona",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wright County",
+    "fips_code": "27171",
+    "county_seat": "Buffalo",
+    "county_website_url": "https://www.wrightcountymn.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.wrightcountymn.gov/DocumentCenter/View/29932/Ordinance-page",
+    "ordinance_host": "Wright County Parks (Park Ordinance, amended 2025-10-22)"
+  },
+  {
+    "county_name": "Yellow Medicine County",
+    "fips_code": "27173",
+    "county_seat": "Granite Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.revisor.mn.gov/statutes/cite/169.222",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

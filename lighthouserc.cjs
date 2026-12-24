@@ -4,8 +4,8 @@ const { join } = require("node:path");
 const registry = JSON.parse(readFileSync(join(__dirname, "data", "states.json"), "utf8"));
 const live = (registry.states || []).filter((state) => state.status === "live");
 const urls = ["/", ...live.flatMap((state) => {
-  const pending = state.code === "wi" ? "/wi/barron/" : state.code === "il" ? "/il/adams/" : state.code === "mi" ? "/mi/mackinac/" : `/${state.code}/`;
-  const sample = state.code === "wi" ? "/wi/waukesha/" : state.code === "il" ? "/il/cook/" : state.code === "mi" ? "/mi/oakland/" : `/${state.code}/`;
+  const pending = state.code === "wi" ? "/wi/barron/" : state.code === "il" ? "/il/adams/" : state.code === "mi" ? "/mi/mackinac/" : state.code === "mn" ? "/mn/hennepin/" : `/${state.code}/`;
+  const sample = state.code === "wi" ? "/wi/waukesha/" : state.code === "il" ? "/il/cook/" : state.code === "mi" ? "/mi/oakland/" : state.code === "mn" ? "/mn/dakota/" : `/${state.code}/`;
   return [`/${state.code}/`, sample, pending];
 })];
 

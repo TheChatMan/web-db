@@ -75,6 +75,14 @@ test("Oakland keeps the county parks default and shows the Paint Creek trail not
   assert.match(model.official[0].quote, /Class 2 electric bicycle use for everyone/);
 });
 
+test("Goodhue stays pending and shows the Cannon Valley Class 1 and 2 trail note", () => {
+  const model = countyOverrideModel("Goodhue County", "mn");
+  assert.deepEqual(ids(model), ["TRL-MN-010"]);
+  assert.match(model.official[0].rule_summary, /Class 1 and Class 2/);
+  assert.match(model.official[0].rule_summary, /Class 3 e-bikes are not allowed/);
+  assert.match(model.official[0].quote, /Class 3 e-bikes are not allowed/);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);
