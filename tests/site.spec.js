@@ -339,6 +339,7 @@ test("axe is clean on every page type", async ({ page }) => {
     "/nm/bernalillo/",
     "/nm/state-law/",
     "/progress/",
+    "/map/",
     "/how-we-verify/",
     "/sources/",
     "/changelog/",
@@ -776,7 +777,7 @@ function boxesOverlap(a, b) {
   return x > 1 && y > 1;
 }
 
-test("home baseline section keeps heading, copy, and buttons close", async ({ page }) => {
+test("home baseline section keeps heading and copy close", async ({ page }) => {
   for (const [width, height] of [[390, 844], [1280, 800]]) {
     await page.setViewportSize({ width, height });
     await page.goto("/");
@@ -784,16 +785,62 @@ test("home baseline section keeps heading, copy, and buttons close", async ({ pa
       const kids = [...el.children].map((child) => child.getBoundingClientRect());
       return {
         headingToCopy: kids[1].top - kids[0].bottom,
-        copyToButtons: kids[2].top - kids[1].bottom,
+        childCount: kids.length,
         lefts: kids.map((box) => Math.round(box.left)),
       };
     });
+    expect(gaps.childCount).toBe(2);
     expect(gaps.headingToCopy).toBeGreaterThanOrEqual(0);
     expect(gaps.headingToCopy).toBeLessThanOrEqual(16);
-    expect(gaps.copyToButtons).toBeGreaterThanOrEqual(0);
-    expect(gaps.copyToButtons).toBeLessThanOrEqual(16);
     expect(new Set(gaps.lefts).size).toBe(1);
   }
+});
+
+test("homepage stays compact and mobile Map and Counties leave the top of /", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await expect(page.locator("section.below a.btn")).toHaveCount(0);
+  await expect(page.getByRole("link", { name: / map$/ })).toHaveCount(0);
+  await expect(page.getByRole("link", { name: / state and .+ rules$/ })).toHaveCount(0);
+  const homeText = await page.locator("main").innerText();
+  expect(homeText).not.toMatch(/\d+ of \d+ [A-Za-z .]+ (counties|boroughs|parishes|places) are verified\./i);
+  await expect(page.getByRole("heading", { name: "State law is the baseline" })).toBeVisible();
+  await expect(page.locator("section.below")).toContainText("states are live");
+  await expect(page.locator("section.below").getByRole("link", { name: "Progress" })).toHaveAttribute("href", "/progress/");
+
+  const mapTab = page.locator(".tabbar a").filter({ hasText: "Map" });
+  const countiesTab = page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ });
+  await expect(mapTab).toHaveAttribute("href", "/map/");
+  await expect(countiesTab).toHaveAttribute("href", "/#browse-states");
+
+  await mapTab.click();
+  await expect(page).toHaveURL(/\/map\/$/);
+  await expect(page.getByRole("heading", { level: 1, name: "US map" })).toBeVisible();
+  await expect(page.locator(".tilemap")).toBeVisible();
+  await expect(page.locator("#us-map-state")).toBeVisible();
+  await expect(page.locator(".us-map-live a").first()).toBeVisible();
+  await expectClean(page);
+
+  await page.goto("/");
+  const browseBefore = await page.locator("#browse-states").evaluate((el) => el.getBoundingClientRect().top);
+  expect(browseBefore).toBeGreaterThan(844);
+  await countiesTab.click();
+  await expect(page).toHaveURL(/\/#browse-states$/);
+  await expect(page.locator("#browse-states")).toBeInViewport();
+  await expect(page.getByRole("heading", { name: "Live states" })).toBeInViewport();
+  const browseAfter = await page.locator("#browse-states").evaluate((el) => el.getBoundingClientRect().top);
+  expect(browseAfter).toBeLessThan(browseBefore);
+  expect(browseAfter).toBeLessThan(200);
+
+  await page.goto("/wi/");
+  await expect(page.locator(".tabbar a").filter({ hasText: "Map" })).toHaveAttribute("href", "/wi/");
+  await expect(page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ })).toHaveAttribute("href", "/wi/#counties");
+  await page.goto("/wi/waukesha/");
+  await expect(page.locator(".tabbar a").filter({ hasText: "Map" })).toHaveAttribute("href", "/wi/");
+  await expect(page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ })).toHaveAttribute("href", "/wi/#counties");
+  await page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ }).click();
+  await expect(page).toHaveURL(/\/wi\/#counties$/);
+  await expect(page.locator("#counties")).toBeVisible();
 });
 
 test("footer social links, contact form, and wide map columns", async ({ page }) => {
