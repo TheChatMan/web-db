@@ -1,0 +1,119 @@
+[
+ {
+  "trail_id": "TRL-GA-001",
+  "name": "Big Creek Greenway",
+  "aliases": [
+   "Big Creek Greenway (Forsyth County)",
+   "AlphaLoop connection"
+  ],
+  "manager": "Forsyth County Parks and Recreation (Forsyth County section)",
+  "counties": [
+   "Forsyth"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Forsyth County Park Rules permit Class I and II electric bicycles on the Big Creek Greenway and prohibit class 3 electric bicycles, with a 15 mph speed limit. In Alpharetta (Fulton County), city code allows class 1 and 2 electric bicycles on the Greenway up to 15 mph and prohibits class 3 electric bicycles.",
+  "quote": "Class I and II electric bicycles are permitted.",
+  "source_url": "https://www.forsythco.com/government/departments/parks-recreation/park-rules/",
+  "source_label": "Forsyth County Parks and Recreation, Park Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "GA-CO-003",
+  "supplements": [
+   {
+    "quote": "Bicycles, including class 1 and 2 electric bicycles, may be used at a maximum speed of 15 miles per hour on the Greenway, AlphaLoop, marked roads, driveways, or parking areas.",
+    "source_url": "https://content.civicplus.com/api/assets/51335614-00e6-4c73-80f0-9124ebb26b72?scope=all"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-GA-002",
+  "name": "Silver Comet Trail",
+  "aliases": [
+   "Silver Comet"
+  ],
+  "manager": "PATH Foundation trail rules; county sections in Cobb, Paulding, and Polk counties",
+  "counties": [
+   "Cobb",
+   "Paulding",
+   "Polk"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The PATH Foundation trail etiquette page says electric bikes are permitted on its trails. This is a steward source, so the row is steward-only. Cobb County is In progress: a 2022 draft Chapter 90 amendment package proposed allowing only Class I e-bikes on the Silver Comet Trail, but adoption was not confirmed.",
+  "quote": "Motorized wheelchairs, electric scooters and electric bikes are permitted. Mopeds are not.",
+  "source_url": "https://www.pathfoundation.org/etiquette",
+  "source_label": "PATH Foundation, Trail Etiquette",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-GA-003",
+  "name": "PATH400 Greenway",
+  "aliases": [
+   "PATH400"
+  ],
+  "manager": "Livable Buckhead (PATH400)",
+  "counties": [
+   "Fulton"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The PATH400 FAQ says the trail is open to all non-motorized users and that motorized wheelchairs, electric scooters and electric bikes are permitted. Steward source, so steward-only. Fulton County is In progress.",
+  "quote": "The trail is open to all non-motorized users (Motorized wheelchairs, electric scooters and electric bikes are permitted).",
+  "source_url": "https://www.path400greenway.org/faqs",
+  "source_label": "PATH400, Frequently Asked Questions",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-GA-004",
+  "name": "Atlanta BeltLine",
+  "aliases": [
+   "BeltLine",
+   "Beltline"
+  ],
+  "manager": "Atlanta BeltLine, Inc. with City of Atlanta",
+  "counties": [
+   "Fulton",
+   "DeKalb"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Atlanta BeltLine trail etiquette page lists trail rules set through City of Atlanta ordinances, including \"No motorized vehicles allowed on trail (Ord. Sec. 110-86, 110-87)\". The page does not mention e-bikes, and Georgia law excludes electric assisted bicycles from \"motor vehicle\", so no e-bike-specific BeltLine rule is recorded.",
+  "quote": "",
+  "source_url": "https://beltline.org/visitor-information/trail-etiquette/",
+  "source_label": "Atlanta BeltLine, Trail and Park Etiquette and Rules",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-GA-005",
+  "name": "Stone Mountain Trail",
+  "aliases": [
+   "Stone Mountain Trail (PATH)"
+  ],
+  "manager": "PATH Foundation; Stone Mountain Park section managed by Stone Mountain Memorial Association",
+  "counties": [
+   "DeKalb",
+   "Gwinnett",
+   "Rockdale"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "PATH Foundation trail rules say electric bikes are permitted. The Stone Mountain Memorial Association ordinances (2026) Sec. 3-113 limit bicycles to paved vehicular streets and areas designated by posted signs, and do not mention e-bikes. Steward source, so steward-only.",
+  "quote": "Motorized wheelchairs, electric scooters and electric bikes are permitted. Mopeds are not.",
+  "source_url": "https://www.pathfoundation.org/etiquette",
+  "source_label": "PATH Foundation, Trail Etiquette",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": []
+ }
+]

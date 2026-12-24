@@ -1,0 +1,146 @@
+[
+ {
+  "trail_id": "TRL-SC-001",
+  "name": "Hilton Head Island Public Pathways",
+  "aliases": [
+   "HHI pathways"
+  ],
+  "manager": "Town of Hilton Head Island",
+  "counties": [
+   "Beaufort"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Town lists Class 3 electric bicycles as prohibited on its public pathways and lists Class 1 and Class 2 electric bikes as exceptions. Beaufort County has no verified county-level e-bike rule, so the relation to a county rule is unverified.",
+  "quote": "Class 3 Electric Bicycles (e-bikes)",
+  "source_url": "https://hiltonheadislandsc.gov/our_island/transportation/pathways/index.php",
+  "source_label": "Town of Hilton Head Island, Public Pathways",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "SC-MU-001",
+  "supplements": [
+   {
+    "quote": "Exceptions are electric-powered wheelchairs, emergency vehicles, class1 and class 2 electric bikes (e-bikes), and authorized maintenance vehicles.",
+    "source_url": "https://hiltonheadislandsc.gov/our_island/transportation/pathways/index.php",
+    "source_label": "Town of Hilton Head Island, Public Pathways"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-SC-002",
+  "name": "Spanish Moss Trail",
+  "aliases": [
+   "SMT"
+  ],
+  "manager": "Friends of the Spanish Moss Trail (trail on a Beaufort County surface easement)",
+  "counties": [
+   "Beaufort"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Spanish Moss Trail site says only pedal-assist (Class 1) e-bikes are allowed, and that the trail is non-motorized with exceptions for motorized wheelchairs and pedal-assist e-bikes only (Class 1, no throttle). Speed limit 15 mph. Beaufort County developed the trail under a surface easement, but no Beaufort County government page stating this rule was verified, so the trail is entered as steward-only and Beaufort County stays In progress.",
+  "quote": "ATTENTION E-BIKE USERS: only pedal-assist (class 1) e-bikes are allowed",
+  "source_url": "https://www.spanishmosstrail.com/visit",
+  "source_label": "Spanish Moss Trail, Visit the Spanish Moss Trail (Friends of the Spanish Moss Trail)",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": [
+   {
+    "quote": "The Spanish Moss Trail is a non-motorized trail. Exceptions: Motorized wheelchairs and pedal-assist e-bikes only (Class 1/no throttle).",
+    "source_url": "https://www.spanishmosstrail.com/visit",
+    "source_label": "Spanish Moss Trail, Visit the Spanish Moss Trail"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-SC-003",
+  "name": "Charleston County Park trails (Palmetto Islands, Johns Island, Wannamaker North Trail)",
+  "aliases": [
+   "CCPRC trails"
+  ],
+  "manager": "Charleston County Park and Recreation Commission",
+  "counties": [
+   "Charleston"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Charleston County Park and Recreation Commission rules say bicycles, electric bikes and similar devices are allowed on trails when ridden safely. This is the county rule behind the Charleston County Verified banner.",
+  "quote": "Bicycles, electric bikes and similar devices are allowed on trails when ridden safely.",
+  "source_url": "https://www.ccprc.com/parks/park-facility-rules/palmetto-islands-county-park-rules/",
+  "source_label": "Charleston County Parks, Palmetto Islands County Park Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "SC-CO-001"
+ },
+ {
+  "trail_id": "TRL-SC-004",
+  "name": "Prisma Health Swamp Rabbit Trail",
+  "aliases": [
+   "Swamp Rabbit Trail",
+   "SRT"
+  ],
+  "manager": "Greenville County (Greenville County Recreation District); City of Greenville etiquette page",
+  "counties": [
+   "Greenville"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The City of Greenville trail etiquette page says motorized vehicles are not allowed on the path at any time. Greenville County Code 15-132 bars operating a motorized vehicle or off-road recreation vehicle on the Swamp Rabbit Trail and bars riding a bicycle over 20 mph. Neither source names e-bikes, so whether e-bikes are treated as bicycles or motorized vehicles on the trail is not stated.",
+  "quote": "Motorized vehicles are not allowed on the path at any time.",
+  "source_url": "https://www.greenvillesc.gov/trails-rules-etiquette",
+  "source_label": "City of Greenville, Trails Rules and Etiquette",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "SC-MU-003"
+ },
+ {
+  "trail_id": "TRL-SC-005",
+  "name": "Three Rivers Greenway (Columbia riverwalks)",
+  "aliases": [
+   "3RVRS",
+   "Columbia Riverwalk"
+  ],
+  "manager": "The River Alliance (regional river organization)",
+  "counties": [
+   "Richland",
+   "Lexington"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Three Rivers Greenway FAQ says e-bikes and skateboards are permitted on the riverwalk, while the Riverwalk Rules list on the same site says \"No motorized/electric vehicles\". The two statements are not reconciled on the page, and no county or city government rule was verified.",
+  "quote": "Are e-bikes and skateboards allowed on the riverwalk? Yes, they are permitted.",
+  "source_url": "https://3rvrs.net/",
+  "source_label": "Three Rivers Greenway (3rvrs.net), FAQs",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": [
+   {
+    "quote": "No motorized/electric vehicles",
+    "source_url": "https://3rvrs.net/",
+    "source_label": "Three Rivers Greenway (3rvrs.net), Riverwalk Rules"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-SC-006",
+  "name": "Harbison State Forest trails",
+  "aliases": [
+   "Harbison trails"
+  ],
+  "manager": "South Carolina Forestry Commission",
+  "counties": [
+   "Richland"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The SC Forestry Commission says bicycles, including Class 1 e-bikes, are permitted on designated trails and roads open to the public at Harbison State Forest, and helmets are required when riding.",
+  "quote": "Bicycles, including Class 1 e-bikes permitted on designated trails and roads open to the public.",
+  "source_url": "https://www.scfc.gov/state-lands/harbison-state-forest/",
+  "source_label": "SC Forestry Commission, Harbison State Forest",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "SC-SCFC-001"
+ }
+]

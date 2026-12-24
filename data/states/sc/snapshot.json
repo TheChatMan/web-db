@@ -1,0 +1,70 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 46,
+      "sha256": "30a33eec2d0b2bbe793736ac737e556f8e283bf701b98449ac0b14bc588f5291"
+    },
+    "rules.json": {
+      "rows": 21,
+      "sha256": "cef73da231f4b08365aa604435b3a17f7ed75afa7eeb27f52f9244bff8cf2756"
+    },
+    "sources.json": {
+      "rows": 30,
+      "sha256": "661eeeb3d7a17daaae33acb8b1d8b981dccdade7d89b78ef3633cabea4fc1be6"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "465e83697b4c2ecdc6d7fc9cab6f9a8dbeb0a0a27dde6bb6ffffe358a6670a4a"
+    }
+  },
+  "verified": 1,
+  "pending": [
+    "Abbeville",
+    "Aiken",
+    "Allendale",
+    "Anderson",
+    "Bamberg",
+    "Barnwell",
+    "Beaufort",
+    "Berkeley",
+    "Calhoun",
+    "Cherokee",
+    "Chester",
+    "Chesterfield",
+    "Clarendon",
+    "Colleton",
+    "Darlington",
+    "Dillon",
+    "Dorchester",
+    "Edgefield",
+    "Fairfield",
+    "Florence",
+    "Georgetown",
+    "Greenville",
+    "Greenwood",
+    "Hampton",
+    "Horry",
+    "Jasper",
+    "Kershaw",
+    "Lancaster",
+    "Laurens",
+    "Lee",
+    "Lexington",
+    "Marion",
+    "Marlboro",
+    "McCormick",
+    "Newberry",
+    "Oconee",
+    "Orangeburg",
+    "Pickens",
+    "Richland",
+    "Saluda",
+    "Spartanburg",
+    "Sumter",
+    "Union",
+    "Williamsburg",
+    "York"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

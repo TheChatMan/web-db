@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "TN-ST-001..010",
+  "change": "Initial entry of Tennessee statewide e-bike law: T.C.A. 55-8-301 three-class definition (motor of less than 750 W, any wheel 20 inches or more), 55-8-302 (no license, registration or insurance; bicycle laws apply), 55-8-303 and 55-8-304 labeling and tampering, 55-8-305 equipment and Class 3 speedometer, 55-8-306 as amended by 2026 Public Chapter 651 (effective April 1, 2026), 55-8-307 Class 3 helmet for all ages and minimum age raised from 14 to 16 effective July 1, 2026, and 55-52-105 helmet under 16. The 114th General Assembly bill search found no other enacted e-bike amendment for 2025 to 2026.",
+  "source": "publications.tnsosfiles.com; capitol.tn.gov; law.justia.com (reproduction of the Tennessee Code)"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "TN-TSP-001; TN-TDF-001; TN-TWRA-001",
+  "change": "Initial entry of state agency rules: Tennessee State Parks trail rule 0400-02-02-.28, Division of Forestry state forest rule 0080-07-01-.06, and TWRA WMA e-bike statement (Class 3 treated as OHV, high-impact conservation permit).",
+  "source": "publications.tnsosfiles.com; tn.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "TN-NPS-001..007; TN-USFS-001..003",
+  "change": "Initial entry of federal land rules: NPS national regulation, Great Smoky Mountains NP, Big South Fork NRRA, Natchez Trace Parkway, Chickamauga and Chattanooga NMP, Shiloh NMP, Stones River National Battlefield; USFS national policy, Cherokee National Forest, Land Between the Lakes NRA (Class 1 on designated biking trails, 2026).",
+  "source": "nps.gov; fs.usda.gov; landbetweenthelakes.us"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "TN-MU-001..005",
+  "change": "Initial entry of municipal notices: Johnson City (Code 15-1506, Class 2 and 3 prohibited on multi-use trails), Town of Farragut greenways, City of Brentwood park trails (2026), City of Franklin e-bike page, and the Chattanooga PD and Hamilton County Sheriff joint safety message (July 15, 2026). City rules do not change county banners.",
+  "source": "johnsoncitytn.org; townoffarragut.org; brentwoodtn.gov; franklintn.gov; chattanooga.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "counties",
+  "change": "All 95 Tennessee counties (FIPS 47001 Anderson to 47189 Wilson) entered as In progress. No verified published county-level e-bike rule was found in this pass; Metro Nashville documents show no change to local e-bike regulations.",
+  "source": "census.gov; county and metro pages checked"
+ }
+]

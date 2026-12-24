@@ -1,0 +1,605 @@
+[
+ {
+  "county_name": "Autauga County",
+  "fips_code": "01001",
+  "county_seat": "Prattville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Baldwin County",
+  "fips_code": "01003",
+  "county_seat": "Bay Minette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Barbour County",
+  "fips_code": "01005",
+  "county_seat": "Clayton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bibb County",
+  "fips_code": "01007",
+  "county_seat": "Centreville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Blount County",
+  "fips_code": "01009",
+  "county_seat": "Oneonta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bullock County",
+  "fips_code": "01011",
+  "county_seat": "Union Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Butler County",
+  "fips_code": "01013",
+  "county_seat": "Greenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calhoun County",
+  "fips_code": "01015",
+  "county_seat": "Anniston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chambers County",
+  "fips_code": "01017",
+  "county_seat": "LaFayette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cherokee County",
+  "fips_code": "01019",
+  "county_seat": "Centre",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chilton County",
+  "fips_code": "01021",
+  "county_seat": "Clanton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Choctaw County",
+  "fips_code": "01023",
+  "county_seat": "Butler",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clarke County",
+  "fips_code": "01025",
+  "county_seat": "Grove Hill",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "01027",
+  "county_seat": "Ashland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cleburne County",
+  "fips_code": "01029",
+  "county_seat": "Heflin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coffee County",
+  "fips_code": "01031",
+  "county_seat": "Elba and Enterprise",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Colbert County",
+  "fips_code": "01033",
+  "county_seat": "Tuscumbia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Conecuh County",
+  "fips_code": "01035",
+  "county_seat": "Evergreen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coosa County",
+  "fips_code": "01037",
+  "county_seat": "Rockford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Covington County",
+  "fips_code": "01039",
+  "county_seat": "Andalusia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crenshaw County",
+  "fips_code": "01041",
+  "county_seat": "Luverne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cullman County",
+  "fips_code": "01043",
+  "county_seat": "Cullman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dale County",
+  "fips_code": "01045",
+  "county_seat": "Ozark",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dallas County",
+  "fips_code": "01047",
+  "county_seat": "Selma",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "DeKalb County",
+  "fips_code": "01049",
+  "county_seat": "Fort Payne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elmore County",
+  "fips_code": "01051",
+  "county_seat": "Wetumpka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Escambia County",
+  "fips_code": "01053",
+  "county_seat": "Brewton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Etowah County",
+  "fips_code": "01055",
+  "county_seat": "Gadsden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fayette County",
+  "fips_code": "01057",
+  "county_seat": "Fayette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "01059",
+  "county_seat": "Russellville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Geneva County",
+  "fips_code": "01061",
+  "county_seat": "Geneva",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "01063",
+  "county_seat": "Eutaw",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hale County",
+  "fips_code": "01065",
+  "county_seat": "Greensboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Henry County",
+  "fips_code": "01067",
+  "county_seat": "Abbeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Houston County",
+  "fips_code": "01069",
+  "county_seat": "Dothan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "01071",
+  "county_seat": "Scottsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "01073",
+  "county_seat": "Birmingham",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lamar County",
+  "fips_code": "01075",
+  "county_seat": "Vernon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lauderdale County",
+  "fips_code": "01077",
+  "county_seat": "Florence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "01079",
+  "county_seat": "Moulton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lee County",
+  "fips_code": "01081",
+  "county_seat": "Opelika",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Limestone County",
+  "fips_code": "01083",
+  "county_seat": "Athens",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lowndes County",
+  "fips_code": "01085",
+  "county_seat": "Hayneville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Macon County",
+  "fips_code": "01087",
+  "county_seat": "Tuskegee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "01089",
+  "county_seat": "Huntsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marengo County",
+  "fips_code": "01091",
+  "county_seat": "Linden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "01093",
+  "county_seat": "Hamilton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "01095",
+  "county_seat": "Guntersville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mobile County",
+  "fips_code": "01097",
+  "county_seat": "Mobile",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "01099",
+  "county_seat": "Monroeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "01101",
+  "county_seat": "Montgomery",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morgan County",
+  "fips_code": "01103",
+  "county_seat": "Decatur",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "01105",
+  "county_seat": "Marion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pickens County",
+  "fips_code": "01107",
+  "county_seat": "Carrollton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pike County",
+  "fips_code": "01109",
+  "county_seat": "Troy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Randolph County",
+  "fips_code": "01111",
+  "county_seat": "Wedowee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Russell County",
+  "fips_code": "01113",
+  "county_seat": "Phenix City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shelby County",
+  "fips_code": "01117",
+  "county_seat": "Columbiana",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Clair County",
+  "fips_code": "01115",
+  "county_seat": "Ashville and Pell City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sumter County",
+  "fips_code": "01119",
+  "county_seat": "Livingston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Talladega County",
+  "fips_code": "01121",
+  "county_seat": "Talladega",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tallapoosa County",
+  "fips_code": "01123",
+  "county_seat": "Dadeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tuscaloosa County",
+  "fips_code": "01125",
+  "county_seat": "Tuscaloosa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Walker County",
+  "fips_code": "01127",
+  "county_seat": "Jasper",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "01129",
+  "county_seat": "Chatom",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wilcox County",
+  "fips_code": "01131",
+  "county_seat": "Camden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Winston County",
+  "fips_code": "01133",
+  "county_seat": "Double Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://alison.legislature.state.al.us/code-of-alabama?section=32-5A-267",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

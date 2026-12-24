@@ -1,0 +1,131 @@
+[
+ {
+  "trail_id": "TRL-TN-001",
+  "name": "Cades Cove Loop Road",
+  "aliases": [
+   "Cades Cove Loop"
+  ],
+  "manager": "Great Smoky Mountains National Park (NPS)",
+  "counties": [
+   "Blount"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The Great Smoky Mountains Superintendent's Compendium lists the Cades Cove Loop Road (including during the Wednesday morning bicycle closure events from May through September) among routes that remain open for non-motorized bicycles and Class 1 and Class 2 electric bicycles year-round. The park's Cades Cove page says only Class 1 and Class 2 e-bikes are permitted and all bikes must follow the posted 20 mph speed limit.",
+  "quote": "Only Class 1 and Class 2 electric bikes (e-bikes) are permitted in the park. All bikes must follow the posted speed limit of 20 miles per hour.",
+  "source_url": "https://www.nps.gov/grsm/planyourvisit/cades-cove-vehicle-free-days.htm",
+  "source_label": "Great Smoky Mountains National Park, Cades Cove Vehicle-Free Days",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "TN-NPS-002",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-TN-002",
+  "name": "Nashville Greenways",
+  "aliases": [
+   "Stones River Greenway",
+   "Shelby Bottoms Greenway",
+   "Metro Nashville greenways"
+  ],
+  "manager": "Metro Nashville Parks (Greenways and Open Space)",
+  "counties": [
+   "Davidson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Metro Parks posted greenway rules set a maximum trail speed of 15 mph and say no motorized vehicles on the trails, without naming e-bikes. Metro Council Resolution RS2021-1102 records that the Metropolitan Department of Law advised the Metro Parks rules prohibiting motorized vehicles do not effectively prohibit e-bikes on greenways. On February 9, 2022 the Greenways and Open Space Commission recommended no change to local regulations regarding e-bikes at this time. No Metro ordinance regulating e-bikes on greenways was found, so the state default in T.C.A. 55-8-306 applies.",
+  "quote": "The Commission recommends no change to local regulations regarding e-bikes at this time",
+  "source_url": "https://www.nashville.gov/sites/default/files/2022-02/Greenways-Commission-E-bike-Recommendation-220209.pdf",
+  "source_label": "Metro Nashville Greenways and Open Space Commission, e-bike recommendation (2022)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "TN-ST-005",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-TN-003",
+  "name": "Shelby Farms Greenline",
+  "aliases": [
+   "Greenline"
+  ],
+  "manager": "Shelby Farms Park Conservancy (Shelby County park)",
+  "counties": [
+   "Shelby"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Shelby Farms Park rules for the Shelby Farms Greenline say \"No motorized vehicles except electric wheelchairs and bicycles\" and do not name e-bikes. T.C.A. 55-8-306(a)(5) says references to motor vehicles in any local resolution or ordinance are not applicable to an electric bicycle. No official e-bike rule for the Greenline was found, so left unverified.",
+  "quote": "",
+  "source_url": "https://www.shelbyfarmspark.org/rules",
+  "source_label": "Shelby Farms Park, Rules and Permits (e-bike rule not stated)",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-TN-004",
+  "name": "Tennessee Riverwalk",
+  "aliases": [
+   "Chattanooga Riverwalk"
+  ],
+  "manager": "City of Chattanooga",
+  "counties": [
+   "Hamilton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The City of Chattanooga Tennessee Riverwalk page lists rules (bikers maintain safe speed and distance; bikers alert pedestrians when approaching and passing) but does not state an e-bike rule. Left unverified rather than guessed.",
+  "quote": "",
+  "source_url": "https://chattanooga.gov/things-to-do/greenways-trails/tennessee-riverwalk",
+  "source_label": "City of Chattanooga, Tennessee Riverwalk (e-bike rule not stated)",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-TN-005",
+  "name": "Tweetsie Trail",
+  "aliases": [
+   "Tweetsie Trail rail-trail"
+  ],
+  "manager": "City of Johnson City Parks and Recreation",
+  "counties": [
+   "Washington",
+   "Carter"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The posted Tweetsie Trail rules say \"Motorized vehicles prohibited\" without naming e-bikes. Johnson City Code 15-1506 prohibits Class 2 and Class 3 e-bikes on multi-use trails, so the city multi-use trails are Class 1 only.",
+  "quote": "Any class 2 and class 3 e-bikes are prohibited from operating on multi-use trails.",
+  "source_url": "https://cms7files.revize.com/johnsontn/ORD%204686-19%20Shared%20Mobility.pdf",
+  "source_label": "Johnson City Ordinance No. 4686-19, Code 15-1506",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "TN-MU-001",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-TN-006",
+  "name": "Farragut Greenways",
+  "aliases": [
+   "Farragut greenway system"
+  ],
+  "manager": "Town of Farragut",
+  "counties": [
+   "Knox"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The Town of Farragut Greenway Rules permit Class 1 and Class 2 e-bikes on Farragut greenways, set a 15 mph speed limit for all bikes, and do not permit Class 3 e-bikes on Farragut Greenways.",
+  "quote": "Class 3 e-bikes are not permitted on Farragut Greenways.",
+  "source_url": "https://townoffarragut.org/DocumentCenter/View/2926",
+  "source_label": "Town of Farragut, Greenway Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "TN-MU-002",
+  "supplements": []
+ }
+]

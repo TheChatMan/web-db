@@ -237,6 +237,25 @@ test("Arlington shows W&OD and Mount Vernon notes and Fairfax city stays distinc
   assert.equal(countyOverrideModel("Fairfax city", "va"), null);
 });
 
+test("Blount shows the Cades Cove note and Davidson matching row is not an override box", () => {
+  const blount = countyOverrideModel("Blount County", "tn");
+  assert.deepEqual(ids(blount), ["TRL-TN-001"]);
+  assert.match(blount.official[0].rule_summary, /Class 1 and Class 2/);
+  assert.equal(countyOverrideModel("Davidson County", "tn"), null);
+});
+
+test("Forsyth Big Creek matching row is not an override box", () => {
+  assert.equal(countyOverrideModel("Forsyth County", "ga"), null);
+});
+
+test("Charleston matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Charleston County", "sc"), null);
+});
+
+test("Baldwin matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Baldwin County", "al"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

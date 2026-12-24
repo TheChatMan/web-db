@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "AL-ST-001..012",
+  "change": "Initial entry of Alabama electric bicycle law from enrolled Act 2021-134 (HB 99): three-class definition with motor of less than 750 watts (32-1-1.1(16)), operation rules (32-5A-267), Class 3 age 16 and helmet rule, local path authority, and bicycle helmet rule for persons under 16 (32-5A-283). Effective June 1, 2021 per Alabama Department of Revenue.",
+  "source": "arc-sos.state.al.us; revenue.alabama.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "AL-ASP-001..003; AL-NPS-001..003; AL-USFS-001",
+  "change": "Initial entry of Alabama State Parks vehicle rule 220-5-.04 and Gulf State Park and Oak Mountain trail pages (none name e-bikes), NPS rules for Natchez Trace Parkway and Horseshoe Bend, Little River Canyon bicycle rules, and Forest Service rules for the National Forests in Alabama.",
+  "source": "admincode.legislature.state.al.us; alapark.com; nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "AL-MU-001..003",
+  "change": "Initial entry of municipal notices for Gulf Shores (ordinance passed January 26, 2026), Orange Beach (effective Sept. 9, 2026) and Foley (approved December 7, 2026). City notices do not change county banners. No county-level e-bike rule was verified, so all 67 counties are In progress.",
+  "source": "gulfshoresal.gov; orangebeachal.gov; cityoffoley.org"
+ }
+]
