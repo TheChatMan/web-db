@@ -1,0 +1,740 @@
+[
+ {
+  "county_name": "Adams County",
+  "fips_code": "28001",
+  "county_seat": "Natchez",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Alcorn County",
+  "fips_code": "28003",
+  "county_seat": "Corinth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Amite County",
+  "fips_code": "28005",
+  "county_seat": "Liberty",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Attala County",
+  "fips_code": "28007",
+  "county_seat": "Kosciusko",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benton County",
+  "fips_code": "28009",
+  "county_seat": "Ashland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bolivar County",
+  "fips_code": "28011",
+  "county_seat": "Rosedale and Cleveland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calhoun County",
+  "fips_code": "28013",
+  "county_seat": "Pittsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "28015",
+  "county_seat": "Carrollton and Vaiden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chickasaw County",
+  "fips_code": "28017",
+  "county_seat": "Houston and Okolona",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Choctaw County",
+  "fips_code": "28019",
+  "county_seat": "Ackerman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Claiborne County",
+  "fips_code": "28021",
+  "county_seat": "Port Gibson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clarke County",
+  "fips_code": "28023",
+  "county_seat": "Quitman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "28025",
+  "county_seat": "West Point",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coahoma County",
+  "fips_code": "28027",
+  "county_seat": "Clarksdale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Copiah County",
+  "fips_code": "28029",
+  "county_seat": "Hazlehurst",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Covington County",
+  "fips_code": "28031",
+  "county_seat": "Collins",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "DeSoto County",
+  "fips_code": "28033",
+  "county_seat": "Hernando",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Forrest County",
+  "fips_code": "28035",
+  "county_seat": "Hattiesburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "28037",
+  "county_seat": "Meadville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "George County",
+  "fips_code": "28039",
+  "county_seat": "Lucedale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "28041",
+  "county_seat": "Leakesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grenada County",
+  "fips_code": "28043",
+  "county_seat": "Grenada",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hancock County",
+  "fips_code": "28045",
+  "county_seat": "Bay St. Louis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harrison County",
+  "fips_code": "28047",
+  "county_seat": "Gulfport and Biloxi",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hinds County",
+  "fips_code": "28049",
+  "county_seat": "Jackson and Raymond",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Holmes County",
+  "fips_code": "28051",
+  "county_seat": "Lexington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Humphreys County",
+  "fips_code": "28053",
+  "county_seat": "Belzoni",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Issaquena County",
+  "fips_code": "28055",
+  "county_seat": "Mayersville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Itawamba County",
+  "fips_code": "28057",
+  "county_seat": "Fulton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "28059",
+  "county_seat": "Pascagoula",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jasper County",
+  "fips_code": "28061",
+  "county_seat": "Bay Springs and Paulding",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "28063",
+  "county_seat": "Fayette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson Davis County",
+  "fips_code": "28065",
+  "county_seat": "Prentiss",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jones County",
+  "fips_code": "28067",
+  "county_seat": "Laurel and Ellisville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kemper County",
+  "fips_code": "28069",
+  "county_seat": "DeKalb",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lafayette County",
+  "fips_code": "28071",
+  "county_seat": "Oxford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lamar County",
+  "fips_code": "28073",
+  "county_seat": "Purvis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lauderdale County",
+  "fips_code": "28075",
+  "county_seat": "Meridian",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "28077",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Leake County",
+  "fips_code": "28079",
+  "county_seat": "Carthage",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lee County",
+  "fips_code": "28081",
+  "county_seat": "Tupelo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Leflore County",
+  "fips_code": "28083",
+  "county_seat": "Greenwood",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "28085",
+  "county_seat": "Brookhaven",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lowndes County",
+  "fips_code": "28087",
+  "county_seat": "Columbus",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "28089",
+  "county_seat": "Canton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "28091",
+  "county_seat": "Columbia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "28093",
+  "county_seat": "Holly Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "28095",
+  "county_seat": "Aberdeen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "28097",
+  "county_seat": "Winona",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Neshoba County",
+  "fips_code": "28099",
+  "county_seat": "Philadelphia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Newton County",
+  "fips_code": "28101",
+  "county_seat": "Decatur",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Noxubee County",
+  "fips_code": "28103",
+  "county_seat": "Macon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oktibbeha County",
+  "fips_code": "28105",
+  "county_seat": "Starkville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Panola County",
+  "fips_code": "28107",
+  "county_seat": "Batesville and Sardis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pearl River County",
+  "fips_code": "28109",
+  "county_seat": "Poplarville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "28111",
+  "county_seat": "New Augusta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pike County",
+  "fips_code": "28113",
+  "county_seat": "Magnolia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pontotoc County",
+  "fips_code": "28115",
+  "county_seat": "Pontotoc",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Prentiss County",
+  "fips_code": "28117",
+  "county_seat": "Booneville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Quitman County",
+  "fips_code": "28119",
+  "county_seat": "Marks",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rankin County",
+  "fips_code": "28121",
+  "county_seat": "Brandon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Scott County",
+  "fips_code": "28123",
+  "county_seat": "Forest",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sharkey County",
+  "fips_code": "28125",
+  "county_seat": "Rolling Fork",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Simpson County",
+  "fips_code": "28127",
+  "county_seat": "Mendenhall",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Smith County",
+  "fips_code": "28129",
+  "county_seat": "Raleigh",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stone County",
+  "fips_code": "28131",
+  "county_seat": "Wiggins",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sunflower County",
+  "fips_code": "28133",
+  "county_seat": "Indianola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tallahatchie County",
+  "fips_code": "28135",
+  "county_seat": "Charleston and Sumner",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tate County",
+  "fips_code": "28137",
+  "county_seat": "Senatobia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tippah County",
+  "fips_code": "28139",
+  "county_seat": "Ripley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tishomingo County",
+  "fips_code": "28141",
+  "county_seat": "Iuka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tunica County",
+  "fips_code": "28143",
+  "county_seat": "Tunica",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "28145",
+  "county_seat": "New Albany",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Walthall County",
+  "fips_code": "28147",
+  "county_seat": "Tylertown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "28149",
+  "county_seat": "Vicksburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "28151",
+  "county_seat": "Greenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "28153",
+  "county_seat": "Waynesboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Webster County",
+  "fips_code": "28155",
+  "county_seat": "Walthall",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wilkinson County",
+  "fips_code": "28157",
+  "county_seat": "Woodville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Winston County",
+  "fips_code": "28159",
+  "county_seat": "Louisville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yalobusha County",
+  "fips_code": "28161",
+  "county_seat": "Coffeeville and Water Valley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yazoo County",
+  "fips_code": "28163",
+  "county_seat": "Yazoo City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HB/1100-1199/HB1195SG.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "MS-ST-001..008",
+  "change": "Initial entry of Mississippi electric bicycle law. 2021 HB 1195 (Chapter 355, approved March 17, 2021, effective July 1, 2021), not HB 1166, created Miss. Code 63-3-1315 and added the three-class definition in 63-3-103(l): motor of less than 750 watts. E-bikes are treated as bicycles, with no license, registration or insurance. Class 3 operators must be 16 or older. No statewide e-bike helmet requirement found. No e-bike bills found in the 2022 through 2026 sessions.",
+  "source": "billstatus.ls.state.ms.us"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "MS-MDWFP-001; MS-NPS-001..003; MS-USFS-001; MS-AG-001..002",
+  "change": "Initial entry of Mississippi State Parks (bicycles permitted, no e-bike rule published), NPS Natchez Trace Parkway, Gulf Islands National Seashore and Vicksburg National Military Park, National Forests in Mississippi, Tanglefoot Trail (Class 1 and 2 permitted, effective March 13, 2026) and Longleaf Trace (no e-bike rule published).",
+  "source": "mdwfp.com; nps.gov; fs.usda.gov; tanglefoottrail.com; longleaftrace.org"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "(counties)",
+  "change": "All 82 counties set to In progress. No verified published county-level e-bike rule was found. DeSoto County park ordinance (2014) addresses bicycles and \"motorized bicycles\" but does not name e-bikes. No municipal e-bike notice was verified from an official city source that could be read.",
+  "source": "county websites; desotocountyms.gov"
+ }
+]

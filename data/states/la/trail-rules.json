@@ -1,0 +1,113 @@
+[
+ {
+  "trail_id": "TRL-LA-001",
+  "name": "Tammany Trace",
+  "aliases": [
+   "Tammany Trace rail trail"
+  ],
+  "manager": "St. Tammany Parish",
+  "counties": [
+   "St. Tammany"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The official St. Tammany Parish Trace Rules and Etiquette page lists trail etiquette and says to obey all federal, state, and local traffic signs and laws, but it does not mention e-bikes or electric bicycles. No parish-level e-bike rule for the Trace was confirmed from an official source in this pass, so the row is unverified. City of Mandeville Ordinance 26-23 bans bicycle and electric bicycle use on Mandeville Trailhead property only, not on the Trace.",
+  "source_url": "https://www.stpgov.org/visitors/tammany_trace/trace_rules_and_etiquette.php",
+  "source_label": "St. Tammany Parish, Trace Rules and Etiquette",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-LA-002",
+  "name": "Lafitte Greenway",
+  "aliases": [
+   "Lafitte Corridor greenway"
+  ],
+  "manager": "City of New Orleans; Lafitte Greenway Partnership (steward)",
+  "counties": [
+   "Orleans"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Lafitte Greenway Partnership bike page lists trail etiquette and says helmets are required for people on bikes under 12, but it does not mention e-bikes. The City of New Orleans Crescent City E-Bike Program Places to Ride guide lists the Lafitte Greenway as a place to explore by e-bike and tells riders to confirm that their e-bike class is allowed on the planned route. Neither source states an e-bike rule, so the row is steward-only.",
+  "quote": "Helmets are required for people on bikes under the age of 12, and a smart idea for everyone else.",
+  "source_url": "https://lafittegreenway.org/visit/bike/",
+  "source_label": "Lafitte Greenway Partnership, Bike",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": [
+   {
+    "quote": "Confirm that your e-bike class is allowed on your planned route.",
+    "source_url": "https://nola.gov/getattachment/NEXT/Injury-Prevention-and-Transportation-Safety/Topics/Crescent-City-E%E2%80%91Bike-Program/E-Bike-Safety/Crescent-City-E-Bike-Flysheet-Places-To-Ride-ENG-FINAL-261016-DIGI-(1).pdf/?lang=en-US"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-LA-003",
+  "name": "BREC parks and greenways",
+  "aliases": [
+   "BREC Greenways",
+   "Baton Rouge greenways"
+  ],
+  "manager": "Recreation and Park Commission for the Parish of East Baton Rouge (BREC)",
+  "counties": [
+   "East Baton Rouge"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "BREC Park Rules item O says motorized vehicles of any type or size are prohibited in BREC parks, including trails. The rules do not mention e-bikes, and Louisiana law treats electric-assisted bicycles as bicycles rather than motor vehicles, so no e-bike-specific BREC rule is recorded and the row is unverified.",
+  "source_url": "https://www.brec.org/ParkRules",
+  "source_label": "BREC, Park Rules",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-LA-004",
+  "name": "Mississippi River Trail, East Bank levee (New Orleans area to Jefferson Parish)",
+  "aliases": [
+   "Mississippi River Trail",
+   "MRT East Bank",
+   "levee path"
+  ],
+  "manager": "Local levee districts and parishes; route listed by the City of New Orleans Crescent City E-Bike Program",
+  "counties": [
+   "Orleans",
+   "Jefferson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The City of New Orleans Crescent City E-Bike Program Places to Ride guide describes the Mississippi River Trail East Bank as paved stretches atop the Mississippi River levee from the New Orleans area into Jefferson Parish and tells riders to check local e-bike rules. No official e-bike rule for the levee path from the managing authority was found, so the row is unverified.",
+  "source_url": "https://nola.gov/getattachment/NEXT/Injury-Prevention-and-Transportation-Safety/Topics/Crescent-City-E%E2%80%91Bike-Program/E-Bike-Safety/Crescent-City-E-Bike-Flysheet-Places-To-Ride-ENG-FINAL-261016-DIGI-(1).pdf/?lang=en-US",
+  "source_label": "City of New Orleans Crescent City E-Bike Program, Places to Ride",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-LA-005",
+  "name": "Mandeville Trailhead",
+  "aliases": [
+   "Mandeville Trailhead facilities"
+  ],
+  "manager": "City of Mandeville",
+  "counties": [
+   "St. Tammany"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "City of Mandeville Ordinance 26-23 (adopted June 11, 2026) makes it unlawful to use bicycles and electric bicycles on the Mandeville Trailhead property. The ban covers the Trailhead facilities, not the Tammany Trace that passes through the area.",
+  "quote": "d. Use bicycles and electric bicycles.",
+  "source_url": "https://www.cityofmandeville.com/sites/default/files/fileattachments/ordinance/5334/ord_26-23.pdf",
+  "source_label": "City of Mandeville Ordinance 26-23, Sec. 13-15(2)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "LA-MU-001",
+  "supplements": []
+ }
+]

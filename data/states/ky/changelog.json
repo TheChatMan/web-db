@@ -1,0 +1,38 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "KY-ST-001..008",
+  "change": "Initial entry of Kentucky statewide law. Kentucky has no statewide e-bike definition or three-class system; KRS 189.010(26) defines electric low-speed scooters. The 2024, 2025 and 2026 Regular Session bill title lists show no electric bicycle bill. Includes KRS 189.287, 601 KAR 14:020, KRS 189.340, KRS 189.289 and KRS 186.010 moped definition.",
+  "source": "apps.legislature.ky.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KY-KSP-001",
+  "change": "Initial entry of Kentucky State Parks trail guidelines (motorized vehicles prohibited on hiking trails unless otherwise noted; e-bikes not named) and 304 KAR Chapter 1 review.",
+  "source": "parks.ky.gov; apps.legislature.ky.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KY-NPS-001..005; KY-USFS-001..003",
+  "change": "Initial entry of federal land rules: NPS national policy, Mammoth Cave NP, Cumberland Gap NHP, Big South Fork NRRA, Abraham Lincoln Birthplace NHP; USFS national policy, Daniel Boone National Forest, Land Between the Lakes NRA (Class 1 on designated biking trails, 2026).",
+  "source": "nps.gov; fs.usda.gov; landbetweenthelakes.us"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KY-CO-001..002",
+  "change": "Initial entry of consolidated countywide rules: Louisville/Jefferson County Metro Code Chapter 74 (Ord. No. 157-2021) and Lexington-Fayette Ordinance No. 42-2019. Jefferson and Fayette marked Verified.",
+  "source": "codelibrary.amlegal.com; legistar1.granicus.com"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KY-MU-001..002",
+  "change": "Initial entry of municipal notices: Fort Thomas Ordinance No. O-09-2026 (Campbell County) and Owensboro Electric bicycle Ordinance 25-2026 (Daviess County). City rules do not change county banners.",
+  "source": "fortthomasky.org; owensboro city site (revize)"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "counties",
+  "change": "All 120 Kentucky counties (FIPS 21001 Adair to 21239 Woodford) entered: 2 Verified (Jefferson, Fayette), 118 In progress. Boone County Fiscal Court sought public input on e-bike rules in September 2026; no adopted county rule found.",
+  "source": "census.gov; county sources checked"
+ }
+]

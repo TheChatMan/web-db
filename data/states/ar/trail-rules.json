@@ -1,0 +1,158 @@
+[
+ {
+  "trail_id": "TRL-AR-001",
+  "name": "Arkansas State Parks bicycle trails (including Monument Trails and Delta Heritage Trail State Park)",
+  "aliases": [
+   "Monument Trails",
+   "Delta Heritage Trail"
+  ],
+  "manager": "Arkansas State Parks",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Under 22 CAR 50-122, Class 1 pedal assist bicycles are allowed on all Arkansas state park trails designated for use by bicycles, including mountain bike trails and multi-use trails; Class 2 and Class 3 are prohibited on those trails; all classes are allowed on state park roads. No county-level rule applies.",
+  "quote": "All Class 1 pedal assist bicycles are allowed on all Arkansas state park trails designated for use by bicycles.",
+  "source_url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&chapterID=195&subChapterID=240&partID=813&subPartID=6651&sectionID=43244",
+  "source_label": "Code of Arkansas Rules, 22 CAR 50-122",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-ASP-001",
+  "supplements": [
+   {
+    "quote": "Arkansas state parks prohibit the use of Class 2 electric bikes and Class 3 pedal assist bicycles on mountain bike trails or paved and unpaved multi-use trails that allow bicycles of any type.",
+    "source_url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&chapterID=195&subChapterID=240&partID=813&subPartID=6651&sectionID=43244",
+    "source_label": "Code of Arkansas Rules, 22 CAR 50-122"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-AR-002",
+  "name": "AGFC-owned Wildlife Management Area roads and trails",
+  "aliases": [
+   "AGFC WMA trails"
+  ],
+  "manager": "Arkansas Game and Fish Commission",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "All classes of e-bikes with fully operable pedals, a seat and an electric motor may be used on roads designated for motor vehicles and trails within commission-owned WMAs, as designated on AGFC maps or posted signs.",
+  "quote": "may be used on roads designated for motor vehicles and trails within commission-owned WMAs",
+  "source_url": "https://www.agfc.com/regulations/general-wma-regulations/",
+  "source_label": "AGFC, 2026-27 General WMA Regulations",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-AGFC-001"
+ },
+ {
+  "trail_id": "TRL-AR-003",
+  "name": "Buffalo National River administrative roads",
+  "aliases": [
+   "Buffalo River"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Baxter",
+   "Marion",
+   "Newton",
+   "Searcy"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Administrative roads may be used by non-motorized bicycles and Class I and II e-bikes unless posted Do Not Enter; bicycles are not permitted on trails.",
+  "quote": "may be used by non-motorized bicycles and class I and II electric bikes (e-bikes)",
+  "source_url": "https://www.nps.gov/buff/learn/management/compendium-1-5.htm",
+  "source_label": "Buffalo National River Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-NPS-001",
+  "supplements": [
+   {
+    "quote": "Bicycles are not permitted on trails",
+    "source_url": "https://www.nps.gov/buff/learn/management/general-regulations.htm",
+    "source_label": "Buffalo National River General Regulations"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-AR-004",
+  "name": "Pullman Trail (Hot Springs National Park)",
+  "aliases": [
+   "Pullman Trail"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Garland"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Pullman Trail is authorized for bicycle and e-bike use; e-bikes are allowed where traditional bicycles are allowed.",
+  "quote": "The following trails have been authorized for bicycle and e-bike use:",
+  "source_url": "https://www.nps.gov/hosp/planyourvisit/biking.htm",
+  "source_label": "NPS, Hot Springs National Park, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-NPS-002"
+ },
+ {
+  "trail_id": "TRL-AR-005",
+  "name": "City of Hot Springs parks and trails",
+  "aliases": [
+   "Hot Springs Creek Greenway"
+  ],
+  "manager": "City of Hot Springs Parks and Trails Department",
+  "counties": [
+   "Garland"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Class 1 e-bikes are allowed on all city parks and trails; Class 2 and 3 are prohibited; 20 mph speed limit. Garland County has no verified county-level e-bike rule.",
+  "quote": "E-bikes usage is allowed for Class 1 and is prohibited for Class 2 and Class 3.",
+  "source_url": "https://www.hotspringsar.gov/1416/eBike-Policy",
+  "source_label": "City of Hot Springs, eBike Policy",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-MU-001"
+ },
+ {
+  "trail_id": "TRL-AR-006",
+  "name": "Bentonville city trails (including Razorback Greenway segments, Slaughter Pen and Coler)",
+  "aliases": [
+   "Razorback Greenway",
+   "Slaughter Pen",
+   "Coler"
+  ],
+  "manager": "City of Bentonville Parks and Recreation",
+  "counties": [
+   "Benton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Bentonville Trail Rules prohibit motor vehicles, set a 15 mph trail speed limit, and require helmets for bicycle riders 14 and younger. The page does not name e-bikes. Benton County stays In progress.",
+  "quote": "Motor vehicles prohibited",
+  "source_url": "https://www.bentonvillear.com/435/Trail-Rules",
+  "source_label": "City of Bentonville, Trail Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-MU-002"
+ },
+ {
+  "trail_id": "TRL-AR-007",
+  "name": "Rogers trail system (including Razorback Greenway segments)",
+  "aliases": [
+   "Razorback Greenway"
+  ],
+  "manager": "City of Rogers",
+  "counties": [
+   "Benton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Rogers Police Department notice says gas-powered vehicles are not permitted on the Rogers trail system and that regulations regarding certain electric vehicles are currently being reviewed. It does not state an e-bike restriction.",
+  "quote": "Regulations regarding certain electric vehicles are currently being reviewed.",
+  "source_url": "https://www.rogersar.gov/m/newsflash/Home/Detail/445",
+  "source_label": "City of Rogers, Know Before You Ride",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AR-MU-003"
+ }
+]

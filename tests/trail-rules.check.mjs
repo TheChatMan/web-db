@@ -256,6 +256,31 @@ test("Baldwin matching trail rows are not override boxes", () => {
   assert.equal(countyOverrideModel("Baldwin County", "al"), null);
 });
 
+test("Edmonson shows the Mammoth Cave note and Jefferson matching row is not an override box", () => {
+  const edmonson = countyOverrideModel("Edmonson County", "ky");
+  assert.deepEqual(ids(edmonson), ["TRL-KY-003"]);
+  assert.match(edmonson.official[0].rule_summary, /3-wheeled e-bikes/);
+  assert.equal(countyOverrideModel("Jefferson County", "ky"), null);
+  assert.equal(countyOverrideModel("Fayette County", "ky"), null);
+});
+
+test("St. Tammany shows the Mandeville Trailhead note and Orleans matching row is not an override box", () => {
+  const tammany = countyOverrideModel("St. Tammany Parish", "la");
+  assert.deepEqual(ids(tammany), ["TRL-LA-005"]);
+  assert.match(tammany.official[0].rule_summary, /Mandeville Trailhead/);
+  assert.equal(countyOverrideModel("Orleans Parish", "la"), null);
+});
+
+test("Union matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Union County", "ms"), null);
+  assert.equal(countyOverrideModel("Hinds County", "ms"), null);
+});
+
+test("Benton matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Benton County", "ar"), null);
+  assert.equal(countyOverrideModel("Garland County", "ar"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

@@ -163,6 +163,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-ga.xml");
   expect(index).toContain("/sitemap-sc.xml");
   expect(index).toContain("/sitemap-al.xml");
+  expect(index).toContain("/sitemap-ky.xml");
+  expect(index).toContain("/sitemap-la.xml");
+  expect(index).toContain("/sitemap-ms.xml");
+  expect(index).toContain("/sitemap-ar.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -406,6 +410,26 @@ test("axe is clean on every page type", async ({ page }) => {
     "/al/baldwin/",
     "/al/autauga/",
     "/al/state-law/",
+    "/ky/",
+    "/ky/jefferson/",
+    "/ky/adair/",
+    "/ky/fayette/",
+    "/ky/state-law/",
+    "/la/",
+    "/la/orleans/",
+    "/la/st-tammany/",
+    "/la/acadia/",
+    "/la/state-law/",
+    "/ms/",
+    "/ms/hinds/",
+    "/ms/adams/",
+    "/ms/union/",
+    "/ms/state-law/",
+    "/ar/",
+    "/ar/benton/",
+    "/ar/arkansas/",
+    "/ar/garland/",
+    "/ar/state-law/",
     "/progress/",
     "/map/",
     "/how-we-verify/",
@@ -551,6 +575,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/ga/dekalb/")).toBe(1);
   expect(await letterPages("/sc/charleston/")).toBe(1);
   expect(await letterPages("/al/baldwin/")).toBe(1);
+  expect(await letterPages("/ky/jefferson/")).toBe(1);
+  expect(await letterPages("/la/orleans/")).toBe(1);
+  expect(await letterPages("/ms/hinds/")).toBe(1);
+  expect(await letterPages("/ar/benton/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -2079,6 +2107,117 @@ test("Alabama Baldwin and Autauga pages render municipal notices", async ({ page
   await expect(page.getByText("Ala. Code 32-1-1.1(16)").first()).toBeVisible();
 });
 
+test("Kentucky Jefferson and Adair pages render verified rules", async ({ page }) => {
+  await page.goto("/ky/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Kentucky");
+  await expectClean(page);
+
+  await page.goto("/ky/jefferson/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Jefferson County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#KY-CO-001")).toBeVisible();
+
+  await page.goto("/ky/adair/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adair County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ky/fayette/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Fayette County");
+  await expect(page.locator("#KY-CO-002")).toBeVisible();
+
+  await page.goto("/ky/campbell/");
+  await expect(page.locator("#KY-MU-001")).toBeVisible();
+
+  await page.goto("/ky/edmonson/");
+  await expect(page.locator("[data-trail-override='TRL-KY-003']")).toContainText("Mammoth Cave");
+
+  await page.goto("/ky/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and KSP");
+  await expect(page.getByText("KRS 189.010").first()).toBeVisible();
+});
+
+test("Louisiana Orleans and Acadia pages render Parish labels", async ({ page }) => {
+  await page.goto("/la/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Louisiana");
+  await expect(page.getByRole("heading", { name: "Parishes by name" })).toBeVisible();
+  await expect(page.getByText("Browse all 64 Louisiana parishes")).toBeVisible();
+  await expectClean(page);
+
+  await page.goto("/la/orleans/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Orleans Parish");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.getByRole("link", { name: "Parishes", exact: true })).toBeVisible();
+  await expect(page.getByRole("link", { name: "All parishes" })).toBeVisible();
+
+  await page.goto("/la/acadia/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Acadia Parish");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/la/st-tammany/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("St. Tammany Parish");
+  await expect(page.locator("#LA-MU-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-LA-005']")).toContainText("Mandeville Trailhead");
+
+  await page.goto("/la/de-soto/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("De Soto Parish");
+
+  await page.goto("/la/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("La. R.S. 32:1(25)").first()).toBeVisible();
+  await expect(page.getByText("baseline under parish ordinances")).toBeVisible();
+});
+
+test("Mississippi Hinds and Adams pages render pending counties", async ({ page }) => {
+  await page.goto("/ms/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Mississippi");
+  await expectClean(page);
+
+  await page.goto("/ms/hinds/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hinds County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ms/adams/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adams County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ms/union/");
+  await expect(page.locator("#MS-AG-001")).toBeVisible();
+
+  await page.goto("/ms/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Miss. Code 63-3-103(l)").first()).toBeVisible();
+});
+
+test("Arkansas Benton and Arkansas County pages render municipal notices", async ({ page }) => {
+  await page.goto("/ar/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Arkansas");
+  await expectClean(page);
+
+  await page.goto("/ar/benton/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Benton County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#AR-MU-002")).toBeVisible();
+  await expect(page.locator("#AR-MU-003")).toBeVisible();
+
+  await page.goto("/ar/arkansas/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Arkansas County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ar/garland/");
+  await expect(page.locator("#AR-MU-001")).toBeVisible();
+
+  await page.goto("/ar/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Ark. Code Ann. 27-51-1701 and 27-51-1702").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -2274,6 +2413,7 @@ test("homepage stays compact with one county browse dropdown", async ({ page }) 
     await expect(select.locator("option")).toHaveCount(live.length + 1);
     await expect(select.locator("option", { hasText: "Wisconsin (72 counties)" })).toHaveCount(1);
     await expect(select.locator("option", { hasText: "Alaska (30 boroughs)" })).toHaveCount(1);
+    await expect(select.locator("option", { hasText: "Louisiana (64 parishes)" })).toHaveCount(1);
     const homeHtml = await page.content();
     expect(homeHtml).not.toContain('href="/wi/waukesha/"');
     expect(homeHtml).not.toContain("Browse all 72 Wisconsin counties");
@@ -2311,6 +2451,14 @@ test("homepage stays compact with one county browse dropdown", async ({ page }) 
   await page.getByRole("button", { name: "Open state counties" }).click();
   await expect(page).toHaveURL(/\/ak\/#counties$/);
   await expect(page.getByText("Browse all 30 Alaska boroughs")).toBeVisible();
+
+  await page.goto("/");
+  await page.locator("#browse-counties-state").evaluate((el) => {
+    el.value = "/la/#counties";
+  });
+  await page.getByRole("button", { name: "Open state counties" }).click();
+  await expect(page).toHaveURL(/\/la\/#counties$/);
+  await expect(page.getByText("Browse all 64 Louisiana parishes")).toBeVisible();
 });
 
 test("A-Z county directory stays collapsed and keeps every county link in the HTML", async ({ page }) => {
@@ -2322,6 +2470,8 @@ test("A-Z county directory stays collapsed and keeps every county link in the HT
   const homeHtml = await page.content();
   expect(homeHtml).toContain('href="/wi/"');
   expect(homeHtml).toContain('href="/ak/"');
+  expect(homeHtml).toContain('href="/la/"');
+  expect(homeHtml).toContain("Louisiana (64 parishes)");
   await expectClean(page);
 
   await page.goto("/wi/");
@@ -2346,6 +2496,16 @@ test("A-Z county directory stays collapsed and keeps every county link in the HT
   const akHtml = await page.content();
   for (const county of stateData("ak").counties) {
     expect(akHtml).toContain(`href="/ak/${slugify(county.county_name, "Borough")}/"`);
+  }
+  await expectClean(page);
+
+  await page.goto("/la/");
+  const laDir = page.locator("#county-directory");
+  expect(await laDir.evaluate((el) => el.open)).toBe(false);
+  await expect(page.getByText("Browse all 64 Louisiana parishes")).toBeVisible();
+  const laHtml = await page.content();
+  for (const parish of stateData("la").counties) {
+    expect(laHtml).toContain(`href="/la/${slugify(parish.county_name, "Parish")}/"`);
   }
   await expectClean(page);
 });

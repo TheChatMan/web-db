@@ -1,0 +1,132 @@
+[
+ {
+  "trail_id": "TRL-KY-001",
+  "name": "Parklands of Floyds Fork trails",
+  "aliases": [
+   "21st Century Parks trails",
+   "Louisville Loop segments in The Parklands"
+  ],
+  "manager": "21st Century Parks (The Parklands of Floyds Fork)",
+  "counties": [
+   "Jefferson"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "matches",
+  "rule_summary": "The Parklands E-Bike Policy, from 21st Century Parks, the management behind The Parklands of Floyds Fork, authorizes persons over the age of 16 to use Class I pedal-assist e-bikes on roadways and authorized bike trails throughout The Parklands, subject to the same rules as traditional bicycles. Class II and Class III e-bikes are not permitted within The Parklands. Steward policy, not a county ordinance.",
+  "quote": "At this time, Class II and Class III e-bikes are not permitted within The Parklands of Floyds Fork.",
+  "source_url": "https://theparklands.org/the-parklands-e-bike-policy/",
+  "source_label": "The Parklands of Floyds Fork, E-Bike Policy",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": "",
+  "supplements": [
+   {
+    "quote": "The Parklands authorizes persons over the age of 16 to use \"Class I\" electronic-assist bicycles",
+    "source_url": "https://theparklands.org/park-safety/"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-KY-002",
+  "name": "Legacy Trail (Lexington)",
+  "aliases": [
+   "Lexington Legacy Trail"
+  ],
+  "manager": "Lexington-Fayette Urban County Government",
+  "counties": [
+   "Fayette"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The Lexington trails page lists the Legacy Trail as an 8.0 mile shared use trail. No trail-specific e-bike rule was found. Under Lexington-Fayette Ordinance No. 42-2019, electric bicycles as defined in Chapter 17D (capable of no more than 15 mph) are allowed on designated bicycle paths, so the county rule is shown.",
+  "quote": "No motorized vehicles shall be allowed on any designated bicycle path, except electric bicycles and electric motor-assisted scooters as those devices are defined in Chapter 17D of this Code.",
+  "source_url": "https://legistar1.granicus.com/Lexington/attachments/26dce173-1ff7-4740-a007-0a4211711250.pdf",
+  "source_label": "Lexington-Fayette Urban County Ordinance No. 42-2019",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "KY-CO-002",
+  "supplements": [
+   {
+    "quote": "Legacy Trail 8.0 mi Shared use trail",
+    "source_url": "https://www.lexingtonky.gov/playing/parks-natural-areas/trails"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-KY-003",
+  "name": "Mammoth Cave Bike and Hike Trail",
+  "aliases": [
+   "Mammoth Cave Railroad Bike & Hike Trail",
+   "Mammoth Cave Bike and Hike"
+  ],
+  "manager": "Mammoth Cave National Park (NPS)",
+  "counties": [
+   "Edmonson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The Mammoth Cave Superintendent's Compendium lists the Mammoth Cave Bike and Hike among trails open to 3-wheeled e-bikes, allows e-bikes where traditional bicycles are allowed, prohibits throttle-only travel except where public motor vehicles are allowed, and prohibits operating a bicycle in excess of 15 miles per hour on designated routes unless posted otherwise.",
+  "quote": "The following trails are open to 3-wheeled e-bikes:",
+  "source_url": "https://www.nps.gov/maca/learn/management/superintendents-compendium.htm",
+  "source_label": "Mammoth Cave National Park, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "KY-NPS-002",
+  "supplements": [
+   {
+    "quote": "E-bikes are allowed in the park where traditional bicycles are allowed.",
+    "source_url": "https://www.nps.gov/maca/planyourvisit/bicycling.htm"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-KY-004",
+  "name": "Dawkins Line Rail Trail",
+  "aliases": [
+   "Dawkins Rail Trail"
+  ],
+  "manager": "Kentucky State Parks",
+  "counties": [
+   "Johnson",
+   "Magoffin",
+   "Breathitt"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Johnson County page says the 36 mile trail is open to hikers, bikers, and horseback riders. No official e-bike rule for the Dawkins Line Rail Trail was found, so it is left unverified. The Kentucky State Parks Trail Guidelines for hiking trails prohibit motorized vehicles unless otherwise noted and do not name e-bikes.",
+  "quote": "",
+  "source_url": "https://www.johnsoncoky.com/residents/activities/trails/dawkins-rail-trail",
+  "source_label": "Johnson County, Dawkins Rail Trail (e-bike rule not stated)",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-KY-005",
+  "name": "Land Between the Lakes designated biking trails",
+  "aliases": [
+   "LBL biking trails"
+  ],
+  "manager": "Land Between the Lakes National Recreation Area (USDA Forest Service)",
+  "counties": [
+   "Lyon",
+   "Trigg"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Land Between the Lakes announced it is opening the designated biking trails to Class 1 e-bikes, with staff updating trailhead signage. The LBL area in Kentucky is in Lyon and Trigg counties.",
+  "quote": "Land Between the Lakes National Recreation Area is opening the designated biking trails to Class-1 E-bikes starting now.",
+  "source_url": "https://www.landbetweenthelakes.us/e-bikes-now-welcome-in-lbl/",
+  "source_label": "Land Between the Lakes NRA, E-Bikes Now Welcome in LBL (2026)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "KY-USFS-003",
+  "supplements": [
+   {
+    "quote": "CLASS 1 E-BIKES are equipped with a motor that provides assistance only when the rider is pedaling",
+    "source_url": "https://www.landbetweenthelakes.us/wp-content/uploads/2026/03/Ebike.pdf"
+   }
+  ]
+ }
+]
