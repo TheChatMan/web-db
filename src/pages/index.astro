@@ -9,7 +9,7 @@ import StateTiles from "../components/StateTiles.astro";
 import Icon from "../components/Icon.astro";
 import { stateData } from "../lib/data.mjs";
 import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
-import { countyHref, stateHref, stateLawHref } from "../lib/paths.mjs";
+import { countyHref, stateHref } from "../lib/paths.mjs";
 import { slugify } from "../lib/rules.mjs";
 import { crumbList, jsonLd, ORG_ID, webPage } from "../lib/schema.mjs";
 import { defaultState, liveStates, liveUnitLabel, unitPlural } from "../lib/states.mjs";
@@ -17,6 +17,10 @@ import { defaultState, liveStates, liveUnitLabel, unitPlural } from "../lib/stat
 const live = liveStates();
 const primary = defaultState();
 const totals = verifiedTotals(primary.code);
+const liveTotals = live.reduce((sum, state) => {
+  const row = verifiedTotals(state.code);
+  return { verified: sum.verified + row.verified, total: sum.total + row.total };
+}, { verified: 0, total: 0 });
 const counties = stateData(primary.code).counties;
 const countyRows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
 const extraLive = live.filter((state) => state.code !== primary.code);
@@ -85,21 +89,9 @@ const stateItems = live.map((state) => ({
   </section>
   <section class="below">
     <h2>State law is the baseline</h2>
-    <p>Open a {liveUnitLabel(false, true)} for the local rule, the citation, and the day it was last checked. {live.map((state) => {
-      const row = verifiedTotals(state.code);
-      return `${row.verified} of ${row.total} ${state.name} ${unitPlural(state.jurisdiction_unit, true)} are verified.`;
-    }).join(" ")}</p>
-    <p>
-      {live.map((state) => (
-        <>
-          <a class="btn" href={stateHref(state.code)}>{state.name} map</a>
-          {" "}
-          <a class="btn ghost" href={stateLawHref(state.code)}>{state.name} state and {state.agency_label} rules</a>
-          {" "}
-        </>
-      ))}
-    </p>
+    <p>Open a {liveUnitLabel(false, true)} for the local rule, the citation, and the day it was last checked. {live.length} {live.length === 1 ? "state is" : "states are"} live with {liveTotals.verified} of {liveTotals.total} {liveUnitLabel(true, true)} verified, and <a href="/progress/">Progress</a> lists each state.</p>
   </section>
+  <div id="browse-states">
   <section class="live-states" aria-labelledby="live-states-heading" id="live-states">
     <h2 id="live-states-heading">Live states</h2>
     <CountyDirectory
@@ -133,5 +125,6 @@ const stateItems = live.map((state) => ({
       </section>
     );
   })}
+  </div>
   <noscript><p>JavaScript is off. The map lists every {liveUnitLabel(false, true)}.</p></noscript>
 </Base>

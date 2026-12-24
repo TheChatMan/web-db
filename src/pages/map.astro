@@ -1,0 +1,52 @@
+---
+import Base from "../layouts/Base.astro";
+import StateTiles from "../components/StateTiles.astro";
+import { snapshotDate } from "../lib/place.mjs";
+import { stateHref } from "../lib/paths.mjs";
+import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
+import { liveStates } from "../lib/states.mjs";
+
+const live = liveStates();
+const title = "US e-bike rules map | US eBike Database";
+const description = "Pick a live state on the US tile map to open its e-bike rules map, with the citation, the source, and the date each rule was last checked.";
+const url = new URL("/map/", Astro.site).href;
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath="/map/"
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: "Map", url },
+    ]),
+    webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+  ])}
+  active="map"
+  scripts={["/scripts/jump.js"]}
+>
+  <div class="page us-map">
+    <p class="eyebrow">Live states</p>
+    <h1>US map</h1>
+    <p>Pick a live state to open its rules map. Other states stay listed until they go live.</p>
+    <label class="jump-field">
+      <span>State</span>
+      <select id="us-map-state" data-jump-select>
+        <option value="">Choose a state</option>
+        {live.map((state) => (
+          <option value={stateHref(state.code)}>{state.name}</option>
+        ))}
+      </select>
+    </label>
+    <div class="us-map-tiles" id="us-map">
+      <StateTiles />
+    </div>
+    <h2>Open a live state</h2>
+    <ul class="us-map-live">
+      {live.map((state) => (
+        <li><a href={stateHref(state.code)}>{state.name}</a></li>
+      ))}
+    </ul>
+  </div>
+</Base>

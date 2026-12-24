@@ -6,7 +6,7 @@ import { sortedChangelog } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { ogImagePath, SITE, stateHref } from "../lib/paths.mjs";
 import { jsonLd as encodeJsonLd, organization, webPage } from "../lib/schema.mjs";
-import { defaultState, liveStates, liveUnitLabel } from "../lib/states.mjs";
+import { defaultState, liveUnitLabel } from "../lib/states.mjs";
 
 const {
   title,
@@ -29,15 +29,15 @@ const pageJsonLd = jsonLd || encodeJsonLd([
   webPage({ url: canonical, name: title, description, dateModified: updated || undefined }),
 ]);
 const orgJsonLd = encodeJsonLd([organization()]);
-const imagePath = ogImagePath(pagePath);
+const imagePath = canonicalPath === "/map/" ? "/og/progress.png" : ogImagePath(pagePath);
 const image = new URL(imagePath, Astro.site || SITE).href;
-const live = liveStates();
 const currentState = stateCode || defaultState().code;
-const mapHref = live.length === 1 ? stateHref(live[0].code) : "/";
-const countiesHref = live.length === 1 ? `${stateHref(live[0].code)}#counties` : "/";
+const onStatePage = Boolean(stateCode) && canonicalPath !== "/" && String(canonicalPath || "").startsWith(`/${stateCode}/`);
+const mapHref = onStatePage ? stateHref(stateCode) : "/map/";
+const countiesHref = onStatePage ? `${stateHref(stateCode)}#counties` : "/#browse-states";
 const nav = [
   ["home", "/", "Home"],
-  ["counties", live.length === 1 ? stateHref(live[0].code) : "/", liveUnitLabel(true)],
+  ["counties", countiesHref, liveUnitLabel(true)],
   ["verify", "/how-we-verify/", "How we verify"],
   ["sources", "/sources/", "Sources"],
   ["about", "/about/", "About"],

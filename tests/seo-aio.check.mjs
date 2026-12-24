@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { stateData } from "../src/lib/data.mjs";
 import { DISCLOSURE } from "../src/lib/copy.mjs";
@@ -141,6 +142,23 @@ test("near-me payload has live state county centroids in lon/lat order", () => {
       assert.ok(county.rings[0].length >= 4);
     }
   }
+});
+
+test("homepage copy stays compact at multi-state scale", () => {
+  const home = readFileSync(new URL("../src/pages/index.astro", import.meta.url), "utf8");
+  const layout = readFileSync(new URL("../src/layouts/Base.astro", import.meta.url), "utf8");
+  const mapPage = readFileSync(new URL("../src/pages/map.astro", import.meta.url), "utf8");
+  assert.doesNotMatch(home, /\{state\.name\} map/);
+  assert.doesNotMatch(home, /state and \{state\.agency_label\} rules/);
+  assert.doesNotMatch(home, /are verified\./);
+  assert.match(home, /id="browse-states"/);
+  assert.match(home, /href="\/progress\/"/);
+  assert.match(layout, /\/map\//);
+  assert.match(layout, /\/#browse-states/);
+  assert.match(mapPage, /StateTiles/);
+  assert.match(mapPage, /canonicalPath="\/map\/"/);
+  assert.doesNotMatch(home, /[\u2013\u2014]/);
+  assert.doesNotMatch(mapPage, /[\u2013\u2014]/);
 });
 
 test("Organization and Dataset JSON-LD use the verified social URLs and rules export", () => {
