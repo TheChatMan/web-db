@@ -2663,7 +2663,7 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/va\/arlington\/c1\/$/);
 
-  await context.setGeolocation({ latitude: 40.7128, longitude: -74.0060 });
+  await context.setGeolocation({ latitude: 41.7658, longitude: -72.6734 });
   await page.goto("/wi/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");
