@@ -360,17 +360,20 @@ main {
   font-weight: 600;
 }
 
-.home-counties {
+.home-counties,
+.live-states {
   padding: 8px 16px 24px;
   max-width: 1280px;
   margin: 0 auto;
 }
 
-.home-counties h2 {
+.home-counties h2,
+.live-states h2 {
   margin: 0 0 10px;
 }
 
-.home-counties ul {
+.home-counties ul,
+.live-states ul {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -379,7 +382,8 @@ main {
   gap: 8px;
 }
 
-.home-counties a {
+.home-counties a,
+.live-states a {
   display: flex;
   align-items: center;
   min-height: 44px;
@@ -393,23 +397,27 @@ main {
 }
 
 @media (min-width: 720px) {
-  .home-counties ul {
+  .home-counties ul,
+  .live-states ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 900px) {
-  .home-counties {
+  .home-counties,
+  .live-states {
     padding: 8px 40px 32px;
   }
 
-  .home-counties ul {
+  .home-counties ul,
+  .live-states ul {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
 @media (min-width: 1200px) {
-  .home-counties ul {
+  .home-counties ul,
+  .live-states ul {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }

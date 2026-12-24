@@ -1,5 +1,5 @@
 ---
-import { STATE_GRID, gridStatus, statusPhrase } from "../lib/us-states.mjs";
+import { STATE_GRID, gridStatus, liveHref, statusPhrase } from "../lib/us-states.mjs";
 ---
 
 <ul class="tilemap" aria-label="States in the US eBike Database plan">
@@ -9,7 +9,7 @@ import { STATE_GRID, gridStatus, statusPhrase } from "../lib/us-states.mjs";
     return (
       <li class:list={[`c${col}`, `r${row}`, status]}>
         {status === "live" ? (
-          <a href="/wi/">{postal}<span class="vh">, {name}, {phrase}</span></a>
+          <a href={liveHref(postal)}>{postal}<span class="vh">, {name}, {phrase}</span></a>
         ) : (
           <span>{postal}<span class="vh"> {name}, {phrase}</span></span>
         )}

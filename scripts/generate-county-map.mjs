@@ -1,5 +1,5 @@
 /**
- * Rebuild data/county-paths.json from data/wi-counties.geojson.
+ * Rebuild data/states/wi/county-paths.json from data/states/wi/wi-counties.geojson.
  *
  * The GeoJSON is a one-time extract of US Census Bureau cartographic
  * boundary file cb_2023_us_county_20m, STATEFP 55, projected and simplified
@@ -9,13 +9,13 @@
  *     -filter 'STATEFP == "55"' \
  *     -simplify 8% keep-shapes \
  *     -proj "+proj=aea +lat_1=42.5 +lat_2=47.5 +lat_0=45 +lon_0=-90 +datum=WGS84" \
- *     -o format=geojson precision=50 data/wi-counties.geojson
+ *     -o format=geojson precision=50 data/states/wi/wi-counties.geojson
  */
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const root = join(import.meta.dirname, "..");
-const geo = JSON.parse(await readFile(join(root, "data", "wi-counties.geojson"), "utf8"));
+const geo = JSON.parse(await readFile(join(root, "data", "states", "wi", "wi-counties.geojson"), "utf8"));
 const features = geo.features.map((feature) => {
   const geometry = feature.geometry;
   const rings = [];
@@ -103,5 +103,5 @@ const payload = {
   source: "US Census Bureau cartographic boundary cb_2023_us_county_20m, STATEFP 55, simplified",
   counties,
 };
-await writeFile(join(root, "data", "county-paths.json"), `${JSON.stringify(payload, null, 2)}\n`);
+await writeFile(join(root, "data", "states", "wi", "county-paths.json"), `${JSON.stringify(payload, null, 2)}\n`);
 console.log(`Wrote ${counties.length} county paths.`);

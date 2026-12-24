@@ -103,10 +103,12 @@
     var name = link.getAttribute("data-name") || "County";
     var slug = link.getAttribute("data-slug") || "";
     var pending = link.getAttribute("data-pending") === "1";
-    document.getElementById("sheet-kicker").textContent = pending ? "Pending verification" : "Wisconsin";
+    var stateName = (document.getElementById("sheet-kicker") && document.getElementById("sheet-kicker").getAttribute("data-state-name")) || document.getElementById("sheet-kicker").textContent;
+    var stateCode = (document.body && document.body.getAttribute("data-state")) || "wi";
+    document.getElementById("sheet-kicker").textContent = pending ? "Pending verification" : stateName;
     document.getElementById("sheet-title").textContent = name;
     var full = document.getElementById("sheet-link");
-    full.href = slug ? "/wi/" + slug + "/" : "/wi/#counties";
+    full.href = slug ? "/" + stateCode + "/" + slug + "/" : "/" + stateCode + "/#counties";
     full.textContent = "Full rules";
     var list = document.getElementById("sheet-classes");
     list.textContent = "";

@@ -32,12 +32,12 @@ function inBucket(rule, bucket) {
   return TRAIL.test(loc);
 }
 
-function splitSides(rules) {
+function splitSides(rules, place) {
   const county = [];
   const dnr = [];
   const state = [];
   for (const rule of rules) {
-    const group = groupName(rule);
+    const group = groupName(rule, place);
     if (group === "DNR") dnr.push(rule);
     else if (group === "State") state.push(rule);
     else if (group !== "Municipality") county.push(rule);
@@ -86,12 +86,12 @@ function countyDnrClash(local, dnr, classId) {
   return reconcile([local, dnr], classId).text === "Mixed";
 }
 
-function notesFor(rows, classId) {
+function notesFor(rows, classId, place) {
   const local = rows.filter((rule) => {
-    const group = groupName(rule);
+    const group = groupName(rule, place);
     return group !== "DNR" && group !== "State" && group !== "Municipality";
   });
-  const dnr = rows.filter((rule) => groupName(rule) === "DNR");
+  const dnr = rows.filter((rule) => groupName(rule, place) === "DNR");
   const scoped = [...local, ...dnr];
   if (!scoped.length) return { text: PENDING.text, key: "pend", href: "", title: "" };
   const values = [];
@@ -118,7 +118,7 @@ function notesFor(rows, classId) {
   return { text, key, href, title };
 }
 
-export function countyMatrix(model) {
+export function countyMatrix(model, place) {
   const shown = Object.values(model.groups).flat();
   return ["1", "2", "3"].map((classId) => {
     if (model.pending) {
@@ -130,12 +130,12 @@ export function countyMatrix(model) {
       };
     }
     const rows = forClass(shown, classId);
-    const place = (bucket) => reconcile(splitSides(rows.filter((rule) => inBucket(rule, bucket))), classId);
+    const bucket = (name) => reconcile(splitSides(rows.filter((rule) => inBucket(rule, name)), place), classId);
     return {
       classId,
-      roads: place("road"),
-      trails: place("trail"),
-      notes: notesFor(rows, classId),
+      roads: bucket("road"),
+      trails: bucket("trail"),
+      notes: notesFor(rows, classId, place),
     };
   });
 }

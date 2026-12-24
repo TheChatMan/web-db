@@ -1,8 +1,8 @@
 ---
 import { displayQuotes, trailPageModel } from "../lib/trail-rules.mjs";
 
-const { ruleId, pageName } = Astro.props;
-const model = trailPageModel(ruleId, pageName);
+const { ruleId, pageName, stateCode } = Astro.props;
+const model = trailPageModel(ruleId, pageName, stateCode);
 ---
 
 {model && (model.aliasLine || model.scope || model.countyQuote || model.supplements.length || model.stewards.length) && (

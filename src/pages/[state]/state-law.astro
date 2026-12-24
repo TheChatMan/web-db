@@ -1,0 +1,83 @@
+---
+import Base from "../../layouts/Base.astro";
+import { DISCLAIMER } from "../../lib/copy.mjs";
+import ClassPicker from "../../components/ClassPicker.astro";
+import RuleCard from "../../components/RuleCard.astro";
+import { stateData } from "../../lib/data.mjs";
+import { snapshotDate } from "../../lib/place.mjs";
+import { parkHref, stateHref, stateLawHref, trailHref } from "../../lib/paths.mjs";
+import { groupName, isDisplayable } from "../../lib/rules.mjs";
+import { parkHubs, segmentLabel, trailRecords } from "../../lib/trails.mjs";
+import { crumbList, jsonLd, rulesDataset, webPage } from "../../lib/schema.mjs";
+import { liveStates } from "../../lib/states.mjs";
+
+export function getStaticPaths() {
+  return liveStates().map((state) => ({
+    params: { state: state.code },
+    props: { state },
+  }));
+}
+
+const { state } = Astro.props;
+const shown = stateData(state.code).rules.filter(isDisplayable);
+const stateRules = shown.filter((rule) => groupName(rule, state) === "State");
+const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith(state.agency_rule_prefix));
+const trails = trailRecords(state.code);
+const title = `${state.name} e-bike statute and ${state.agency_label} rules | US eBike Database`;
+const description = `${state.name} statute and ${state.agency_label} e-bike rules, including the state trail list, with citations and verified dates.`;
+const path = stateLawHref(state.code);
+const url = new URL(path, Astro.site).href;
+const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort();
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath={path}
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: state.name, url: new URL(stateHref(state.code), Astro.site).href },
+      { name: "State law", url },
+    ]),
+    webPage({ url, name: title, description, dateModified: snapshotDate(state.code) || undefined }),
+    rulesDataset({
+      url,
+      name: `${state.name} e-bike statute and ${state.agency_label} rules`,
+      description,
+      dateModified: snapshotDate(state.code) || undefined,
+      temporalCoverage: dates[0] && dates.at(-1) ? `${dates[0]}/${dates.at(-1)}` : undefined,
+      exportPath: `/data/${state.code}-rules.json`,
+    }),
+  ])}
+  active="map"
+  scripts={["/scripts/picker.js"]}
+  stateCode={state.code}
+>
+  <div class="page">
+    <h1>State and {state.agency_label} rules</h1>
+    <p>These rules come from {state.name} statutes and {state.name} {state.agency_label} pages. They are the baseline under {state.jurisdiction_unit.toLowerCase()} ordinances.</p>
+    <ClassPicker current="1" />
+    <p class="disc">{DISCLAIMER}</p>
+    <section>
+      <h2>State</h2>
+      {stateRules.map((rule) => <RuleCard rule={rule} />)}
+    </section>
+    <section>
+      <h2>{state.agency_label}</h2>
+      {dnrGeneral.map((rule) => <RuleCard rule={rule} />)}
+    </section>
+    <section id="trails">
+      <h2>State trail list</h2>
+      <p>Each line is a {state.agency_label} trail row. Open it for the citation and the verified date. Three properties have more than one row.</p>
+      <ul class="trail-jump">
+        {parkHubs(state.code).map((hub) => (
+          <li><a href={parkHref(hub.slug, state.code)}>{hub.title} segments</a></li>
+        ))}
+        {trails.map((trail) => (
+          <li><a href={trailHref(trail.slug, undefined, state.code)}>{segmentLabel(trail.rule, state.code)}</a></li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Base>

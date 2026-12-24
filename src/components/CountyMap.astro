@@ -1,10 +1,15 @@
 ---
 import { mapFills } from "../lib/place.mjs";
-import { countyHref } from "../lib/paths.mjs";
-import { simpleMap } from "../lib/data.mjs";
+import { countyHref, stateHref } from "../lib/paths.mjs";
+import { stateData } from "../lib/data.mjs";
+import { defaultState, unitPlural } from "../lib/states.mjs";
 
-const rows = mapFills();
+const { stateCode } = Astro.props;
+const state = stateData(stateCode || defaultState().code).state;
+const simpleMap = stateData(state.code).simpleMap;
+const rows = mapFills(state.code);
 const words = { ok: "yes", cond: "yes with limits", no: "no", pend: "pending verification" };
+const unit = unitPlural(state.jurisdiction_unit, true);
 
 function centroid(d) {
   const nums = [...String(d).matchAll(/(-?\d+\.?\d*),(-?\d+\.?\d*)/g)].map((match) => [Number(match[1]), Number(match[2])]);
@@ -16,7 +21,7 @@ function centroid(d) {
 ---
 
 <div class="mapcard big">
-  <svg class="wimap full" viewBox={`0 0 ${simpleMap.w} ${simpleMap.h}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Wisconsin counties by e-bike rule status">
+  <svg class="wimap full" viewBox={`0 0 ${simpleMap.w} ${simpleMap.h}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label={`${state.name} ${unit} by e-bike rule status`}>
     <defs>
       <pattern id="p-cond" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
         <rect width="26" height="26" fill="var(--cond-bg)"></rect>
@@ -30,7 +35,7 @@ function centroid(d) {
     {rows.map((row) => {
       const [x, y] = centroid(row.d);
       const key = row.pending ? "pend" : row.classes[0].key;
-      const href = row.slug ? countyHref(row.slug) : "/wi/";
+      const href = row.slug ? countyHref(row.slug, undefined, state.code) : stateHref(state.code);
       return (
         <a
           href={href}
@@ -60,7 +65,7 @@ function centroid(d) {
       <circle r="5" fill="#fff"></circle>
     </g>
   </svg>
-  <p class="tip" id="map-tip" hidden>County</p>
+  <p class="tip" id="map-tip" hidden>{state.jurisdiction_unit}</p>
 </div>
 <ul class="legend">
   <li><i class="sw sw-ok"></i> Yes</li>

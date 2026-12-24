@@ -1,8 +1,13 @@
-import { counties, contributors, rules, simpleMap } from "./data.mjs";
+import { contributors, stateData } from "./data.mjs";
 import { classBanner, latestDate, overallStatus } from "./banner.mjs";
+import { defaultState } from "./states.mjs";
 import { isDisplayable, pageModel, shortName, slugify } from "./rules.mjs";
 
 const handlePattern = /^@?[A-Za-z0-9_]{1,32}$/;
+
+function pack(code) {
+  return stateData(code || defaultState().code);
+}
 
 export function handleLabel(handle) {
   return `@${String(handle || "").replace(/^@/, "")}`;
@@ -20,13 +25,15 @@ export function creditForRule(ruleId) {
   return safeCredits().find((item) => item.change_id === ruleId) || null;
 }
 
-export function countyBySlug(slug) {
-  return counties.find((county) => slugify(county.county_name) === slug);
+export function countyBySlug(slug, code) {
+  const { state, counties } = pack(code);
+  return counties.find((county) => slugify(county.county_name, state.jurisdiction_unit) === slug);
 }
 
-export function neighbors(slug) {
+export function neighbors(slug, code) {
+  const { state, counties } = pack(code);
   const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-  const index = rows.findIndex((county) => slugify(county.county_name) === slug);
+  const index = rows.findIndex((county) => slugify(county.county_name, state.jurisdiction_unit) === slug);
   return {
     prev: index > 0 ? rows[index - 1] : null,
     next: index >= 0 && index < rows.length - 1 ? rows[index + 1] : null,
@@ -37,9 +44,10 @@ function bannerRules(model) {
   return (model.local || []).filter((rule) => rule.jurisdiction_level !== "Municipality");
 }
 
-export function countyModel(county) {
-  const model = pageModel(county, rules);
-  const slug = slugify(county.county_name);
+export function countyModel(county, code) {
+  const { state, rules } = pack(code);
+  const model = pageModel(county, rules, state);
+  const slug = slugify(county.county_name, state.jurisdiction_unit);
   const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model), model.pending, model.groups.DNR));
   const shown = Object.values(model.groups).flat();
   return {
@@ -50,6 +58,7 @@ export function countyModel(county) {
     overall: overallStatus(classes, model.pending),
     verified: latestDate(shown),
     credits: creditsForCounty(slug),
+    state,
   };
 }
 
@@ -76,21 +85,23 @@ export function trailModel(record) {
   };
 }
 
-let fills;
+const fillCache = new Map();
 
-export function mapFills() {
-  if (fills) return fills;
+export function mapFills(code) {
+  const key = code || defaultState().code;
+  if (fillCache.has(key)) return fillCache.get(key);
+  const { state, counties, rules, simpleMap } = pack(key);
   const byFips = new Map(counties.map((county) => [county.fips_code, county]));
-  fills = simpleMap.counties.map(([fips, short, d]) => {
+  const fills = simpleMap.counties.map(([fips, short, d]) => {
     const county = byFips.get(fips);
     const pending = !county || county.research_status === "In progress";
-    const model = county ? pageModel(county, rules) : { local: [], pending: true, groups: {} };
+    const model = county ? pageModel(county, rules, state) : { local: [], pending: true, groups: {} };
     const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model), pending, model.groups.DNR));
     return {
       fips,
-      short: county ? shortName(county.county_name) : short,
-      name: county ? county.county_name : `${short} County`,
-      slug: county ? slugify(county.county_name) : "",
+      short: county ? shortName(county.county_name, state.jurisdiction_unit) : short,
+      name: county ? county.county_name : `${short} ${state.jurisdiction_unit}`,
+      slug: county ? slugify(county.county_name, state.jurisdiction_unit) : "",
       d,
       pending,
       classes,
@@ -100,14 +111,16 @@ export function mapFills() {
         : "",
     };
   });
+  fillCache.set(key, fills);
   return fills;
 }
 
-export function snapshotDate() {
-  return latestDate(rules.filter(isDisplayable));
+export function snapshotDate(code) {
+  return latestDate(pack(code).rules.filter(isDisplayable));
 }
 
-export function verifiedTotals() {
+export function verifiedTotals(code) {
+  const { counties } = pack(code);
   const verified = counties.filter((county) => county.research_status === "Verified").length;
   return { verified, pending: counties.length - verified, total: counties.length };
 }

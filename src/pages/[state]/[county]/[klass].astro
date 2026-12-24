@@ -1,49 +1,52 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import CountyView from "../../../components/CountyView.astro";
-import { counties } from "../../../lib/data.mjs";
+import { stateData } from "../../../lib/data.mjs";
 import { formatDate } from "../../../lib/format.mjs";
 import { countyModel } from "../../../lib/place.mjs";
-import { countyHref } from "../../../lib/paths.mjs";
+import { countyHref, stateHref } from "../../../lib/paths.mjs";
 import { slugify } from "../../../lib/rules.mjs";
 import { crumbList, jsonLd, webPage } from "../../../lib/schema.mjs";
+import { liveStates } from "../../../lib/states.mjs";
 
 export function getStaticPaths() {
   const paths = [];
-  for (const county of counties) {
-    for (const klass of ["c1", "c2", "c3"]) {
-      paths.push({
-        params: { county: slugify(county.county_name), klass },
-        props: { county, klass },
-      });
+  for (const state of liveStates()) {
+    for (const county of stateData(state.code).counties) {
+      for (const klass of ["c1", "c2", "c3"]) {
+        paths.push({
+          params: { state: state.code, county: slugify(county.county_name, state.jurisdiction_unit), klass },
+          props: { county, klass, state },
+        });
+      }
     }
   }
   return paths;
 }
 
-const { county, klass } = Astro.props;
+const { county, klass, state } = Astro.props;
 const classId = klass.slice(1);
-const view = countyModel(county);
+const view = countyModel(county, state.code);
 const banner = view.classes[Number(classId) - 1];
-const path = countyHref(view.slug, classId);
-const canonical = countyHref(view.slug);
+const path = countyHref(view.slug, classId, state.code);
+const canonical = countyHref(view.slug, undefined, state.code);
 const url = new URL(path, Astro.site).href;
-const title = `Class ${classId}: ${county.county_name} WI e-bike rules | US eBike Database`;
+const title = `Class ${classId}: ${county.county_name} ${state.code.toUpperCase()} e-bike rules | US eBike Database`;
 const description = view.model.pending
   ? `Class ${classId} in ${county.county_name} is pending verification. No county answer is shown.`
-  : `Class ${classId} in ${county.county_name}, Wisconsin: ${banner.headline}. ${banner.detail}`;
+  : `Class ${classId} in ${county.county_name}, ${state.name}: ${banner.headline}. ${banner.detail}`;
 const graph = [
   crumbList([
     { name: "Home", url: new URL("/", Astro.site).href },
-    { name: "Wisconsin", url: new URL("/wi/", Astro.site).href },
+    { name: state.name, url: new URL(stateHref(state.code), Astro.site).href },
     { name: county.county_name, url: new URL(canonical, Astro.site).href },
     { name: `Class ${classId}`, url },
   ]),
   webPage({ url: new URL(canonical, Astro.site).href, name: title, description, dateModified: view.verified || undefined }),
 ];
 const ogAlt = view.model.pending
-  ? `Class ${classId} in ${county.county_name}, Wisconsin: pending verification.`
-  : `Class ${classId} in ${county.county_name}, Wisconsin: ${banner.headline}. Verified ${formatDate(view.verified)}.`;
+  ? `Class ${classId} in ${county.county_name}, ${state.name}: pending verification.`
+  : `Class ${classId} in ${county.county_name}, ${state.name}: ${banner.headline}. Verified ${formatDate(view.verified)}.`;
 ---
 
 <Base
@@ -57,6 +60,7 @@ const ogAlt = view.model.pending
   active="counties"
   place="county"
   scripts={["/scripts/picker.js", "/scripts/share-boot.js"]}
+  stateCode={state.code}
 >
   <CountyView view={view} classId={classId} deep />
 </Base>

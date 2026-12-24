@@ -1,6 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
 import { DISCLAIMER } from "../lib/copy.mjs";
+import { stateHref } from "../lib/paths.mjs";
+import { defaultState, liveStates } from "../lib/states.mjs";
+
+const live = liveStates();
+const primary = defaultState();
 const description = "You are offline. US eBike Database can still open pages this browser has already loaded.";
 ---
 
@@ -9,7 +14,7 @@ const description = "You are offline. US eBike Database can still open pages thi
     <h1>You are offline</h1>
     <p>This browser has no connection. Pages you already opened may still load. New counties need the network.</p>
     <p>The verified date on a saved page is the day that rule was checked. A sign at the trail can be newer.</p>
-    <p><a href="/">Home</a> <a href="/wi/">Wisconsin map</a></p>
+    <p><a href="/">Home</a> {live.length === 1 ? <a href={stateHref(primary.code)}>{primary.name} map</a> : <a href="/">Live states</a>}</p>
     <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>

@@ -3,13 +3,13 @@ import { formatDate } from "../lib/format.mjs";
 import { trailHref } from "../lib/paths.mjs";
 import { basisGroups, displayQuotes, countyOverrideModel, scopeLine, tableLines, trailPageForRuleId } from "../lib/trail-rules.mjs";
 
-const { countyName } = Astro.props;
-const model = countyOverrideModel(countyName);
-const scope = model ? scopeLine([model.short]) : "";
+const { countyName, stateCode } = Astro.props;
+const model = countyOverrideModel(countyName, stateCode);
+const scope = model ? scopeLine([model.short], stateCode) : "";
 
 function hrefFor(row) {
-  const page = trailPageForRuleId(row.site_page);
-  return page ? trailHref(page.slug) : "";
+  const page = trailPageForRuleId(row.site_page, stateCode);
+  return page ? trailHref(page.slug, undefined, stateCode) : "";
 }
 ---
 

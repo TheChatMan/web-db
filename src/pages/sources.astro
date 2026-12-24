@@ -1,8 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
-import { sources } from "../lib/data.mjs";
+import { allLiveSources } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { httpUrl } from "../lib/rules.mjs";
+
+const sources = allLiveSources();
 
 const description = "Primary sources checked for US eBike Database: ordinances, statutes, DNR pages, and other records, with the date each one was last checked.";
 const rows = sources.map((source, index) => ({ source, index }));

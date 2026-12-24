@@ -13,10 +13,12 @@
   results.setAttribute("role", "listbox");
   var active = -1;
   var indexPromise = null;
+  var stateCode = (document.body && document.body.getAttribute("data-state")) || "wi";
+  var stateRoot = "/" + stateCode + "/";
 
   function load() {
     if (!indexPromise) {
-      indexPromise = fetch("/search.json").then(function (response) {
+      indexPromise = fetch("/search/" + stateCode + ".json").then(function (response) {
         if (!response.ok) throw new Error("search");
         return response.json();
       });
@@ -39,9 +41,9 @@
   }
 
   function destination(url) {
-    if (!url || url.indexOf("/wi/") !== 0) return "/wi/";
+    if (!url || url.indexOf(stateRoot) !== 0) return stateRoot;
     var path = url.replace(/\/?$/, "/");
-    if (path.indexOf("/wi/park/") === 0) return path;
+    if (path.indexOf(stateRoot + "park/") === 0) return path;
     return path + "c" + selectedClass() + "/";
   }
 
@@ -163,19 +165,19 @@
     load().then(function (rows) {
       var count = render(rows, query);
       if (!query) {
-        if (location.pathname === "/wi/" || location.pathname === "/wi") location.hash = "counties";
-        else location.href = "/wi/#counties";
+        if (location.pathname === stateRoot || location.pathname === "/" + stateCode) location.hash = "counties";
+        else location.href = stateRoot + "#counties";
         return;
       }
       if (!count) {
         if (input.id === "map-search") return;
-        location.href = "/wi/?q=" + encodeURIComponent(raw) + "#counties";
+        location.href = stateRoot + "?q=" + encodeURIComponent(raw) + "#counties";
         return;
       }
       var match = rows.find(function (row) {
         return (row[0] + " " + (row[3] || "")).toLowerCase().indexOf(query) !== -1;
       });
-      location.href = match ? destination(match[1]) : "/wi/#counties";
+      location.href = match ? destination(match[1]) : stateRoot + "#counties";
     }).catch(function () {
       form.submit();
     });

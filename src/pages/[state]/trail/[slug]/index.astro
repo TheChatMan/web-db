@@ -9,30 +9,33 @@ import TrailNote from "../../../../components/TrailNote.astro";
 import VerifiedStamp from "../../../../components/VerifiedStamp.astro";
 import { formatDate } from "../../../../lib/format.mjs";
 import { trailModel } from "../../../../lib/place.mjs";
-import { countyHref, parkHref, trailHref } from "../../../../lib/paths.mjs";
+import { countyHref, parkHref, stateHref, stateLawHref, trailHref } from "../../../../lib/paths.mjs";
 import { crumbList, faq, jsonLd, webPage } from "../../../../lib/schema.mjs";
 import { trailPageDescription } from "../../../../lib/seo.mjs";
 import { hubForRule, hubRecords, segmentLabel, trailCounties, trailRecords } from "../../../../lib/trails.mjs";
+import { liveStates, unitPlural } from "../../../../lib/states.mjs";
 
 export function getStaticPaths() {
-  return trailRecords().map((record) => ({
-    params: { slug: record.slug },
-    props: { record },
-  }));
+  return liveStates().flatMap((state) =>
+    trailRecords(state.code).map((record) => ({
+      params: { state: state.code, slug: record.slug },
+      props: { record, state },
+    })),
+  );
 }
 
-const { record } = Astro.props;
+const { record, state } = Astro.props;
 const view = trailModel(record);
 const banner = view.classes[0];
-const path = trailHref(record.slug);
+const path = trailHref(record.slug, undefined, state.code);
 const url = new URL(path, Astro.site).href;
-const shareUrl = new URL(trailHref(record.slug, "1"), Astro.site).href;
-const label = segmentLabel(record.rule);
-const hub = hubForRule(record.rule.rule_id);
-const siblings = hub ? hubRecords(hub).filter((item) => item.rule.rule_id !== record.rule.rule_id) : [];
+const shareUrl = new URL(trailHref(record.slug, "1", state.code), Astro.site).href;
+const label = segmentLabel(record.rule, state.code);
+const hub = hubForRule(record.rule.rule_id, state.code);
+const siblings = hub ? hubRecords(hub, state.code).filter((item) => item.rule.rule_id !== record.rule.rule_id) : [];
 const title = `${label} | US eBike Database`;
 const description = trailPageDescription(label, record.name, banner);
-const places = trailCounties(record.rule);
+const places = trailCounties(record.rule, state.code);
 ---
 
 <Base
@@ -43,8 +46,8 @@ const places = trailCounties(record.rule);
   jsonLd={jsonLd([
     crumbList([
       { name: "Home", url: new URL("/", Astro.site).href },
-      { name: "Wisconsin", url: new URL("/wi/", Astro.site).href },
-      { name: "State law", url: new URL("/wi/state-law/", Astro.site).href },
+      { name: state.name, url: new URL(stateHref(state.code), Astro.site).href },
+      { name: "State law", url: new URL(stateLawHref(state.code), Astro.site).href },
       { name: label, url },
     ]),
     webPage({ url, name: title, description, dateModified: view.verified || undefined }),
@@ -56,14 +59,15 @@ const places = trailCounties(record.rule);
   active="counties"
   place="trail"
   scripts={["/scripts/picker.js", "/scripts/share-boot.js"]}
+  stateCode={state.code}
 >
   <div class="page">
-    <p class="crumbs"><a href="/">Home</a> / <a href="/wi/state-law/#trails">State trails</a> / {label}</p>
+    <p class="crumbs"><a href="/">Home</a> / <a href={`${stateLawHref(state.code)}#trails`}>State trails</a> / {label}</p>
     <div class="chead">
       <h1>{label}</h1>
       <VerifiedStamp date={view.verified} label="Last verified" />
     </div>
-    <TrailNote ruleId={record.rule.rule_id} pageName={label} />
+    <TrailNote ruleId={record.rule.rule_id} pageName={label} stateCode={state.code} />
     <ClassPicker current="1" base={path} how="/how-we-verify/#classes" />
     <AnswerBanner banner={banner} place={record.name} big />
     <ShareActions payload={{
@@ -78,11 +82,11 @@ const places = trailCounties(record.rule);
     }} />
     {hub && (
       <p>
-        <a href={parkHref(hub.slug)}>{hub.title} segments</a>
+        <a href={parkHref(hub.slug, state.code)}>{hub.title} segments</a>
         {siblings.map((item) => (
           <>
             {" · "}
-            <a href={trailHref(item.slug)}>{segmentLabel(item.rule)}</a>
+            <a href={trailHref(item.slug, undefined, state.code)}>{segmentLabel(item.rule, state.code)}</a>
           </>
         ))}
       </p>
@@ -91,11 +95,11 @@ const places = trailCounties(record.rule);
     <RuleCard rule={record.rule} />
     {places.length > 0 && (
       <p>
-        Counties named on this row:
-        {places.map((place) => <a href={countyHref(place.slug)}>{place.county.county_name}</a>)}
+        {unitPlural(state.jurisdiction_unit)} named on this row:
+        {places.map((place) => <a href={countyHref(place.slug, undefined, state.code)}>{place.county.county_name}</a>)}
       </p>
     )}
-    <p><a href="/wi/state-law/">State and DNR rules</a></p>
+    <p><a href={stateLawHref(state.code)}>State and {state.agency_label} rules</a></p>
     <p class="disc">{DISCLAIMER}</p>
   </div>
 </Base>
