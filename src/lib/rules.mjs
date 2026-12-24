@@ -5,17 +5,19 @@ export const PENDING_SHORT = ["Barron", "Iron", "Menominee", "Sawyer", "Trempeal
 export const GROUP_ORDER = ["State", "DNR", "County", "Municipality", "Trail/Tribal"];
 export const ORDINANCE_FIELD = "code_of_ordinances_url (WSLL list, not individually verified)";
 
-export function slugify(countyName) {
+export function slugify(countyName, unit = "County") {
+  const suffix = new RegExp(` ${unit}$`, "i");
   return String(countyName || "")
-    .replace(/ County$/i, "")
+    .replace(suffix, "")
     .toLowerCase()
     .replace(/['’.']/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 }
 
-export function shortName(countyName) {
-  return String(countyName || "").replace(/ County$/i, "");
+export function shortName(countyName, unit = "County") {
+  const suffix = new RegExp(` ${unit}$`, "i");
+  return String(countyName || "").replace(suffix, "");
 }
 
 export function isPendingStatus(status) {
@@ -60,24 +62,28 @@ export function ruleTouchesCounty(rule, short) {
   return countiesInField(rule.county).includes(short);
 }
 
-export function groupName(rule) {
+export function groupName(rule, state) {
   const level = rule.jurisdiction_level;
   const name = String(rule.jurisdiction_name || "");
+  const prefix = state?.agency_name_prefix || "Wisconsin DNR";
   if (level === "State") return "State";
-  if (level === "Agency" && name.startsWith("Wisconsin DNR")) return "DNR";
+  if (level === "Agency" && name.startsWith(prefix)) return "DNR";
   if (level === "County") return "County";
   if (level === "Municipality") return "Municipality";
   return "Trail/Tribal";
 }
 
-export function pageModel(county, rules) {
-  const short = shortName(county.county_name);
+export function pageModel(county, rules, state) {
+  const unit = state?.jurisdiction_unit || "County";
+  const short = shortName(county.county_name, unit);
   const pending = isPendingStatus(county.research_status);
   const shown = rules.filter(isDisplayable);
-  const state = shown.filter((rule) => groupName(rule) === "State");
-  const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith("WI-DNR-"));
+  const agencyPrefix = state?.agency_rule_prefix || "WI-DNR-";
+  const trailPrefix = state?.trail_rule_prefix || "DNR-T-";
+  const stateRules = shown.filter((rule) => groupName(rule, state) === "State");
+  const dnrGeneral = shown.filter((rule) => String(rule.rule_id).startsWith(agencyPrefix));
   const groups = {
-    State: state,
+    State: stateRules,
     DNR: dnrGeneral,
     County: [],
     Municipality: [],
@@ -85,12 +91,12 @@ export function pageModel(county, rules) {
   };
   if (!pending) {
     const trails = shown.filter(
-      (rule) => String(rule.rule_id).startsWith("DNR-T-") && ruleTouchesCounty(rule, short),
+      (rule) => String(rule.rule_id).startsWith(trailPrefix) && ruleTouchesCounty(rule, short),
     );
     groups.DNR = [...dnrGeneral, ...trails];
     for (const rule of shown) {
       if (!ruleTouchesCounty(rule, short)) continue;
-      const group = groupName(rule);
+      const group = groupName(rule, state);
       if (group === "State" || group === "DNR") continue;
       groups[group].push(rule);
     }

@@ -1,10 +1,15 @@
-import trailRules from "../../data/trail-rules.json" with { type: "json" };
+import { stateData } from "./data.mjs";
 import { formatDate } from "./format.mjs";
 import { countyHref, trailHref } from "./paths.mjs";
+import { defaultState } from "./states.mjs";
 import { shortName, slugify } from "./rules.mjs";
 import { trailRecords } from "./trails.mjs";
 
-export { trailRules };
+function pack(code) {
+  return stateData(code || defaultState().code);
+}
+
+export const trailRules = pack().trailRules;
 
 const OVERRIDE_RELATIONS = new Set(["stricter", "differs"]);
 
@@ -36,7 +41,8 @@ function isPipeRow(quote) {
   return String(quote || "").includes("|");
 }
 
-export function tableLines(row) {
+export function tableLines(row, code) {
+  const label = pack(code).state.agency_label || "DNR";
   const allowed = unique(
     rowQuotes(row).filter(isPipeRow).map((quote) => {
       const cells = quote.split("|").map((cell) => cell.trim()).filter(Boolean);
@@ -44,7 +50,7 @@ export function tableLines(row) {
       return last === "Yes" || last === "No" ? last : "";
     }),
   );
-  return allowed.map((value) => `DNR trail table: e-bikes allowed: ${value}`);
+  return allowed.map((value) => `${label} trail table: e-bikes allowed: ${value}`);
 }
 
 export function displayQuotes(row) {
@@ -89,18 +95,22 @@ export function checkedLabel(iso) {
   return formatted ? `Checked ${formatted}.` : "";
 }
 
-export function scopeLine(countyNames) {
+export function scopeLine(countyNames, code) {
+  const { state } = pack(code);
+  const manager = state.agency_name_prefix || state.state_agency_name;
+  const agency = state.agency_label || state.state_agency_name;
+  const unit = String(state.jurisdiction_unit || "County").toLowerCase();
   const names = unique(countyNames);
   if (!names.length) {
-    return "Managed by the Wisconsin DNR, so DNR rules apply here instead of the county rule.";
+    return `Managed by the ${manager}, so ${agency} rules apply here instead of the ${unit} rule.`;
   }
   if (names.length === 1) {
-    return `Managed by the Wisconsin DNR, so DNR rules apply here instead of ${names[0]} County's rule.`;
+    return `Managed by the ${manager}, so ${agency} rules apply here instead of ${names[0]} ${state.jurisdiction_unit}'s rule.`;
   }
   const list = names.length === 2
     ? `${names[0]} and ${names[1]}`
     : `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}`;
-  return `Managed by the Wisconsin DNR, so DNR rules apply here instead of the ${list} county rules.`;
+  return `Managed by the ${manager}, so ${agency} rules apply here instead of the ${list} ${unit} rules.`;
 }
 
 export function includesLine(labels) {
@@ -131,30 +141,35 @@ function includesLabels(rows, pageName) {
   return unique(labels);
 }
 
-export function trailPageForRuleId(ruleId) {
+export function trailPageForRuleId(ruleId, code) {
   if (!ruleId) return null;
-  const record = trailRecords().find((row) => row.rule.rule_id === ruleId);
+  const state = pack(code).state;
+  const record = trailRecords(state.code).find((row) => row.rule.rule_id === ruleId);
   if (!record) return null;
-  return { slug: record.slug, name: record.name, href: trailHref(record.slug) };
+  return { slug: record.slug, name: record.name, href: trailHref(record.slug, undefined, state.code) };
 }
 
-function destinationHref(row) {
+function destinationHref(row, code) {
+  const state = pack(code).state;
   if (row.site_page) {
-    const page = trailPageForRuleId(row.site_page);
+    const page = trailPageForRuleId(row.site_page, state.code);
     if (page) return page.href;
   }
   const counties = row.counties || [];
-  if (counties.length === 1) return countyHref(slugify(`${counties[0]} County`));
+  if (counties.length === 1) {
+    return countyHref(slugify(`${counties[0]} ${state.jurisdiction_unit}`, state.jurisdiction_unit), undefined, state.code);
+  }
   return "";
 }
 
-export function countyOverrideModel(countyName) {
-  const short = shortName(countyName);
-  const official = trailRules
+export function countyOverrideModel(countyName, code) {
+  const { state, trailRules: rows } = pack(code);
+  const short = shortName(countyName, state.jurisdiction_unit);
+  const official = rows
     .filter((row) => isOverride(row) && relationCounties(row).includes(short))
     .sort((a, b) => String(a.trail_id).localeCompare(String(b.trail_id)));
   if (!official.length) return null;
-  const stewards = trailRules
+  const stewards = rows
     .filter((row) => isSteward(row) && (row.counties || []).includes(short))
     .sort((a, b) => String(a.trail_id).localeCompare(String(b.trail_id)));
   return { short, official, stewards };
@@ -174,8 +189,9 @@ function supplementsFor(rows) {
   return out;
 }
 
-export function trailPageModel(ruleId, pageName) {
-  const linked = trailRules
+export function trailPageModel(ruleId, pageName, code) {
+  const { state, trailRules: rows } = pack(code);
+  const linked = rows
     .filter((row) => row.site_page === ruleId && row.status !== "unverified")
     .sort((a, b) => String(a.trail_id).localeCompare(String(b.trail_id)));
   if (!linked.length) return null;
@@ -184,36 +200,36 @@ export function trailPageModel(ruleId, pageName) {
   const sourceRows = official.length ? official : linked;
   const labels = includesLabels(sourceRows, pageName);
   const aliasLine = labels.every((label) => pageContains(pageName, label)) ? "" : includesLine(labels);
-  const dnr = official.filter((row) => row.manager === "Wisconsin DNR");
-  const scope = dnr.length ? scopeLine(dnr.flatMap(relationCounties)) : "";
+  const dnr = official.filter((row) => row.manager === state.agency_name_prefix);
+  const scope = dnr.length ? scopeLine(dnr.flatMap(relationCounties), state.code) : "";
   const countyNote = dnr.find((row) => row.county_quote && row.county_source_url) || null;
   return {
     aliasLine,
     scope,
     countyQuote: countyNote ? countyNote.county_quote : "",
     countySourceUrl: countyNote ? countyNote.county_source_url : "",
-    countySourceLabel: countyNote?.county_source_label || "DNR source",
+    countySourceLabel: countyNote?.county_source_label || `${state.agency_label} source`,
     supplements: supplementsFor(official),
     stewards,
   };
 }
 
-export function searchTermsForPage(ruleId) {
+export function searchTermsForPage(ruleId, code) {
   const bits = [];
-  for (const row of trailRules) {
+  for (const row of pack(code).trailRules) {
     if (row.site_page !== ruleId || row.status === "unverified") continue;
     bits.push(row.name, ...(row.aliases || []), ...(row.includes || []));
   }
   return unique(bits).join(" ");
 }
 
-export function extraSearchRows(existingLabels) {
+export function extraSearchRows(existingLabels, code) {
   const taken = new Set((existingLabels || []).map(norm));
   const seen = new Set();
   const out = [];
-  for (const row of trailRules) {
+  for (const row of pack(code).trailRules) {
     if (row.status === "unverified") continue;
-    const href = destinationHref(row);
+    const href = destinationHref(row, code);
     if (!href) continue;
     const labels = unique([row.name, ...(row.aliases || []), ...(row.includes || [])]);
     for (const label of labels) {

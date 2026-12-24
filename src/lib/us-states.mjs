@@ -1,4 +1,5 @@
 import theme from "../../design/states.json" with { type: "json" };
+import { liveStates } from "./states.mjs";
 
 export const STATE_GRID = [
   ["AK", "Alaska", 0, 0],
@@ -56,9 +57,15 @@ export const STATE_GRID = [
 const next = new Set((theme.next || []).map((code) => String(code).toUpperCase()));
 
 export function gridStatus(postal) {
-  if (postal === "WI") return "live";
+  const live = new Set(liveStates().map((state) => String(state.code).toUpperCase()));
+  if (live.has(String(postal || "").toUpperCase())) return "live";
   if (next.has(postal)) return "next";
   return "planned";
+}
+
+export function liveHref(postal) {
+  const code = String(postal || "").toLowerCase();
+  return liveStates().some((state) => state.code === code) ? `/${code}/` : "";
 }
 
 export function statusPhrase(status) {

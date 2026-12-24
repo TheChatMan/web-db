@@ -2,6 +2,10 @@
 import Base from "../layouts/Base.astro";
 import { CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { DISCLAIMER } from "../lib/copy.mjs";
+import { stateLawHref } from "../lib/paths.mjs";
+import { defaultState } from "../lib/states.mjs";
+
+const live = defaultState();
 
 const description = "How US eBike Database checks e-bike rules against statutes, ordinances, DNR pages, and written county statements.";
 ---
@@ -14,7 +18,7 @@ const description = "How US eBike Database checks e-bike rules against statutes,
       The citation is the statute, code section, ordinance section, DNR page, or other text that was checked.
       The source is a link to that text when the text is public.
       The checked sources are listed on the <a href="/sources/">sources page</a>.
-      The statute and DNR baseline is on the <a href="/wi/state-law/">state law page</a>.
+      The statute and {live.agency_label} baseline is on the <a href={stateLawHref(live.code)}>state law page</a>.
     </p>
     <p>
       A rule with no public link can still be shown when the source is a written statement from county staff.

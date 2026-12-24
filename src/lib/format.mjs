@@ -31,6 +31,7 @@ export function formatDate(iso) {
   return `${month} ${Number(match[3])}, ${match[1]}`;
 }
 
-export function trailLabel(name) {
-  return String(name || "").replace(/^Wisconsin DNR\s*-\s*/, "");
+export function trailLabel(name, state) {
+  const prefix = String(state?.agency_name_prefix || "Wisconsin DNR").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return String(name || "").replace(new RegExp(`^${prefix}\\s*-\\s*`), "");
 }

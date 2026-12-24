@@ -1,9 +1,20 @@
+const { readFileSync } = require("node:fs");
+const { join } = require("node:path");
+
+const registry = JSON.parse(readFileSync(join(__dirname, "data", "states.json"), "utf8"));
+const live = (registry.states || []).filter((state) => state.status === "live");
+const urls = ["/", ...live.flatMap((state) => {
+  const pending = state.code === "wi" ? "/wi/barron/" : `/${state.code}/`;
+  const sample = state.code === "wi" ? "/wi/waukesha/" : `/${state.code}/`;
+  return [`/${state.code}/`, sample, pending];
+})];
+
 module.exports = {
   ci: {
     collect: {
       staticDistDir: "./dist",
       numberOfRuns: 3,
-      url: ["/", "/wi/waukesha/", "/wi/barron/", "/wi/"],
+      url: [...new Set(urls)],
       settings: {
         formFactor: "mobile",
         screenEmulation: {

@@ -1,22 +1,29 @@
-import { counties, rules } from "./data.mjs";
+import { stateData } from "./data.mjs";
 import { trailLabel } from "./format.mjs";
+import { defaultState } from "./states.mjs";
 import { countiesInField, isDisplayable, shortName, slugify } from "./rules.mjs";
 
-export function trailSlug(name) {
-  return trailLabel(name)
+function pack(code) {
+  return stateData(code || defaultState().code);
+}
+
+export function trailSlug(name, state) {
+  return trailLabel(name, state)
     .toLowerCase()
     .replace(/['’.']/g, "")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 }
 
-export function trailRecords() {
+export function trailRecords(code) {
+  const { state, rules } = pack(code);
+  const prefix = state.trail_rule_prefix || "DNR-T-";
   const rows = rules
-    .filter((rule) => isDisplayable(rule) && String(rule.rule_id).startsWith("DNR-T-"))
+    .filter((rule) => isDisplayable(rule) && String(rule.rule_id).startsWith(prefix))
     .map((rule) => ({
       rule,
-      slug: trailSlug(rule.jurisdiction_name),
-      name: trailLabel(rule.jurisdiction_name),
+      slug: trailSlug(rule.jurisdiction_name, state),
+      name: trailLabel(rule.jurisdiction_name, state),
     }));
   const seen = new Map();
   for (const row of rows) {
@@ -26,59 +33,38 @@ export function trailRecords() {
   return rows;
 }
 
-export function trailBySlug(slug) {
-  return trailRecords().find((row) => row.slug === slug);
+export function trailBySlug(slug, code) {
+  return trailRecords(code).find((row) => row.slug === slug);
 }
 
-// Miles and trail type from the DNR Bicycle Trails tables opened 2026-12-08.
-// Off-road and mountain-bike tables have no per-trail surface column.
-const SEGMENT_LABEL = {
-  "DNR-T-028": "Peninsula State Park Sunset Bike Trail: 9 miles, limestone, DNR-T-028",
-  "DNR-T-039": "Brule River State Forest: 34-mile off-road bicycle trail, DNR-T-039",
-  "DNR-T-053": "Northern Highland-American Legion State Forest: 58-mile off-road bicycle trail, DNR-T-053",
-  "DNR-T-055": "Peninsula State Park: 12-mile off-road bicycle trail, DNR-T-055",
-  "DNR-T-065": "Brule River State Forest: 8.5-mile mountain bike trail, DNR-T-065",
-  "DNR-T-071": "Northern Highland-American Legion State Forest: 6-mile mountain bike trail, mixed with non-constructed bike trails, DNR-T-071",
-  "DNR-T-072": "Peninsula State Park: 20-mile mountain bike trail, DNR-T-072",
-};
-
-export const PARK_HUBS = [
-  {
-    slug: "peninsula-state-park",
-    title: "Peninsula State Park",
-    ids: ["DNR-T-055", "DNR-T-072", "DNR-T-028"],
-  },
-  {
-    slug: "brule-river-state-forest",
-    title: "Brule River State Forest",
-    ids: ["DNR-T-039", "DNR-T-065"],
-  },
-  {
-    slug: "northern-highland-american-legion-state-forest",
-    title: "Northern Highland-American Legion State Forest",
-    ids: ["DNR-T-053", "DNR-T-071"],
-  },
-];
-
-export function segmentLabel(rule) {
-  return SEGMENT_LABEL[rule.rule_id] || trailLabel(rule.jurisdiction_name);
+export function parkHubs(code) {
+  return pack(code).state.parks || [];
 }
 
-export function hubForRule(ruleId) {
-  return PARK_HUBS.find((hub) => hub.ids.includes(ruleId)) || null;
+export const PARK_HUBS = parkHubs();
+
+export function segmentLabel(rule, code) {
+  const { state } = pack(code);
+  const labels = state.segment_labels || {};
+  return labels[rule.rule_id] || trailLabel(rule.jurisdiction_name, state);
 }
 
-export function hubRecords(hub) {
-  const byId = new Map(trailRecords().map((record) => [record.rule.rule_id, record]));
+export function hubForRule(ruleId, code) {
+  return parkHubs(code).find((hub) => hub.ids.includes(ruleId)) || null;
+}
+
+export function hubRecords(hub, code) {
+  const byId = new Map(trailRecords(code).map((record) => [record.rule.rule_id, record]));
   return hub.ids.map((id) => byId.get(id)).filter(Boolean);
 }
 
-export function trailCounties(rule) {
+export function trailCounties(rule, code) {
+  const { state, counties } = pack(code);
   return countiesInField(rule.county)
-    .map((name) => counties.find((county) => shortName(county.county_name) === name))
+    .map((name) => counties.find((county) => shortName(county.county_name, state.jurisdiction_unit) === name))
     .filter(Boolean)
     .map((county) => ({
       county,
-      slug: slugify(county.county_name),
+      slug: slugify(county.county_name, state.jurisdiction_unit),
     }));
 }

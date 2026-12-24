@@ -1,7 +1,7 @@
 ---
 import AnswerBanner from "./AnswerBanner.astro";
 import CountySheet from "./CountySheet.astro";
-import { DISCLAIMER } from "../lib/copy.mjs";
+import { DISCLAIMER, stateScope } from "../lib/copy.mjs";
 import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
 import ShareActions from "./ShareActions.astro";
@@ -11,21 +11,25 @@ import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { mapClasses } from "../lib/classes.mjs";
 import { ORDINANCE_FIELD, httpUrl, slugify } from "../lib/rules.mjs";
-import { countyHref } from "../lib/paths.mjs";
+import { countyHref, stateHref, stateLawHref } from "../lib/paths.mjs";
 import { creditsForCounty, handleLabel, neighbors } from "../lib/place.mjs";
+import { defaultState, unitPlural } from "../lib/states.mjs";
 
 const { view, classId = "1", deep = false } = Astro.props;
 const { county, model, slug, classes, verified } = view;
+const state = view.state || defaultState();
 const banner = classes[Number(classId) - 1];
-const base = countyHref(slug);
-const shareUrl = new URL(countyHref(slug, classId), Astro.site).href;
+const base = countyHref(slug, undefined, state.code);
+const shareUrl = new URL(countyHref(slug, classId, state.code), Astro.site).href;
 const ordinance = county[ORDINANCE_FIELD];
-const near = neighbors(slug);
+const near = neighbors(slug, state.code);
 const credits = creditsForCounty(slug);
+const unit = state.jurisdiction_unit;
+const agency = state.agency_label;
 const labels = {
   State: "State",
-  DNR: "DNR",
-  County: "County",
+  DNR: agency,
+  County: unit,
   Municipality: "Municipality",
   "Trail/Tribal": "Trail and tribal",
 };
@@ -57,30 +61,31 @@ const payload = {
   stamp: model.pending ? "Pending" : "Verified",
   date: formatDate(verified),
 };
+const mapHome = stateHref(state.code);
 ---
 
 <div class="s-card">
 <div class="cmain">
 <p class="crumbs">
-  <a href="/">Home</a> / <a href="/wi/">Wisconsin</a> / <a href="/wi/#counties">Counties</a> / {county.county_name}
+  <a href="/">Home</a> / <a href={mapHome}>{state.name}</a> / <a href={`${mapHome}#counties`}>{unitPlural(unit)}</a> / {county.county_name}
 </p>
 <div class="chead">
   <h1>
     <span class="h-kicker">Can I ride a Class 1, 2 or 3 e-bike in</span>
-    {county.county_name}, Wisconsin?
+    {county.county_name}, {state.name}?
   </h1>
-  <VerifiedStamp pending={model.pending} date={verified} label="County last verified" />
+  <VerifiedStamp pending={model.pending} date={verified} label={`${unit} last verified`} />
 </div>
 <CountySheet view={view} />
-<p class="scope">Covers Wisconsin state law, DNR lands and county rules. A city or village ordinance may be in effect in parts of the county. Check local signs.</p>
-<p class="meta">{county.county_seat} is the county seat.</p>
+<p class="scope">{state.county_scope || stateScope(state)}</p>
+<p class="meta">{county.county_seat} is the {unit.toLowerCase()} seat.</p>
 <div class="mobpick">
   <ClassPicker current={classId} base={base} how="#how-to-tell" />
 </div>
 <AnswerBanner banner={banner} place={county.county_name} big />
 {municipalNotes.length > 0 && (
   <div class="muni-note" data-muni-note>
-    <p>A city or village ordinance may be in effect in parts of this county.</p>
+    <p>A city or village ordinance may be in effect in parts of this {unit.toLowerCase()}.</p>
     <ul>
       {municipalNotes.map((rule) => (
         <li>
@@ -106,8 +111,8 @@ const payload = {
 )}
 {model.pending && (
   <p class="pending-next">
-    <a class="btn gold" href={`/report-error/?county=${slug}`}>Know this county's rule? Send it</a>
-    <a class="btn ghost" href="/wi/state-law/">State and DNR rules</a>
+    <a class="btn gold" href={`/report-error/?county=${slug}`}>Know this {unit.toLowerCase()}'s rule? Send it</a>
+    <a class="btn ghost" href={stateLawHref(state.code)}>State and {agency} rules</a>
   </p>
 )}
 <ul class="mini-rules mini-answers">
@@ -119,7 +124,7 @@ const payload = {
   ))}
 </ul>
 <ShareActions payload={payload} />
-<TrailOverrides countyName={county.county_name} />
+<TrailOverrides countyName={county.county_name} stateCode={state.code} />
 <h2 class="sec" id="the-rules">The rules, with sources</h2>
 <div class="rules">
   {localGroups.map((group) => {
@@ -146,7 +151,7 @@ const payload = {
     );
   })}
 </div>
-{httpUrl(county.county_website_url) && <p><a href={county.county_website_url}>County website</a></p>}
+{httpUrl(county.county_website_url) && <p><a href={county.county_website_url}>{unit} website</a></p>}
 {ordinance && (
   <p>
     <a href={ordinance}>Code of ordinances list</a>
@@ -172,17 +177,19 @@ const payload = {
   <p>{CLASS_2_STATUTE}</p>
   <p class="muted">{CLASS_2_LOCAL_NOTE}</p>
   <p>Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph.</p>
-  <p><a href="https://docs.legis.wisconsin.gov/statutes/statutes/340/01/15ph">Wis. Stat. 340.01(15ph)</a></p>
+  {state.class_statute_url && (
+    <p><a href={state.class_statute_url}>{state.class_statute_label}</a></p>
+  )}
 </details>
 <div class="disc">{DISCLAIMER}</div>
 {!model.pending && (
   <p class="supp">Free for riders. <a href="/support/">Support the build</a></p>
 )}
 <p class="neighbors">
-  {near.prev && <a href={countyHref(slugify(near.prev.county_name))}>{near.prev.county_name}</a>}
-  <a href="/wi/#counties">All counties</a>
-  <a href={`/wi/#county-${slug}`}>Show on the map</a>
-  {near.next && <a href={countyHref(slugify(near.next.county_name))}>{near.next.county_name}</a>}
+  {near.prev && <a href={countyHref(slugify(near.prev.county_name, unit), undefined, state.code)}>{near.prev.county_name}</a>}
+  <a href={`${mapHome}#counties`}>All {unitPlural(unit, true)}</a>
+  <a href={`${mapHome}#county-${slug}`}>Show on the map</a>
+  {near.next && <a href={countyHref(slugify(near.next.county_name, unit), undefined, state.code)}>{near.next.county_name}</a>}
 </p>
 </div>
 <aside class="cside">
@@ -192,7 +199,7 @@ const payload = {
   </div>
   <div class="panel">
     <p class="lbl">Where it is</p>
-    <p><a href={`/wi/#county-${slug}`}>Open {county.county_name} on the Wisconsin map</a></p>
+    <p><a href={`${mapHome}#county-${slug}`}>Open {county.county_name} on the {state.name} map</a></p>
   </div>
 </aside>
 </div>

@@ -5,3 +5,7 @@ export const DISCLOSURE =
 
 export const SCOPE =
   "Covers Wisconsin state law, DNR lands and county rules. City, village and town ordinances are not covered. Check local signs and your municipality.";
+
+export function stateScope(state) {
+  return state?.scope || SCOPE;
+}

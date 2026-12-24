@@ -1,27 +1,31 @@
 ---
 import Base from "../layouts/Base.astro";
-import { rules, sortedChangelog } from "../lib/data.mjs";
+import { sortedChangelog, stateData } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
-import { countyHref, trailHref } from "../lib/paths.mjs";
+import { countyHref, stateLawHref, trailHref } from "../lib/paths.mjs";
 import { countiesInField, slugify } from "../lib/rules.mjs";
+import { liveStates } from "../lib/states.mjs";
 import { trailRecords } from "../lib/trails.mjs";
 
 const entries = sortedChangelog();
 const description = "Changes recorded in the current US eBike Database snapshot, newest first.";
 const hrefFor = new Map();
-for (const trail of trailRecords()) {
-  hrefFor.set(trail.rule.rule_id, `${trailHref(trail.slug)}#${trail.rule.rule_id}`);
-}
-for (const rule of rules) {
-  if (hrefFor.has(rule.rule_id)) continue;
-  if (rule.jurisdiction_level === "State" || String(rule.rule_id).startsWith("WI-DNR-")) {
-    hrefFor.set(rule.rule_id, `/wi/state-law/#${rule.rule_id}`);
-    continue;
+for (const state of liveStates()) {
+  for (const trail of trailRecords(state.code)) {
+    hrefFor.set(trail.rule.rule_id, `${trailHref(trail.slug, undefined, state.code)}#${trail.rule.rule_id}`);
   }
-  const names = countiesInField(rule.county).filter((name) => name && name !== "Statewide");
-  if (!names.length) continue;
-  const full = /county$/i.test(names[0]) ? names[0] : `${names[0]} County`;
-  hrefFor.set(rule.rule_id, `${countyHref(slugify(full))}#${rule.rule_id}`);
+  for (const rule of stateData(state.code).rules) {
+    if (hrefFor.has(rule.rule_id)) continue;
+    if (rule.jurisdiction_level === "State" || String(rule.rule_id).startsWith(state.agency_rule_prefix)) {
+      hrefFor.set(rule.rule_id, `${stateLawHref(state.code)}#${rule.rule_id}`);
+      continue;
+    }
+    const names = countiesInField(rule.county).filter((name) => name && name !== "Statewide");
+    if (!names.length) continue;
+    const unit = state.jurisdiction_unit;
+    const full = new RegExp(`${unit}$`, "i").test(names[0]) ? names[0] : `${names[0]} ${unit}`;
+    hrefFor.set(rule.rule_id, `${countyHref(slugify(full, unit), undefined, state.code)}#${rule.rule_id}`);
+  }
 }
 
 const groups = [];

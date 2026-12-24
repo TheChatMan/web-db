@@ -1,23 +1,15 @@
-import { counties } from "./data.mjs";
 import { formatShortDate } from "./format.mjs";
-import { countyModel, snapshotDate, trailModel, verifiedTotals } from "./place.mjs";
-import { PARK_HUBS, trailRecords } from "./trails.mjs";
+import { snapshotDate, verifiedTotals } from "./place.mjs";
+import { liveStates, unitPlural } from "./states.mjs";
 
-function stamp(pending, iso) {
-  return {
-    dateLabel: pending ? "Checked" : "Verified",
-    date: iso ? formatShortDate(iso) : "",
-  };
-}
-
-function pageCard(slug, headline, path, alt) {
+function pageCard(slug, headline, path, alt, sub) {
   const checked = formatShortDate(snapshotDate());
   return {
     slug,
     kind: "page",
     kicker: "US eBike Database",
     headline,
-    sub: "Wisconsin e-bike rules",
+    sub: sub || "E-bike rules",
     status: "ok",
     band: "ebike.chatman.solutions",
     path,
@@ -28,49 +20,45 @@ function pageCard(slug, headline, path, alt) {
 }
 
 export function cards() {
-  const totals = verifiedTotals();
-  const checked = formatShortDate(snapshotDate());
+  const live = liveStates();
+  const primary = live[0];
+  const totals = verifiedTotals(primary.code);
+  const checked = formatShortDate(snapshotDate(primary.code));
   const list = [
     {
       slug: "home",
       kind: "page",
-      kicker: "Wisconsin first",
+      kicker: live.length === 1 ? `${primary.name} first` : "US eBike Database",
       headline: "Can I ride here?",
-      sub: `${totals.verified} of ${totals.total} counties verified`,
+      sub: live.length === 1
+        ? `${totals.verified} of ${totals.total} counties verified`
+        : `${live.length} live states`,
       status: "ok",
-      band: `${totals.verified} of ${totals.total} counties verified`,
+      band: live.length === 1
+        ? `${totals.verified} of ${totals.total} counties verified`
+        : `${live.length} live states`,
       path: "ebike.chatman.solutions",
       dateLabel: "Checked",
       date: checked,
-      alt: `US eBike Database. Can I ride here? ${totals.verified} of ${totals.total} Wisconsin counties verified.`,
-    },
-    {
-      slug: "wi",
-      kind: "page",
-      kicker: "Wisconsin",
-      headline: "E-bike rules map",
-      sub: `${totals.verified} verified. ${totals.pending} pending.`,
-      status: "cond",
-      band: "Pick a county",
-      path: "ebike.chatman.solutions/wi",
-      dateLabel: "Checked",
-      date: checked,
-      alt: `Wisconsin e-bike rules map. ${totals.verified} of ${totals.total} counties verified.`,
+      alt: live.length === 1
+        ? `US eBike Database. Can I ride here? ${totals.verified} of ${totals.total} ${primary.name} counties verified.`
+        : "US eBike Database. Can I ride here?",
     },
     {
       slug: "progress",
       kind: "progress",
       kicker: "Progress",
-      headline: "Wisconsin first. 49 to go.",
+      headline: live.length === 1 ? `${primary.name} first. ${50 - live.length} to go.` : "Progress",
       sub: `${totals.verified} of ${totals.total} counties verified`,
       status: "ok",
       band: "Help us finish the map",
       path: "ebike.chatman.solutions/progress",
       dateLabel: "Checked",
       date: checked,
-      alt: `Wisconsin first. 49 states to go. ${totals.verified} of ${totals.total} Wisconsin counties verified.`,
+      alt: live.length === 1
+        ? `${primary.name} first. ${50 - live.length} states to go. ${totals.verified} of ${totals.total} ${primary.name} counties verified.`
+        : "US eBike Database progress.",
     },
-    pageCard("wi/state-law", "Statute and DNR rules", "ebike.chatman.solutions/wi/state-law", "Wisconsin e-bike statute and DNR rules | US eBike Database"),
     pageCard("how-we-verify", "How we verify", "ebike.chatman.solutions/how-we-verify", "How US eBike Database verifies e-bike rules"),
     pageCard("changelog", "Changelog", "ebike.chatman.solutions/changelog", "US eBike Database changelog"),
     pageCard("contributors", "Contributors", "ebike.chatman.solutions/contributors", "US eBike Database contributors"),
@@ -84,96 +72,28 @@ export function cards() {
     pageCard("pro", "E-Bike Rules Pro", "ebike.chatman.solutions/pro", "E-Bike Rules Pro is coming soon"),
   ];
 
-  for (const county of counties) {
-    const view = countyModel(county);
-    const mark = stamp(view.model.pending, view.verified);
-    const chips = view.classes.map((banner) => ({
-      n: banner.classId,
-      key: banner.key,
-      word: banner.answer ? banner.headline : "Pending",
-    }));
+  for (const state of live) {
+    const stateTotals = verifiedTotals(state.code);
+    const stateChecked = formatShortDate(snapshotDate(state.code));
     list.push({
-      slug: `wi/${view.slug}`,
-      kind: "county",
-      kicker: "E-bike rules, Wisconsin",
-      headline: county.county_name,
-      sub: view.model.pending ? "Pending verification" : view.overall.label,
-      chips,
-      status: view.overall.key,
-      band: view.overall.label,
-      path: `ebike.chatman.solutions/wi/${view.slug}`,
-      ...mark,
-      fips: county.fips_code,
-      pending: view.model.pending,
-      alt: view.model.pending
-        ? `Pending verification for e-bike rules in ${county.county_name}, Wisconsin.`
-        : `E-bike rules in ${county.county_name}, Wisconsin. ${view.overall.label}. ${mark.dateLabel} ${mark.date}.`,
+      slug: state.code,
+      kind: "page",
+      kicker: state.name,
+      headline: "E-bike rules map",
+      sub: `${stateTotals.verified} verified. ${stateTotals.pending} pending.`,
+      status: "cond",
+      band: `Pick a ${state.jurisdiction_unit.toLowerCase()}`,
+      path: `ebike.chatman.solutions/${state.code}`,
+      dateLabel: "Checked",
+      date: stateChecked,
+      alt: `${state.name} e-bike rules map. ${stateTotals.verified} of ${stateTotals.total} ${unitPlural(state.jurisdiction_unit, true)} verified.`,
     });
-    for (const banner of view.classes) {
-      list.push({
-        slug: `wi/${view.slug}/c${banner.classId}`,
-        kind: "class",
-        kicker: `Class ${banner.classId}`,
-        headline: banner.headline,
-        sub: `${county.county_name}, Wisconsin`,
-        status: banner.key,
-        band: `Class ${banner.classId}: ${banner.headline}`,
-        path: `ebike.chatman.solutions/wi/${view.slug}/c${banner.classId}`,
-        ...mark,
-        fips: county.fips_code,
-        pending: view.model.pending,
-        classId: banner.classId,
-        alt: view.model.pending
-          ? `Class ${banner.classId} in ${county.county_name}, Wisconsin: pending verification.`
-          : `Class ${banner.classId} in ${county.county_name}, Wisconsin: ${banner.headline}. ${mark.dateLabel} ${mark.date}.`,
-      });
-    }
-  }
-
-  for (const record of trailRecords()) {
-    const view = trailModel(record);
-    const mark = stamp(false, view.verified);
-    const chips = view.classes.map((banner) => ({
-      n: banner.classId,
-      key: banner.key,
-      word: banner.headline,
-    }));
-    list.push({
-      slug: `wi/trail/${record.slug}`,
-      kind: "county",
-      kicker: "State trail, Wisconsin",
-      headline: record.name,
-      sub: view.overall.label,
-      chips,
-      status: view.overall.key,
-      band: view.overall.label,
-      path: `ebike.chatman.solutions/wi/trail/${record.slug}`,
-      ...mark,
-      alt: `E-bike rules on ${record.name}, Wisconsin. ${view.overall.label}. Verified ${mark.date}.`,
-    });
-    for (const banner of view.classes) {
-      list.push({
-        slug: `wi/trail/${record.slug}/c${banner.classId}`,
-        kind: "class",
-        kicker: `Class ${banner.classId}`,
-        headline: banner.headline,
-        sub: record.name,
-        status: banner.key,
-        band: `Class ${banner.classId}: ${banner.headline}`,
-        path: `ebike.chatman.solutions/wi/trail/${record.slug}/c${banner.classId}`,
-        ...mark,
-        classId: banner.classId,
-        alt: `Class ${banner.classId} on ${record.name}, Wisconsin: ${banner.headline}. Verified ${mark.date}.`,
-      });
-    }
-  }
-
-  for (const hub of PARK_HUBS) {
     list.push(pageCard(
-      `wi/park/${hub.slug}`,
-      `${hub.title} segments`,
-      `ebike.chatman.solutions/wi/park/${hub.slug}`,
-      `${hub.title} lists each DNR bicycle-trail row on its own page.`,
+      `${state.code}/state-law`,
+      `Statute and ${state.agency_label} rules`,
+      `ebike.chatman.solutions/${state.code}/state-law`,
+      `${state.name} e-bike statute and ${state.agency_label} rules | US eBike Database`,
+      `${state.name} e-bike rules`,
     ));
   }
 

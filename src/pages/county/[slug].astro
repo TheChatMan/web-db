@@ -1,17 +1,19 @@
 ---
-import { counties } from "../../lib/data.mjs";
+import { stateData } from "../../lib/data.mjs";
 import { countyHref } from "../../lib/paths.mjs";
 import { slugify } from "../../lib/rules.mjs";
+import { defaultState } from "../../lib/states.mjs";
 
 export function getStaticPaths() {
-  return counties.map((county) => ({
-    params: { slug: slugify(county.county_name) },
-    props: { county },
+  const state = defaultState();
+  return stateData(state.code).counties.map((county) => ({
+    params: { slug: slugify(county.county_name, state.jurisdiction_unit) },
+    props: { county, state },
   }));
 }
 
-const { county } = Astro.props;
-const target = countyHref(slugify(county.county_name));
+const { county, state } = Astro.props;
+const target = countyHref(slugify(county.county_name, state.jurisdiction_unit), undefined, state.code);
 const canonical = new URL(target, Astro.site).href;
 ---
 

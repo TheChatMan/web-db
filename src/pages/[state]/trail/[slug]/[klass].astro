@@ -12,25 +12,28 @@ import { trailModel } from "../../../../lib/place.mjs";
 import { trailHref } from "../../../../lib/paths.mjs";
 import { crumbList, jsonLd, webPage } from "../../../../lib/schema.mjs";
 import { segmentLabel, trailRecords } from "../../../../lib/trails.mjs";
+import { liveStates } from "../../../../lib/states.mjs";
 
 export function getStaticPaths() {
   const paths = [];
-  for (const record of trailRecords()) {
-    for (const klass of ["c1", "c2", "c3"]) {
-      paths.push({ params: { slug: record.slug, klass }, props: { record, klass } });
+  for (const state of liveStates()) {
+    for (const record of trailRecords(state.code)) {
+      for (const klass of ["c1", "c2", "c3"]) {
+        paths.push({ params: { state: state.code, slug: record.slug, klass }, props: { record, klass, state } });
+      }
     }
   }
   return paths;
 }
 
-const { record, klass } = Astro.props;
+const { record, klass, state } = Astro.props;
 const classId = klass.slice(1);
 const view = trailModel(record);
 const banner = view.classes[Number(classId) - 1];
-const path = trailHref(record.slug, classId);
-const canonical = trailHref(record.slug);
+const path = trailHref(record.slug, classId, state.code);
+const canonical = trailHref(record.slug, undefined, state.code);
 const url = new URL(path, Astro.site).href;
-const label = segmentLabel(record.rule);
+const label = segmentLabel(record.rule, state.code);
 const title = `Class ${classId}: ${label} | US eBike Database`;
 const description = `Class ${classId} on ${label}: ${banner.headline}. ${banner.detail}`;
 ---
@@ -53,13 +56,14 @@ const description = `Class ${classId} on ${label}: ${banner.headline}. ${banner.
   active="counties"
   place="trail"
   scripts={["/scripts/picker.js", "/scripts/share-boot.js"]}
+  stateCode={state.code}
 >
   <div class="page">
     <div class="chead">
       <h1>Class {classId}: {label}</h1>
       <VerifiedStamp date={view.verified} label="Last verified" />
     </div>
-    <TrailNote ruleId={record.rule.rule_id} pageName={label} />
+    <TrailNote ruleId={record.rule.rule_id} pageName={label} stateCode={state.code} />
     <ClassPicker current={classId} base={canonical} how="/how-we-verify/#classes" />
     <AnswerBanner banner={banner} place={record.name} big />
     <ShareActions payload={{

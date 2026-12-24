@@ -1,31 +1,5 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { Resvg } from "@resvg/resvg-js";
-import { counties } from "../src/lib/data.mjs";
-import { countyHref, parkHref, trailHref } from "../src/lib/paths.mjs";
-import { shortName, slugify } from "../src/lib/rules.mjs";
-import { extraSearchRows, searchTermsForPage } from "../src/lib/trail-rules.mjs";
-import { PARK_HUBS, segmentLabel, trailRecords } from "../src/lib/trails.mjs";
-
-const countyRows = counties.map((county) => [
-  county.county_name,
-  countyHref(slugify(county.county_name)),
-  "c",
-  `${shortName(county.county_name)} ${county.county_seat}`.toLowerCase(),
-]);
-const trailRows = trailRecords().map((trail) => {
-  const label = segmentLabel(trail.rule);
-  const extra = searchTermsForPage(trail.rule.rule_id);
-  return [label, trailHref(trail.slug), "t", `${label} ${trail.name} ${extra}`.toLowerCase()];
-});
-const parkRows = PARK_HUBS.map((hub) => [hub.title, parkHref(hub.slug), "p", hub.title.toLowerCase()]);
-const rows = [
-  ...countyRows,
-  ...trailRows,
-  ...parkRows,
-  ...extraSearchRows([...countyRows, ...trailRows, ...parkRows].map((row) => row[0])),
-];
-await writeFile(new URL("../public/search.json", import.meta.url), JSON.stringify(rows));
-console.log(`Search index ${JSON.stringify(rows).length} bytes, ${rows.length} rows.`);
 
 await mkdir(new URL("../public/icons/", import.meta.url), { recursive: true });
 

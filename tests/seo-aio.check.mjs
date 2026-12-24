@@ -1,78 +1,99 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { counties } from "../src/lib/data.mjs";
+import { stateData } from "../src/lib/data.mjs";
 import { DISCLOSURE } from "../src/lib/copy.mjs";
-import { llmsFullTxt, llmsTxt } from "../src/lib/llms.mjs";
+import { llmsFullTxt, llmsStateTxt, llmsTxt } from "../src/lib/llms.mjs";
 import { countyModel, trailModel } from "../src/lib/place.mjs";
-import { wiRulesExport } from "../src/lib/rules-export.mjs";
+import { stateRulesExport } from "../src/lib/rules-export.mjs";
 import { isPendingStatus, slugify } from "../src/lib/rules.mjs";
 import { organization, rulesDataset, SOCIAL_URLS } from "../src/lib/schema.mjs";
 import { countyPageTitle, trailPageDescription } from "../src/lib/seo.mjs";
-import { PARK_HUBS, segmentLabel, trailRecords } from "../src/lib/trails.mjs";
+import { liveStates } from "../src/lib/states.mjs";
+import { parkHubs, segmentLabel, trailRecords } from "../src/lib/trails.mjs";
+
+const live = liveStates();
 
 test("FAQ answer lines do not use the word snapshot", () => {
-  for (const county of counties) {
-    const view = countyModel(county);
-    if (view.model.pending) continue;
-    for (const item of view.classes) {
-      assert.doesNotMatch(item.line, /snapshot/i, `${county.county_name} class ${item.classId}`);
+  for (const state of live) {
+    const { counties } = stateData(state.code);
+    for (const county of counties) {
+      const view = countyModel(county, state.code);
+      if (view.model.pending) continue;
+      for (const item of view.classes) {
+        assert.doesNotMatch(item.line, /snapshot/i, `${state.code} ${county.county_name} class ${item.classId}`);
+      }
     }
-  }
-  for (const record of trailRecords()) {
-    for (const item of trailModel(record).classes) {
-      assert.doesNotMatch(item.line, /snapshot/i, record.slug);
+    for (const record of trailRecords(state.code)) {
+      for (const item of trailModel(record).classes) {
+        assert.doesNotMatch(item.line, /snapshot/i, `${state.code} ${record.slug}`);
+      }
     }
   }
 });
 
 test("county titles stay at 60 characters or less", () => {
-  for (const county of counties) {
-    const title = countyPageTitle(county.county_name);
-    assert.ok(title.length <= 60, `${title} is ${title.length}`);
+  for (const state of live) {
+    for (const county of stateData(state.code).counties) {
+      const title = countyPageTitle(county.county_name);
+      assert.ok(title.length <= 60, `${title} is ${title.length}`);
+    }
   }
 });
 
 test("trail meta descriptions stay between 70 and 160 characters", () => {
-  for (const record of trailRecords()) {
-    const view = trailModel(record);
-    const description = trailPageDescription(segmentLabel(record.rule), record.name, view.classes[0]);
-    assert.ok(description.length >= 70, `${record.slug} description is ${description.length}`);
-    assert.ok(description.length <= 160, `${record.slug} description is ${description.length}: ${description}`);
+  for (const state of live) {
+    for (const record of trailRecords(state.code)) {
+      const view = trailModel(record);
+      const description = trailPageDescription(segmentLabel(record.rule, state.code), record.name, view.classes[0]);
+      assert.ok(description.length >= 70, `${record.slug} description is ${description.length}`);
+      assert.ok(description.length <= 160, `${record.slug} description is ${description.length}: ${description}`);
+    }
   }
 });
 
-test("llms.txt files list verified counties, trails, and verify links", () => {
-  const short = llmsTxt();
+test("llms.txt files list live states, verified counties, trails, and verify links", () => {
+  const national = llmsTxt();
   const full = llmsFullTxt();
-  for (const text of [short, full]) {
-    assert.match(text, /How we verify/);
-    assert.match(text, /\/how-we-verify\//);
-    assert.match(text, /\/sources\//);
-    assert.match(text, /City, village and town ordinances are not covered/);
-    for (const county of counties) {
-      const href = `/wi/${slugify(county.county_name)}/`;
-      if (isPendingStatus(county.research_status)) {
-        assert.match(text, new RegExp(county.county_name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
-      } else {
-        assert.match(text, new RegExp(href.replace(/\//g, "\\/")));
+  assert.match(national, /How we verify/);
+  assert.match(national, /\/how-we-verify\//);
+  assert.match(national, /\/sources\//);
+  assert.match(national, /City, village and town ordinances are not covered/);
+  for (const state of live) {
+    assert.match(national, new RegExp(`/${state.code}/`));
+    assert.match(national, new RegExp(`/data/${state.code}-rules\\.json`));
+    assert.match(national, new RegExp(`/llms-${state.code}\\.txt`));
+    const text = llmsStateTxt(state.code);
+    const { counties } = stateData(state.code);
+    for (const blob of [text, full]) {
+      assert.match(blob, /How we verify/);
+      for (const county of counties) {
+        const href = `/${state.code}/${slugify(county.county_name, state.jurisdiction_unit)}/`;
+        if (isPendingStatus(county.research_status)) {
+          assert.match(blob, new RegExp(county.county_name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+        } else {
+          assert.match(blob, new RegExp(href.replace(/\//g, "\\/")));
+        }
+      }
+      for (const record of trailRecords(state.code)) {
+        assert.match(blob, new RegExp(`/${state.code}/trail/${record.slug}/`));
       }
     }
-    for (const record of trailRecords()) {
-      assert.match(text, new RegExp(`/wi/trail/${record.slug}/`));
-    }
+    assert.doesNotMatch(text, /[\u2013\u2014]/);
   }
-  assert.doesNotMatch(short, /[\u2013\u2014]/);
+  assert.doesNotMatch(national, /[\u2013\u2014]/);
   assert.doesNotMatch(full, /[\u2013\u2014]/);
 });
 
 test("rules export includes counties, trails, parks, and displayable rules", () => {
-  const data = wiRulesExport();
-  assert.equal(data.counties.length, 72);
-  assert.equal(data.trails.length, trailRecords().length);
-  assert.equal(data.parks.length, PARK_HUBS.length);
-  assert.ok(data.rules.length > 0);
-  assert.equal(data.url, "https://ebike.chatman.solutions/data/wi-rules.json");
-  JSON.parse(JSON.stringify(data));
+  for (const state of live) {
+    const data = stateRulesExport(state.code);
+    assert.equal(data.counties.length, stateData(state.code).counties.length);
+    assert.equal(data.trails.length, trailRecords(state.code).length);
+    assert.equal(data.parks.length, parkHubs(state.code).length);
+    assert.ok(data.rules.length > 0);
+    assert.equal(data.url, `https://ebike.chatman.solutions/data/${state.code}-rules.json`);
+    JSON.parse(JSON.stringify(data));
+  }
 });
 
 test("Organization and Dataset JSON-LD use the verified social URLs and rules export", () => {
@@ -84,6 +105,7 @@ test("Organization and Dataset JSON-LD use the verified social URLs and rules ex
     url: "https://ebike.chatman.solutions/wi/",
     name: "Wisconsin e-bike county rules",
     description: "Map of Wisconsin e-bike rules.",
+    exportPath: "/data/wi-rules.json",
   });
   assert.equal(dataset.distribution.contentUrl, "https://ebike.chatman.solutions/data/wi-rules.json");
   assert.equal(DISCLOSURE.startsWith("Disclosure:"), true);

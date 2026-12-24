@@ -231,7 +231,8 @@ async function shoot() {
     });
     const shots = [
       ["home", "/"],
-      ["milwaukee", "/wi/milwaukee/"],
+      ["wi", "/wi/"],
+      ["waukesha", "/wi/waukesha/"],
     ];
     for (const [name, route] of shots) {
       for (const width of [390, 1280]) {

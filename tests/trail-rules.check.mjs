@@ -44,7 +44,7 @@ test("Emma Carlin and John Muir resolve to the Southern Unit page", () => {
 });
 
 test("reader lines use the table Yes or No and keep the raw row in the file", () => {
-  const raw = readFileSync(new URL("../data/trail-rules.json", import.meta.url), "utf8");
+  const raw = readFileSync(new URL("../data/states/wi/trail-rules.json", import.meta.url), "utf8");
   assert.match(raw, /Kettle Moraine State Forest - Lapham Peak \| 5 \| -- \| No \|/);
   assert.match(raw, /Glacial Drumlin State Trail \| 52 \| \$ \| \.\.\. \| Yes \|/);
   const byId = Object.fromEntries(trailRules.map((row) => [row.trail_id, row]));

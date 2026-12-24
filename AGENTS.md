@@ -1,17 +1,17 @@
 # US eBike Database
 
-Static Astro site for Wisconsin e-bike rules. Read this before editing.
+Static Astro site for US e-bike rules. Wisconsin is the live state. Read this before editing.
 
 ## Site map
 
-- `data/`: snapshot the site builds from. `scripts/validate-data.mjs` checks row counts and the sha256 of the canonical JSON. Do not edit the snapshot by hand. See `data/README.md`.
-  - `counties.json`, `rules.json`, `sources.json`, `changelog.json`: hashed snapshot.
-  - `trail-rules.json`: trail overrides. Not part of the snapshot hash. County pages, trail pages, and search read it. A new row does not need a code change. Fields include `trail_id`, `name`, `aliases`, `manager`, `counties`, `source_type`, `relation_to_county`, `rule_summary`, `quote` or `quotes`, `source_url`, `checked`, `status`, `site_page`. Optional `county_quote` only when an official page names the county.
-  - `county-paths.json`, `wi-counties.geojson`, `wi-counties-s.json`: county map. Regenerate paths with `npm run map` only when replacing the geojson.
+- `data/`: state registry and per-state snapshots. `scripts/validate-data.mjs` checks each live state's row counts and sha256 independently. Do not edit a snapshot by hand. See `data/README.md`.
+  - `states.json`: live and planned states. A live row has `code`, `name`, `status`, `jurisdiction_unit`, `state_agency_name`, `last_verified`, and `map`.
+  - `states/<code>/`: `counties.json`, `rules.json`, `sources.json`, `changelog.json` hashed snapshot; `snapshot.json` hash manifest; `trail-rules.json` trail overrides; map files named in the registry.
+  - `trail-rules.json` fields include `trail_id`, `name`, `aliases`, `manager`, `counties`, `source_type`, `relation_to_county`, `rule_summary`, `quote` or `quotes`, `source_url`, `checked`, `status`, `site_page`. Optional `county_quote` only when an official page names the county.
   - `contributors.json`: moderated handles. Not hashed.
-- `src/pages/`: routes. Home `index.astro` (`/`). Wisconsin map `wi/index.astro` (`/wi/`). County `wi/[county]/index.astro` (`/wi/milwaukee/`) and class `wi/[county]/[klass].astro` (`/wi/milwaukee/c2/`). State and DNR `wi/state-law.astro`. Trails `wi/trail/[slug]/`. Parks `wi/park/[slug]/`. `county/[slug].astro` and `state.astro` are refresh redirects. Also about, changelog, contact, contributors, how-we-verify, sources, report-error, support, pro, progress, offline, thanks, 404, `sitemap.xml.js`, `og/[...slug].png.ts`.
-- `src/components/`: page UI. County answer `CountyView.astro`, rules `RuleCard.astro`, trail boxes `TrailOverrides.astro`, map `CountyMap.astro`.
-- `src/lib/`: loaders and page models. Trail copy `trail-rules.mjs`. Paths and the live origin `paths.mjs`.
+- `src/pages/`: routes. Home `index.astro` (`/`). Live state map `[state]/index.astro` (`/wi/`). County `[state]/[county]/index.astro` (`/wi/milwaukee/`) and class `[state]/[county]/[klass].astro` (`/wi/milwaukee/c2/`). State law `[state]/state-law.astro`. Trails `[state]/trail/[slug]/`. Parks `[state]/park/[slug]/`. `county/[slug].astro` and `state.astro` are refresh redirects. Also about, changelog, contact, contributors, how-we-verify, sources, report-error, support, pro, progress, offline, thanks, 404, `sitemap.xml.js`, `sitemap-core.xml.js`, `sitemap-[state].xml.js`, `llms.txt.js`, `llms-[state].txt.js`, `data/[state]-rules.json.js`, `search/[state].json.js`, `og/[...slug].png.ts`.
+- `src/components/`: page UI. County answer `CountyView.astro`, print sheet `CountySheet.astro`, rules `RuleCard.astro`, trail boxes `TrailOverrides.astro`, map `CountyMap.astro`.
+- `src/lib/`: loaders and page models. State registry `states.mjs`. Trail copy `trail-rules.mjs`. Paths and the live origin `paths.mjs`.
 - `src/layouts/Base.astro`: document shell, nav, content security policy.
 - `src/styles/`: `global.css`, `base.css`, `site.css`, `theme.css`, `tokens.css`. Breakpoints sit at 720, 900, and 1200.
 - `public/`: `CNAME`, icons, fonts, `manifest.webmanifest`, client scripts in `public/scripts/`.

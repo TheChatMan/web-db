@@ -30,7 +30,7 @@ export function organization() {
   };
 }
 
-export function rulesDataset({ url, name, description, dateModified, temporalCoverage }) {
+export function rulesDataset({ url, name, description, dateModified, temporalCoverage, exportPath }) {
   const data = {
     "@type": "Dataset",
     name,
@@ -47,7 +47,7 @@ export function rulesDataset({ url, name, description, dateModified, temporalCov
     distribution: {
       "@type": "DataDownload",
       encodingFormat: "application/json",
-      contentUrl: absUrl("/data/wi-rules.json"),
+      contentUrl: absUrl(exportPath || "/data/wi-rules.json"),
     },
   };
   if (dateModified) data.dateModified = dateModified;
@@ -79,13 +79,13 @@ export function webPage({ url, name, description, dateModified }) {
   return page;
 }
 
-export function countyPlace(name) {
+export function countyPlace(name, stateName = "Wisconsin") {
   return {
     "@type": "AdministrativeArea",
     name,
     containedInPlace: {
       "@type": "State",
-      name: "Wisconsin",
+      name: stateName,
     },
   };
 }

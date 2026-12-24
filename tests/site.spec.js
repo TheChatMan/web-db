@@ -7,7 +7,7 @@ import { DISCLAIMER as disclaimer } from "../src/lib/copy.mjs";
 import { rules as ruleRows } from "../src/lib/data.mjs";
 import { pageModel, slugify } from "../src/lib/rules.mjs";
 
-const counties = JSON.parse(readFileSync(new URL("../data/counties.json", import.meta.url), "utf8"));
+const counties = JSON.parse(readFileSync(new URL("../data/states/wi/counties.json", import.meta.url), "utf8"));
 const pending = ["Barron", "Iron", "Menominee", "Sawyer", "Trempealeau"];
 
 async function expectClean(page) {
@@ -127,9 +127,14 @@ test("pending counties show pending verification and no county answer", async ({
     await expect(page.getByRole("heading", { level: 2, name: "County", exact: true })).toHaveCount(0);
   }
   const sitemap = await page.request.get("/sitemap.xml");
-  const body = await sitemap.text();
+  const index = await sitemap.text();
+  expect(index).toContain("/sitemap-core.xml");
+  expect(index).toContain("/sitemap-wi.xml");
+  const stateMap = await page.request.get("/sitemap-wi.xml");
+  const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
   expect(body).toContain("/wi/waukesha/");
+  expect(body).toContain("<lastmod>");
 });
 
 test("state law page carries the disclaimer and trail list", async ({ page }) => {
@@ -625,12 +630,14 @@ test("screenshots at phone and desktop sizes", async ({ page }) => {
     }
   }
   await page.setViewportSize({ width: 1280, height: 800 });
-  const image = await page.request.get("/og/wi/waukesha.png");
+  const image = await page.request.get("/og/wi.png");
   expect(image.status()).toBe(200);
   const bytes = await image.body();
   writeFileSync("test-results/screenshots/og-waukesha.png", bytes);
-  await page.goto("/og/wi/waukesha.png");
+  await page.goto("/og/wi.png");
   await page.screenshot({ path: "test-results/screenshots/og-waukesha-1280x800.png" });
+  await page.goto("/wi/waukesha/");
+  await expect(page.locator('meta[property="og:image"]')).toHaveAttribute("content", /\/og\/wi\.png$/);
 });
 
 function boxesOverlap(a, b) {
@@ -772,7 +779,7 @@ test("footer social links, contact form, and wide map columns", async ({ page })
   const markReduced = await page.locator(".contact-mark").evaluate((el) => getComputedStyle(el).animationName);
   expect(markReduced).toBe("none");
 
-  const sitemap = await page.request.get("/sitemap.xml");
+  const sitemap = await page.request.get("/sitemap-core.xml");
   expect(await sitemap.text()).toContain("/contact/");
   expect((await page.request.get("/og/contact.png")).status()).toBe(200);
 

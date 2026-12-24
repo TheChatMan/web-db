@@ -3,27 +3,30 @@ import Base from "../../../layouts/Base.astro";
 import { DISCLAIMER } from "../../../lib/copy.mjs";
 import { formatDate } from "../../../lib/format.mjs";
 import { trailModel } from "../../../lib/place.mjs";
-import { parkHref, trailHref } from "../../../lib/paths.mjs";
+import { parkHref, stateLawHref, trailHref } from "../../../lib/paths.mjs";
 import { crumbList, faq, jsonLd, webPage } from "../../../lib/schema.mjs";
-import { PARK_HUBS, hubRecords, segmentLabel } from "../../../lib/trails.mjs";
+import { hubRecords, parkHubs, segmentLabel } from "../../../lib/trails.mjs";
+import { liveStates } from "../../../lib/states.mjs";
 
 export function getStaticPaths() {
-  return PARK_HUBS.map((hub) => ({
-    params: { slug: hub.slug },
-    props: { hub },
-  }));
+  return liveStates().flatMap((state) =>
+    parkHubs(state.code).map((hub) => ({
+      params: { state: state.code, slug: hub.slug },
+      props: { hub, state },
+    })),
+  );
 }
 
-const { hub } = Astro.props;
-const segments = hubRecords(hub).map((record) => ({
+const { hub, state } = Astro.props;
+const segments = hubRecords(hub, state.code).map((record) => ({
   record,
-  label: segmentLabel(record.rule),
+  label: segmentLabel(record.rule, state.code),
   view: trailModel(record),
 }));
-const path = parkHref(hub.slug);
+const path = parkHref(hub.slug, state.code);
 const url = new URL(path, Astro.site).href;
 const title = `${hub.title} e-bike trail segments | US eBike Database`;
-const description = `${hub.title} has more than one DNR bicycle-trail row. Each segment below keeps its own answer.`;
+const description = `${hub.title} has more than one ${state.agency_label} bicycle-trail row. Each segment below keeps its own answer.`;
 ---
 
 <Base
@@ -34,7 +37,7 @@ const description = `${hub.title} has more than one DNR bicycle-trail row. Each 
   jsonLd={jsonLd([
     crumbList([
       { name: "Home", url: new URL("/", Astro.site).href },
-      { name: "State trails", url: new URL("/wi/state-law/#trails", Astro.site).href },
+      { name: "State trails", url: new URL(`${stateLawHref(state.code)}#trails`, Astro.site).href },
       { name: hub.title, url },
     ]),
     webPage({ url, name: title, description }),
@@ -44,15 +47,16 @@ const description = `${hub.title} has more than one DNR bicycle-trail row. Each 
     }))),
   ])}
   active="counties"
+  stateCode={state.code}
 >
   <div class="page">
-    <p class="crumbs"><a href="/">Home</a> / <a href="/wi/state-law/#trails">State trails</a> / {hub.title}</p>
+    <p class="crumbs"><a href="/">Home</a> / <a href={`${stateLawHref(state.code)}#trails`}>State trails</a> / {hub.title}</p>
     <h1>{hub.title} trail segments</h1>
-    <p>The DNR bicycle-trail table lists more than one row for this property. Open a segment for its citation. The headlines below are the same ones on those pages.</p>
+    <p>The {state.agency_label} bicycle-trail table lists more than one row for this property. Open a segment for its citation. The headlines below are the same ones on those pages.</p>
     <ul class="trail-jump">
       {segments.map(({ record, label, view }) => (
         <li>
-          <a href={trailHref(record.slug)}>{label}</a>
+          <a href={trailHref(record.slug, undefined, state.code)}>{label}</a>
           <span>
             {view.classes.map((banner) => `Class ${banner.classId}: ${banner.headline}`).join(". ")}.
             Last verified {formatDate(view.verified)}.

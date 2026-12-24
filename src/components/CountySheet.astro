@@ -1,25 +1,28 @@
 ---
-import { sources } from "../lib/data.mjs";
+import { stateData } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { mapFills } from "../lib/place.mjs";
 import { countyHref, SITE } from "../lib/paths.mjs";
 import { qrMarkup } from "../lib/qr.mjs";
+import { defaultState } from "../lib/states.mjs";
 import { countyMatrix, sheetSources } from "./county-matrix.mjs";
 import "../styles/print.css";
 
 const { view } = Astro.props;
 const { county, model, slug, verified } = view;
-const rows = countyMatrix(model);
+const state = view.state || defaultState();
+const sources = stateData(state.code).sources;
+const rows = countyMatrix(model, state);
 const list = sheetSources(model, sources);
-const pageUrl = new URL(countyHref(slug), Astro.site || SITE).href;
+const pageUrl = new URL(countyHref(slug, undefined, state.code), Astro.site || SITE).href;
 const qr = await qrMarkup(pageUrl);
 const checked = !model.pending && verified
-  ? `County last verified ${formatDate(verified)}`
+  ? `${state.jurisdiction_unit} last verified ${formatDate(verified)}`
   : "Pending verification";
 const shape = outline(slug);
 
 function outline(countySlug) {
-  const row = mapFills().find((item) => item.slug === countySlug);
+  const row = mapFills(state.code).find((item) => item.slug === countySlug);
   if (!row || !row.d) return null;
   const nums = [...String(row.d).matchAll(/(-?\d+\.?\d*),(-?\d+\.?\d*)/g)].map((match) => [
     Number(match[1]),

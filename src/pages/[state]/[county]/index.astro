@@ -1,49 +1,52 @@
 ---
 import Base from "../../../layouts/Base.astro";
 import CountyView from "../../../components/CountyView.astro";
-import { counties } from "../../../lib/data.mjs";
+import { stateData } from "../../../lib/data.mjs";
 import { formatDate } from "../../../lib/format.mjs";
 import { countyModel } from "../../../lib/place.mjs";
-import { countyHref } from "../../../lib/paths.mjs";
+import { countyHref, stateHref } from "../../../lib/paths.mjs";
 import { slugify } from "../../../lib/rules.mjs";
 import { countyPlace, crumbList, faq, jsonLd, webPage } from "../../../lib/schema.mjs";
 import { countyPageTitle } from "../../../lib/seo.mjs";
+import { liveStates } from "../../../lib/states.mjs";
 
 export function getStaticPaths() {
-  return counties.map((county) => ({
-    params: { county: slugify(county.county_name) },
-    props: { county },
-  }));
+  return liveStates().flatMap((state) =>
+    stateData(state.code).counties.map((county) => ({
+      params: { state: state.code, county: slugify(county.county_name, state.jurisdiction_unit) },
+      props: { county, state },
+    })),
+  );
 }
 
-const { county } = Astro.props;
-const view = countyModel(county);
-const path = countyHref(view.slug);
+const { county, state } = Astro.props;
+const view = countyModel(county, state.code);
+const path = countyHref(view.slug, undefined, state.code);
 const url = new URL(path, Astro.site).href;
 const title = countyPageTitle(county.county_name);
 const description = view.model.pending
-  ? `${county.county_name} e-bike rules are pending verification. State and DNR rules that apply across Wisconsin are listed.`
+  ? `${county.county_name} e-bike rules are pending verification. State and ${state.agency_label} rules that apply across ${state.name} are listed.`
   : `${county.county_name} e-bike rules for Class 1, 2, and 3, with citations, sources, and verified dates.`;
 const graph = [
   crumbList([
     { name: "Home", url: new URL("/", Astro.site).href },
-    { name: "Wisconsin", url: new URL("/wi/", Astro.site).href },
+    { name: state.name, url: new URL(stateHref(state.code), Astro.site).href },
     { name: county.county_name, url },
   ]),
   {
     ...webPage({ url, name: title, description, dateModified: view.verified || undefined }),
-    about: countyPlace(county.county_name),
+    about: countyPlace(county.county_name, state.name),
   },
 ];
 if (!view.model.pending) {
   graph.push(faq(view.classes.map((item) => ({
-    question: `Can I ride a Class ${item.classId} e-bike in ${county.county_name}, Wisconsin?`,
+    question: `Can I ride a Class ${item.classId} e-bike in ${county.county_name}, ${state.name}?`,
     answer: item.line,
   }))));
 }
 const ogAlt = view.model.pending
-  ? `Pending verification for e-bike rules in ${county.county_name}, Wisconsin.`
-  : `E-bike rules in ${county.county_name}, Wisconsin. ${view.overall.label}. Verified ${formatDate(view.verified)}.`;
+  ? `Pending verification for e-bike rules in ${county.county_name}, ${state.name}.`
+  : `E-bike rules in ${county.county_name}, ${state.name}. ${view.overall.label}. Verified ${formatDate(view.verified)}.`;
 ---
 
 <Base
@@ -56,6 +59,7 @@ const ogAlt = view.model.pending
   active="counties"
   place="county"
   scripts={["/scripts/picker.js", "/scripts/share-boot.js"]}
+  stateCode={state.code}
 >
   <CountyView view={view} />
 </Base>

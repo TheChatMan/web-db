@@ -4,20 +4,29 @@ import { SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "../components/ClassPicker.astro";
 import StateTiles from "../components/StateTiles.astro";
 import Icon from "../components/Icon.astro";
-import { counties } from "../lib/data.mjs";
+import { stateData } from "../lib/data.mjs";
 import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
-import { countyHref } from "../lib/paths.mjs";
+import { countyHref, stateHref, stateLawHref } from "../lib/paths.mjs";
 import { slugify } from "../lib/rules.mjs";
 import { crumbList, jsonLd, ORG_ID, webPage } from "../lib/schema.mjs";
+import { defaultState, liveStates } from "../lib/states.mjs";
 
-const totals = verifiedTotals();
+const live = liveStates();
+const primary = defaultState();
+const totals = verifiedTotals(primary.code);
+const counties = stateData(primary.code).counties;
 const countyRows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const title = "Can I ride here? Wisconsin e-bike rules | US eBike Database";
-const description = "Look up Class 1, 2, and 3 e-bike rules for every Wisconsin county, with the citation, the source, and the date each rule was last checked.";
+const showCountyDump = live.length < 2;
+const title = live.length === 1
+  ? `Can I ride here? ${primary.name} e-bike rules | US eBike Database`
+  : "Can I ride here? US e-bike rules | US eBike Database";
+const description = live.length === 1
+  ? `Look up Class 1, 2, and 3 e-bike rules for every ${primary.name} county, with the citation, the source, and the date each rule was last checked.`
+  : "Look up Class 1, 2, and 3 e-bike rules by state, with the citation, the source, and the date each rule was last checked.";
 const url = new URL("/", Astro.site).href;
 const graph = [
   crumbList([{ name: "Home", url }]),
-  webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+  webPage({ url, name: title, description, dateModified: snapshotDate(primary.code) || undefined }),
   {
     "@type": "WebSite",
     name: "US eBike Database",
@@ -28,13 +37,13 @@ const graph = [
 ];
 ---
 
-<Base title={title} description={description} canonicalPath="/" jsonLd={jsonLd(graph)} active="home" scripts={["/scripts/search.js", "/scripts/picker.js"]}>
+<Base title={title} description={description} canonicalPath="/" jsonLd={jsonLd(graph)} active="home" scripts={["/scripts/search.js", "/scripts/picker.js"]} stateCode={primary.code}>
   <section class="hero">
     <div class="hero-in">
-      <p class="eyebrow">Wisconsin first. 49 to go.</p>
+      <p class="eyebrow">{live.length === 1 ? `${primary.name} first. ${50 - live.length} to go.` : "Pick a live state."}</p>
       <h1>Can I ride<br />here?</h1>
       <p class="sub">US eBike Database. Pick your class. Search any trail or county. Get a plain answer with the source underneath.</p>
-      <form class="search" action="/wi/" method="get">
+      <form class="search" action={stateHref(primary.code)} method="get">
         <label class="vh" for="county-search">Search a trail or county</label>
         <div class="sbox">
           <Icon name="search" />
@@ -56,23 +65,35 @@ const graph = [
         <div><b>{totals.verified}</b><span>verified</span></div>
         <div><b>{totals.pending}</b><span>pending</span></div>
       </div>
-      <p class="cap"><a href="/wi/">Open the Wisconsin map</a></p>
+      {live.length === 1 && <p class="cap"><a href={stateHref(primary.code)}>Open the {primary.name} map</a></p>}
     </div>
   </section>
   <section class="below">
     <h2>State law is the baseline</h2>
-    <p>Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} Wisconsin counties are verified.</p>
-    <p><a class="btn" href="/wi/">See the map</a> <a class="btn ghost" href="/wi/state-law/">State and DNR rules</a></p>
+    <p>Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} {primary.name} counties are verified.</p>
+    <p><a class="btn" href={stateHref(primary.code)}>See the map</a> <a class="btn ghost" href={stateLawHref(primary.code)}>State and {primary.agency_label} rules</a></p>
   </section>
-  <section class="home-counties" aria-labelledby="home-counties-heading">
-    <h2 id="home-counties-heading">Wisconsin counties</h2>
+  <section class="live-states" aria-labelledby="live-states-heading">
+    <h2 id="live-states-heading">Live states</h2>
     <ul>
-      {countyRows.map((county) => (
+      {live.map((state) => (
         <li>
-          <a href={countyHref(slugify(county.county_name))}>{county.county_name}</a>
+          <a href={stateHref(state.code)}>{state.name}</a>
         </li>
       ))}
     </ul>
   </section>
+  {showCountyDump && (
+    <section class="home-counties" aria-labelledby="home-counties-heading">
+      <h2 id="home-counties-heading">{primary.name} counties</h2>
+      <ul>
+        {countyRows.map((county) => (
+          <li>
+            <a href={countyHref(slugify(county.county_name, primary.jurisdiction_unit), undefined, primary.code)}>{county.county_name}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
   <noscript><p>JavaScript is off. The map lists every county.</p></noscript>
 </Base>
