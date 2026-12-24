@@ -18,9 +18,12 @@ function inBucket(rule, bucket) {
   return found.other;
 }
 
-function roadPlace(rules) {
+function roadPlace(rules, unit = "County") {
   const levels = new Set(rules.map((rule) => rule.jurisdiction_level));
-  if (levels.size === 1 && levels.has("County")) return "county roads";
+  const local = new Set(["County", "Borough", "Parish"]);
+  if (levels.size === 1 && [...levels].every((level) => local.has(level))) {
+    return `${String(unit || "County").toLowerCase()} roads`;
+  }
   if (levels.size === 1 && levels.has("Municipality")) return "city streets";
   return "roads and streets";
 }
@@ -192,9 +195,10 @@ export function describeClass(classId, localRules, contextRules = [], options = 
   const decisive = applicable.filter((rule) => isDecisive(verdictForClass(rule, wanted)));
   const kinds = new Set(decisive.map((rule) => verdictForClass(rule, wanted)));
   const hasAllowance = decisive.some((rule) => isRidingAllowance(rule, wanted));
+  const unit = String(options.unit || "County").toLowerCase();
   if (!decisive.length) {
     return {
-      line: `${label}: no clear county yes or no was found. Read the rules below.`,
+      line: `${label}: no clear ${unit} yes or no was found. Read the rules below.`,
       kinds,
       split: false,
       hasAllowance: false,
@@ -221,13 +225,13 @@ export function describeClass(classId, localRules, contextRules = [], options = 
 
   const roadRules = decisive.filter((rule) => inBucket(rule, "road"));
   const bits = [
-    bucketText("road", roadPlace(roadRules)),
+    bucketText("road", roadPlace(roadRules, options.unit)),
     bucketText("trail", "trails and parks"),
     bucketText("other", "other local places"),
   ].filter(Boolean);
   const hasRoad = decisive.some((rule) => inBucket(rule, "road"));
   const hasTrail = decisive.some((rule) => inBucket(rule, "trail"));
-  if (!hasRoad && hasTrail && !options.trailPage) bits.push("no separate county road rule was found");
+  if (!hasRoad && hasTrail && !options.trailPage) bits.push(`no separate ${unit} road rule was found`);
   return { line: `${label}: ${bits.join("; ")}.`, kinds, split, hasAllowance };
 }
 

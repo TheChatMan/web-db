@@ -31,17 +31,17 @@ export function cards() {
       kicker: live.length === 1 ? `${primary.name} first` : "US eBike Database",
       headline: "Can I ride here?",
       sub: live.length === 1
-        ? `${totals.verified} of ${totals.total} counties verified`
+        ? `${totals.verified} of ${totals.total} ${unitPlural(primary.jurisdiction_unit, true)} verified`
         : `${live.length} live states`,
       status: "ok",
       band: live.length === 1
-        ? `${totals.verified} of ${totals.total} counties verified`
+        ? `${totals.verified} of ${totals.total} ${unitPlural(primary.jurisdiction_unit, true)} verified`
         : `${live.length} live states`,
       path: "ebike.chatman.solutions",
       dateLabel: "Checked",
       date: checked,
       alt: live.length === 1
-        ? `US eBike Database. Can I ride here? ${totals.verified} of ${totals.total} ${primary.name} counties verified.`
+        ? `US eBike Database. Can I ride here? ${totals.verified} of ${totals.total} ${primary.name} ${unitPlural(primary.jurisdiction_unit, true)} verified.`
         : "US eBike Database. Can I ride here?",
     },
     {
@@ -49,14 +49,14 @@ export function cards() {
       kind: "progress",
       kicker: "Progress",
       headline: live.length === 1 ? `${primary.name} first. ${50 - live.length} to go.` : "Progress",
-      sub: `${totals.verified} of ${totals.total} counties verified`,
+      sub: `${totals.verified} of ${totals.total} ${unitPlural(primary.jurisdiction_unit, true)} verified`,
       status: "ok",
       band: "Help us finish the map",
       path: "ebike.chatman.solutions/progress",
       dateLabel: "Checked",
       date: checked,
       alt: live.length === 1
-        ? `${primary.name} first. ${50 - live.length} states to go. ${totals.verified} of ${totals.total} ${primary.name} counties verified.`
+        ? `${primary.name} first. ${50 - live.length} states to go. ${totals.verified} of ${totals.total} ${primary.name} ${unitPlural(primary.jurisdiction_unit, true)} verified.`
         : "US eBike Database progress.",
     },
     pageCard("how-we-verify", "How we verify", "ebike.chatman.solutions/how-we-verify", "How US eBike Database verifies e-bike rules"),

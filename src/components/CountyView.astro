@@ -7,7 +7,7 @@ import RuleCard from "./RuleCard.astro";
 import ShareActions from "./ShareActions.astro";
 import TrailOverrides from "./TrailOverrides.astro";
 import VerifiedStamp from "./VerifiedStamp.astro";
-import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
+import { CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { mapClasses } from "../lib/classes.mjs";
 import { httpUrl, ordinanceHref, slugify } from "../lib/rules.mjs";
@@ -179,7 +179,7 @@ const mapHome = stateHref(state.code);
   <summary>How to tell your class</summary>
   <p>Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.</p>
   <p>{CLASS_2_STATUTE}</p>
-  <p class="muted">{CLASS_2_LOCAL_NOTE}</p>
+  <p class="muted">Some local ordinances may restrict throttles. Check your {unit.toLowerCase()} page.</p>
   <p>Class 3: the motor assists only while you pedal, and it stops assisting at 28 mph.</p>
   {state.class_statute_url && (
     <p><a href={state.class_statute_url}>{state.class_statute_label}</a></p>

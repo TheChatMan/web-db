@@ -11,12 +11,13 @@ export function latestDate(rules) {
 export function classBanner(classId, localRules, pending, contextRules = [], options = {}) {
   const id = String(classId);
   if (pending) {
-    const line = "Pending verification. This county is still being checked. No county answer is shown.";
+    const unit = String(options.unit || "County").toLowerCase();
+    const line = `Pending verification. This ${unit} is still being checked. No ${unit} answer is shown.`;
     return {
       classId: id,
       key: "pend",
       headline: "Pending verification",
-      detail: "This county is still being checked. No county answer is shown.",
+      detail: `This ${unit} is still being checked. No ${unit} answer is shown.`,
       line,
       answer: false,
     };

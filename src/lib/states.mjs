@@ -51,7 +51,34 @@ export function liveStateCodes() {
   return liveStates().map((state) => state.code);
 }
 
+export const JURISDICTION_UNITS = ["County", "Borough", "Parish"];
+
+const UNIT_PLURALS = {
+  County: "Counties",
+  Borough: "Boroughs",
+  Parish: "Parishes",
+};
+
+export function isJurisdictionUnit(unit) {
+  return JURISDICTION_UNITS.includes(unit);
+}
+
 export function unitPlural(unit, lower = false) {
-  const plural = unit === "County" ? "Counties" : `${unit}s`;
+  const plural = UNIT_PLURALS[unit] || `${unit}s`;
   return lower ? plural.toLowerCase() : plural;
+}
+
+export function sharedLiveUnit() {
+  const units = [...new Set(liveStates().map((state) => state.jurisdiction_unit))];
+  return units.length === 1 && isJurisdictionUnit(units[0]) ? units[0] : "";
+}
+
+export function liveUnitLabel(plural = false, lower = false) {
+  const unit = sharedLiveUnit();
+  if (!unit) {
+    const word = plural ? "Places" : "Place";
+    return lower ? word.toLowerCase() : word;
+  }
+  const word = plural ? unitPlural(unit) : unit;
+  return lower ? word.toLowerCase() : word;
 }

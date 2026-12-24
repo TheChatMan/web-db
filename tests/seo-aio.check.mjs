@@ -5,14 +5,34 @@ import { DISCLOSURE } from "../src/lib/copy.mjs";
 import { llmsFullTxt, llmsStateTxt, llmsTxt } from "../src/lib/llms.mjs";
 import { countyModel, trailModel } from "../src/lib/place.mjs";
 import { stateRulesExport } from "../src/lib/rules-export.mjs";
-import { isPendingStatus, slugify } from "../src/lib/rules.mjs";
+import { isPendingStatus } from "../src/lib/rules.mjs";
 import { organization, rulesDataset, SOCIAL_URLS } from "../src/lib/schema.mjs";
 import { countyPageTitle, trailPageDescription } from "../src/lib/seo.mjs";
 import { nearMePayload } from "../src/lib/near-me.mjs";
-import { liveStates } from "../src/lib/states.mjs";
+import { isJurisdictionUnit, liveStates, unitPlural } from "../src/lib/states.mjs";
+import { shortName, slugify } from "../src/lib/rules.mjs";
 import { parkHubs, segmentLabel, trailRecords } from "../src/lib/trails.mjs";
 
 const live = liveStates();
+
+test("jurisdiction units pluralize as County, Borough, and Parish", () => {
+  assert.equal(unitPlural("County"), "Counties");
+  assert.equal(unitPlural("Borough"), "Boroughs");
+  assert.equal(unitPlural("Parish"), "Parishes");
+  assert.equal(unitPlural("Parish", true), "parishes");
+  assert.equal(isJurisdictionUnit("County"), true);
+  assert.equal(isJurisdictionUnit("Borough"), true);
+  assert.equal(isJurisdictionUnit("Parish"), true);
+  assert.equal(isJurisdictionUnit("District"), false);
+  assert.equal(slugify("North Slope Borough", "Borough"), "north-slope");
+  assert.equal(shortName("North Slope Borough", "Borough"), "North Slope");
+  assert.equal(slugify("Orleans Parish", "Parish"), "orleans");
+  assert.equal(shortName("Orleans Parish", "Parish"), "Orleans");
+  assert.equal(slugify("Waukesha County", "County"), "waukesha");
+  for (const state of live) {
+    assert.equal(isJurisdictionUnit(state.jurisdiction_unit), true, `${state.code} ${state.jurisdiction_unit}`);
+  }
+});
 
 test("FAQ answer lines do not use the word snapshot", () => {
   for (const state of live) {

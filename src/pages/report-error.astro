@@ -2,7 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { stateData } from "../lib/data.mjs";
 import { slugify } from "../lib/rules.mjs";
-import { liveStates } from "../lib/states.mjs";
+import { liveStates, liveUnitLabel } from "../lib/states.mjs";
 
 const rows = liveStates().flatMap((state) =>
   [...stateData(state.code).counties]
@@ -42,10 +42,10 @@ const description = "Tell US eBike Database about a wrong citation, a changed or
         </select>
       </label>
       <label>
-        County
+        {liveUnitLabel()}
         <select name="county" required>
-          <option value="">Choose a county</option>
-          <option value="wisconsin">Not a county yet</option>
+          <option value="">Choose a {liveUnitLabel(false, true)}</option>
+          <option value="wisconsin">Not a {liveUnitLabel(false, true)} yet</option>
           {rows.map(({ county, state }) => {
             const slug = slugify(county.county_name, state.jurisdiction_unit);
             const value = state.code === "wi" ? slug : `${state.code}/${slug}`;

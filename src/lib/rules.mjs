@@ -75,7 +75,7 @@ export function groupName(rule, state) {
   if (level === "State") return "State";
   if (level === "Agency" && name.startsWith(prefix)) return "DNR";
   if (level === "Agency") return "Agency";
-  if (level === "County") return "County";
+  if (level === "County" || level === "Borough" || level === "Parish") return "County";
   if (level === "Municipality") return "Municipality";
   return "Trail/Tribal";
 }

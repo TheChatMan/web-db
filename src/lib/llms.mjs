@@ -3,7 +3,7 @@ import { DISCLAIMER, SCOPE } from "./copy.mjs";
 import { stateData } from "./data.mjs";
 import { absUrl, countyHref, parkHref, stateHref, stateLawHref, trailHref } from "./paths.mjs";
 import { countyModel, snapshotDate, trailModel, verifiedTotals } from "./place.mjs";
-import { defaultState, liveStates, unitPlural } from "./states.mjs";
+import { defaultState, liveStates, liveUnitLabel, unitPlural } from "./states.mjs";
 import { isPendingStatus, slugify } from "./rules.mjs";
 import { hubRecords, parkHubs, segmentLabel, trailRecords } from "./trails.mjs";
 
@@ -61,7 +61,7 @@ function nationalHeader() {
   return [
     "# US eBike Database",
     "",
-    "> Free lookup of e-bike rules for Class 1, Class 2 and Class 3 e-bikes, by state, county, state trail and state park. Each rule carries its citation, a link to the source, and the date it was last checked. A Chatman.Solutions project run by Jameson Chatman.",
+    `> Free lookup of e-bike rules for Class 1, Class 2 and Class 3 e-bikes, by state, ${liveUnitLabel(false, true)}, state trail and state park. Each rule carries its citation, a link to the source, and the date it was last checked. A Chatman.Solutions project run by Jameson Chatman.`,
     "",
     `Scope: ${live.map((state) => state.scope || SCOPE).join(" ")}`,
     "",
@@ -79,7 +79,7 @@ function nationalHeader() {
     "",
     "## How the data is kept",
     "",
-    `- [How we verify](${absUrl("/how-we-verify/")}): how each rule is checked against statutes, ordinances, agency pages and written county statements.`,
+    `- [How we verify](${absUrl("/how-we-verify/")}): how each rule is checked against statutes, ordinances, agency pages and written ${liveUnitLabel(false, true)} statements.`,
     `- [Sources](${absUrl("/sources/")}): the list of checked sources.`,
     `- [Changelog](${absUrl("/changelog/")}): dated record of changes.`,
     "",
@@ -121,14 +121,14 @@ function stateHeader(code) {
     "",
     "## Start here",
     "",
-    `- [Home](${absUrl("/")}): search a trail or county and pick an e-bike class.`,
+    `- [Home](${absUrl("/")}): search a trail or ${state.jurisdiction_unit.toLowerCase()} and pick an e-bike class.`,
     `- [${state.name} e-bike map](${absUrl(stateHref(state.code))}): every ${state.name} ${state.jurisdiction_unit.toLowerCase()}, with verified and pending status.`,
     `- [${state.name} statute and ${state.agency_label} rules](${absUrl(stateLawHref(state.code))}): the state and ${state.agency_label} baseline, including the state trail list.`,
     `- [Rules export](${absUrl(`/data/${state.code}-rules.json`)}): machine-readable ${state.name} rules built from the site data.`,
     "",
     "## How the data is kept",
     "",
-    `- [How we verify](${absUrl("/how-we-verify/")}): how each rule is checked against statutes, ordinances, ${state.agency_label} pages and written county statements.`,
+    `- [How we verify](${absUrl("/how-we-verify/")}): how each rule is checked against statutes, ordinances, ${state.agency_label} pages and written ${state.jurisdiction_unit.toLowerCase()} statements.`,
     `- [Sources](${absUrl("/sources/")}): the list of checked sources.`,
     `- [Changelog](${absUrl("/changelog/")}): dated record of changes.`,
     "",
@@ -144,11 +144,11 @@ function stateHeader(code) {
 export function llmsStateTxt(code = defaultState().code) {
   return [
     ...stateHeader(code),
-    "## Verified counties",
+    `## Verified ${unitPlural(stateData(code).state.jurisdiction_unit, true)}`,
     "",
     ...verifiedCountyLines(code),
     "",
-    "## Pending counties",
+    `## Pending ${unitPlural(stateData(code).state.jurisdiction_unit, true)}`,
     "",
     ...pendingCountyLines(code),
     "",
@@ -198,7 +198,7 @@ export function llmsStateFullTxt(code = defaultState().code) {
       `### ${county.county_name}`,
       "",
       `${absUrl(countyHref(slugify(county.county_name, state.jurisdiction_unit), undefined, state.code))}`,
-      "Pending verification. This county is still being checked. No county answer is shown.",
+      `Pending verification. This ${state.jurisdiction_unit.toLowerCase()} is still being checked. No ${state.jurisdiction_unit.toLowerCase()} answer is shown.`,
       "",
     ]);
   const trailBlocks = trailRecords(code).flatMap((record) => {
@@ -215,10 +215,10 @@ export function llmsStateFullTxt(code = defaultState().code) {
   });
   return [
     ...stateHeader(code),
-    "## Verified counties",
+    `## Verified ${unitPlural(state.jurisdiction_unit, true)}`,
     "",
     ...countyBlocks,
-    "## Pending counties",
+    `## Pending ${unitPlural(state.jurisdiction_unit, true)}`,
     "",
     ...pendingBlocks,
     "## State trails",

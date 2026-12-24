@@ -53,7 +53,7 @@ export function countyModel(county, code) {
   const { state, rules } = pack(code);
   const model = pageModel(county, rules, state);
   const slug = slugify(county.county_name, state.jurisdiction_unit);
-  const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model, state), model.pending, model.groups.DNR));
+  const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model, state), model.pending, model.groups.DNR, { unit: state.jurisdiction_unit }));
   const shown = Object.values(model.groups).flat();
   return {
     county,
@@ -101,7 +101,7 @@ export function mapFills(code) {
     const county = byFips.get(fips);
     const pending = !county || county.research_status === "In progress";
     const model = county ? pageModel(county, rules, state) : { local: [], pending: true, groups: {} };
-    const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model, state), pending, model.groups.DNR));
+    const classes = ["1", "2", "3"].map((id) => classBanner(id, bannerRules(model, state), pending, model.groups.DNR, { unit: state.jurisdiction_unit }));
     return {
       fips,
       short: county ? shortName(county.county_name, state.jurisdiction_unit) : short,
