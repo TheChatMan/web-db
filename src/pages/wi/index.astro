@@ -9,7 +9,7 @@ import { snapshotDate, verifiedTotals } from "../../lib/place.mjs";
 import { countyHref } from "../../lib/paths.mjs";
 import { isPendingStatus, slugify } from "../../lib/rules.mjs";
 import { searchBlob } from "../../lib/data.mjs";
-import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
+import { crumbList, jsonLd, rulesDataset, webPage } from "../../lib/schema.mjs";
 
 const totals = verifiedTotals();
 const rows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
@@ -30,6 +30,12 @@ const pendingRows = rows.filter((county) => isPendingStatus(county.research_stat
       { name: "Wisconsin", url },
     ]),
     webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
+    rulesDataset({
+      url,
+      name: "Wisconsin e-bike county rules",
+      description,
+      dateModified: snapshotDate() || undefined,
+    }),
   ])}
   active="map"
   scripts={["/scripts/search.js", "/scripts/picker.js"]}

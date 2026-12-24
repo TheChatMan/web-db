@@ -1,8 +1,58 @@
+import { SITE, absUrl } from "./paths.mjs";
+
+export const ORG_ID = `${SITE}/#organization`;
+
+export const SOCIAL_URLS = [
+  "https://x.com/usebikedb",
+  "https://www.instagram.com/usebikedb/",
+  "https://www.linkedin.com/company/usebikedb/",
+];
+
 export function jsonLd(graph) {
   return JSON.stringify({
     "@context": "https://schema.org",
     "@graph": graph,
   }).replace(/</g, "\\u003c");
+}
+
+export function organization() {
+  return {
+    "@type": "Organization",
+    "@id": ORG_ID,
+    name: "US eBike Database",
+    url: `${SITE}/`,
+    parentOrganization: {
+      "@type": "Organization",
+      name: "Chatman.Solutions",
+      url: "https://chatman.solutions",
+    },
+    sameAs: SOCIAL_URLS,
+  };
+}
+
+export function rulesDataset({ url, name, description, dateModified, temporalCoverage }) {
+  const data = {
+    "@type": "Dataset",
+    name,
+    description,
+    url,
+    license: absUrl("/about/"),
+    creator: {
+      "@type": "Organization",
+      name: "Chatman.Solutions",
+      url: "https://chatman.solutions",
+    },
+    publisher: { "@id": ORG_ID },
+    isAccessibleForFree: true,
+    distribution: {
+      "@type": "DataDownload",
+      encodingFormat: "application/json",
+      contentUrl: absUrl("/data/wi-rules.json"),
+    },
+  };
+  if (dateModified) data.dateModified = dateModified;
+  if (temporalCoverage) data.temporalCoverage = temporalCoverage;
+  return data;
 }
 
 export function crumbList(items) {

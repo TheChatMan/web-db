@@ -337,6 +337,44 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/wi/brown/")).toBe(1);
 });
 
+test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/wi/milwaukee/");
+  await expect(page.locator("[data-county-answer]")).toContainText("Yes, with limits");
+  const milwaukeeNote = page.locator("[data-muni-note]");
+  await expect(milwaukeeNote).toBeVisible();
+  await expect(milwaukeeNote).toContainText("A city or village ordinance may be in effect in parts of this county.");
+  await expect(milwaukeeNote.getByRole("link", { name: "Village of Whitefish Bay" })).toHaveAttribute(
+    "href",
+    "https://www.wfbvillage.gov/DocumentCenter/View/3589/Ordinance-No-1933-Bicycles-and-e-bikes",
+  );
+  await expect(page.locator("#WFB-001")).toBeVisible();
+  const milwaukeeNoteBox = await milwaukeeNote.boundingBox();
+  expect(milwaukeeNoteBox.x).toBeGreaterThanOrEqual(0);
+  expect(milwaukeeNoteBox.x + milwaukeeNoteBox.width).toBeLessThanOrEqual(390);
+
+  await page.goto("/wi/waukesha/");
+  await expect(page.locator("[data-county-answer]")).toContainText("Yes, with limits");
+  const waukeshaNote = page.locator("[data-muni-note]");
+  await expect(waukeshaNote).toBeVisible();
+  await expect(waukeshaNote.getByRole("link", { name: "City of Waukesha" })).toHaveAttribute(
+    "href",
+    "https://www.waukesha-wi.gov/Document_Center/Government/Clerk-Treasurer/Recently%20Passed%20Ordinances/2026/Ord.%202026-13%20Regarding%20Bicylces,%20Electric%20Bicycles,%20Scooters,%20Electric%20Scooters,%20and%20Similar%20Vehicles.pdf",
+  );
+  await expect(waukeshaNote.getByRole("link", { name: "City of Delafield" })).toHaveAttribute(
+    "href",
+    "https://www.cityofdelafieldwi.gov/AgendaCenter/ViewFile/Minutes/_09212026-1320",
+  );
+  await expect(page.locator("#CWK-001")).toBeVisible();
+  await expect(page.locator("#DEL-001")).toBeVisible();
+  const waukeshaNoteBox = await waukeshaNote.boundingBox();
+  expect(waukeshaNoteBox.x).toBeGreaterThanOrEqual(0);
+  expect(waukeshaNoteBox.x + waukeshaNoteBox.width).toBeLessThanOrEqual(390);
+
+  await page.goto("/wi/waukesha/c2/");
+  await expect(page.locator("[data-county-answer]")).toContainText("No");
+});
+
 test("old county paths redirect and offline page loads with the network off", async ({ page, context }) => {
   await page.goto("/county/waukesha/");
   await expect(page).toHaveURL(/\/wi\/waukesha\/$/);

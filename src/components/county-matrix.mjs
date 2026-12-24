@@ -40,7 +40,7 @@ function splitSides(rules) {
     const group = groupName(rule);
     if (group === "DNR") dnr.push(rule);
     else if (group === "State") state.push(rule);
-    else county.push(rule);
+    else if (group !== "Municipality") county.push(rule);
   }
   return [county, dnr, state];
 }
@@ -87,7 +87,10 @@ function countyDnrClash(local, dnr, classId) {
 }
 
 function notesFor(rows, classId) {
-  const local = rows.filter((rule) => groupName(rule) !== "DNR" && groupName(rule) !== "State");
+  const local = rows.filter((rule) => {
+    const group = groupName(rule);
+    return group !== "DNR" && group !== "State" && group !== "Municipality";
+  });
   const dnr = rows.filter((rule) => groupName(rule) === "DNR");
   const scoped = [...local, ...dnr];
   if (!scoped.length) return { text: PENDING.text, key: "pend", href: "", title: "" };

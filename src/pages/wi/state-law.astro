@@ -8,7 +8,7 @@ import { snapshotDate } from "../../lib/place.mjs";
 import { parkHref, trailHref } from "../../lib/paths.mjs";
 import { groupName, isDisplayable } from "../../lib/rules.mjs";
 import { PARK_HUBS, segmentLabel, trailRecords } from "../../lib/trails.mjs";
-import { crumbList, jsonLd, webPage } from "../../lib/schema.mjs";
+import { crumbList, jsonLd, rulesDataset, webPage } from "../../lib/schema.mjs";
 
 const shown = rules.filter(isDisplayable);
 const stateRules = shown.filter((rule) => groupName(rule) === "State");
@@ -31,20 +31,13 @@ const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort(
       { name: "State law", url },
     ]),
     webPage({ url, name: title, description, dateModified: snapshotDate() || undefined }),
-    {
-      "@type": "Dataset",
+    rulesDataset({
+      url,
       name: "Wisconsin e-bike statute and DNR rules",
       description,
-      url,
+      dateModified: snapshotDate() || undefined,
       temporalCoverage: dates[0] && dates.at(-1) ? `${dates[0]}/${dates.at(-1)}` : undefined,
-      license: new URL("/about/", Astro.site).href,
-      creator: {
-        "@type": "Organization",
-        name: "Chatman.Solutions",
-        url: "https://chatman.solutions",
-      },
-      isAccessibleForFree: true,
-    },
+    }),
   ])}
   active="map"
   scripts={["/scripts/picker.js"]}

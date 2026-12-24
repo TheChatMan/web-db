@@ -194,7 +194,7 @@ export function describeClass(classId, localRules, contextRules = [], options = 
   const hasAllowance = decisive.some((rule) => isRidingAllowance(rule, wanted));
   if (!decisive.length) {
     return {
-      line: `${label}: no clear county yes or no is in this snapshot. Read the rules below.`,
+      line: `${label}: no clear county yes or no was found. Read the rules below.`,
       kinds,
       split: false,
       hasAllowance: false,
@@ -227,7 +227,7 @@ export function describeClass(classId, localRules, contextRules = [], options = 
   ].filter(Boolean);
   const hasRoad = decisive.some((rule) => inBucket(rule, "road"));
   const hasTrail = decisive.some((rule) => inBucket(rule, "trail"));
-  if (!hasRoad && hasTrail && !options.trailPage) bits.push("no separate county road rule is in this snapshot");
+  if (!hasRoad && hasTrail && !options.trailPage) bits.push("no separate county road rule was found");
   return { line: `${label}: ${bits.join("; ")}.`, kinds, split, hasAllowance };
 }
 

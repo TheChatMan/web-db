@@ -1,7 +1,7 @@
 ---
 import AnswerBanner from "./AnswerBanner.astro";
 import CountySheet from "./CountySheet.astro";
-import { DISCLAIMER, SCOPE } from "../lib/copy.mjs";
+import { DISCLAIMER } from "../lib/copy.mjs";
 import ClassPicker from "./ClassPicker.astro";
 import RuleCard from "./RuleCard.astro";
 import ShareActions from "./ShareActions.astro";
@@ -34,7 +34,17 @@ const localGroups = ["County", "Municipality", "Trail/Tribal"];
 const baselineGroups = ["State", "DNR"];
 const limitRules = model.pending
   ? []
-  : model.local.filter((rule) => applies(rule) && String(rule.conditions || "").trim()).slice(0, 4);
+  : model.local
+    .filter((rule) => rule.jurisdiction_level !== "Municipality" && applies(rule) && String(rule.conditions || "").trim())
+    .slice(0, 4);
+const municipalNotes = [];
+const seenMunicipal = new Set();
+for (const rule of model.groups.Municipality || []) {
+  const name = String(rule.jurisdiction_name || "").trim();
+  if (!name || seenMunicipal.has(name)) continue;
+  seenMunicipal.add(name);
+  municipalNotes.push(rule);
+}
 const payload = {
   headline: banner.headline,
   place: county.county_name,
@@ -62,12 +72,28 @@ const payload = {
   <VerifiedStamp pending={model.pending} date={verified} label="County last verified" />
 </div>
 <CountySheet view={view} />
-<p class="scope">{SCOPE}</p>
+<p class="scope">Covers Wisconsin state law, DNR lands and county rules. A city or village ordinance may be in effect in parts of the county. Check local signs.</p>
 <p class="meta">{county.county_seat} is the county seat.</p>
 <div class="mobpick">
   <ClassPicker current={classId} base={base} how="#how-to-tell" />
 </div>
 <AnswerBanner banner={banner} place={county.county_name} big />
+{municipalNotes.length > 0 && (
+  <div class="muni-note" data-muni-note>
+    <p>A city or village ordinance may be in effect in parts of this county.</p>
+    <ul>
+      {municipalNotes.map((rule) => (
+        <li>
+          {httpUrl(rule.source_url) ? (
+            <a href={rule.source_url}>{rule.jurisdiction_name}</a>
+          ) : (
+            <span>{rule.jurisdiction_name}</span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+)}
 {limitRules.length > 0 && (
   <section class="key-limits">
     <h2>Key limits</h2>
