@@ -6,7 +6,7 @@ import { sortedChangelog } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { ogImagePath, SITE, stateHref } from "../lib/paths.mjs";
 import { jsonLd as encodeJsonLd, organization, webPage } from "../lib/schema.mjs";
-import { defaultState, liveStates } from "../lib/states.mjs";
+import { defaultState, liveStates, liveUnitLabel } from "../lib/states.mjs";
 
 const {
   title,
@@ -37,7 +37,7 @@ const mapHref = live.length === 1 ? stateHref(live[0].code) : "/";
 const countiesHref = live.length === 1 ? `${stateHref(live[0].code)}#counties` : "/";
 const nav = [
   ["home", "/", "Home"],
-  ["counties", live.length === 1 ? stateHref(live[0].code) : "/", "Counties"],
+  ["counties", live.length === 1 ? stateHref(live[0].code) : "/", liveUnitLabel(true)],
   ["verify", "/how-we-verify/", "How we verify"],
   ["sources", "/sources/", "Sources"],
   ["about", "/about/", "About"],
@@ -154,7 +154,7 @@ const nav = [
     <nav class="tabbar" aria-label="Sections">
       <a href="/" class={active === "home" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Home</span></a>
       <a href={mapHref} class={active === "map" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2.1"></path></svg><span>Map</span></a>
-      <a href={countiesHref} class={active === "counties" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></svg><span>Counties</span></a>
+      <a href={countiesHref} class={active === "counties" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></svg><span>{liveUnitLabel(true)}</span></a>
       <a href="/report-error/" class={active === "report" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h12l-2.5 4L18 13H6" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Report</span></a>
     </nav>
   </body>

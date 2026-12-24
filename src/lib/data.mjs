@@ -43,7 +43,8 @@ export const simpleMap = current.simpleMap;
 export const trailRules = current.trailRules;
 
 export function bySlug(slug, code) {
-  return stateData(code).counties.find((county) => slugify(county.county_name) === slug);
+  const pack = stateData(code);
+  return pack.counties.find((county) => slugify(county.county_name, pack.state.jurisdiction_unit) === slug);
 }
 
 export function verifiedCount(code) {
@@ -52,7 +53,7 @@ export function verifiedCount(code) {
 
 export function searchBlob(county, code) {
   const pack = stateData(code);
-  const short = shortName(county.county_name);
+  const short = shortName(county.county_name, pack.state.jurisdiction_unit);
   const bits = [county.county_name, short, county.county_seat];
   for (const rule of pack.rules) {
     if (!isDisplayable(rule)) continue;

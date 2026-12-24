@@ -3,11 +3,13 @@ import Base from "../layouts/Base.astro";
 import { CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { DISCLAIMER } from "../lib/copy.mjs";
 import { stateLawHref } from "../lib/paths.mjs";
-import { liveStates } from "../lib/states.mjs";
+import { liveStates, liveUnitLabel } from "../lib/states.mjs";
 
 const live = liveStates();
+const unit = liveUnitLabel(false, true);
+const units = liveUnitLabel(true);
 
-const description = "How US eBike Database checks e-bike rules against statutes, ordinances, DNR pages, and written county statements.";
+const description = `How US eBike Database checks e-bike rules against statutes, ordinances, DNR pages, and written ${unit} statements.`;
 ---
 
 <Base title="How we verify | US eBike Database" description={description} canonicalPath="/how-we-verify/">
@@ -21,7 +23,7 @@ const description = "How US eBike Database checks e-bike rules against statutes,
       Each live state has a statute and agency baseline on its <a href={stateLawHref(live[0].code)}>state law page</a>.
     </p>
     <p>
-      A rule with no public link can still be shown when the source is a written statement from county staff.
+      A rule with no public link can still be shown when the source is a written statement from {unit} staff.
       Those rules say: Source: written statement from county staff, on file.
     </p>
     <p>
@@ -30,11 +32,11 @@ const description = "How US eBike Database checks e-bike rules against statutes,
       Unknown, and any value marked as a conflict, are not treated as a yes or a no.
     </p>
     <p>
-      Counties marked pending verification are still being researched.
-      Those pages do not guess a county rule. They list the state statute and the agency rules that apply across that state, and they link to the error report.
+      {units} marked pending verification are still being researched.
+      Those pages do not guess a {unit} rule. They list the state statute and the agency rules that apply across that state, and they link to the error report.
     </p>
     <p>
-      Rules are checked against primary sources: ordinances, statutes, DNR pages, and written county statements.
+      Rules are checked against primary sources: ordinances, statutes, DNR pages, and written {unit} statements.
       The master copy of the research is a private sheet. The files behind this site are a snapshot, refreshed by exporting that sheet again.
       Changes between exports are on the <a href="/changelog/">changelog</a>.
     </p>

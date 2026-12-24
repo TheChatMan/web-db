@@ -6,7 +6,7 @@ import { DISCLAIMER } from "../src/lib/copy.mjs";
 import { answerLine } from "../src/lib/answers.mjs";
 import { classBanner } from "../src/lib/banner.mjs";
 import { stateData } from "../src/lib/data.mjs";
-import { liveStates } from "../src/lib/states.mjs";
+import { isJurisdictionUnit, liveStates, unitPlural } from "../src/lib/states.mjs";
 import { trailRecords } from "../src/lib/trails.mjs";
 import {
   GROUP_ORDER,
@@ -75,6 +75,9 @@ for (const state of live) {
     if (!state[field]) fail(`${state.code || "state"} missing ${field}`);
   }
   if (!/^[a-z]{2}$/.test(state.code)) fail(`${state.code} is not a two-letter code`);
+  if (!isJurisdictionUnit(state.jurisdiction_unit)) {
+    fail(`${state.code} jurisdiction_unit must be County, Borough, or Parish`);
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(state.last_verified || ""))) fail(`${state.code} last_verified is not YYYY-MM-DD`);
   if (!state.map?.paths || !state.map?.simple) fail(`${state.code} map config is incomplete`);
 }
@@ -144,7 +147,7 @@ async function validateState(state) {
     "effective_date",
     "last_verified_date",
   ];
-  const levels = new Set(["State", "Agency", "County", "Municipality", "Tribal"]);
+  const levels = new Set(["State", "Agency", "County", "Borough", "Parish", "Municipality", "Tribal"]);
   const placeholders = [];
   const onFile = [];
   const ids = new Set();
@@ -278,7 +281,7 @@ async function validateState(state) {
     else if (sourceMode(rule).type !== "onfile") fail(`${prefix} ${id} must use the on-file source label`);
   }
 
-  console.log(`${state.name}: ${unit === "County" ? "Counties" : `${unit}s`} ${counties.length}. Verified: ${verified}. Pending: ${pending.join(", ")}.`);
+  console.log(`${state.name}: ${unitPlural(unit)} ${counties.length}. Verified: ${verified}. Pending: ${pending.join(", ")}.`);
   console.log(`${state.name} rules: ${rules.length}. Sources: ${sources.length}. Changelog: ${changelog.length}.`);
   console.log(`${state.name} placeholder citation rules excluded: ${placeholderIds.join(", ")}.`);
   console.log(`${state.name} on-file source rules: ${foundOnFile.join(", ")}.`);

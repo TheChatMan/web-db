@@ -1,7 +1,7 @@
 import { stateData } from "./data.mjs";
 import { absUrl, countyHref, parkHref, trailHref } from "./paths.mjs";
 import { countyModel, snapshotDate, trailModel } from "./place.mjs";
-import { defaultState } from "./states.mjs";
+import { defaultState, unitPlural } from "./states.mjs";
 import { isDisplayable, isPendingStatus } from "./rules.mjs";
 import { hubRecords, parkHubs, segmentLabel, trailRecords } from "./trails.mjs";
 
@@ -74,7 +74,7 @@ export function stateRulesExport(code = defaultState().code) {
   }));
   return {
     name: `${state.name} e-bike rules`,
-    description: `Machine-readable ${state.name} e-bike rules for counties, state trails, and state parks, with citations, sources, and verified dates.`,
+    description: `Machine-readable ${state.name} e-bike rules for ${unitPlural(state.jurisdiction_unit, true)}, state trails, and state parks, with citations, sources, and verified dates.`,
     url: absUrl(`/data/${state.code}-rules.json`),
     dateModified: snapshotDate(state.code),
     license: absUrl("/about/"),

@@ -5,7 +5,7 @@ import StateTiles from "../components/StateTiles.astro";
 import { formatDate } from "../lib/format.mjs";
 import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
 import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
-import { liveStates } from "../lib/states.mjs";
+import { liveStates, unitPlural } from "../lib/states.mjs";
 
 const live = liveStates();
 const totals = verifiedTotals();
@@ -40,7 +40,7 @@ const milestones = [25, 50, 75, 100];
     <p class="big3"><b>{totals.verified}</b> of {totals.total} Wisconsin counties verified</p>
     {live.filter((state) => state.code !== "wi").map((state) => {
       const row = verifiedTotals(state.code);
-      return <p class="big3"><b>{row.verified}</b> of {row.total} {state.name} counties verified</p>;
+      return <p class="big3"><b>{row.verified}</b> of {row.total} {state.name} {unitPlural(state.jurisdiction_unit, true)} verified</p>;
     })}
     <svg class="prog-svg" viewBox="0 0 100 8" role="img" aria-label={`${totals.verified} of ${totals.total} counties verified`}>
       <rect width="100" height="8" rx="4" fill="var(--surf2)"></rect>

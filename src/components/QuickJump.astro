@@ -2,7 +2,7 @@
 import { stateData } from "../lib/data.mjs";
 import { countyHref, stateHref, trailHref } from "../lib/paths.mjs";
 import { slugify } from "../lib/rules.mjs";
-import { liveStates } from "../lib/states.mjs";
+import { liveStates, unitPlural } from "../lib/states.mjs";
 import { trailRecords } from "../lib/trails.mjs";
 
 const { stateCode = "", showState = false, idPrefix = "jump" } = Astro.props;
@@ -30,11 +30,11 @@ const trails = code
     </label>
   )}
   <label class="jump-field">
-    <span>County or trail</span>
+    <span>{unit} or trail</span>
     <select id={`${idPrefix}-place`} data-jump-select data-jump-place>
-      <option value="">Choose a county or trail</option>
+      <option value="">Choose a {unit.toLowerCase()} or trail</option>
       {counties.length > 0 && (
-        <optgroup label="Counties">
+        <optgroup label={unitPlural(unit)}>
           {counties.map((county) => (
             <option value={countyHref(slugify(county.county_name, unit), undefined, code)}>{county.county_name}</option>
           ))}

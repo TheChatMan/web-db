@@ -33,7 +33,7 @@ const canonical = countyHref(view.slug, undefined, state.code);
 const url = new URL(path, Astro.site).href;
 const title = `Class ${classId}: ${county.county_name} ${state.code.toUpperCase()} e-bike rules | US eBike Database`;
 const description = view.model.pending
-  ? `Class ${classId} in ${county.county_name} is pending verification. No county answer is shown.`
+  ? `Class ${classId} in ${county.county_name} is pending verification. No ${state.jurisdiction_unit.toLowerCase()} answer is shown.`
   : `Class ${classId} in ${county.county_name}, ${state.name}: ${banner.headline}. ${banner.detail}`;
 const graph = [
   crumbList([
