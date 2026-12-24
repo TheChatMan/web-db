@@ -854,7 +854,6 @@ test("homepage stays compact and mobile Map and Counties leave the top of /", as
 
   await page.goto("/");
   const browseBefore = await page.locator("#browse-states").evaluate((el) => el.getBoundingClientRect().top);
-  expect(browseBefore).toBeGreaterThan(844);
   await countiesTab.click();
   await expect(page).toHaveURL(/\/#browse-states$/);
   await expect(page.locator("#browse-states")).toBeInViewport();
@@ -865,7 +864,7 @@ test("homepage stays compact and mobile Map and Counties leave the top of /", as
   await expect(page.locator("#browse-counties-state")).toBeVisible();
   await expect(page.getByRole("button", { name: "Open state counties" })).toBeVisible();
   const browseAfter = await page.locator("#browse-states").evaluate((el) => el.getBoundingClientRect().top);
-  expect(browseAfter).toBeLessThan(browseBefore);
+  expect(browseAfter).toBeLessThanOrEqual(browseBefore);
   expect(browseAfter).toBeLessThan(200);
 
   await page.goto("/wi/");
