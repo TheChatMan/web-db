@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "NV-ST-001..005",
+  "change": "Initial entry of Nevada statewide electric bicycle law: three-class definition with motor of not more than 750 watts (NRS 484B.017), rights and duties (484B.763, 484B.760), e-bikes allowed where bicycles are allowed with local and state agency path authority (NRS 484A.4695, added 2021), labeling and equipment (484B.784), and roadway and equipment rules (484B.777, 484B.783). Became-law lists for the 2023 and 2025 sessions show no bill title mentioning bicycles.",
+  "source": "leg.state.nv.us"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NV-NSP-001..002",
+  "change": "Initial entry of Nevada State Parks rules: NAC 407.120(5) bicycle trail designation rule and Spooner Lake and Backcountry 20 mph bicycle speed limit. No state parks page naming e-bikes found.",
+  "source": "leg.state.nv.us; parks.nv.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NV-USFS-001..003; NV-NPS-001..005; NV-BLM-001",
+  "change": "Initial entry of federal land rules: USFS national policy, Humboldt-Toiyabe NF, Lake Tahoe Basin Management Unit, NPS national e-bike regulation, Lake Mead NRA biking page and compendium, Great Basin NP, Death Valley NP, and BLM national FAQ.",
+  "source": "fs.usda.gov; nps.gov; blm.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NV-CO-001..002",
+  "change": "Initial entry of county rules: Clark County Ordinance No. 5241 (effective May 21, 2025) and Washoe County Regional Parks e-bike rules. Clark and Washoe marked Verified; other 15 county equivalents In progress. Douglas County August 26, 2025 release gives etiquette only and does not state an e-bike access rule.",
+  "source": "clarkcountynv.gov; washoecounty.gov; douglascountynv.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NV-MU-001",
+  "change": "Initial entry of city notice: Henderson e-bike rules (pedal assist e-bikes in parks and on trails, helmet under 18, 15 mph unless posted).",
+  "source": "cityofhenderson.com"
+ }
+]

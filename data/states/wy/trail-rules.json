@@ -1,0 +1,82 @@
+[
+ {
+  "trail_id": "TRL-WY-001",
+  "name": "Grand Teton Multi-Use Pathways",
+  "aliases": [
+   "Grand Teton Pathway"
+  ],
+  "manager": "National Park Service (Grand Teton National Park)",
+  "counties": [
+   "Teton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "E-bikes are allowed where traditional bicycles are allowed, including the multi-use pathways. Bicycles are allowed only on paved and unpaved roads and the pathway, unless otherwise posted.",
+  "quote": "E-bikes are allowed in Grand Teton National Park and the John D. Rockefeller, Jr. Memorial Parkway where traditional bicycles are allowed, including the multi-use pathways.",
+  "source_url": "https://www.nps.gov/grte/learn/management/compendium.htm",
+  "source_label": "NPS Grand Teton Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "WY-NPS-001"
+ },
+ {
+  "trail_id": "TRL-WY-002",
+  "name": "Jackson Hole Pathways (Teton County pathways)",
+  "aliases": [
+   "Teton County Pathways"
+  ],
+  "manager": "Teton County",
+  "counties": [
+   "Teton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Class 1, 2, and 3 e-bikes may be used on all pathways owned and maintained by Teton County in unincorporated areas, except the North 89 Hwy. Pathway along the Elk Refuge. Town of Jackson and federal pathways are regulated separately.",
+  "quote": "A class 1, class 2 and class 3 electric bicycle may be used on all pathways owned and maintained by Teton County in the unincorporated areas of Teton County, with the exception of the North 89 Hwy. Pathway along the Elk Refuge.",
+  "source_url": "https://www.tetoncountywy.gov/DocumentCenter/View/8359/Title-8-Pathways?bidId=",
+  "source_label": "Teton County Title 8, Pathways",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "WY-CO-001"
+ },
+ {
+  "trail_id": "TRL-WY-003",
+  "name": "Greater Cheyenne Greenway",
+  "aliases": [
+   "Cheyenne Greenway"
+  ],
+  "manager": "City of Cheyenne",
+  "counties": [
+   "Laramie"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Class 1 and 2 e-bikes (rated at 20 mph or less) are listed as allowed on all areas of the Greenway system; the speed limit is 15 mph. Class 3 is not listed.",
+  "quote": "Class 1 and 2 E-Bikes (rated at 20 mph or less)",
+  "source_url": "https://www.cheyennecity.org/News-articles/Greenway-users-reminded-of-rules-and-safety-tips-Spring-2026",
+  "source_label": "City of Cheyenne, Greenway users reminded of rules and safety tips",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "WY-MU-001"
+ },
+ {
+  "trail_id": "TRL-WY-004",
+  "name": "Casper Pathways",
+  "aliases": [
+   "Casper trails"
+  ],
+  "manager": "City of Casper",
+  "counties": [
+   "Natrona"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "E-bicycles are allowed on all non-motorized pathways in Casper.",
+  "quote": "By state statute, e-bicycles are allowed on all non-motorized pathways in Casper.",
+  "source_url": "https://www.casperwy.gov/explore/parks_and_trails/trails.php",
+  "source_label": "City of Casper, Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "WY-MU-002"
+ }
+]

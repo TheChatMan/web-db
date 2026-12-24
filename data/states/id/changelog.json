@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "ID-ST-001..011",
+  "change": "Initial entry of Idaho electric-assisted bicycle law (Idaho Code 49-106 definition; 49-714, 49-715, 49-725 to 49-729). Idaho Code 49-710A does not exist. 2026 H0500 (ch. 24) effective July 1, 2026 amended 49-714 and 49-715.",
+  "source": "legislature.idaho.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ID-IDPR-001..004",
+  "change": "Initial entry of IDAPA 26.01.20.010.22 and IDPR trail pages for Trail of the Coeur d'Alenes, Coeur d'Alene Parkway, and Ashton-Tetonia Trail.",
+  "source": "adminrules.idaho.gov; parksandrecreation.idaho.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ID-NPS-001..005; ID-USFS-001..005; ID-BLM-001",
+  "change": "Initial entry of federal land rules. Yellowstone compendium had no e-bike provision.",
+  "source": "nps.gov; fs.usda.gov; blm.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ID-CO-001..002; ID-MU-001..007",
+  "change": "Initial entry of Ada County and Blaine County rules and city notices for Boise, Meridian, Garden City, Idaho Falls, Coeur d'Alene, and Sun Valley.",
+  "source": "Ada County; BCRD; city websites and codes"
+ }
+]

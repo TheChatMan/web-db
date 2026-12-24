@@ -1,0 +1,40 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 17,
+      "sha256": "d2c59a1a17e885089ea535f5c6c5e4dc021f0b0b8168e2e01c6782c8ba9bf4ea"
+    },
+    "rules.json": {
+      "rows": 19,
+      "sha256": "98e1f14f0beadb750ddd8a518ea602a82451e4f7367cf1608c16767e1b4bac7e"
+    },
+    "sources.json": {
+      "rows": 27,
+      "sha256": "2b090f9d2eeabb68b7321f2952a530af6bed7d2efb44ed74d3ef8ccaf1c330e7"
+    },
+    "changelog.json": {
+      "rows": 5,
+      "sha256": "1c60618ee388bf5bd70bb3120bc34b32a292ec5cd7503f1902a24b33ed24f15d"
+    }
+  },
+  "verified": 2,
+  "pending": [
+    "Carson City",
+    "Churchill",
+    "Douglas",
+    "Elko",
+    "Esmeralda",
+    "Eureka",
+    "Humboldt",
+    "Lander",
+    "Lincoln",
+    "Lyon",
+    "Mineral",
+    "Nye",
+    "Pershing",
+    "Storey",
+    "White Pine"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

@@ -1,0 +1,299 @@
+[
+  {
+    "county_name": "Bernalillo County",
+    "fips_code": "35001",
+    "county_seat": "Albuquerque",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Catron County",
+    "fips_code": "35003",
+    "county_seat": "Reserve",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chaves County",
+    "fips_code": "35005",
+    "county_seat": "Roswell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cibola County",
+    "fips_code": "35006",
+    "county_seat": "Grants",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Colfax County",
+    "fips_code": "35007",
+    "county_seat": "Raton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Curry County",
+    "fips_code": "35009",
+    "county_seat": "Clovis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "De Baca County",
+    "fips_code": "35011",
+    "county_seat": "Fort Sumner",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Doña Ana County",
+    "fips_code": "35013",
+    "county_seat": "Las Cruces",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Eddy County",
+    "fips_code": "35015",
+    "county_seat": "Carlsbad",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grant County",
+    "fips_code": "35017",
+    "county_seat": "Silver City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Guadalupe County",
+    "fips_code": "35019",
+    "county_seat": "Santa Rosa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Harding County",
+    "fips_code": "35021",
+    "county_seat": "Mosquero",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hidalgo County",
+    "fips_code": "35023",
+    "county_seat": "Lordsburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lea County",
+    "fips_code": "35025",
+    "county_seat": "Lovington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "35027",
+    "county_seat": "Carrizozo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Los Alamos County",
+    "fips_code": "35028",
+    "county_seat": "Los Alamos",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.losalamosnm.us/Parks-and-Recreation/Open-Space-Trails/Los-Alamos-E-Bike-Regulations",
+    "ordinance_host": "Incorporated County of Los Alamos, Los Alamos e-bike regulations (County Trail Policy)"
+  },
+  {
+    "county_name": "Luna County",
+    "fips_code": "35029",
+    "county_seat": "Deming",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McKinley County",
+    "fips_code": "35031",
+    "county_seat": "Gallup",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mora County",
+    "fips_code": "35033",
+    "county_seat": "Mora",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Otero County",
+    "fips_code": "35035",
+    "county_seat": "Alamogordo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Quay County",
+    "fips_code": "35037",
+    "county_seat": "Tucumcari",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rio Arriba County",
+    "fips_code": "35039",
+    "county_seat": "Tierra Amarilla",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Roosevelt County",
+    "fips_code": "35041",
+    "county_seat": "Portales",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "San Juan County",
+    "fips_code": "35045",
+    "county_seat": "Aztec",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "San Miguel County",
+    "fips_code": "35047",
+    "county_seat": "Las Vegas",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sandoval County",
+    "fips_code": "35043",
+    "county_seat": "Bernalillo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Santa Fe County",
+    "fips_code": "35049",
+    "county_seat": "Santa Fe",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/39280683",
+    "ordinance_host": "Santa Fe County Code Chapter 92, Recreation and Parks (eCode360)"
+  },
+  {
+    "county_name": "Sierra County",
+    "fips_code": "35051",
+    "county_seat": "Truth or Consequences",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Socorro County",
+    "fips_code": "35053",
+    "county_seat": "Socorro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Taos County",
+    "fips_code": "35055",
+    "county_seat": "Taos",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Torrance County",
+    "fips_code": "35057",
+    "county_seat": "Estancia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Union County",
+    "fips_code": "35059",
+    "county_seat": "Clayton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Valencia County",
+    "fips_code": "35061",
+    "county_seat": "Los Lunas",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

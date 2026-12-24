@@ -1,0 +1,56 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 33,
+      "sha256": "4f8c45ac8a9a8245d532da72afecf6866d7965e761037d7ca1ded759cd14507c"
+    },
+    "rules.json": {
+      "rows": 16,
+      "sha256": "fcda70a857c3dc033deaa172b0eff1136aafc3b73940df3c3e9b0e9b38df5041"
+    },
+    "sources.json": {
+      "rows": 11,
+      "sha256": "89176c007a2bfdea6926d74d55b1f2ad12c367cf6ce293513e7d4c3e29636a8c"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "c5af4a604bf5c005a0d22436a04314078f23c62b666ccdac7319eb56d97548a3"
+    }
+  },
+  "verified": 2,
+  "pending": [
+    "Bernalillo",
+    "Catron",
+    "Chaves",
+    "Cibola",
+    "Colfax",
+    "Curry",
+    "De Baca",
+    "Doña Ana",
+    "Eddy",
+    "Grant",
+    "Guadalupe",
+    "Harding",
+    "Hidalgo",
+    "Lea",
+    "Lincoln",
+    "Luna",
+    "McKinley",
+    "Mora",
+    "Otero",
+    "Quay",
+    "Rio Arriba",
+    "Roosevelt",
+    "San Juan",
+    "San Miguel",
+    "Sandoval",
+    "Sierra",
+    "Socorro",
+    "Taos",
+    "Torrance",
+    "Union",
+    "Valencia"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "trail_id": "TRL-NV-001",
+  "name": "River Mountains Loop Trail",
+  "aliases": [
+   "River Mountain Loop Trail"
+  ],
+  "manager": "Lake Mead National Recreation Area (NPS) and partner agencies",
+  "counties": [
+   "Clark"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "NPS describes the River Mountains Loop Trail as a non-motorized, paved trail connecting Lake Mead NRA, Hoover Dam, Henderson, Boulder City, and the Las Vegas Valley, with 16.2 miles one-way inside Lake Mead NRA. The Lake Mead compendium says the superintendent designated the River Mountain Loop Trail for bicycle use on September 28, 2021, including electric bicycles as defined under 36 CFR 1.4. Portions outside Lake Mead NRA are managed by local jurisdictions such as Henderson and Boulder City.",
+  "quote": "This includes the use of “electric bicycles” as defined under 36 CFR 1.4.",
+  "source_url": "https://www.nps.gov/lake/learn/management/superintendent-s-compendium.htm",
+  "source_label": "Lake Mead NRA, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NV-NPS-003",
+  "supplements": [
+   {
+    "quote": "This non-motorized, paved trail provides visitors with an extensive trail loop offering scenic views, plentiful wildlife, and the vast beauty only the Mojave Desert can offer.",
+    "source_url": "https://www.nps.gov/thingstodo/bike-the-river-mountains-loop-trail.htm"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-NV-002",
+  "name": "Historic Railroad Trail",
+  "aliases": [
+   "Historic Railroad Tunnel Trail",
+   "Historic Railroad Tunnel trail"
+  ],
+  "manager": "Lake Mead National Recreation Area (NPS)",
+  "counties": [
+   "Clark"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The Lake Mead compendium says the superintendent designated the Historic Railroad Tunnel trail in the Mead District for bicycle use on September 28, 2021, including electric bicycles as defined under 36 CFR 1.4. The NPS trail page describes it as a multi-use trail for hikers and bikers with five tunnels.",
+  "quote": "The Superintendent has designated the River Mountain Loop Trail and the Historic Railroad Tunnel trail in the Mead District along with the Heritage Trail in the Mohave District as authorized for bicycle use on September 28, 2021",
+  "source_url": "https://www.nps.gov/lake/learn/management/superintendent-s-compendium.htm",
+  "source_label": "Lake Mead NRA, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NV-NPS-003",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-NV-003",
+  "name": "Flume Trail (Spooner Lake and Backcountry)",
+  "aliases": [
+   "Flume Trail"
+  ],
+  "manager": "Nevada Division of State Parks",
+  "counties": [
+   "Douglas"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Spooner Lake and Backcountry lists the Flume Trail among its popular trails and sets a 20 mph speed limit for bicycles in the park. No official Nevada State Parks statement naming e-bikes on the Flume Trail was found in this pass.",
+  "quote": "There is a 20 mph speed limit for bicycles in the park.",
+  "source_url": "https://parks.nv.gov/spooner-lake-backcountry-park-rules",
+  "source_label": "Spooner Lake and Backcountry, Park Rules",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "NV-NSP-002",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-NV-004",
+  "name": "Tahoe East Shore Trail",
+  "aliases": [
+   "East Shore Trail"
+  ],
+  "manager": "Lake Tahoe Nevada State Park area (manager not confirmed in this pass)",
+  "counties": [
+   "Washoe"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Sand Harbor State Park rules say walk and bike-ins are allowed via the East Shore Trail while the park is closed to vehicles. No official page stating an e-bike rule for the Tahoe East Shore Trail was found in this pass.",
+  "quote": "Walk and bike-ins are allowed via the East Shore Trail while the park is closed to vehicles.",
+  "source_url": "https://parks.nv.gov/sand-harbor-state-park-park-rules",
+  "source_label": "Sand Harbor State Park, Park Rules",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ }
+]

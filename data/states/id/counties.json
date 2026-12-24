@@ -1,0 +1,398 @@
+[
+ {
+  "county_name": "Ada County",
+  "fips_code": "16001",
+  "county_seat": "Boise",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://apps.adacounty.id.gov/adafilebrowse/OpenDocument.aspx?name=boccagendas&doc=%5C2024%5C07%20july%5C07-02-24_ord._974_mngmt_of_speed_on_greenbelt.pdf",
+  "ordinance_host": "Ada County Code Title 2, Chapter 2, Section 2-2-10 as amended by Ordinance No. 974 (adopted July 2, 2024): E-bikes permitted on the Greenbelt, prohibited on the foothill trails"
+ },
+ {
+  "county_name": "Adams County",
+  "fips_code": "16003",
+  "county_seat": "Council",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bannock County",
+  "fips_code": "16005",
+  "county_seat": "Pocatello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bear Lake County",
+  "fips_code": "16007",
+  "county_seat": "Paris",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benewah County",
+  "fips_code": "16009",
+  "county_seat": "St. Maries",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bingham County",
+  "fips_code": "16011",
+  "county_seat": "Blackfoot",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Blaine County",
+  "fips_code": "16013",
+  "county_seat": "Hailey",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://bcrd.org/wp-content/uploads/2023/03/Blaine-Co-869243.pdf",
+  "ordinance_host": "Blaine County Ordinance No. 2022-05 amending Blaine County Code 6-1-5 (recorded Oct. 20, 2022), copy posted by the Blaine County Recreation District"
+ },
+ {
+  "county_name": "Boise County",
+  "fips_code": "16015",
+  "county_seat": "Idaho City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bonner County",
+  "fips_code": "16017",
+  "county_seat": "Sandpoint",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bonneville County",
+  "fips_code": "16019",
+  "county_seat": "Idaho Falls",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boundary County",
+  "fips_code": "16021",
+  "county_seat": "Bonners Ferry",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Butte County",
+  "fips_code": "16023",
+  "county_seat": "Arco",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Camas County",
+  "fips_code": "16025",
+  "county_seat": "Fairfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Canyon County",
+  "fips_code": "16027",
+  "county_seat": "Caldwell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Caribou County",
+  "fips_code": "16029",
+  "county_seat": "Soda Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cassia County",
+  "fips_code": "16031",
+  "county_seat": "Burley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clark County",
+  "fips_code": "16033",
+  "county_seat": "Dubois",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clearwater County",
+  "fips_code": "16035",
+  "county_seat": "Orofino",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Custer County",
+  "fips_code": "16037",
+  "county_seat": "Challis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elmore County",
+  "fips_code": "16039",
+  "county_seat": "Mountain Home",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "16041",
+  "county_seat": "Preston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fremont County",
+  "fips_code": "16043",
+  "county_seat": "Saint Anthony",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gem County",
+  "fips_code": "16045",
+  "county_seat": "Emmett",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gooding County",
+  "fips_code": "16047",
+  "county_seat": "Gooding",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Idaho County",
+  "fips_code": "16049",
+  "county_seat": "Grangeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "16051",
+  "county_seat": "Rigby",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jerome County",
+  "fips_code": "16053",
+  "county_seat": "Jerome",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kootenai County",
+  "fips_code": "16055",
+  "county_seat": "Coeur d'Alene",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Latah County",
+  "fips_code": "16057",
+  "county_seat": "Moscow",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lemhi County",
+  "fips_code": "16059",
+  "county_seat": "Salmon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lewis County",
+  "fips_code": "16061",
+  "county_seat": "Nezperce",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "16063",
+  "county_seat": "Shoshone",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "16065",
+  "county_seat": "Rexburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Minidoka County",
+  "fips_code": "16067",
+  "county_seat": "Rupert",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nez Perce County",
+  "fips_code": "16069",
+  "county_seat": "Lewiston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oneida County",
+  "fips_code": "16071",
+  "county_seat": "Malad City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Owyhee County",
+  "fips_code": "16073",
+  "county_seat": "Murphy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Payette County",
+  "fips_code": "16075",
+  "county_seat": "Payette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Power County",
+  "fips_code": "16077",
+  "county_seat": "American Falls",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shoshone County",
+  "fips_code": "16079",
+  "county_seat": "Wallace",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Teton County",
+  "fips_code": "16081",
+  "county_seat": "Driggs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Twin Falls County",
+  "fips_code": "16083",
+  "county_seat": "Twin Falls",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Valley County",
+  "fips_code": "16085",
+  "county_seat": "Cascade",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "16087",
+  "county_seat": "Weiser",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH7/SECT49-728/",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

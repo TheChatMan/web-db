@@ -1,0 +1,55 @@
+[
+  {
+    "trail_id": "TRL-NM-001",
+    "name": "Paseo del Bosque Trail",
+    "aliases": [
+      "Bosque Trail",
+      "Paseo Del Bosque"
+    ],
+    "manager": "City of Albuquerque (with Middle Rio Grande Conservancy District)",
+    "counties": [
+      "Bernalillo"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "MRGCD's October 2024 notice says its board delegated authority to approve and regulate e-bikes on the Paseo del Bosque and Alameda Drain paved trails to the City of Albuquerque and Bernalillo County, and that the City of Albuquerque has publicly stated it will allow e-bike use on these trails. On September 23, 2024 the City said Bosque Open Space trails on MRGCD land were closed to e-bikes pending MRGCD action. Bernalillo County has no published county-level e-bike rule found in this pass, so the county default is state law. Current posted status of the trail should be rechecked on City and MRGCD pages.",
+    "quote": "Specific to the Paseo Del Bosque and Alameda Drain paved trails, the MRGCD board of directors voted to delegate the authority to approve and regulate the use of e-bikes and micromobility devices to the respective government entities authorized to manage these trails, which in this case is the City of Albuquerque and Bernalillo County. The City of Albuquerque has publicly stated that it will allow for e-bike use on these trails.",
+    "source_url": "https://www.mrgcd.com/2024/10/15/mrgcd-board-of-directors-amends-e-bike-resolution/",
+    "source_label": "MRGCD, Board of Directors Amends E-Bike Resolution",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "NM-MRGCD-001",
+    "supplements": [
+      {
+        "quote": "Bosque Open Space: Both paved and unpaved Open Space trails in the Bosque on lands owned by the Middle Rio Grande Conservancy District (MRGCD) are currently closed to e-bikes per the City Ordinance and because MRGCD also requires a public engagement process regarding proposed e-bike use.",
+        "source_url": "https://www.cabq.gov/parksandrecreation/news/albuquerques-e-bike-law-takes-effect"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-NM-002",
+    "name": "Santa Fe Rail Trail",
+    "aliases": [
+      "Rail Trail"
+    ],
+    "manager": "City of Santa Fe (Railyard Park to I-25 overpass) and Santa Fe County (remaining 12.5 miles to Lamy)",
+    "counties": [
+      "Santa Fe"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Santa Fe County manages the 12.5 miles of the Santa Fe Rail Trail from the I-25 overpass near Rabbit Road south to Lamy; the City of Santa Fe manages the first section from Railyard Park. Santa Fe County Code Chapter 92 allows electric bicycles within any County open space, trail or park where conventional bicycles are allowed, at 15 mph unless posted, and lists non-paved sections of the Santa Fe Rail Trail among designated regional trails. City of Santa Fe rules for its section were not reviewed in this pass.",
+    "quote": "The City of Santa Fe manages the first section of the trail, from Railyard Park to the I-25 overpass near Rabbit Road. Santa Fe County manages the remaining 12.5 miles of trail south to Lamy.",
+    "source_url": "https://www.santafecountynm.gov/open_space_and_trails_program/properties",
+    "source_label": "Santa Fe County, Properties and Trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "NM-CO-001",
+    "supplements": [
+      {
+        "quote": "Electric bicycles may be used within any County open space, trail or park where conventional bicycles are allowed, subject to the same regulations as conventional bicycles",
+        "source_url": "https://ecode360.com/39280683"
+      }
+    ]
+  }
+]

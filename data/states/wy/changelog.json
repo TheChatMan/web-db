@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "WY-ST-001..005",
+  "change": "Initial entry of Wyoming statewide electric bicycle law: definition and classes (W.S. 31-1-101(a)(xxxiv), cross-referenced by 31-5-102(a)(lxviii)), rider duties and exemptions, labeling and equipment, and local authority over trails (31-5-707).",
+  "source": "wyoleg.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "WY-SP-001..002",
+  "change": "Initial entry of Wyoming State Parks trail rules: current 2021 rules (no e-bike mention) and updated rules effective January 1, 2027 (Class 1 allowed on designated non-motorized trails; Class 2 and 3 prohibited).",
+  "source": "wyoparks.wyo.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "WY-NPS-001..005; WY-USFS-001",
+  "change": "Initial entry of NPS rules for Grand Teton, Yellowstone, Devils Tower, Fossil Butte, and Bighorn Canyon, and Bridger-Teton National Forest e-bike rule.",
+  "source": "nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "WY-CO-001",
+  "change": "Initial entry of Teton County Title 8 pathways rule. Teton County marked Verified.",
+  "source": "tetoncountywy.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "WY-MU-001..002",
+  "change": "Initial entry of city notices: Cheyenne Greenway and Casper pathways. Other 22 counties In progress.",
+  "source": "cheyennecity.org; casperwy.gov"
+ }
+]

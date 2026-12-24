@@ -1,0 +1,67 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 44,
+      "sha256": "4e9d7608da20a967aa656fafcdb9920cf03e9e2a7fe8b7dc7ef2b29d0e735c38"
+    },
+    "rules.json": {
+      "rows": 35,
+      "sha256": "3c30a0414235e9e59476f01bf2ba01e6b21ae42aaf4c710e79f42143a7babd2a"
+    },
+    "sources.json": {
+      "rows": 35,
+      "sha256": "4c63eeaf33cb84acc385fa99bb6016a305f8af63183c3d5248b9e9f9735d17d2"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "22d27f56d01d4c41832b9365d950fa69d9bb846270f123a07d187200807d0e2d"
+    }
+  },
+  "verified": 2,
+  "pending": [
+    "Adams",
+    "Bannock",
+    "Bear Lake",
+    "Benewah",
+    "Bingham",
+    "Boise",
+    "Bonner",
+    "Bonneville",
+    "Boundary",
+    "Butte",
+    "Camas",
+    "Canyon",
+    "Caribou",
+    "Cassia",
+    "Clark",
+    "Clearwater",
+    "Custer",
+    "Elmore",
+    "Franklin",
+    "Fremont",
+    "Gem",
+    "Gooding",
+    "Idaho",
+    "Jefferson",
+    "Jerome",
+    "Kootenai",
+    "Latah",
+    "Lemhi",
+    "Lewis",
+    "Lincoln",
+    "Madison",
+    "Minidoka",
+    "Nez Perce",
+    "Oneida",
+    "Owyhee",
+    "Payette",
+    "Power",
+    "Shoshone",
+    "Teton",
+    "Twin Falls",
+    "Valley",
+    "Washington"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}
