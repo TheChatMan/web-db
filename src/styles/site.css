@@ -395,9 +395,13 @@ main {
 
 .quick-jumps {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
   min-width: 0;
+}
+
+.quick-jumps:not(:has(#home-jump-state)) {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .jump-field {
@@ -432,6 +436,17 @@ main {
   border-color: #14201c;
   background: #fff;
   color: #14201c;
+}
+
+@media (max-width: 719px) {
+  .hero h1 { font-size: 46px; }
+  .hero .sub { margin-bottom: 8px; }
+  .hero .lbl { margin: 10px 0 6px; }
+  .hero .picker { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .hero .cls { flex-direction: column; gap: 2px; padding: 6px 4px; min-height: 52px; justify-content: center; text-align: center; }
+  .hero .cn { width: 26px; height: 26px; font-size: 16px; }
+  .hero .ct small { display: none; }
+  .hero .ct b { font-size: 12.5px; }
 }
 
 .hero .jump-field {
@@ -523,7 +538,8 @@ main {
     align-items: end;
   }
 
-  .quick-jumps {
+  .quick-jumps,
+  .quick-jumps:not(:has(#home-jump-state)) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 

@@ -65,13 +65,13 @@ const stateItems = live.map((state) => ({
         <p id="search-status" class="vh" aria-live="polite"></p>
         <p id="search-miss" class="search-miss" hidden></p>
       </form>
+      <p class="lbl">Your e-bike class</p>
+      <ClassPicker current="1" />
       <div class="quick-tools">
         <NearMe />
         <QuickJump stateCode={primary.code} showState={true} idPrefix="home-jump" />
       </div>
       <p class="scope">{SCOPE}</p>
-      <p class="lbl">Your e-bike class</p>
-      <ClassPicker current="1" />
     </div>
     <div class="hero-side">
       <StateTiles />
