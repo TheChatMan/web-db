@@ -1004,8 +1004,8 @@ test("Illinois Cook, DuPage, and Will pages render verified rules", async ({ pag
 
   await page.goto("/il/state-law/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("State and IDNR");
-  await page.goto("/il/trail/illinois-and-michigan-canal-state-trail/");
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Illinois");
+  await page.goto("/il/trail/i-m-canal-state-trail/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("I&M Canal State Trail");
 });
 
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {

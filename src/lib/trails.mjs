@@ -58,7 +58,7 @@ export const PARK_HUBS = parkHubs();
 export function segmentLabel(rule, code) {
   const { state } = pack(code);
   const labels = state.segment_labels || {};
-  return labels[rule.rule_id] || trailLabel(rule.jurisdiction_name, state);
+  return labels[rule.rule_id] || trailName(rule, state);
 }
 
 export function hubForRule(ruleId, code) {

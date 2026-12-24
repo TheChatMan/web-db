@@ -24,10 +24,10 @@ const shareUrl = new URL(countyHref(slug, classId, state.code), Astro.site).href
 const ordinance = ordinanceHref(county);
 const ordinanceLabel = state.ordinance_label || "Code of ordinances list";
 const ordinanceNote = state.ordinance_note ?? " (WSLL list, not individually verified)";
-const muniNote = state.muni_note || `A city or village ordinance may be in effect in parts of this ${unit.toLowerCase()}.`;
 const near = neighbors(slug, state.code);
 const credits = creditsForCounty(slug);
 const unit = state.jurisdiction_unit;
+const muniNote = state.muni_note || `A city or village ordinance may be in effect in parts of this ${unit.toLowerCase()}.`;
 const agency = state.agency_label;
 const labels = {
   State: "State",
