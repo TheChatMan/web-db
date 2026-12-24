@@ -1,0 +1,596 @@
+[
+  {
+    "county_name": "Aurora County",
+    "fips_code": "46003",
+    "county_seat": "Plankinton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Beadle County",
+    "fips_code": "46005",
+    "county_seat": "Huron",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bennett County",
+    "fips_code": "46007",
+    "county_seat": "Martin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bon Homme County",
+    "fips_code": "46009",
+    "county_seat": "Tyndall",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Brookings County",
+    "fips_code": "46011",
+    "county_seat": "Brookings",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Brown County",
+    "fips_code": "46013",
+    "county_seat": "Aberdeen",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Brule County",
+    "fips_code": "46015",
+    "county_seat": "Chamberlain",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Buffalo County",
+    "fips_code": "46017",
+    "county_seat": "Gann Valley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Butte County",
+    "fips_code": "46019",
+    "county_seat": "Belle Fourche",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Campbell County",
+    "fips_code": "46021",
+    "county_seat": "Mound City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Charles Mix County",
+    "fips_code": "46023",
+    "county_seat": "Lake Andes",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clark County",
+    "fips_code": "46025",
+    "county_seat": "Clark",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clay County",
+    "fips_code": "46027",
+    "county_seat": "Vermillion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Codington County",
+    "fips_code": "46029",
+    "county_seat": "Watertown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Corson County",
+    "fips_code": "46031",
+    "county_seat": "McIntosh",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Custer County",
+    "fips_code": "46033",
+    "county_seat": "Custer",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Davison County",
+    "fips_code": "46035",
+    "county_seat": "Mitchell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Day County",
+    "fips_code": "46037",
+    "county_seat": "Webster",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Deuel County",
+    "fips_code": "46039",
+    "county_seat": "Clear Lake",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dewey County",
+    "fips_code": "46041",
+    "county_seat": "Timber Lake",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "46043",
+    "county_seat": "Armour",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Edmunds County",
+    "fips_code": "46045",
+    "county_seat": "Ipswich",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fall River County",
+    "fips_code": "46047",
+    "county_seat": "Hot Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Faulk County",
+    "fips_code": "46049",
+    "county_seat": "Faulkton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grant County",
+    "fips_code": "46051",
+    "county_seat": "Milbank",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gregory County",
+    "fips_code": "46053",
+    "county_seat": "Burke",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Haakon County",
+    "fips_code": "46055",
+    "county_seat": "Philip",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hamlin County",
+    "fips_code": "46057",
+    "county_seat": "Hayti",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hand County",
+    "fips_code": "46059",
+    "county_seat": "Miller",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hanson County",
+    "fips_code": "46061",
+    "county_seat": "Alexandria",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Harding County",
+    "fips_code": "46063",
+    "county_seat": "Buffalo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hughes County",
+    "fips_code": "46065",
+    "county_seat": "Pierre",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hutchinson County",
+    "fips_code": "46067",
+    "county_seat": "Olivet",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hyde County",
+    "fips_code": "46069",
+    "county_seat": "Highmore",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "46071",
+    "county_seat": "Kadoka",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jerauld County",
+    "fips_code": "46073",
+    "county_seat": "Wessington Springs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jones County",
+    "fips_code": "46075",
+    "county_seat": "Murdo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kingsbury County",
+    "fips_code": "46077",
+    "county_seat": "De Smet",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "46079",
+    "county_seat": "Madison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lawrence County",
+    "fips_code": "46081",
+    "county_seat": "Deadwood",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "46083",
+    "county_seat": "Canton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lyman County",
+    "fips_code": "46085",
+    "county_seat": "Kennebec",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marshall County",
+    "fips_code": "46091",
+    "county_seat": "Britton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McCook County",
+    "fips_code": "46087",
+    "county_seat": "Salem",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McPherson County",
+    "fips_code": "46089",
+    "county_seat": "Leola",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Meade County",
+    "fips_code": "46093",
+    "county_seat": "Sturgis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mellette County",
+    "fips_code": "46095",
+    "county_seat": "White River",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Miner County",
+    "fips_code": "46097",
+    "county_seat": "Howard",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Minnehaha County",
+    "fips_code": "46099",
+    "county_seat": "Sioux Falls",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Moody County",
+    "fips_code": "46101",
+    "county_seat": "Flandreau",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Oglala Lakota County",
+    "fips_code": "46102",
+    "county_seat": "None (Hot Springs in Fall River County is the administrative center)",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pennington County",
+    "fips_code": "46103",
+    "county_seat": "Rapid City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Perkins County",
+    "fips_code": "46105",
+    "county_seat": "Bison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Potter County",
+    "fips_code": "46107",
+    "county_seat": "Gettysburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Roberts County",
+    "fips_code": "46109",
+    "county_seat": "Sisseton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sanborn County",
+    "fips_code": "46111",
+    "county_seat": "Woonsocket",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Spink County",
+    "fips_code": "46115",
+    "county_seat": "Redfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stanley County",
+    "fips_code": "46117",
+    "county_seat": "Fort Pierre",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sully County",
+    "fips_code": "46119",
+    "county_seat": "Onida",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Todd County",
+    "fips_code": "46121",
+    "county_seat": "None (Winner in Tripp County is the administrative center)",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Tripp County",
+    "fips_code": "46123",
+    "county_seat": "Winner",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Turner County",
+    "fips_code": "46125",
+    "county_seat": "Parker",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Union County",
+    "fips_code": "46127",
+    "county_seat": "Elk Point",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Walworth County",
+    "fips_code": "46129",
+    "county_seat": "Selby",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Yankton County",
+    "fips_code": "46135",
+    "county_seat": "Yankton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ziebach County",
+    "fips_code": "46137",
+    "county_seat": "Dupree",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://sdlegislature.gov/Statutes/32-20B-12",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

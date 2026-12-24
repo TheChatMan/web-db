@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "NE-ST-001..009",
+    "change": "Initial entry of Nebraska electric bicycle law. Nebraska uses Class I, II, and III (Neb. Rev. Stat. 60-614.02 to 60-614.04, 60-618.03), added by Laws 2023, LB138, which replaced the earlier single-tier electric bicycle definition in 60-611(2). Bicycle rules of the road apply because 60-611 includes an electric bicycle. 2025 LB530 and 2026 LB977 concern the vulnerable road user definition (60-676.01, effective July 18, 2026); no 2024-2026 amendment to the class definitions is shown in their source notes.",
+    "source": "nebraskalegislature.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "NE-NGPC-001..004",
+    "change": "Initial entry of Nebraska Game and Parks Commission rules: 167 NAC 8, 001.03 (Class I permitted on designated trails unless otherwise posted; Class II and III may be permitted as posted), 167 NAC 9 state recreation trails, Cowboy Trail page (Class I, II, III permitted), and 166 NAC 18 wildlife management area vehicle rule.",
+    "source": "rules.nebraska.gov; outdoornebraska.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "NE-NPS-001..004; NE-USFS-001",
+    "change": "Initial entry of NPS compendium e-bike rules for Homestead National Historical Park, Scotts Bluff National Monument, Agate Fossil Beds National Monument, and Niobrara National Scenic River, plus the Nebraska National Forests and Grasslands biking page (no wilderness bicycles; no e-bike class rule published).",
+    "source": "nps.gov; fs.usda.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "NE-MU-001..002",
+    "change": "Initial entry of city notices for Lincoln (Lancaster County) and Kearney (Buffalo County). No county-level e-bike rule was verified, so all 93 counties are In progress. Omaha Parks and Papio-Missouri River NRD pages returned HTTP 403 and are held for later confirmation.",
+    "source": "lincoln.ne.gov; cityofkearney.org"
+  }
+]

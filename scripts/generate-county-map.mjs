@@ -8,6 +8,11 @@
  *        npm run map -- in
  *        npm run map -- ia
  *        npm run map -- oh
+ *        npm run map -- mo
+ *        npm run map -- ne
+ *        npm run map -- nd
+ *        npm run map -- sd
+ *        npm run map -- ks
  *
  * The GeoJSON is a one-time extract of US Census Bureau cartographic
  * boundary file cb_2023_us_county_20m, projected and simplified so later
@@ -54,6 +59,36 @@
  *     -simplify 8% keep-shapes \
  *     -proj "+proj=aea +lat_1=39 +lat_2=41.5 +lat_0=40.25 +lon_0=-82.7 +datum=WGS84" \
  *     -o format=geojson precision=50 data/states/oh/oh-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "29"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=36.5 +lat_2=40 +lat_0=38.3 +lon_0=-92.5 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/mo/mo-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "31"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=40.5 +lat_2=42.5 +lat_0=41.5 +lon_0=-99.8 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/ne/ne-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "38"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=46.5 +lat_2=48.5 +lat_0=47.5 +lon_0=-100.4 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/nd/nd-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "46"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=43 +lat_2=45.5 +lat_0=44.2 +lon_0=-100.2 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/sd/sd-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "20"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=37.5 +lat_2=39.5 +lat_0=38.5 +lon_0=-98.4 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/ks/ks-counties.geojson
  */
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";

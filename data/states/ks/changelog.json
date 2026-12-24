@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "KS-ST-001..008",
+  "change": "Initial entry of Kansas electric-assisted bicycle law (K.S.A. 8-1489 definition and classes; K.S.A. 8-1592b operation). History lines show last amendment L. 2022, ch. 43, effective July 1, 2022.",
+  "source": "kslegislature.gov; ksrevisor.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KS-KDWP-001..002",
+  "change": "Initial entry of K.A.R. 115-8-13a and KDWP Flint Hills Trail and Prairie Spirit Trail pages. No trail-specific e-bike class policy found.",
+  "source": "law.cornell.edu (KAR text); ksoutdoors.gov; klrd.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KS-USFS-001; KS-NPS-001..004",
+  "change": "Initial entry of Cimarron National Grassland e-bike rules and NPS compendium rules for Tallgrass Prairie, Fort Larned, Fort Scott, and Nicodemus. No Brown v. Board of Education NHP compendium was found.",
+  "source": "fs.usda.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "KS-CO-001; KS-MU-001..002",
+  "change": "Initial entry of JCPRD Class 1 and Class 3 paved trail rule (Verified county: Johnson) and Municipality notices for Lawrence and Olathe. 104 counties In progress.",
+  "source": "jcprd.com; lawrenceks.gov; olatheks.gov"
+ }
+]
