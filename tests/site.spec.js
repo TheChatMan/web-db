@@ -158,6 +158,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-fl.xml");
   expect(index).toContain("/sitemap-nc.xml");
   expect(index).toContain("/sitemap-va.xml");
+  expect(index).toContain("/sitemap-tn.xml");
+  expect(index).toContain("/sitemap-ga.xml");
+  expect(index).toContain("/sitemap-sc.xml");
+  expect(index).toContain("/sitemap-al.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -385,6 +389,22 @@ test("axe is clean on every page type", async ({ page }) => {
     "/va/fairfax/",
     "/va/fairfax-city/",
     "/va/state-law/",
+    "/tn/",
+    "/tn/hamilton/",
+    "/tn/anderson/",
+    "/tn/state-law/",
+    "/ga/",
+    "/ga/dekalb/",
+    "/ga/appling/",
+    "/ga/state-law/",
+    "/sc/",
+    "/sc/charleston/",
+    "/sc/abbeville/",
+    "/sc/state-law/",
+    "/al/",
+    "/al/baldwin/",
+    "/al/autauga/",
+    "/al/state-law/",
     "/progress/",
     "/map/",
     "/how-we-verify/",
@@ -526,6 +546,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/fl/orange/")).toBe(1);
   expect(await letterPages("/nc/wake/")).toBe(1);
   expect(await letterPages("/va/arlington/")).toBe(1);
+  expect(await letterPages("/tn/hamilton/")).toBe(1);
+  expect(await letterPages("/ga/dekalb/")).toBe(1);
+  expect(await letterPages("/sc/charleston/")).toBe(1);
+  expect(await letterPages("/al/baldwin/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1941,6 +1965,103 @@ test("Virginia Arlington and independent city pages keep distinct slugs", async 
   await page.goto("/va/state-law/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
   await expect(page.getByText("Va. Code 46.2-100").first()).toBeVisible();
+});
+
+test("Tennessee Hamilton and Anderson pages render municipal notices", async ({ page }) => {
+  await page.goto("/tn/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Tennessee");
+  await expectClean(page);
+
+  await page.goto("/tn/hamilton/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hamilton County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#TN-MU-005")).toBeVisible();
+
+  await page.goto("/tn/anderson/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Anderson County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/tn/washington/");
+  await expect(page.locator("#TN-MU-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-TN-005']")).toContainText("Tweetsie");
+
+  await page.goto("/tn/blount/");
+  await expect(page.locator("[data-trail-override='TRL-TN-001']")).toContainText("Cades Cove");
+
+  await page.goto("/tn/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and TSP");
+  await expect(page.getByText("T.C.A. 55-8-301").first()).toBeVisible();
+});
+
+test("Georgia DeKalb and Appling pages render verified rules", async ({ page }) => {
+  await page.goto("/ga/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Georgia");
+  await expectClean(page);
+
+  await page.goto("/ga/dekalb/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("DeKalb County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#GA-CO-001")).toBeVisible();
+
+  await page.goto("/ga/appling/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Appling County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ga/cherokee/");
+  await expect(page.locator("#GA-CO-002")).toBeVisible();
+
+  await page.goto("/ga/forsyth/");
+  await expect(page.locator("#GA-CO-003")).toBeVisible();
+
+  await page.goto("/ga/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("O.C.G.A. 40-6-300").first()).toBeVisible();
+});
+
+test("South Carolina Charleston and Abbeville pages render verified rules", async ({ page }) => {
+  await page.goto("/sc/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("South Carolina");
+  await expectClean(page);
+
+  await page.goto("/sc/charleston/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Charleston County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#SC-CO-001")).toBeVisible();
+
+  await page.goto("/sc/abbeville/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Abbeville County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/sc/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("S.C. Code 56-1-10(29)").first()).toBeVisible();
+});
+
+test("Alabama Baldwin and Autauga pages render municipal notices", async ({ page }) => {
+  await page.goto("/al/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Alabama");
+  await expectClean(page);
+
+  await page.goto("/al/baldwin/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Baldwin County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#AL-MU-001")).toBeVisible();
+  await expect(page.locator("#AL-MU-002")).toBeVisible();
+  await expect(page.locator("#AL-MU-003")).toBeVisible();
+
+  await page.goto("/al/autauga/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Autauga County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/al/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Ala. Code 32-1-1.1(16)").first()).toBeVisible();
 });
 
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {

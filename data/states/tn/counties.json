@@ -1,0 +1,857 @@
+[
+ {
+  "county_name": "Anderson County",
+  "fips_code": "47001",
+  "county_seat": "Clinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bedford County",
+  "fips_code": "47003",
+  "county_seat": "Shelbyville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benton County",
+  "fips_code": "47005",
+  "county_seat": "Camden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bledsoe County",
+  "fips_code": "47007",
+  "county_seat": "Pikeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Blount County",
+  "fips_code": "47009",
+  "county_seat": "Maryville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bradley County",
+  "fips_code": "47011",
+  "county_seat": "Cleveland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Campbell County",
+  "fips_code": "47013",
+  "county_seat": "Jacksboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cannon County",
+  "fips_code": "47015",
+  "county_seat": "Woodbury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "47017",
+  "county_seat": "Huntingdon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carter County",
+  "fips_code": "47019",
+  "county_seat": "Elizabethton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cheatham County",
+  "fips_code": "47021",
+  "county_seat": "Ashland City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chester County",
+  "fips_code": "47023",
+  "county_seat": "Henderson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Claiborne County",
+  "fips_code": "47025",
+  "county_seat": "Tazewell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "47027",
+  "county_seat": "Celina",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cocke County",
+  "fips_code": "47029",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coffee County",
+  "fips_code": "47031",
+  "county_seat": "Manchester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crockett County",
+  "fips_code": "47033",
+  "county_seat": "Alamo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cumberland County",
+  "fips_code": "47035",
+  "county_seat": "Crossville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Davidson County",
+  "fips_code": "47037",
+  "county_seat": "Nashville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "DeKalb County",
+  "fips_code": "47041",
+  "county_seat": "Smithville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Decatur County",
+  "fips_code": "47039",
+  "county_seat": "Decaturville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dickson County",
+  "fips_code": "47043",
+  "county_seat": "Charlotte",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dyer County",
+  "fips_code": "47045",
+  "county_seat": "Dyersburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fayette County",
+  "fips_code": "47047",
+  "county_seat": "Somerville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fentress County",
+  "fips_code": "47049",
+  "county_seat": "Jamestown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "47051",
+  "county_seat": "Winchester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gibson County",
+  "fips_code": "47053",
+  "county_seat": "Trenton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Giles County",
+  "fips_code": "47055",
+  "county_seat": "Pulaski",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grainger County",
+  "fips_code": "47057",
+  "county_seat": "Rutledge",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "47059",
+  "county_seat": "Greeneville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grundy County",
+  "fips_code": "47061",
+  "county_seat": "Altamont",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hamblen County",
+  "fips_code": "47063",
+  "county_seat": "Morristown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hamilton County",
+  "fips_code": "47065",
+  "county_seat": "Chattanooga",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hancock County",
+  "fips_code": "47067",
+  "county_seat": "Sneedville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hardeman County",
+  "fips_code": "47069",
+  "county_seat": "Bolivar",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hardin County",
+  "fips_code": "47071",
+  "county_seat": "Savannah",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hawkins County",
+  "fips_code": "47073",
+  "county_seat": "Rogersville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Haywood County",
+  "fips_code": "47075",
+  "county_seat": "Brownsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Henderson County",
+  "fips_code": "47077",
+  "county_seat": "Lexington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Henry County",
+  "fips_code": "47079",
+  "county_seat": "Paris",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hickman County",
+  "fips_code": "47081",
+  "county_seat": "Centerville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Houston County",
+  "fips_code": "47083",
+  "county_seat": "Erin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Humphreys County",
+  "fips_code": "47085",
+  "county_seat": "Waverly",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "47087",
+  "county_seat": "Gainesboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "47089",
+  "county_seat": "Dandridge",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnson County",
+  "fips_code": "47091",
+  "county_seat": "Mountain City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Knox County",
+  "fips_code": "47093",
+  "county_seat": "Knoxville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lake County",
+  "fips_code": "47095",
+  "county_seat": "Tiptonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lauderdale County",
+  "fips_code": "47097",
+  "county_seat": "Ripley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "47099",
+  "county_seat": "Lawrenceburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lewis County",
+  "fips_code": "47101",
+  "county_seat": "Hohenwald",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "47103",
+  "county_seat": "Fayetteville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Loudon County",
+  "fips_code": "47105",
+  "county_seat": "Loudon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Macon County",
+  "fips_code": "47111",
+  "county_seat": "Lafayette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "47113",
+  "county_seat": "Jackson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "47115",
+  "county_seat": "Jasper",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "47117",
+  "county_seat": "Lewisburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Maury County",
+  "fips_code": "47119",
+  "county_seat": "Columbia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McMinn County",
+  "fips_code": "47107",
+  "county_seat": "Athens",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McNairy County",
+  "fips_code": "47109",
+  "county_seat": "Selmer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Meigs County",
+  "fips_code": "47121",
+  "county_seat": "Decatur",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "47123",
+  "county_seat": "Madisonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "47125",
+  "county_seat": "Clarksville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Moore County",
+  "fips_code": "47127",
+  "county_seat": "Lynchburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morgan County",
+  "fips_code": "47129",
+  "county_seat": "Wartburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Obion County",
+  "fips_code": "47131",
+  "county_seat": "Union City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Overton County",
+  "fips_code": "47133",
+  "county_seat": "Livingston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "47135",
+  "county_seat": "Linden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pickett County",
+  "fips_code": "47137",
+  "county_seat": "Byrdstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Polk County",
+  "fips_code": "47139",
+  "county_seat": "Benton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Putnam County",
+  "fips_code": "47141",
+  "county_seat": "Cookeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rhea County",
+  "fips_code": "47143",
+  "county_seat": "Dayton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Roane County",
+  "fips_code": "47145",
+  "county_seat": "Kingston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Robertson County",
+  "fips_code": "47147",
+  "county_seat": "Springfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rutherford County",
+  "fips_code": "47149",
+  "county_seat": "Murfreesboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Scott County",
+  "fips_code": "47151",
+  "county_seat": "Huntsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sequatchie County",
+  "fips_code": "47153",
+  "county_seat": "Dunlap",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sevier County",
+  "fips_code": "47155",
+  "county_seat": "Sevierville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shelby County",
+  "fips_code": "47157",
+  "county_seat": "Memphis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Smith County",
+  "fips_code": "47159",
+  "county_seat": "Carthage",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stewart County",
+  "fips_code": "47161",
+  "county_seat": "Dover",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sullivan County",
+  "fips_code": "47163",
+  "county_seat": "Blountville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sumner County",
+  "fips_code": "47165",
+  "county_seat": "Gallatin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tipton County",
+  "fips_code": "47167",
+  "county_seat": "Covington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Trousdale County",
+  "fips_code": "47169",
+  "county_seat": "Hartsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Unicoi County",
+  "fips_code": "47171",
+  "county_seat": "Erwin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "47173",
+  "county_seat": "Maynardville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Van Buren County",
+  "fips_code": "47175",
+  "county_seat": "Spencer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "47177",
+  "county_seat": "McMinnville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "47179",
+  "county_seat": "Jonesborough",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "47181",
+  "county_seat": "Waynesboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Weakley County",
+  "fips_code": "47183",
+  "county_seat": "Dresden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "White County",
+  "fips_code": "47185",
+  "county_seat": "Sparta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Williamson County",
+  "fips_code": "47187",
+  "county_seat": "Franklin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wilson County",
+  "fips_code": "47189",
+  "county_seat": "Lebanon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://publications.tnsosfiles.com/acts/114/pub/pc0651.pdf",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

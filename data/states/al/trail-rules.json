@@ -1,0 +1,110 @@
+[
+ {
+  "trail_id": "TRL-AL-001",
+  "name": "Hugh S. Branyon Backcountry Trail",
+  "aliases": [
+   "Backcountry Trail",
+   "Gulf State Park trails"
+  ],
+  "manager": "Alabama State Parks, Gulf State Park (city rules in Gulf Shores and Orange Beach)",
+  "counties": [
+   "Baldwin"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Gulf State Park describes the trail as a multi-use paved trail system suitable for hikers and cyclists and says no unauthorized motorized vehicles or golf carts are allowed on the trails; it does not name e-bikes. The City of Orange Beach sets a maximum speed of 12 mph on the Hugh S. Branyon Backcountry Trail under rules effective Sept. 9, 2026.",
+  "quote": "No unauthorized motorized vehicles or golf carts allowed on the trails.",
+  "source_url": "https://www.alapark.com/parks/gulf-state-park/trails",
+  "source_label": "Alabama State Parks, Gulf State Park Hiking and Biking Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AL-ASP-002",
+  "supplements": [
+   {
+    "quote": "Maximum speed of 12 mph on the Hugh S. Branyon Backcountry Trail",
+    "source_url": "https://www.orangebeachal.gov/295/Codes-Ordinances",
+    "source_label": "City of Orange Beach, Codes & Ordinances"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-AL-002",
+  "name": "Oak Mountain State Park mountain bike trails",
+  "aliases": [
+   "Oak Mountain trails",
+   "BUMP trails"
+  ],
+  "manager": "Alabama State Parks, Oak Mountain State Park",
+  "counties": [
+   "Shelby"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Oak Mountain State Park says to ride only on trails marked for cycling, as other trails are off limits to bicycles. The page does not name e-bikes.",
+  "quote": "Please ride only on trails marked for cycling, as other trails are off limits to bicycles.",
+  "source_url": "https://www.alapark.com/parks/oak-mountain-state-park/mountain-biking-0",
+  "source_label": "Alabama State Parks, Oak Mountain State Park Mountain Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AL-ASP-003"
+ },
+ {
+  "trail_id": "TRL-AL-003",
+  "name": "Natchez Trace Parkway (Alabama section)",
+  "aliases": [
+   "Natchez Trace"
+  ],
+  "manager": "National Park Service, Natchez Trace Parkway",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "NPS says electronic bicycles are allowed on the Natchez Trace Parkway where traditional bicycles are allowed.",
+  "quote": "Electronic bicycles are allowed on the Natchez Trace Parkway where traditional bicycles are allowed.",
+  "source_url": "https://www.nps.gov/natr/planyourvisit/bicycle-safety-tips.htm",
+  "source_label": "NPS Natchez Trace Parkway, Bicycle Guidelines & Safety Tips",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AL-NPS-001"
+ },
+ {
+  "trail_id": "TRL-AL-004",
+  "name": "Horseshoe Bend National Military Park Tour Road",
+  "aliases": [
+   "Horseshoe Bend Tour Road"
+  ],
+  "manager": "National Park Service, Horseshoe Bend National Military Park",
+  "counties": [
+   "Tallapoosa"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "NPS says bicycle and electric assisted bicycle use is permitted only on the Park Tour Road within the entrance gates, and bicycles and electric bicycles are not allowed on the nature trail or on the fire roads.",
+  "quote": "Bicycle and electric assisted bicycle use is permitted only on the Park Tour Road within the entrance gates of the park.",
+  "source_url": "https://www.nps.gov/hobe/planyourvisit/cycling-through-the-park.htm",
+  "source_label": "NPS Horseshoe Bend NMP, Cycling Through the Park",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AL-NPS-002"
+ },
+ {
+  "trail_id": "TRL-AL-005",
+  "name": "Chief Ladiga Trail",
+  "aliases": [
+   "Chief Ladiga"
+  ],
+  "manager": "Trail towns including Piedmont, Jacksonville, Weaver and Anniston (per trail site)",
+  "counties": [
+   "Calhoun",
+   "Cleburne"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Chief Ladiga Trail etiquette page lists sharing, speed control and helmet guidance and says local regulations can vary slightly by city or county. It does not state an e-bike rule. No official city or county e-bike rule for the trail was verified in this sprint.",
+  "quote": "Local regulations can vary slightly by city or county.",
+  "source_url": "https://chiefladigatrail.com/etiquette.html",
+  "source_label": "Chief Ladiga Trail, Trail Etiquette (trail information site)",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ }
+]

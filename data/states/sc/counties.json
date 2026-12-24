@@ -1,0 +1,416 @@
+[
+ {
+  "county_name": "Abbeville County",
+  "fips_code": "45001",
+  "county_seat": "Abbeville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Aiken County",
+  "fips_code": "45003",
+  "county_seat": "Aiken",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Allendale County",
+  "fips_code": "45005",
+  "county_seat": "Allendale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Anderson County",
+  "fips_code": "45007",
+  "county_seat": "Anderson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bamberg County",
+  "fips_code": "45009",
+  "county_seat": "Bamberg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Barnwell County",
+  "fips_code": "45011",
+  "county_seat": "Barnwell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Beaufort County",
+  "fips_code": "45013",
+  "county_seat": "Beaufort",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Berkeley County",
+  "fips_code": "45015",
+  "county_seat": "Moncks Corner",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calhoun County",
+  "fips_code": "45017",
+  "county_seat": "St. Matthews",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Charleston County",
+  "fips_code": "45019",
+  "county_seat": "Charleston",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ccprc.com/parks/park-facility-rules/palmetto-islands-county-park-rules/",
+  "ordinance_host": "Charleston County Park and Recreation Commission park rules: bicycles, electric bikes and similar devices are allowed on trails when ridden safely (Palmetto Islands County Park, Johns Island County Park, Wannamaker North Trail); not allowed on docks and should be walked on boardwalks and ramps"
+ },
+ {
+  "county_name": "Cherokee County",
+  "fips_code": "45021",
+  "county_seat": "Gaffney",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chester County",
+  "fips_code": "45023",
+  "county_seat": "Chester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chesterfield County",
+  "fips_code": "45025",
+  "county_seat": "Chesterfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clarendon County",
+  "fips_code": "45027",
+  "county_seat": "Manning",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Colleton County",
+  "fips_code": "45029",
+  "county_seat": "Walterboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Darlington County",
+  "fips_code": "45031",
+  "county_seat": "Darlington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dillon County",
+  "fips_code": "45033",
+  "county_seat": "Dillon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dorchester County",
+  "fips_code": "45035",
+  "county_seat": "St. George",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Edgefield County",
+  "fips_code": "45037",
+  "county_seat": "Edgefield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fairfield County",
+  "fips_code": "45039",
+  "county_seat": "Winnsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Florence County",
+  "fips_code": "45041",
+  "county_seat": "Florence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Georgetown County",
+  "fips_code": "45043",
+  "county_seat": "Georgetown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greenville County",
+  "fips_code": "45045",
+  "county_seat": "Greenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greenwood County",
+  "fips_code": "45047",
+  "county_seat": "Greenwood",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hampton County",
+  "fips_code": "45049",
+  "county_seat": "Hampton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Horry County",
+  "fips_code": "45051",
+  "county_seat": "Conway",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jasper County",
+  "fips_code": "45053",
+  "county_seat": "Ridgeland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kershaw County",
+  "fips_code": "45055",
+  "county_seat": "Camden",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lancaster County",
+  "fips_code": "45057",
+  "county_seat": "Lancaster",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Laurens County",
+  "fips_code": "45059",
+  "county_seat": "Laurens",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lee County",
+  "fips_code": "45061",
+  "county_seat": "Bishopville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lexington County",
+  "fips_code": "45063",
+  "county_seat": "Lexington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "45067",
+  "county_seat": "Marion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marlboro County",
+  "fips_code": "45069",
+  "county_seat": "Bennettsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McCormick County",
+  "fips_code": "45065",
+  "county_seat": "McCormick",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Newberry County",
+  "fips_code": "45071",
+  "county_seat": "Newberry",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oconee County",
+  "fips_code": "45073",
+  "county_seat": "Walhalla",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orangeburg County",
+  "fips_code": "45075",
+  "county_seat": "Orangeburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pickens County",
+  "fips_code": "45077",
+  "county_seat": "Pickens",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Richland County",
+  "fips_code": "45079",
+  "county_seat": "Columbia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Saluda County",
+  "fips_code": "45081",
+  "county_seat": "Saluda",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Spartanburg County",
+  "fips_code": "45083",
+  "county_seat": "Spartanburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sumter County",
+  "fips_code": "45085",
+  "county_seat": "Sumter",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "45087",
+  "county_seat": "Union",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Williamsburg County",
+  "fips_code": "45089",
+  "county_seat": "Kingstree",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "York County",
+  "fips_code": "45091",
+  "county_seat": "York",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.scstatehouse.gov/code/t56c001.php",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]
