@@ -1,0 +1,28 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 3,
+      "sha256": "461c2eb35167148acd88240ddcbd0033204b23ff67f240316cd2c33cdf2edccb"
+    },
+    "rules.json": {
+      "rows": 13,
+      "sha256": "c3370881d12c47d74d5ef6abaaf9445ad6638386c9dd39698329db1fd70ef23b"
+    },
+    "sources.json": {
+      "rows": 11,
+      "sha256": "9dfd6d53e83c36b774038889abe3bc89303ead85f6ad3f304c9fdf3fa654146a"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "af8f355adc470e6206a943e3a141778b5786288d7af4c7ab60bcd897572ba2e5"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Kent",
+    "New Castle",
+    "Sussex"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

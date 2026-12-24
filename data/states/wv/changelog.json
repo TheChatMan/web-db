@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "WV-ST-001..009",
+  "change": "Initial entry of West Virginia electric bicycle law. Created by 2020 SB 660 (effective June 4, 2020), not HB 4007, and amended by 2023 HB 2062 (effective May 28, 2023), which added Class 2. Definition: motor of fewer than 750 watts. No registration, title, license or financial responsibility. Class 3 barred from paths and trails unless the manager expressly permits. Helmet required under 15. The 2020 Class 3 under-16 rule is not in current 17C-11-8. 2026 SB 485 did not pass; no 2025 e-bike bill found.",
+  "source": "code.wvlegislature.gov; wvlegislature.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "WV-DNR-001..003; WV-NPS-001..003; WV-USFS-001..002; WV-AG-001..002",
+  "change": "Initial entry of WV State Parks and rail trails (no e-bike class rule published), NPS New River Gorge (Stone Cliff Trail Class 1 and 2 only), Harpers Ferry, Gauley River and Bluestone, Monongahela NF, George Washington and Jefferson NF, Mon River Trails Conservancy and Hatfield-McCoy Trails.",
+  "source": "wvdnr.gov; wvstateparks.com; nps.gov; fs.usda.gov; montrails.org; trailsheaven.com"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "(counties); WV-MU-001",
+  "change": "All 55 counties set to In progress. No verified published county-level e-bike rule. Wheeling city notice (August 3, 2026) attached as municipal notice; Ohio County stays In progress. Morgantown code is on Municode, which returned 403; Shepherdstown code PDF has no electric bicycle section.",
+  "source": "county websites; wheelingwv.gov"
+ }
+]

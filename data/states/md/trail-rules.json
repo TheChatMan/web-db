@@ -1,0 +1,196 @@
+[
+ {
+  "trail_id": "TRL-MD-001",
+  "name": "Western Maryland Rail Trail",
+  "aliases": [
+   "WMRT"
+  ],
+  "manager": "Maryland Department of Natural Resources",
+  "counties": [
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Class 1 electric bicycles are permitted on the Western Maryland Rail Trail and regulated the same as other bicycles. NPS notes only Class 1 e-bikes are allowed there. Washington County has no verified county-level e-bike rule.",
+  "quote": "Class 1 electric bicycles are permitted on the Western Maryland Rail Trail.",
+  "source_url": "https://dnr.maryland.gov/publiclands/Pages/western/WMRT.aspx",
+  "source_label": "Maryland DNR, Western Maryland Rail Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-DNR-002"
+ },
+ {
+  "trail_id": "TRL-MD-002",
+  "name": "Torrey C. Brown Rail Trail",
+  "aliases": [
+   "Northern Central Railroad Trail",
+   "NCR Trail"
+  ],
+  "manager": "Maryland Department of Natural Resources, Gunpowder Falls State Park",
+  "counties": [
+   "Baltimore"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The DNR Statewide Maryland Park Policies page lists the Torrey C. Brown Rail Trail among designated trails where Class 1 electric bicycles are permitted unless specifically restricted; Class 2 and Class 3 are not permitted on these trails except where designated for ORV use. Baltimore County has no verified county-level e-bike rule.",
+  "quote": "This includes the Torrey C. Brown Rail Trail and the Western Maryland Rail Trail.",
+  "source_url": "https://dnr.maryland.gov/publiclands/Pages/Statewide-Maryland-Park-Policies.aspx",
+  "source_label": "Maryland DNR, Statewide Maryland Park Policies",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-DNR-002"
+ },
+ {
+  "trail_id": "TRL-MD-003",
+  "name": "Chesapeake and Ohio Canal Towpath",
+  "aliases": [
+   "C&O Canal towpath",
+   "C and O Canal"
+  ],
+  "manager": "National Park Service, Chesapeake and Ohio Canal National Historical Park",
+  "counties": [
+   "Allegany",
+   "Washington",
+   "Frederick",
+   "Montgomery"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "E-bikes are allowed where traditional bicycles are allowed, including the Canal Towpath, Berma Road and Capital Crescent Trail; no motor-only movement except where public motor vehicles are allowed; 15 mph maximum. NPS uses a less-than-750-watt definition. Montgomery County park rules (Class 1 only on Montgomery Parks trails) do not govern NPS land.",
+  "quote": "E-bikes are allowed in the Chesapeake and Ohio Canal National Historical Park where traditional bicycles are allowed.",
+  "source_url": "https://www.nps.gov/choh/planyourvisit/bicycle.htm",
+  "source_label": "NPS C&O Canal NHP, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-NPS-001",
+  "supplements": [
+   {
+    "quote": "The maximum speed on designated routes within the park is 15 m.p.h.",
+    "source_url": "https://www.nps.gov/choh/planyourvisit/bicycle.htm",
+    "source_label": "NPS C&O Canal NHP, Biking"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-MD-004",
+  "name": "Capital Crescent Trail (C&O Canal NHP section)",
+  "aliases": [
+   "Capital Crescent"
+  ],
+  "manager": "National Park Service, Chesapeake and Ohio Canal National Historical Park",
+  "counties": [
+   "Montgomery"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The C&O Canal compendium lists the Capital Crescent Trail among trail areas where e-bikes are allowed, with pedaling required. Montgomery County portions outside NPS jurisdiction follow Montgomery Parks rules.",
+  "quote": "Trail areas where e-bikes are allowed include the Canal Towpath, Berma Road, and the Capital Crescent Trail",
+  "source_url": "https://www.nps.gov/choh/learn/management/superintendent-s-compendium.htm",
+  "source_label": "NPS C&O Canal NHP, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-NPS-001"
+ },
+ {
+  "trail_id": "TRL-MD-005",
+  "name": "Assateague Island bike paths",
+  "aliases": [
+   "Assateague Island National Seashore"
+  ],
+  "manager": "National Park Service, Assateague Island National Seashore",
+  "counties": [
+   "Worcester"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes are allowed where traditional bicycles are allowed and prohibited where traditional bicycles are prohibited; no motor-only movement except where public motor vehicles are allowed. Worcester County has no verified county-level e-bike rule. The Ocean City boardwalk rule is a town rule.",
+  "quote": "E-bikes are allowed in Assateague Island National Seashore where traditional bicycles are allowed.",
+  "source_url": "https://www.nps.gov/asis/learn/management/upload/2026-ASIS-Superintendents-Compendium-02Mar26.pdf",
+  "source_label": "NPS Assateague Island National Seashore, 2026 Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-NPS-002"
+ },
+ {
+  "trail_id": "TRL-MD-006",
+  "name": "Baltimore & Annapolis Trail",
+  "aliases": [
+   "B&A Trail"
+  ],
+  "manager": "Anne Arundel County",
+  "counties": [
+   "Anne Arundel"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Anne Arundel County says all three classes of legal electric bicycles are permitted on its designated regional trail system, including the B&A Trail, BWI Trail, WB&A Trail, Broadneck Trail and South Shore Trail, and riders must obey posted trail speed limits (typically 10 to 15 mph).",
+  "quote": "are permitted on Anne Arundel County's designated regional trail system.",
+  "source_url": "https://www.aacounty.org/police-department/community-outreach/electric-bicycles-and-electric-motorcycles-know-law",
+  "source_label": "Anne Arundel County Police Department, Electric Bicycles and Electric Motorcycles: Know the Law",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-CO-003"
+ },
+ {
+  "trail_id": "TRL-MD-007",
+  "name": "Montgomery Parks trail system",
+  "aliases": [
+   "Montgomery Parks trails"
+  ],
+  "manager": "Montgomery Parks (M-NCPPC)",
+  "counties": [
+   "Montgomery"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Only Class 1 pedal-assist e-bikes are permitted on Montgomery Parks natural surface trails (directive effective June 18, 2026) and paved trails; Class 2 and Class 3 remain prohibited on all Montgomery Parks trails.",
+  "quote": "will be permitted on Montgomery Parks",
+  "source_url": "https://montgomeryparks.org/montgomery-parks-announces-new-e-bike-directive-for-natural-surface-trails/",
+  "source_label": "Montgomery Parks news release, June 22, 2026",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-CO-001"
+ },
+ {
+  "trail_id": "TRL-MD-008",
+  "name": "Prince George's County M-NCPPC paved shared use paths",
+  "aliases": [
+   "Anacostia River Trail",
+   "Sligo Creek Trail",
+   "Northwest Branch Trail"
+  ],
+  "manager": "Prince George's County Department of Parks and Recreation (M-NCPPC)",
+  "counties": [
+   "Prince George's"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Electric bicycles (motor rated 500 watts or less under the Park Rules) and electric scooters are authorized only on the hard surface trails listed in Exhibit A of Park Directive PG-23-01.",
+  "quote": "on only those hard surface trails listed in Exhibit A",
+  "source_url": "https://www.pgparks.com/wp-content/uploads/2023/10/EBike-Scooter-Park-Directive-Final.pdf",
+  "source_label": "M-NCPPC Prince George's County Park Directive PG-23-01",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-CO-002"
+ },
+ {
+  "trail_id": "TRL-MD-009",
+  "name": "Ocean City boardwalk",
+  "aliases": [
+   "Boardwalk"
+  ],
+  "manager": "Town of Ocean City",
+  "counties": [
+   "Worcester"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Class 1 e-bikes are allowed on the boardwalk during posted hours; Class 2 and Class 3 electric bicycles are not allowed on the boardwalk at any time. Town rule; Worcester County has no verified county-level e-bike rule.",
+  "quote": "Class 2 & 3 electric bicycles are not allowed on the boardwalk at any time.",
+  "source_url": "https://oceancitymd.gov/oc/city-hall/ocean-city-ordinances/",
+  "source_label": "Town of Ocean City, Ocean City Ordinances",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "MD-MU-001"
+ }
+]

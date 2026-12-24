@@ -1,0 +1,497 @@
+[
+ {
+  "county_name": "Barbour County",
+  "fips_code": "54001",
+  "county_seat": "Philippi",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Berkeley County",
+  "fips_code": "54003",
+  "county_seat": "Martinsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Boone County",
+  "fips_code": "54005",
+  "county_seat": "Madison",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Braxton County",
+  "fips_code": "54007",
+  "county_seat": "Sutton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Brooke County",
+  "fips_code": "54009",
+  "county_seat": "Wellsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cabell County",
+  "fips_code": "54011",
+  "county_seat": "Huntington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calhoun County",
+  "fips_code": "54013",
+  "county_seat": "Grantsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "54015",
+  "county_seat": "Clay",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Doddridge County",
+  "fips_code": "54017",
+  "county_seat": "West Union",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fayette County",
+  "fips_code": "54019",
+  "county_seat": "Fayetteville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gilmer County",
+  "fips_code": "54021",
+  "county_seat": "Glenville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "54023",
+  "county_seat": "Petersburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greenbrier County",
+  "fips_code": "54025",
+  "county_seat": "Lewisburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hampshire County",
+  "fips_code": "54027",
+  "county_seat": "Romney",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hancock County",
+  "fips_code": "54029",
+  "county_seat": "New Cumberland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hardy County",
+  "fips_code": "54031",
+  "county_seat": "Moorefield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harrison County",
+  "fips_code": "54033",
+  "county_seat": "Clarksburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "54035",
+  "county_seat": "Ripley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "54037",
+  "county_seat": "Charles Town",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kanawha County",
+  "fips_code": "54039",
+  "county_seat": "Charleston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lewis County",
+  "fips_code": "54041",
+  "county_seat": "Weston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "54043",
+  "county_seat": "Hamlin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Logan County",
+  "fips_code": "54045",
+  "county_seat": "Logan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "54049",
+  "county_seat": "Fairmont",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "54051",
+  "county_seat": "Moundsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mason County",
+  "fips_code": "54053",
+  "county_seat": "Point Pleasant",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McDowell County",
+  "fips_code": "54047",
+  "county_seat": "Welch",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mercer County",
+  "fips_code": "54055",
+  "county_seat": "Princeton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mineral County",
+  "fips_code": "54057",
+  "county_seat": "Keyser",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mingo County",
+  "fips_code": "54059",
+  "county_seat": "Williamson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monongalia County",
+  "fips_code": "54061",
+  "county_seat": "Morgantown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "54063",
+  "county_seat": "Union",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morgan County",
+  "fips_code": "54065",
+  "county_seat": "Berkeley Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nicholas County",
+  "fips_code": "54067",
+  "county_seat": "Summersville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ohio County",
+  "fips_code": "54069",
+  "county_seat": "Wheeling",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pendleton County",
+  "fips_code": "54071",
+  "county_seat": "Franklin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pleasants County",
+  "fips_code": "54073",
+  "county_seat": "Saint Marys",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pocahontas County",
+  "fips_code": "54075",
+  "county_seat": "Marlinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Preston County",
+  "fips_code": "54077",
+  "county_seat": "Kingwood",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Putnam County",
+  "fips_code": "54079",
+  "county_seat": "Winfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Raleigh County",
+  "fips_code": "54081",
+  "county_seat": "Beckley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Randolph County",
+  "fips_code": "54083",
+  "county_seat": "Elkins",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ritchie County",
+  "fips_code": "54085",
+  "county_seat": "Harrisville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Roane County",
+  "fips_code": "54087",
+  "county_seat": "Spencer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Summers County",
+  "fips_code": "54089",
+  "county_seat": "Hinton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Taylor County",
+  "fips_code": "54091",
+  "county_seat": "Grafton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tucker County",
+  "fips_code": "54093",
+  "county_seat": "Parsons",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tyler County",
+  "fips_code": "54095",
+  "county_seat": "Middlebourne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Upshur County",
+  "fips_code": "54097",
+  "county_seat": "Buckhannon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "54099",
+  "county_seat": "Wayne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Webster County",
+  "fips_code": "54101",
+  "county_seat": "Webster Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wetzel County",
+  "fips_code": "54103",
+  "county_seat": "New Martinsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wirt County",
+  "fips_code": "54105",
+  "county_seat": "Elizabeth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wood County",
+  "fips_code": "54107",
+  "county_seat": "Parkersburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wyoming County",
+  "fips_code": "54109",
+  "county_seat": "Pineville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://code.wvlegislature.gov/17C-11-8/",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

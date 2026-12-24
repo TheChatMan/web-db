@@ -281,6 +281,30 @@ test("Benton matching trail rows are not override boxes", () => {
   assert.equal(countyOverrideModel("Garland County", "ar"), null);
 });
 
+test("Montgomery shows C and O notes and Baltimore city stays distinct from Baltimore County", () => {
+  const montgomery = countyOverrideModel("Montgomery County", "md");
+  assert.deepEqual(ids(montgomery), ["TRL-MD-003", "TRL-MD-004"]);
+  assert.match(montgomery.official[0].rule_summary, /Canal Towpath/);
+  assert.equal(countyOverrideModel("Baltimore County", "md"), null);
+  assert.equal(countyOverrideModel("Baltimore city", "md"), null);
+  assert.equal(countyOverrideModel("Anne Arundel County", "md"), null);
+});
+
+test("Tulsa matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Tulsa County", "ok"), null);
+  assert.equal(countyOverrideModel("Oklahoma County", "ok"), null);
+});
+
+test("New Castle matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("New Castle County", "de"), null);
+  assert.equal(countyOverrideModel("Sussex County", "de"), null);
+});
+
+test("Fayette matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Fayette County", "wv"), null);
+  assert.equal(countyOverrideModel("Kanawha County", "wv"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);
