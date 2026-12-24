@@ -133,6 +133,9 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-il.xml");
   expect(index).toContain("/sitemap-mi.xml");
   expect(index).toContain("/sitemap-mn.xml");
+  expect(index).toContain("/sitemap-in.xml");
+  expect(index).toContain("/sitemap-ia.xml");
+  expect(index).toContain("/sitemap-oh.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -251,6 +254,23 @@ test("axe is clean on every page type", async ({ page }) => {
     "/mn/ramsey/",
     "/mn/hennepin/",
     "/mn/state-law/",
+    "/in/",
+    "/in/hamilton/",
+    "/in/lake/",
+    "/in/porter/",
+    "/in/allen/",
+    "/in/state-law/",
+    "/ia/",
+    "/ia/dickinson/",
+    "/ia/polk/",
+    "/ia/clinton/",
+    "/ia/johnson/",
+    "/ia/state-law/",
+    "/oh/",
+    "/oh/cuyahoga/",
+    "/oh/summit/",
+    "/oh/franklin/",
+    "/oh/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -366,6 +386,9 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/mi/kent/")).toBe(1);
   expect(await letterPages("/mn/dakota/")).toBe(1);
   expect(await letterPages("/mn/ramsey/")).toBe(1);
+  expect(await letterPages("/in/hamilton/")).toBe(1);
+  expect(await letterPages("/ia/dickinson/")).toBe(1);
+  expect(await letterPages("/oh/cuyahoga/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1091,6 +1114,105 @@ test("Minnesota Dakota, Ramsey, and Hennepin pages render verified rules", async
   await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
 });
 
+test("Indiana Hamilton, Lake, Porter, and Allen pages render verified rules", async ({ page }) => {
+  await page.goto("/in/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Indiana");
+  await expectClean(page);
+
+  await page.goto("/in/hamilton/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hamilton County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#IN-CO-001")).toBeVisible();
+
+  await page.goto("/in/lake/");
+  await expect(page.locator("#IN-CO-002")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-IN-004']")).toContainText("Indiana Dunes");
+
+  await page.goto("/in/porter/");
+  await expect(page.locator("#IN-CO-003")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-IN-004']")).toBeVisible();
+
+  await page.goto("/in/allen/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Allen County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-muni-note]")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Fort Wayne");
+  await expect(page.locator("#IN-MU-001")).toBeVisible();
+
+  await page.goto("/in/monroe/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Bloomington Parks and Recreation");
+  await expect(page.locator("#IN-MU-002")).toBeVisible();
+
+  await page.goto("/in/elkhart/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+
+  await page.goto("/in/lagrange/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+
+  await page.goto("/in/marion/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+
+  await page.goto("/in/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
+});
+
+test("Iowa Dickinson, Polk, Clinton, and Story pages render verified rules", async ({ page }) => {
+  await page.goto("/ia/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Iowa");
+  await expectClean(page);
+
+  await page.goto("/ia/dickinson/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Dickinson County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#IA-CO-004")).toBeVisible();
+  await expect(page.locator("#IA-CO-004")).toContainText("2026-08-12");
+  await expect(page.locator("[data-trail-override='TRL-IA-001']")).toContainText("Dickinson County Trails Board");
+  await expect(page.locator("[data-trail-override='TRL-IA-001']")).toContainText("20 mph");
+
+  await page.goto("/ia/polk/");
+  await expect(page.locator("#IA-CO-001")).toBeVisible();
+
+  await page.goto("/ia/clinton/");
+  await expect(page.locator("#IA-CO-002")).toBeVisible();
+
+  await page.goto("/ia/story/");
+  await expect(page.locator("#IA-CO-003")).toBeVisible();
+
+  await page.goto("/ia/johnson/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Johnson County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ia/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
+});
+
+test("Ohio Cuyahoga, Summit, and Franklin pages render verified rules", async ({ page }) => {
+  await page.goto("/oh/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Ohio");
+  await expectClean(page);
+
+  await page.goto("/oh/cuyahoga/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Cuyahoga County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#OH-CO-001")).toBeVisible();
+  await expect(page.locator("#OH-NPS-001")).toBeVisible();
+
+  await page.goto("/oh/summit/");
+  await expect(page.locator("#OH-CO-002")).toBeVisible();
+
+  await page.goto("/oh/franklin/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Franklin County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/oh/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
+  await expect(page.getByText("ORC 4511.01(SSS)").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1147,7 +1269,22 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/mn\/hennepin\/c1\/$/);
 
-  await context.setGeolocation({ latitude: 39.7684, longitude: -86.1581 });
+  await context.setGeolocation({ latitude: 40.0456, longitude: -86.0086 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/in\/hamilton\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 43.4225, longitude: -95.1022 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/ia\/dickinson\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 41.4993, longitude: -81.6944 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/oh\/cuyahoga\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 39.7392, longitude: -104.9903 });
   await page.goto("/wi/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");

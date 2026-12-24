@@ -1,0 +1,893 @@
+[
+  {
+    "county_name": "Adair County",
+    "fips_code": "19001",
+    "county_seat": "Greenfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Adams County",
+    "fips_code": "19003",
+    "county_seat": "Corning",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Allamakee County",
+    "fips_code": "19005",
+    "county_seat": "Waukon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Appanoose County",
+    "fips_code": "19007",
+    "county_seat": "Centerville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Audubon County",
+    "fips_code": "19009",
+    "county_seat": "Audubon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Benton County",
+    "fips_code": "19011",
+    "county_seat": "Vinton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Black Hawk County",
+    "fips_code": "19013",
+    "county_seat": "Waterloo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Boone County",
+    "fips_code": "19015",
+    "county_seat": "Boone",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bremer County",
+    "fips_code": "19017",
+    "county_seat": "Waverly",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Buchanan County",
+    "fips_code": "19019",
+    "county_seat": "Independence",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Buena Vista County",
+    "fips_code": "19021",
+    "county_seat": "Storm Lake",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Butler County",
+    "fips_code": "19023",
+    "county_seat": "Allison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Calhoun County",
+    "fips_code": "19025",
+    "county_seat": "Rockwell City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carroll County",
+    "fips_code": "19027",
+    "county_seat": "Carroll",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cass County",
+    "fips_code": "19029",
+    "county_seat": "Atlantic",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cedar County",
+    "fips_code": "19031",
+    "county_seat": "Tipton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cerro Gordo County",
+    "fips_code": "19033",
+    "county_seat": "Mason City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cherokee County",
+    "fips_code": "19035",
+    "county_seat": "Cherokee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chickasaw County",
+    "fips_code": "19037",
+    "county_seat": "New Hampton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clarke County",
+    "fips_code": "19039",
+    "county_seat": "Osceola",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clay County",
+    "fips_code": "19041",
+    "county_seat": "Spencer",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clayton County",
+    "fips_code": "19043",
+    "county_seat": "Elkader",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clinton County",
+    "fips_code": "19045",
+    "county_seat": "Clinton",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.clintoncounty-ia.gov/files/conservation/park_rules_and_regulations_15203.pdf",
+    "ordinance_host": "Clinton County Conservation Board Park Rules and Regulations, Section 12(5)"
+  },
+  {
+    "county_name": "Crawford County",
+    "fips_code": "19047",
+    "county_seat": "Denison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dallas County",
+    "fips_code": "19049",
+    "county_seat": "Adel",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Davis County",
+    "fips_code": "19051",
+    "county_seat": "Bloomfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Decatur County",
+    "fips_code": "19053",
+    "county_seat": "Leon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Delaware County",
+    "fips_code": "19055",
+    "county_seat": "Manchester",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Des Moines County",
+    "fips_code": "19057",
+    "county_seat": "Burlington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dickinson County",
+    "fips_code": "19059",
+    "county_seat": "Spirit Lake",
+    "county_website_url": "https://dickinsoncountyconservationboard.com/",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://dickinsoncountyconservationboard.com/2026/09/04/new-dccb-ebike-regulation-in-place/",
+    "ordinance_host": "Dickinson County Conservation Board motorized transportation regulation (adopted 2026-08-12)"
+  },
+  {
+    "county_name": "Dubuque County",
+    "fips_code": "19061",
+    "county_seat": "Dubuque",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Emmet County",
+    "fips_code": "19063",
+    "county_seat": "Estherville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fayette County",
+    "fips_code": "19065",
+    "county_seat": "West Union",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Floyd County",
+    "fips_code": "19067",
+    "county_seat": "Charles City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Franklin County",
+    "fips_code": "19069",
+    "county_seat": "Hampton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fremont County",
+    "fips_code": "19071",
+    "county_seat": "Sidney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Greene County",
+    "fips_code": "19073",
+    "county_seat": "Jefferson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grundy County",
+    "fips_code": "19075",
+    "county_seat": "Grundy Center",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Guthrie County",
+    "fips_code": "19077",
+    "county_seat": "Guthrie Center",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hamilton County",
+    "fips_code": "19079",
+    "county_seat": "Webster City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hancock County",
+    "fips_code": "19081",
+    "county_seat": "Garner",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hardin County",
+    "fips_code": "19083",
+    "county_seat": "Eldora",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Harrison County",
+    "fips_code": "19085",
+    "county_seat": "Logan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Henry County",
+    "fips_code": "19087",
+    "county_seat": "Mount Pleasant",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Howard County",
+    "fips_code": "19089",
+    "county_seat": "Cresco",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Humboldt County",
+    "fips_code": "19091",
+    "county_seat": "Dakota City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ida County",
+    "fips_code": "19093",
+    "county_seat": "Ida Grove",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Iowa County",
+    "fips_code": "19095",
+    "county_seat": "Marengo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "19097",
+    "county_seat": "Maquoketa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jasper County",
+    "fips_code": "19099",
+    "county_seat": "Newton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "19101",
+    "county_seat": "Fairfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Johnson County",
+    "fips_code": "19103",
+    "county_seat": "Iowa City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jones County",
+    "fips_code": "19105",
+    "county_seat": "Anamosa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Keokuk County",
+    "fips_code": "19107",
+    "county_seat": "Sigourney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kossuth County",
+    "fips_code": "19109",
+    "county_seat": "Algona",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lee County",
+    "fips_code": "19111",
+    "county_seat": "Fort Madison and Keokuk",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Linn County",
+    "fips_code": "19113",
+    "county_seat": "Cedar Rapids",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Louisa County",
+    "fips_code": "19115",
+    "county_seat": "Wapello",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lucas County",
+    "fips_code": "19117",
+    "county_seat": "Chariton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lyon County",
+    "fips_code": "19119",
+    "county_seat": "Rock Rapids",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Madison County",
+    "fips_code": "19121",
+    "county_seat": "Winterset",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mahaska County",
+    "fips_code": "19123",
+    "county_seat": "Oskaloosa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marion County",
+    "fips_code": "19125",
+    "county_seat": "Knoxville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marshall County",
+    "fips_code": "19127",
+    "county_seat": "Marshalltown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mills County",
+    "fips_code": "19129",
+    "county_seat": "Glenwood",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mitchell County",
+    "fips_code": "19131",
+    "county_seat": "Osage",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Monona County",
+    "fips_code": "19133",
+    "county_seat": "Onawa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Monroe County",
+    "fips_code": "19135",
+    "county_seat": "Albia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montgomery County",
+    "fips_code": "19137",
+    "county_seat": "Red Oak",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Muscatine County",
+    "fips_code": "19139",
+    "county_seat": "Muscatine",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "O'Brien County",
+    "fips_code": "19141",
+    "county_seat": "Primghar",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Osceola County",
+    "fips_code": "19143",
+    "county_seat": "Sibley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Page County",
+    "fips_code": "19145",
+    "county_seat": "Clarinda",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Palo Alto County",
+    "fips_code": "19147",
+    "county_seat": "Emmetsburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Plymouth County",
+    "fips_code": "19149",
+    "county_seat": "Le Mars",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pocahontas County",
+    "fips_code": "19151",
+    "county_seat": "Pocahontas",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Polk County",
+    "fips_code": "19153",
+    "county_seat": "Des Moines",
+    "county_website_url": "https://www.polkcountyiowa.gov/conservation/",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.polkcountyiowa.gov/conservation/parks-trails/park-rules-faqs/",
+    "ordinance_host": "Polk County Conservation, Park Rules & FAQs, Section 29 Bikes on Trail"
+  },
+  {
+    "county_name": "Pottawattamie County",
+    "fips_code": "19155",
+    "county_seat": "Council Bluffs",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Poweshiek County",
+    "fips_code": "19157",
+    "county_seat": "Montezuma",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ringgold County",
+    "fips_code": "19159",
+    "county_seat": "Mount Ayr",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sac County",
+    "fips_code": "19161",
+    "county_seat": "Sac City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Scott County",
+    "fips_code": "19163",
+    "county_seat": "Davenport",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Shelby County",
+    "fips_code": "19165",
+    "county_seat": "Harlan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sioux County",
+    "fips_code": "19167",
+    "county_seat": "Orange City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Story County",
+    "fips_code": "19169",
+    "county_seat": "Nevada",
+    "county_website_url": "https://www.storycountyiowa.gov/1579/Conservation-Parks",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.storycountyiowa.gov/DocumentCenter/View/14603/SCC-RULES--REGULATIONS",
+    "ordinance_host": "Story County Conservation Rules and Regulations (updated March 2026), rule 4.29 Bicycles"
+  },
+  {
+    "county_name": "Tama County",
+    "fips_code": "19171",
+    "county_seat": "Toledo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Taylor County",
+    "fips_code": "19173",
+    "county_seat": "Bedford",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Union County",
+    "fips_code": "19175",
+    "county_seat": "Creston",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Van Buren County",
+    "fips_code": "19177",
+    "county_seat": "Keosauqua",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wapello County",
+    "fips_code": "19179",
+    "county_seat": "Ottumwa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Warren County",
+    "fips_code": "19181",
+    "county_seat": "Indianola",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "19183",
+    "county_seat": "Washington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wayne County",
+    "fips_code": "19185",
+    "county_seat": "Corydon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Webster County",
+    "fips_code": "19187",
+    "county_seat": "Fort Dodge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Winnebago County",
+    "fips_code": "19189",
+    "county_seat": "Forest City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Winneshiek County",
+    "fips_code": "19191",
+    "county_seat": "Decorah",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Woodbury County",
+    "fips_code": "19193",
+    "county_seat": "Sioux City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Worth County",
+    "fips_code": "19195",
+    "county_seat": "Northwood",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wright County",
+    "fips_code": "19197",
+    "county_seat": "Clarion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.iowa.gov/docs/code/321.235B.pdf",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

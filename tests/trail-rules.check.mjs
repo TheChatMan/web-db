@@ -83,6 +83,26 @@ test("Goodhue stays pending and shows the Cannon Valley Class 1 and 2 trail note
   assert.match(model.official[0].quote, /Class 3 e-bikes are not allowed/);
 });
 
+test("Lake and Porter show the Indiana Dunes paved-trail note", () => {
+  for (const county of ["Lake County", "Porter County"]) {
+    const model = countyOverrideModel(county, "in");
+    assert.deepEqual(ids(model), ["TRL-IN-004"]);
+    assert.match(model.official[0].rule_summary, /15 mph/);
+  }
+});
+
+test("Dickinson keeps the Conservation Board banner rule and shows the Trails Board note", () => {
+  const model = countyOverrideModel("Dickinson County", "ia");
+  assert.deepEqual(ids(model), ["TRL-IA-001"]);
+  assert.match(model.official[0].rule_summary, /Dickinson County Trails/);
+  assert.match(model.official[0].rule_summary, /20 mph/);
+  assert.match(model.official[0].quote, /Iowa Code section 321.1, subsection 36A/);
+});
+
+test("Cuyahoga Towpath row matches county Class 1 and 2 and is not an override box", () => {
+  assert.equal(countyOverrideModel("Cuyahoga County", "oh"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

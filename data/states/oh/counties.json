@@ -1,0 +1,794 @@
+[
+  {
+    "county_name": "Adams County",
+    "fips_code": "39001",
+    "county_seat": "West Union",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Allen County",
+    "fips_code": "39003",
+    "county_seat": "Lima",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ashland County",
+    "fips_code": "39005",
+    "county_seat": "Ashland",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ashtabula County",
+    "fips_code": "39007",
+    "county_seat": "Jefferson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Athens County",
+    "fips_code": "39009",
+    "county_seat": "Athens",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Auglaize County",
+    "fips_code": "39011",
+    "county_seat": "Wapakoneta",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Belmont County",
+    "fips_code": "39013",
+    "county_seat": "St. Clairsville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Brown County",
+    "fips_code": "39015",
+    "county_seat": "Georgetown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Butler County",
+    "fips_code": "39017",
+    "county_seat": "Hamilton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carroll County",
+    "fips_code": "39019",
+    "county_seat": "Carrollton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Champaign County",
+    "fips_code": "39021",
+    "county_seat": "Urbana",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clark County",
+    "fips_code": "39023",
+    "county_seat": "Springfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clermont County",
+    "fips_code": "39025",
+    "county_seat": "Batavia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clinton County",
+    "fips_code": "39027",
+    "county_seat": "Wilmington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Columbiana County",
+    "fips_code": "39029",
+    "county_seat": "Lisbon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Coshocton County",
+    "fips_code": "39031",
+    "county_seat": "Coshocton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Crawford County",
+    "fips_code": "39033",
+    "county_seat": "Bucyrus",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cuyahoga County",
+    "fips_code": "39035",
+    "county_seat": "Cleveland",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.clevelandmetroparks.com/about/cleveland-metroparks-organization/cleveland-metroparks-police-department-safety/park-rules-regulations",
+    "ordinance_host": "Cleveland Metroparks Park Rules & Regulations (All Purpose Trails)"
+  },
+  {
+    "county_name": "Darke County",
+    "fips_code": "39037",
+    "county_seat": "Greenville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Defiance County",
+    "fips_code": "39039",
+    "county_seat": "Defiance",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Delaware County",
+    "fips_code": "39041",
+    "county_seat": "Delaware",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Erie County",
+    "fips_code": "39043",
+    "county_seat": "Sandusky",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fairfield County",
+    "fips_code": "39045",
+    "county_seat": "Lancaster",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fayette County",
+    "fips_code": "39047",
+    "county_seat": "Washington Court House",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Franklin County",
+    "fips_code": "39049",
+    "county_seat": "Columbus",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fulton County",
+    "fips_code": "39051",
+    "county_seat": "Wauseon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gallia County",
+    "fips_code": "39053",
+    "county_seat": "Gallipolis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Geauga County",
+    "fips_code": "39055",
+    "county_seat": "Chardon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Greene County",
+    "fips_code": "39057",
+    "county_seat": "Xenia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Guernsey County",
+    "fips_code": "39059",
+    "county_seat": "Cambridge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hamilton County",
+    "fips_code": "39061",
+    "county_seat": "Cincinnati",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hancock County",
+    "fips_code": "39063",
+    "county_seat": "Findlay",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hardin County",
+    "fips_code": "39065",
+    "county_seat": "Kenton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Harrison County",
+    "fips_code": "39067",
+    "county_seat": "Cadiz",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Henry County",
+    "fips_code": "39069",
+    "county_seat": "Napoleon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Highland County",
+    "fips_code": "39071",
+    "county_seat": "Hillsboro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hocking County",
+    "fips_code": "39073",
+    "county_seat": "Logan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Holmes County",
+    "fips_code": "39075",
+    "county_seat": "Millersburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Huron County",
+    "fips_code": "39077",
+    "county_seat": "Norwalk",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "39079",
+    "county_seat": "Jackson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "39081",
+    "county_seat": "Steubenville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Knox County",
+    "fips_code": "39083",
+    "county_seat": "Mount Vernon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "39085",
+    "county_seat": "Painesville",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.lakemetroparks.com/about-us/ranger-department/rules-regulations/",
+    "ordinance_host": "Lake Metroparks Rules and Regulations, Section 21.1"
+  },
+  {
+    "county_name": "Lawrence County",
+    "fips_code": "39087",
+    "county_seat": "Ironton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Licking County",
+    "fips_code": "39089",
+    "county_seat": "Newark",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Logan County",
+    "fips_code": "39091",
+    "county_seat": "Bellefontaine",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lorain County",
+    "fips_code": "39093",
+    "county_seat": "Elyria",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.loraincountymetroparks.com/s/LCMP-Rules-and-Regs-letter-size.pdf",
+    "ordinance_host": "Lorain County Metro Parks Rules and Regulations 21.3 E-Bikes (revised October 22, 2026)"
+  },
+  {
+    "county_name": "Lucas County",
+    "fips_code": "39095",
+    "county_seat": "Toledo",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://metroparkstoledo.com/additional-information/rules-and-regulations/",
+    "ordinance_host": "Metroparks Toledo Rules and Regulations, Trail Use"
+  },
+  {
+    "county_name": "Madison County",
+    "fips_code": "39097",
+    "county_seat": "London",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mahoning County",
+    "fips_code": "39099",
+    "county_seat": "Youngstown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marion County",
+    "fips_code": "39101",
+    "county_seat": "Marion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Medina County",
+    "fips_code": "39103",
+    "county_seat": "Medina",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Meigs County",
+    "fips_code": "39105",
+    "county_seat": "Pomeroy",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mercer County",
+    "fips_code": "39107",
+    "county_seat": "Celina",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Miami County",
+    "fips_code": "39109",
+    "county_seat": "Troy",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Monroe County",
+    "fips_code": "39111",
+    "county_seat": "Woodsfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montgomery County",
+    "fips_code": "39113",
+    "county_seat": "Dayton",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.metroparks.org/rules-regulations/complete-rules-and-regulations/",
+    "ordinance_host": "Five Rivers MetroParks Rules and Regulations, Section 75.02"
+  },
+  {
+    "county_name": "Morgan County",
+    "fips_code": "39115",
+    "county_seat": "McConnelsville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Morrow County",
+    "fips_code": "39117",
+    "county_seat": "Mount Gilead",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Muskingum County",
+    "fips_code": "39119",
+    "county_seat": "Zanesville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Noble County",
+    "fips_code": "39121",
+    "county_seat": "Caldwell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ottawa County",
+    "fips_code": "39123",
+    "county_seat": "Port Clinton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Paulding County",
+    "fips_code": "39125",
+    "county_seat": "Paulding",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Perry County",
+    "fips_code": "39127",
+    "county_seat": "New Lexington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pickaway County",
+    "fips_code": "39129",
+    "county_seat": "Circleville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pike County",
+    "fips_code": "39131",
+    "county_seat": "Waverly",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Portage County",
+    "fips_code": "39133",
+    "county_seat": "Ravenna",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Preble County",
+    "fips_code": "39135",
+    "county_seat": "Eaton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Putnam County",
+    "fips_code": "39137",
+    "county_seat": "Ottawa",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Richland County",
+    "fips_code": "39139",
+    "county_seat": "Mansfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ross County",
+    "fips_code": "39141",
+    "county_seat": "Chillicothe",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sandusky County",
+    "fips_code": "39143",
+    "county_seat": "Fremont",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Scioto County",
+    "fips_code": "39145",
+    "county_seat": "Portsmouth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Seneca County",
+    "fips_code": "39147",
+    "county_seat": "Tiffin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Shelby County",
+    "fips_code": "39149",
+    "county_seat": "Sidney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stark County",
+    "fips_code": "39151",
+    "county_seat": "Canton",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.starkparks.com/parks_and_trails/rules_and_regulations.php",
+    "ordinance_host": "Stark Parks Rules and Regulations FAQ, Are E-bikes permitted?"
+  },
+  {
+    "county_name": "Summit County",
+    "fips_code": "39153",
+    "county_seat": "Akron",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.summitmetroparks.org/activities/biking/",
+    "ordinance_host": "Summit Metro Parks, Biking page"
+  },
+  {
+    "county_name": "Trumbull County",
+    "fips_code": "39155",
+    "county_seat": "Warren",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Tuscarawas County",
+    "fips_code": "39157",
+    "county_seat": "New Philadelphia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Union County",
+    "fips_code": "39159",
+    "county_seat": "Marysville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Van Wert County",
+    "fips_code": "39161",
+    "county_seat": "Van Wert",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Vinton County",
+    "fips_code": "39163",
+    "county_seat": "McArthur",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Warren County",
+    "fips_code": "39165",
+    "county_seat": "Lebanon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "39167",
+    "county_seat": "Marietta",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wayne County",
+    "fips_code": "39169",
+    "county_seat": "Wooster",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Williams County",
+    "fips_code": "39171",
+    "county_seat": "Bryan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wood County",
+    "fips_code": "39173",
+    "county_seat": "Bowling Green",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wyandot County",
+    "fips_code": "39175",
+    "county_seat": "Upper Sandusky",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://codes.ohio.gov/ohio-revised-code/section-4511.522",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

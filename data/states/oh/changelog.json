@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "OH-ST-001..008",
+    "change": "Initial entry of Ohio statewide electric bicycle law (ORC 4511.01(SSS) to (VVV), 4511.522). 4511.522 is current as amended April 15, 2021 by HB 295; no later amendment is listed.",
+    "source": "codes.ohio.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "OH-DNR-001..002",
+    "change": "Initial entry of ODNR state park rule OAC 1501:46-13-05 (effective May 21, 2026) and state forest APV rule OAC 1501:3-4-12 (effective August 28, 2026).",
+    "source": "codes.ohio.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "OH-USFS-001; OH-NPS-001..003",
+    "change": "Initial entry of federal land notes: Wayne National Forest (no e-bike class rule published; county left Statewide because the page does not list counties) and NPS compendiums for Cuyahoga Valley NP, Hopewell Culture NHP, and Dayton Aviation Heritage NHP.",
+    "source": "fs.usda.gov; nps.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "OH-CO-001..007",
+    "change": "Initial entry of 7 verified countywide park district rules (Cuyahoga, Summit, Lake, Lorain, Lucas, Stark, Montgomery) and 3 trail rows. 81 counties In progress.",
+    "source": "Official park district and trail publications"
+  }
+]

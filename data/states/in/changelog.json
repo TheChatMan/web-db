@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "IN-ST-001..009",
+  "change": "Initial entry of Indiana statewide e-bike statutes (IC 9-13-2-26.6, 26.7, 26.8, 49.2; IC 9-21-11-13.1; IC 14-8-2-185). The 2025 and 2026 Indiana Code editions carry identical text for these sections; IC 9-21-11-13.1 history ends at P.L.156-2020, SEC.45. IC 9-21-11-12 covers motor driven cycles, not e-bikes.",
+  "source": "iga.in.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "IN-DNR-001..004",
+  "change": "Initial entry of Indiana DNR e-bike rules (roads all classes; hard surface trails Class 1 and 2; natural surface trails Class 1; Interlake and Redbird Class 1 only) and 312 IAC 8-2-8(j) Class 1 on designated mountain bike trails.",
+  "source": "in.gov/dnr; in.gov/nrc"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "IN-USFS-001, IN-NPS-001..003",
+  "change": "Initial entry of Hoosier National Forest, Indiana Dunes National Park, Lincoln Boyhood National Memorial, and George Rogers Clark National Historical Park e-bike rules.",
+  "source": "fs.usda.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "IN-CO-001..003, IN-MU-001..002",
+  "change": "Initial entry of 3 verified county park rules (Hamilton, Lake, Porter) and 2 Municipality-level notices (City of Fort Wayne in Allen; City of Bloomington in Monroe). 89 counties In progress.",
+  "source": "Official county park and city pages"
+ }
+]
