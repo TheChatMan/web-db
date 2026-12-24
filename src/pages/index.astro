@@ -9,8 +9,7 @@ import StateTiles from "../components/StateTiles.astro";
 import Icon from "../components/Icon.astro";
 import { stateData } from "../lib/data.mjs";
 import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
-import { countyHref, stateHref } from "../lib/paths.mjs";
-import { slugify } from "../lib/rules.mjs";
+import { stateHref } from "../lib/paths.mjs";
 import { crumbList, jsonLd, ORG_ID, webPage } from "../lib/schema.mjs";
 import { defaultState, liveStates, liveUnitLabel, unitPlural } from "../lib/states.mjs";
 
@@ -21,9 +20,6 @@ const liveTotals = live.reduce((sum, state) => {
   const row = verifiedTotals(state.code);
   return { verified: sum.verified + row.verified, total: sum.total + row.total };
 }, { verified: 0, total: 0 });
-const counties = stateData(primary.code).counties;
-const countyRows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const extraLive = live.filter((state) => state.code !== primary.code);
 const title = live.length === 1
   ? `Can I ride here? ${primary.name} e-bike rules | US eBike Database`
   : "Can I ride here? US e-bike rules | US eBike Database";
@@ -42,14 +38,17 @@ const graph = [
     publisher: { "@id": ORG_ID },
   },
 ];
-const countyItems = countyRows.map((county) => ({
-  name: county.county_name,
-  href: countyHref(slugify(county.county_name, primary.jurisdiction_unit), undefined, primary.code),
-}));
 const stateItems = live.map((state) => ({
   name: state.name,
   href: stateHref(state.code),
 }));
+const browseItems = live.map((state) => {
+  const count = stateData(state.code).counties.length;
+  return {
+    href: `${stateHref(state.code)}#counties`,
+    label: `${state.name} (${count} ${unitPlural(state.jurisdiction_unit, true)})`,
+  };
+});
 ---
 
 <Base title={title} description={description} canonicalPath="/" jsonLd={jsonLd(graph)} active="home" scripts={["/scripts/search.js", "/scripts/picker.js", "/scripts/jump.js"]} stateCode={primary.code}>
@@ -101,30 +100,20 @@ const stateItems = live.map((state) => ({
     />
   </section>
   <section class="home-counties" aria-labelledby="home-counties-heading" id="counties">
-    <h2 id="home-counties-heading">{primary.name} {unitPlural(primary.jurisdiction_unit, true)}</h2>
-    <CountyDirectory
-      id="county-directory"
-      summary={`Browse all ${countyRows.length} ${primary.name} ${unitPlural(primary.jurisdiction_unit, true)}`}
-      items={countyItems}
-    />
+    <h2 id="home-counties-heading">Browse counties by state</h2>
+    <form class="county-browse" data-browse-counties>
+      <label class="jump-field" for="browse-counties-state">
+        <span>State</span>
+        <select id="browse-counties-state" name="state">
+          <option value="">Choose a state</option>
+          {browseItems.map((item) => (
+            <option value={item.href}>{item.label}</option>
+          ))}
+        </select>
+      </label>
+      <button class="go" type="submit">Open state counties</button>
+    </form>
   </section>
-  {extraLive.map((state) => {
-    const rows = [...stateData(state.code).counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-    const items = rows.map((county) => ({
-      name: county.county_name,
-      href: countyHref(slugify(county.county_name, state.jurisdiction_unit), undefined, state.code),
-    }));
-    return (
-      <section class="home-counties" aria-labelledby={`home-counties-${state.code}`} id={`counties-${state.code}`}>
-        <h2 id={`home-counties-${state.code}`}>{state.name} {unitPlural(state.jurisdiction_unit, true)}</h2>
-        <CountyDirectory
-          id={`county-directory-${state.code}`}
-          summary={`Browse all ${rows.length} ${state.name} ${unitPlural(state.jurisdiction_unit, true)}`}
-          items={items}
-        />
-      </section>
-    );
-  })}
   </div>
   <noscript><p>JavaScript is off. The map lists every {liveUnitLabel(false, true)}.</p></noscript>
 </Base>

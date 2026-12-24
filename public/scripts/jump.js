@@ -37,6 +37,25 @@
     });
   });
 
+  var browseForm = document.querySelector("[data-browse-counties]");
+  var browseSelect = browseForm && browseForm.querySelector("select");
+
+  function openBrowseCounties() {
+    var url = browseSelect && browseSelect.value;
+    if (!url) return;
+    location.href = url;
+  }
+
+  if (browseForm) {
+    browseForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      openBrowseCounties();
+    });
+  }
+  if (browseSelect) {
+    browseSelect.addEventListener("change", openBrowseCounties);
+  }
+
   function openFromHash() {
     var hash = location.hash.replace(/^#/, "");
     if (!hash) return;

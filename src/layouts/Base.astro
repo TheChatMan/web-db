@@ -152,11 +152,41 @@ const nav = [
       </footer>
     </div>
     <nav class="tabbar" aria-label="Sections">
-      <a href="/" class={active === "home" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Home</span></a>
-      <a href={mapHref} class={active === "map" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2.1"></path></svg><span>Map</span></a>
-      <a href={countiesHref} class={active === "counties" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></svg><span>{liveUnitLabel(true)}</span></a>
-      <a href="/report-error/" class={active === "report" ? "on" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h12l-2.5 4L18 13H6" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Report</span></a>
+      <a href="/" data-tab="home" class={active === "home" ? "on" : undefined} aria-current={active === "home" ? "page" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Home</span></a>
+      <a href={mapHref} data-tab="map" class={active === "map" ? "on" : undefined} aria-current={active === "map" ? "page" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="2.1"></path></svg><span>Map</span></a>
+      <a href={countiesHref} data-tab="counties" class={active === "counties" ? "on" : undefined} aria-current={active === "counties" ? "page" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></svg><span>{liveUnitLabel(true)}</span></a>
+      <a href="/report-error/" data-tab="report" class={active === "report" ? "on" : undefined} aria-current={active === "report" ? "page" : undefined}><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 5h12l-2.5 4L18 13H6" fill="none" stroke="currentColor" stroke-width="2.2"></path></svg><span>Report</span></a>
     </nav>
+    <script>
+      const tabbar = document.querySelector(".tabbar");
+      if (tabbar) {
+        const tabs = [...tabbar.querySelectorAll("a")];
+        tabs.forEach((tab) => {
+          tab.dataset.ssrOn = tab.classList.contains("on") ? "1" : "0";
+        });
+        const setOn = (tab, on) => {
+          tab.classList.toggle("on", on);
+          if (on) tab.setAttribute("aria-current", "page");
+          else tab.removeAttribute("aria-current");
+        };
+        const syncTabs = () => {
+          const path = location.pathname.replace(/\/?$/, "/");
+          const hash = location.hash;
+          const countiesOn = (path === "/" && hash === "#browse-states")
+            || (/^\/[a-z]{2}\/$/.test(path) && hash === "#counties");
+          if (!countiesOn) {
+            tabs.forEach((tab) => setOn(tab, tab.dataset.ssrOn === "1"));
+            return;
+          }
+          tabs.forEach((tab) => setOn(tab, tab.dataset.tab === "counties"));
+        };
+        tabbar.addEventListener("click", () => {
+          setTimeout(syncTabs, 0);
+        });
+        window.addEventListener("hashchange", syncTabs);
+        syncTabs();
+      }
+    </script>
   </body>
 </html>
 
