@@ -53,6 +53,11 @@
     return "County";
   }
 
+  function openDirectory() {
+    var box = document.getElementById("county-directory");
+    if (box) box.open = true;
+  }
+
   function filterRows(query) {
     var count = 0;
     document.querySelectorAll("[data-search-row]").forEach(function (row) {
@@ -61,6 +66,11 @@
       row.hidden = !show;
       if (show) count += 1;
     });
+    document.querySelectorAll(".az-group").forEach(function (group) {
+      var visible = group.querySelector("[data-search-row]:not([hidden])");
+      group.hidden = Boolean(query) && !visible;
+    });
+    if (query) openDirectory();
     return count;
   }
 
@@ -165,8 +175,10 @@
     load().then(function (rows) {
       var count = render(rows, query);
       if (!query) {
-        if (location.pathname === stateRoot || location.pathname === "/" + stateCode) location.hash = "counties";
-        else location.href = stateRoot + "#counties";
+        if (location.pathname === stateRoot || location.pathname === "/" + stateCode) {
+          location.hash = "counties";
+          openDirectory();
+        } else location.href = stateRoot + "#counties";
         return;
       }
       if (!count) {

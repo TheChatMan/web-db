@@ -8,6 +8,7 @@ import { stateRulesExport } from "../src/lib/rules-export.mjs";
 import { isPendingStatus, slugify } from "../src/lib/rules.mjs";
 import { organization, rulesDataset, SOCIAL_URLS } from "../src/lib/schema.mjs";
 import { countyPageTitle, trailPageDescription } from "../src/lib/seo.mjs";
+import { nearMePayload } from "../src/lib/near-me.mjs";
 import { liveStates } from "../src/lib/states.mjs";
 import { parkHubs, segmentLabel, trailRecords } from "../src/lib/trails.mjs";
 
@@ -93,6 +94,25 @@ test("rules export includes counties, trails, parks, and displayable rules", () 
     assert.ok(data.rules.length > 0);
     assert.equal(data.url, `https://ebike.chatman.solutions/data/${state.code}-rules.json`);
     JSON.parse(JSON.stringify(data));
+  }
+});
+
+test("near-me payload has live state county centroids in lon/lat order", () => {
+  const payload = nearMePayload();
+  assert.equal(payload.states.length, live.length);
+  for (const state of payload.states) {
+    const counties = stateData(state.code).counties;
+    assert.equal(state.counties.length, counties.length);
+    assert.ok(state.bbox[0] < state.bbox[2]);
+    assert.ok(state.bbox[1] < state.bbox[3]);
+    assert.ok(state.bbox[0] >= -180 && state.bbox[2] <= 180);
+    assert.ok(state.bbox[1] >= -90 && state.bbox[3] <= 90);
+    for (const county of state.counties) {
+      assert.match(county.href, new RegExp(`^/${state.code}/[a-z0-9-]+/$`));
+      assert.ok(county.lon >= state.bbox[0] && county.lon <= state.bbox[2]);
+      assert.ok(county.lat >= state.bbox[1] && county.lat <= state.bbox[3]);
+      assert.ok(county.rings[0].length >= 4);
+    }
   }
 });
 
