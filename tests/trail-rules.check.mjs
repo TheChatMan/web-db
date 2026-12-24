@@ -103,6 +103,32 @@ test("Cuyahoga Towpath row matches county Class 1 and 2 and is not an override b
   assert.equal(countyOverrideModel("Cuyahoga County", "oh"), null);
 });
 
+test("Boone shows the Katy Trail State Park note", () => {
+  const model = countyOverrideModel("Boone County", "mo");
+  assert.deepEqual(ids(model), ["TRL-MO-001"]);
+  assert.match(model.official[0].rule_summary, /maximum speed of 20 mph/);
+  assert.match(model.official[0].quote, /Electrically assisted pedal-powered bicycles and tricycles/);
+});
+
+test("Jackson shows the Rock Island Trail note and Johnson matching row is not an override box", () => {
+  const jackson = countyOverrideModel("Jackson County", "mo");
+  assert.deepEqual(ids(jackson), ["TRL-MO-002"]);
+  assert.match(jackson.official[0].rule_summary, /Jackson County Code 5013.5/);
+  assert.equal(countyOverrideModel("Johnson County", "ks"), null);
+});
+
+test("Pennington shows the Mickelson Trail Class 1 note", () => {
+  const model = countyOverrideModel("Pennington County", "sd");
+  assert.deepEqual(ids(model), ["TRL-SD-001"]);
+  assert.match(model.official[0].rule_summary, /Class 1 e-bikes only/);
+});
+
+test("Brown shows the Aberdeen recreational trail note", () => {
+  const model = countyOverrideModel("Brown County", "sd");
+  assert.deepEqual(ids(model), ["TRL-SD-003"]);
+  assert.match(model.official[0].quote, /pedal assisted E-bikes/);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

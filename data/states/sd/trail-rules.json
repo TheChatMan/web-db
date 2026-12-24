@@ -1,0 +1,72 @@
+[
+  {
+    "trail_id": "TRL-SD-001",
+    "name": "George S. Mickelson Trail",
+    "aliases": [
+      "Mickelson Trail",
+      "Black Hills Mickelson Trail"
+    ],
+    "manager": "South Dakota Game, Fish and Parks",
+    "counties": [
+      "Lawrence",
+      "Pennington",
+      "Custer",
+      "Fall River"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "Class 1 e-bikes only. SDCL 41-17-27 bans motorized vehicles on the Mickelson Trail right-of-way and, since 2025 Senate Bill 79 (SL 2025, ch 178), excepts Class I electric bicycles only. GFP trail policies say electric wheelchairs and Class 1 e-bikes are allowed. Trail users age 12 and older need a trail pass except within city limits. The GFP trail map lists trailheads from Deadwood and Lead (Lawrence County) through Rochford, Mystic and Hill City to Custer, Pringle, Minnekahta and Edgemont (Fall River County). This is stricter than the statewide path rule in 32-20B-12, which allows Class I and II unless prohibited.",
+    "quote": "Electric wheelchairs and Class 1 e-bikes are allowed on the trail.",
+    "source_url": "https://gfp.sd.gov/parks/detail/george-s--mickelson-trail/pages/44/",
+    "source_label": "GFP George S. Mickelson Trail, Trail Policies and Etiquette",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "SD-ST-010",
+    "supplements": [
+      {
+        "quote": "(6) An individual operating a Class I electric bicycle, as defined in § 32-20B-9.",
+        "source_url": "https://sdlegislature.gov/Statutes/41-17-27"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-SD-002",
+    "name": "Sioux Falls Recreation Trail",
+    "aliases": [
+      "Sioux Falls Bike Trail"
+    ],
+    "manager": "City of Sioux Falls",
+    "counties": [
+      "Minnehaha"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "City trail over 36 miles. Class I and Class II e-bikes are listed as allowed at 15 mph (Class II effective June 1, 2024). Class III e-bikes, electric scooters, electric one wheels, and electric pedal-less bikes are listed as not allowed.",
+    "quote": "Class II E-Bikes Full throttle-assisted bike (Effective June 1, 2024)",
+    "source_url": "https://www.siouxfalls.gov/activities-recreation/parks-trails/trails/recreation-trail/trail-safety",
+    "source_label": "City of Sioux Falls, Recreation Trail Safety",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "SD-MU-001"
+  },
+  {
+    "trail_id": "TRL-SD-003",
+    "name": "Aberdeen Recreational Trails",
+    "aliases": [
+      "Aberdeen recreation trails"
+    ],
+    "manager": "City of Aberdeen Park and Recreation Board",
+    "counties": [
+      "Brown"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "The city trail rules say no motorized vehicles, bicycles, or scooters are allowed except pedal assisted e-bikes. Recorded as published; the wording also bars bicycles, so it is flagged for post-Alpha outreach.",
+    "quote": "No motorized vehicles, bicycles, or scooters are allowed except pedal assisted E-bikes.",
+    "source_url": "https://www.aberdeen.sd.us/279/Recreational-Trail-Rules",
+    "source_label": "City of Aberdeen, Recreational Trail Rules",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "SD-MU-005"
+  }
+]

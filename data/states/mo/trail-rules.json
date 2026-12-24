@@ -1,0 +1,141 @@
+[
+  {
+    "trail_id": "TRL-MO-001",
+    "name": "Katy Trail State Park",
+    "aliases": [
+      "Katy Trail",
+      "MKT corridor"
+    ],
+    "manager": "Missouri State Parks",
+    "counties": [
+      "Henry",
+      "Pettis",
+      "Cooper",
+      "Howard",
+      "Boone",
+      "Callaway",
+      "Montgomery",
+      "Warren",
+      "St. Charles"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Electrically assisted pedal-powered bicycles and tricycles (maximum speed of 20 mph) are allowed. All motorized vehicles other than official or emergency vehicles are prohibited. Counties listed are those whose sheriffs Missouri State Parks names for ranger law enforcement on the trail; the trail may pass through additional counties.",
+    "quote": "Electrically assisted pedal-powered bicycles and tricycles (maximum speed of 20 mph) are allowed.",
+    "source_url": "https://mostateparks.com/page/katy-trail-state-park/general-information-katy-trail",
+    "source_label": "Missouri State Parks, General Information, Katy Trail",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MO-SP-002"
+  },
+  {
+    "trail_id": "TRL-MO-002",
+    "name": "Rock Island Trail State Park",
+    "aliases": [
+      "Rock Island Trail",
+      "Rock Island Spur of Katy Trail"
+    ],
+    "manager": "Missouri State Parks",
+    "counties": [
+      "Cass",
+      "Jackson",
+      "Johnson",
+      "Henry"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Electrically assisted pedal-powered bicycles and tricycles (maximum speed of 20 mph) are allowed on the developed section from Pleasant Hill to Windsor. Jackson County's own Rock Island Trail segment follows Jackson County Code 5013.5 (Class 1 and Class 3 only). Counties listed are based on the trailheads named by Missouri State Parks (Pleasant Hill in Cass and Jackson counties, Leeton, Chilhowee, and Medford in Johnson County, Windsor in Henry and Pettis counties); Pettis County is not listed because the trail's extent there was not confirmed.",
+    "quote": "Electrically assisted pedal-powered bicycles and tricycles (maximum speed of 20 mph) are allowed.",
+    "source_url": "https://mostateparks.com/page/rock-island-trail-state-park/general-information-rock-island-trail",
+    "source_label": "Missouri State Parks, General Information, Rock Island Trail",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MO-SP-003"
+  },
+  {
+    "trail_id": "TRL-MO-003",
+    "name": "Jackson County trails (Little Blue Trace, Rock Island Trail, Longview Trail, and designated mountain bike trails)",
+    "aliases": [
+      "Little Blue Trace Trail",
+      "Longview Trail",
+      "Jackson County Rock Island Trail"
+    ],
+    "manager": "Jackson County Parks + Rec",
+    "counties": [
+      "Jackson"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Class 1 and Class 3 e-bikes are permitted on the Little Blue Trace, the Rock Island Trail, the Longview Trail, and designated mountain bike, single-track trails at the Blue River Parkway, Lake Jacomo, and Landahl Park. Class 2, throttle, and full accelerator bikes are prohibited on park trails and shared use paths.",
+    "quote": "Class 1 and Class 3 e-bikes shall be permitted on the following County trails and shared use paths: the Little Blue Trace, the Rock Island Trail, the Longview Trail, and all designated mountain bike, single-track trails at the Blue River Parkway, Lake Jacomo, and Landahl Park.",
+    "source_url": "https://jacksonco.legistar.com/ViewReport.ashx?Extra=WithText&GID=101&GUID=92FE8A9F-C9B9-4C76-A4F9-9A1297820A31&ID=5534377&M=R&N=Master&Title=Legislation+Details+%28With+Text%29",
+    "source_label": "Jackson County Code Chapter 50, section 5013.5",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MO-CO-001"
+  },
+  {
+    "trail_id": "TRL-MO-004",
+    "name": "MKT Trail (Columbia)",
+    "aliases": [
+      "MKT Nature and Fitness Trail"
+    ],
+    "manager": "City of Columbia Parks and Recreation",
+    "counties": [
+      "Boone"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "The MKT Trail is one of the city trails where electrically assisted pedal-powered bicycles may operate; pedal assist only, 15 mph maximum in parks and trails. Boone County has no verified county-level e-bike rule.",
+    "quote": "E-bikes shall only operate on the following trails and hard surface city trail connectors: MKT Trail, Hinkson Creek Trail, Hominy Creek Trail, Scott's Branch Trail, Grindstone Creek Trail, County House Trail, Bear Creek Trail, and S. Providence Trail.",
+    "source_url": "https://www.como.gov/parks-and-recreation/park-trail-safety-tips/",
+    "source_label": "City of Columbia Parks and Recreation, Trail etiquette, rules and regulations",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MO-MU-001"
+  },
+  {
+    "trail_id": "TRL-MO-005",
+    "name": "Ozark Greenways trails (Frisco Highline Trail, Fellows Lake Trail System, Sac River Mountain Bike Trails)",
+    "aliases": [
+      "Frisco Highline Trail",
+      "Wilson Creek Greenway"
+    ],
+    "manager": "Ozark Greenways",
+    "counties": [
+      "Greene",
+      "Polk"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "Ozark Greenways policy: Class 1 and Class 2 e-bikes are permitted on paved greenway trails, including Frisco Highline Trail. Class 1 e-bikes are permitted on natural surface trails, including Fellows Lake Trail System and Sac River Mountain Bike Trails; Class 2 and Class 3 are not permitted on natural surface trails unless specifically designated. Class 3 e-bikes are listed as not permitted unless specifically designated. The page says Springfield-Greene County Park Board ordinances apply where applicable. Ozark Greenways is a nonprofit trail organization, so this is a steward source.",
+    "quote": "Class 1 and Class 2 electric bicycles are permitted on Ozark Greenways paved greenway trails.",
+    "source_url": "https://ozarkgreenways.org/explore/rules-of-the-trails/",
+    "source_label": "Ozark Greenways, Trail Etiquette and Policies, Electric Bicycle (E-bike) Policy",
+    "checked": "2026-12-24",
+    "status": "steward-only",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MO-006",
+    "name": "Great Rivers Greenway regional greenways (including Grant's Trail)",
+    "aliases": [
+      "Grant's Trail",
+      "River des Peres Greenway"
+    ],
+    "manager": "Great Rivers Greenway District",
+    "counties": [
+      "St. Louis",
+      "St. Charles",
+      "St. Louis city"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "Great Rivers Greenway publishes design guidelines recommending that authorized devices on greenways include Class 1 and Class 2 e-bikes unless posted otherwise by operating partners, and states that all vehicle usage must be in accordance with Missouri state laws. The recommendations are not an adopted operating rule, and device rules vary by jurisdiction. Not verified as a binding e-bike rule.",
+    "source_url": "https://greatriversgreenway.org/design/greenway-usage-recommendations/",
+    "source_label": "Great Rivers Greenway, Guidelines for Public Use, Greenway Recommendations",
+    "checked": "2026-12-24",
+    "status": "unverified",
+    "site_page": ""
+  }
+]

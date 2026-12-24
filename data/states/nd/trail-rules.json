@@ -1,0 +1,45 @@
+[
+ {
+  "trail_id": "TRL-ND-001",
+  "name": "Maah Daah Hey Trail",
+  "aliases": [
+   "Maah Daah Hey",
+   "MDH Trail"
+  ],
+  "manager": "USDA Forest Service, Dakota Prairie Grasslands (Medora and McKenzie Ranger Districts)",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "The Forest Service trail page states all trails are designated for non-motorized use only and that motorized vehicles, including e-bikes, are prohibited. Inside Theodore Roosevelt National Park, bicycles (and therefore e-bikes, which the compendium allows only where traditional bicycles are allowed) are not permitted on the Maah Daah Hey Trail as it passes through the North and South Units. NDPRD lists the trail among state mountain biking trails but publishes no e-bike rule. Counties are left empty because the Forest Service page does not list counties.",
+  "quote": "All trails are designated for non-motorized use only. As a result, motorized vehicles, including e-bikes, motorcycles, all-terrain vehicles (ATVs), utility terrain vehicles (UTVs), and snowmobiles, are prohibited.",
+  "source_url": "https://www.fs.usda.gov/r01/dpg/recreation/trails/maah-daah-hey-trail",
+  "source_label": "USDA Forest Service, Dakota Prairie Grasslands, Maah Daah Hey Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ND-USFS-001",
+  "supplements": [
+   {
+    "quote": "Although bicycling is allowed on the Maah Daah Hey Trail elsewhere, bicycles are not permitted on the trail as it passes through both the North and South Units of the park.",
+    "source_url": "https://www.nps.gov/thro/planyourvisit/bicycling.htm"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-ND-002",
+  "name": "Buffalo Gap Trail",
+  "aliases": [
+   "Buffalo Gap"
+  ],
+  "manager": "USDA Forest Service, Dakota Prairie Grasslands (Medora Ranger District)",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "The Forest Service trail page states all trails are intended for non-motorized travel only and that all motorized vehicles, including e-bikes, are prohibited. The Theodore Roosevelt National Park bicycling page names the Buffalo Gap Trail as an alternate route that bypasses the South Unit.",
+  "quote": "All trails are intended for non-motorized travel only. Therefore, all motorized vehicles, including E-bikes, motorcycles, all-terrain vehicles (ATVs), utility terrain vehicles (UTVs), and snowmobiles, are prohibited.",
+  "source_url": "https://www.fs.usda.gov/r01/dpg/recreation/trails/buffalo-gap-trail",
+  "source_label": "USDA Forest Service, Dakota Prairie Grasslands, Buffalo Gap Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ND-USFS-002"
+ }
+]

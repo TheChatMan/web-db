@@ -136,6 +136,11 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-in.xml");
   expect(index).toContain("/sitemap-ia.xml");
   expect(index).toContain("/sitemap-oh.xml");
+  expect(index).toContain("/sitemap-mo.xml");
+  expect(index).toContain("/sitemap-ne.xml");
+  expect(index).toContain("/sitemap-nd.xml");
+  expect(index).toContain("/sitemap-sd.xml");
+  expect(index).toContain("/sitemap-ks.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -271,6 +276,28 @@ test("axe is clean on every page type", async ({ page }) => {
     "/oh/summit/",
     "/oh/franklin/",
     "/oh/state-law/",
+    "/mo/",
+    "/mo/jackson/",
+    "/mo/boone/",
+    "/mo/adair/",
+    "/mo/state-law/",
+    "/ne/",
+    "/ne/lancaster/",
+    "/ne/douglas/",
+    "/ne/state-law/",
+    "/nd/",
+    "/nd/burleigh/",
+    "/nd/cass/",
+    "/nd/state-law/",
+    "/sd/",
+    "/sd/minnehaha/",
+    "/sd/pennington/",
+    "/sd/brown/",
+    "/sd/state-law/",
+    "/ks/",
+    "/ks/johnson/",
+    "/ks/sedgwick/",
+    "/ks/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -389,6 +416,11 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/in/hamilton/")).toBe(1);
   expect(await letterPages("/ia/dickinson/")).toBe(1);
   expect(await letterPages("/oh/cuyahoga/")).toBe(1);
+  expect(await letterPages("/mo/jackson/")).toBe(1);
+  expect(await letterPages("/ne/lancaster/")).toBe(1);
+  expect(await letterPages("/nd/burleigh/")).toBe(1);
+  expect(await letterPages("/sd/minnehaha/")).toBe(1);
+  expect(await letterPages("/ks/johnson/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1213,6 +1245,133 @@ test("Ohio Cuyahoga, Summit, and Franklin pages render verified rules", async ({
   await expect(page.getByText("ORC 4511.01(SSS)").first()).toBeVisible();
 });
 
+test("Missouri Jackson, Boone, and Adair pages render verified rules", async ({ page }) => {
+  await page.goto("/mo/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Missouri");
+  await expectClean(page);
+
+  await page.goto("/mo/jackson/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Jackson County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#MO-CO-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-MO-002']")).toContainText("Rock Island Trail");
+
+  await page.goto("/mo/boone/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Boone County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-trail-override='TRL-MO-001']")).toContainText("Katy Trail");
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Columbia");
+
+  await page.goto("/mo/adair/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/mo/st-louis/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("St. Louis County");
+
+  await page.goto("/mo/st-louis-city/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("St. Louis city");
+
+  await page.goto("/mo/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("RSMo 301.010(15)").first()).toBeVisible();
+});
+
+test("Nebraska Lancaster and Douglas pages render pending county rules", async ({ page }) => {
+  await page.goto("/ne/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Nebraska");
+  await expectClean(page);
+
+  await page.goto("/ne/lancaster/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Lancaster County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-muni-note]")).toContainText("Lincoln");
+
+  await page.goto("/ne/douglas/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ne/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and NGPC");
+  await expect(page.getByText("Neb. Rev. Stat. 60-614.02").first()).toBeVisible();
+});
+
+test("North Dakota Burleigh and Cass pages render pending county rules", async ({ page }) => {
+  await page.goto("/nd/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("North Dakota");
+  await expectClean(page);
+
+  await page.goto("/nd/burleigh/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Burleigh County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-muni-note]")).toContainText("Bismarck");
+
+  await page.goto("/nd/cass/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/nd/morton/");
+  await expect(page.locator("[data-muni-note]")).toContainText("Mandan");
+
+  await page.goto("/nd/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and Parks");
+  await expect(page.getByText("NDCC 39-01-01(19)").first()).toBeVisible();
+});
+
+test("South Dakota Minnehaha, Pennington, and Brown pages render pending county rules", async ({ page }) => {
+  await page.goto("/sd/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("South Dakota");
+  await expectClean(page);
+
+  await page.goto("/sd/minnehaha/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Minnehaha County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-muni-note]")).toContainText("Sioux Falls");
+
+  await page.goto("/sd/pennington/");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-SD-001']")).toContainText("Mickelson");
+  await expect(page.locator("[data-muni-note]")).toContainText("Rapid City");
+
+  await page.goto("/sd/brown/");
+  await expect(page.locator("[data-trail-override='TRL-SD-003']")).toContainText("Aberdeen");
+
+  await page.goto("/sd/oglala-lakota/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Oglala Lakota County");
+
+  await page.goto("/sd/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and GFP");
+  await expect(page.getByText("SDCL 32-20B-9").first()).toBeVisible();
+});
+
+test("Kansas Johnson and Sedgwick pages render verified rules", async ({ page }) => {
+  await page.goto("/ks/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Kansas");
+  await expectClean(page);
+
+  await page.goto("/ks/johnson/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Johnson County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#KS-CO-001")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Olathe");
+
+  await page.goto("/ks/sedgwick/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Sedgwick County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ks/douglas/");
+  await expect(page.locator("[data-muni-note]")).toContainText("Lawrence");
+
+  await page.goto("/ks/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("K.S.A. 8-1489").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1283,6 +1442,31 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.goto("/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/oh\/cuyahoga\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 39.0997, longitude: -94.5786 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/mo\/jackson\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 40.8136, longitude: -96.7026 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/ne\/lancaster\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 46.8083, longitude: -100.7837 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/nd\/burleigh\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 43.5460, longitude: -96.7313 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/sd\/minnehaha\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 38.9822, longitude: -94.6708 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/ks\/johnson\/c1\/$/);
 
   await context.setGeolocation({ latitude: 39.7392, longitude: -104.9903 });
   await page.goto("/wi/");

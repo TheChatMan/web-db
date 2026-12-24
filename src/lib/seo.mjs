@@ -11,6 +11,9 @@ export function trailPageDescription(label, name, banner) {
   if (text.length > 160) {
     text = `${name}: ${banner.headline}. Citation and verified date are on this page.`;
   }
+  if (text.length > 160) {
+    text = `${banner.headline}. Citation and verified date are on this page.`;
+  }
   if (text.length < 70) {
     text = `${text} The citation and last verified date are on this page.`;
   }

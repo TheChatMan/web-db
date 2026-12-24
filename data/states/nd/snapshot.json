@@ -1,0 +1,78 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 53,
+      "sha256": "8dc9781906aac3ebf251b21c87bf1da4da286ecd23572bdfbba916861248ccda"
+    },
+    "rules.json": {
+      "rows": 14,
+      "sha256": "4d78291dc10b8a7617915e8ba7b12fc4cb494bbce25d9563eaabee2318e1e5c0"
+    },
+    "sources.json": {
+      "rows": 22,
+      "sha256": "8b89802e135e0556673fccd3932ac4082bd870966768b663e4a2c33780469962"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "9a5f871c8b4afe1306c5206a5d1cf9ae0ce08e7b238c27117f07f2c232e7a0f6"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Adams",
+    "Barnes",
+    "Benson",
+    "Billings",
+    "Bottineau",
+    "Bowman",
+    "Burke",
+    "Burleigh",
+    "Cass",
+    "Cavalier",
+    "Dickey",
+    "Divide",
+    "Dunn",
+    "Eddy",
+    "Emmons",
+    "Foster",
+    "Golden Valley",
+    "Grand Forks",
+    "Grant",
+    "Griggs",
+    "Hettinger",
+    "Kidder",
+    "LaMoure",
+    "Logan",
+    "McHenry",
+    "McIntosh",
+    "McKenzie",
+    "McLean",
+    "Mercer",
+    "Morton",
+    "Mountrail",
+    "Nelson",
+    "Oliver",
+    "Pembina",
+    "Pierce",
+    "Ramsey",
+    "Ransom",
+    "Renville",
+    "Richland",
+    "Rolette",
+    "Sargent",
+    "Sheridan",
+    "Sioux",
+    "Slope",
+    "Stark",
+    "Steele",
+    "Stutsman",
+    "Towner",
+    "Traill",
+    "Walsh",
+    "Ward",
+    "Wells",
+    "Williams"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

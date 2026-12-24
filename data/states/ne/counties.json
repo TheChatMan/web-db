@@ -1,0 +1,839 @@
+[
+  {
+    "county_name": "Adams County",
+    "fips_code": "31001",
+    "county_seat": "Hastings",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Antelope County",
+    "fips_code": "31003",
+    "county_seat": "Neligh",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Arthur County",
+    "fips_code": "31005",
+    "county_seat": "Arthur",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Banner County",
+    "fips_code": "31007",
+    "county_seat": "Harrisburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Blaine County",
+    "fips_code": "31009",
+    "county_seat": "Brewster",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Boone County",
+    "fips_code": "31011",
+    "county_seat": "Albion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Box Butte County",
+    "fips_code": "31013",
+    "county_seat": "Alliance",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Boyd County",
+    "fips_code": "31015",
+    "county_seat": "Butte",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Brown County",
+    "fips_code": "31017",
+    "county_seat": "Ainsworth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Buffalo County",
+    "fips_code": "31019",
+    "county_seat": "Kearney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Burt County",
+    "fips_code": "31021",
+    "county_seat": "Tekamah",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Butler County",
+    "fips_code": "31023",
+    "county_seat": "David City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cass County",
+    "fips_code": "31025",
+    "county_seat": "Plattsmouth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cedar County",
+    "fips_code": "31027",
+    "county_seat": "Hartington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chase County",
+    "fips_code": "31029",
+    "county_seat": "Imperial",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cherry County",
+    "fips_code": "31031",
+    "county_seat": "Valentine",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cheyenne County",
+    "fips_code": "31033",
+    "county_seat": "Sidney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clay County",
+    "fips_code": "31035",
+    "county_seat": "Clay Center",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Colfax County",
+    "fips_code": "31037",
+    "county_seat": "Schuyler",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cuming County",
+    "fips_code": "31039",
+    "county_seat": "West Point",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Custer County",
+    "fips_code": "31041",
+    "county_seat": "Broken Bow",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dakota County",
+    "fips_code": "31043",
+    "county_seat": "Dakota City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dawes County",
+    "fips_code": "31045",
+    "county_seat": "Chadron",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dawson County",
+    "fips_code": "31047",
+    "county_seat": "Lexington",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Deuel County",
+    "fips_code": "31049",
+    "county_seat": "Chappell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dixon County",
+    "fips_code": "31051",
+    "county_seat": "Ponca",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dodge County",
+    "fips_code": "31053",
+    "county_seat": "Fremont",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "31055",
+    "county_seat": "Omaha",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Dundy County",
+    "fips_code": "31057",
+    "county_seat": "Benkelman",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fillmore County",
+    "fips_code": "31059",
+    "county_seat": "Geneva",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Franklin County",
+    "fips_code": "31061",
+    "county_seat": "Franklin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Frontier County",
+    "fips_code": "31063",
+    "county_seat": "Stockville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Furnas County",
+    "fips_code": "31065",
+    "county_seat": "Beaver City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gage County",
+    "fips_code": "31067",
+    "county_seat": "Beatrice",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Garden County",
+    "fips_code": "31069",
+    "county_seat": "Oshkosh",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Garfield County",
+    "fips_code": "31071",
+    "county_seat": "Burwell",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gosper County",
+    "fips_code": "31073",
+    "county_seat": "Elwood",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grant County",
+    "fips_code": "31075",
+    "county_seat": "Hyannis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Greeley County",
+    "fips_code": "31077",
+    "county_seat": "Greeley",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hall County",
+    "fips_code": "31079",
+    "county_seat": "Grand Island",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hamilton County",
+    "fips_code": "31081",
+    "county_seat": "Aurora",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Harlan County",
+    "fips_code": "31083",
+    "county_seat": "Alma",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hayes County",
+    "fips_code": "31085",
+    "county_seat": "Hayes Center",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hitchcock County",
+    "fips_code": "31087",
+    "county_seat": "Trenton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Holt County",
+    "fips_code": "31089",
+    "county_seat": "O'Neill",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hooker County",
+    "fips_code": "31091",
+    "county_seat": "Mullen",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Howard County",
+    "fips_code": "31093",
+    "county_seat": "Saint Paul",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "31095",
+    "county_seat": "Fairbury",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Johnson County",
+    "fips_code": "31097",
+    "county_seat": "Tecumseh",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kearney County",
+    "fips_code": "31099",
+    "county_seat": "Minden",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Keith County",
+    "fips_code": "31101",
+    "county_seat": "Ogallala",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Keya Paha County",
+    "fips_code": "31103",
+    "county_seat": "Springview",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kimball County",
+    "fips_code": "31105",
+    "county_seat": "Kimball",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Knox County",
+    "fips_code": "31107",
+    "county_seat": "Center",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lancaster County",
+    "fips_code": "31109",
+    "county_seat": "Lincoln",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "31111",
+    "county_seat": "North Platte",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Logan County",
+    "fips_code": "31113",
+    "county_seat": "Stapleton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Loup County",
+    "fips_code": "31115",
+    "county_seat": "Taylor",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Madison County",
+    "fips_code": "31119",
+    "county_seat": "Madison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McPherson County",
+    "fips_code": "31117",
+    "county_seat": "Tryon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Merrick County",
+    "fips_code": "31121",
+    "county_seat": "Central City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Morrill County",
+    "fips_code": "31123",
+    "county_seat": "Bridgeport",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Nance County",
+    "fips_code": "31125",
+    "county_seat": "Fullerton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Nemaha County",
+    "fips_code": "31127",
+    "county_seat": "Auburn",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Nuckolls County",
+    "fips_code": "31129",
+    "county_seat": "Nelson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Otoe County",
+    "fips_code": "31131",
+    "county_seat": "Nebraska City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pawnee County",
+    "fips_code": "31133",
+    "county_seat": "Pawnee City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Perkins County",
+    "fips_code": "31135",
+    "county_seat": "Grant",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Phelps County",
+    "fips_code": "31137",
+    "county_seat": "Holdrege",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pierce County",
+    "fips_code": "31139",
+    "county_seat": "Pierce",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Platte County",
+    "fips_code": "31141",
+    "county_seat": "Columbus",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Polk County",
+    "fips_code": "31143",
+    "county_seat": "Osceola",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Red Willow County",
+    "fips_code": "31145",
+    "county_seat": "McCook",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Richardson County",
+    "fips_code": "31147",
+    "county_seat": "Falls City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rock County",
+    "fips_code": "31149",
+    "county_seat": "Bassett",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Saline County",
+    "fips_code": "31151",
+    "county_seat": "Wilber",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sarpy County",
+    "fips_code": "31153",
+    "county_seat": "Papillion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Saunders County",
+    "fips_code": "31155",
+    "county_seat": "Wahoo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Scotts Bluff County",
+    "fips_code": "31157",
+    "county_seat": "Gering",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Seward County",
+    "fips_code": "31159",
+    "county_seat": "Seward",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sheridan County",
+    "fips_code": "31161",
+    "county_seat": "Rushville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sherman County",
+    "fips_code": "31163",
+    "county_seat": "Loup City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sioux County",
+    "fips_code": "31165",
+    "county_seat": "Harrison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stanton County",
+    "fips_code": "31167",
+    "county_seat": "Stanton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Thayer County",
+    "fips_code": "31169",
+    "county_seat": "Hebron",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Thomas County",
+    "fips_code": "31171",
+    "county_seat": "Thedford",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Thurston County",
+    "fips_code": "31173",
+    "county_seat": "Pender",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Valley County",
+    "fips_code": "31175",
+    "county_seat": "Ord",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "31177",
+    "county_seat": "Blair",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wayne County",
+    "fips_code": "31179",
+    "county_seat": "Wayne",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Webster County",
+    "fips_code": "31181",
+    "county_seat": "Red Cloud",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wheeler County",
+    "fips_code": "31183",
+    "county_seat": "Bartlett",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "York County",
+    "fips_code": "31185",
+    "county_seat": "York",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://nebraskalegislature.gov/laws/statutes.php?statute=60-611",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

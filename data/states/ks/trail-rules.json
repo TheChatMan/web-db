@@ -1,0 +1,58 @@
+[
+ {
+  "trail_id": "TRL-KS-001",
+  "name": "Flint Hills Trail State Park",
+  "aliases": [
+   "Flint Hills Trail"
+  ],
+  "manager": "Kansas Department of Wildlife and Parks",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The KDWP page says the park is open to any non-motorized travel, including hiking, biking and horseback riding. It does not name e-bikes or classes. The trail runs 118 miles from Osawatomie to Herington and connects with Prairie Spirit Trail State Park in Ottawa. Statewide KDWP provisions apply (KS-KDWP-001). County list left empty because the KDWP page does not name the counties.",
+  "quote": "Flint Hills Trail State Park is open to any non-motorized travel, including hiking, biking and horseback riding, and is accessible for electric wheelchairs in many locations.",
+  "source_url": "https://www.ksoutdoors.gov/?navid=61",
+  "source_label": "KDWP, Flint Hills Trail State Park",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "KS-KDWP-002"
+ },
+ {
+  "trail_id": "TRL-KS-002",
+  "name": "Prairie Spirit Trail State Park",
+  "aliases": [
+   "Prairie Spirit Trail"
+  ],
+  "manager": "Kansas Department of Wildlife and Parks",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The KDWP page describes a linear park along a former rail bed between Iola and Ottawa (51 miles) passing through three counties, open to pedestrians and bicyclists. It does not name e-bikes or classes. Statewide KDWP provisions apply (KS-KDWP-001). County list left empty because the KDWP page does not name the counties.",
+  "quote": "It is a greenway and travel corridor open to pedestrians and bicyclists that traverses diverse ecosystems including tallgrass prairie, riparian areas, agricultural lands, and communities.",
+  "source_url": "https://www.ksoutdoors.gov/?navid=79",
+  "source_label": "KDWP, Prairie Spirit Trail State Park",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "KS-KDWP-002"
+ },
+ {
+  "trail_id": "TRL-KS-003",
+  "name": "JCPRD shared-use paved trails",
+  "aliases": [
+   "Johnson County Park and Recreation District trails"
+  ],
+  "manager": "Johnson County Park and Recreation District",
+  "counties": [
+   "Johnson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Class 1 and Class 3 e-bikes are permitted on JCPRD's shared-use paved trails. Class 2 e-bikes are not permitted. Trail connections onto city or other agency property may have different rules.",
+  "quote": "Class 1 and Class 3 e-bikes are permitted on JCPRD’s shared-use paved trails.",
+  "source_url": "https://www.jcprd.com/1285/E-Bikes-in-the-Parks",
+  "source_label": "JCPRD, E-Bikes in the Parks",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "KS-CO-001"
+ }
+]

@@ -1,0 +1,947 @@
+[
+ {
+  "county_name": "Allen County",
+  "fips_code": "20001",
+  "county_seat": "Iola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Anderson County",
+  "fips_code": "20003",
+  "county_seat": "Garnett",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Atchison County",
+  "fips_code": "20005",
+  "county_seat": "Atchison",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Barber County",
+  "fips_code": "20007",
+  "county_seat": "Medicine Lodge",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Barton County",
+  "fips_code": "20009",
+  "county_seat": "Great Bend",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bourbon County",
+  "fips_code": "20011",
+  "county_seat": "Fort Scott",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Brown County",
+  "fips_code": "20013",
+  "county_seat": "Hiawatha",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Butler County",
+  "fips_code": "20015",
+  "county_seat": "El Dorado",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chase County",
+  "fips_code": "20017",
+  "county_seat": "Cottonwood Falls",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chautauqua County",
+  "fips_code": "20019",
+  "county_seat": "Sedan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cherokee County",
+  "fips_code": "20021",
+  "county_seat": "Columbus",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cheyenne County",
+  "fips_code": "20023",
+  "county_seat": "Saint Francis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clark County",
+  "fips_code": "20025",
+  "county_seat": "Ashland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "20027",
+  "county_seat": "Clay Center",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cloud County",
+  "fips_code": "20029",
+  "county_seat": "Concordia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coffey County",
+  "fips_code": "20031",
+  "county_seat": "Burlington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Comanche County",
+  "fips_code": "20033",
+  "county_seat": "Coldwater",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cowley County",
+  "fips_code": "20035",
+  "county_seat": "Winfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crawford County",
+  "fips_code": "20037",
+  "county_seat": "Girard",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Decatur County",
+  "fips_code": "20039",
+  "county_seat": "Oberlin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dickinson County",
+  "fips_code": "20041",
+  "county_seat": "Abilene",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Doniphan County",
+  "fips_code": "20043",
+  "county_seat": "Troy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Douglas County",
+  "fips_code": "20045",
+  "county_seat": "Lawrence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Edwards County",
+  "fips_code": "20047",
+  "county_seat": "Kinsley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elk County",
+  "fips_code": "20049",
+  "county_seat": "Howard",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ellis County",
+  "fips_code": "20051",
+  "county_seat": "Hays",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ellsworth County",
+  "fips_code": "20053",
+  "county_seat": "Ellsworth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Finney County",
+  "fips_code": "20055",
+  "county_seat": "Garden City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ford County",
+  "fips_code": "20057",
+  "county_seat": "Dodge City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "20059",
+  "county_seat": "Ottawa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Geary County",
+  "fips_code": "20061",
+  "county_seat": "Junction City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gove County",
+  "fips_code": "20063",
+  "county_seat": "Gove City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Graham County",
+  "fips_code": "20065",
+  "county_seat": "Hill City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "20067",
+  "county_seat": "Ulysses",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gray County",
+  "fips_code": "20069",
+  "county_seat": "Cimarron",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greeley County",
+  "fips_code": "20071",
+  "county_seat": "Tribune",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greenwood County",
+  "fips_code": "20073",
+  "county_seat": "Eureka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hamilton County",
+  "fips_code": "20075",
+  "county_seat": "Syracuse",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harper County",
+  "fips_code": "20077",
+  "county_seat": "Anthony",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harvey County",
+  "fips_code": "20079",
+  "county_seat": "Newton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Haskell County",
+  "fips_code": "20081",
+  "county_seat": "Sublette",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hodgeman County",
+  "fips_code": "20083",
+  "county_seat": "Jetmore",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "20085",
+  "county_seat": "Holton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "20087",
+  "county_seat": "Oskaloosa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jewell County",
+  "fips_code": "20089",
+  "county_seat": "Mankato",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Johnson County",
+  "fips_code": "20091",
+  "county_seat": "Olathe",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.jcprd.com/1285/E-Bikes-in-the-Parks",
+  "ordinance_host": "Johnson County Park and Recreation District (JCPRD): E-Bikes in the Parks page and JCPRD Code of Regulations (2023), Section 1 definitions and Section 2.1.1 Hiking and Biking Trails"
+ },
+ {
+  "county_name": "Kearny County",
+  "fips_code": "20093",
+  "county_seat": "Lakin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kingman County",
+  "fips_code": "20095",
+  "county_seat": "Kingman",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kiowa County",
+  "fips_code": "20097",
+  "county_seat": "Greensburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Labette County",
+  "fips_code": "20099",
+  "county_seat": "Oswego",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lane County",
+  "fips_code": "20101",
+  "county_seat": "Dighton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Leavenworth County",
+  "fips_code": "20103",
+  "county_seat": "Leavenworth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "20105",
+  "county_seat": "Lincoln Center",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Linn County",
+  "fips_code": "20107",
+  "county_seat": "Mound City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Logan County",
+  "fips_code": "20109",
+  "county_seat": "Oakley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lyon County",
+  "fips_code": "20111",
+  "county_seat": "Emporia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "20115",
+  "county_seat": "Marion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marshall County",
+  "fips_code": "20117",
+  "county_seat": "Marysville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McPherson County",
+  "fips_code": "20113",
+  "county_seat": "McPherson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Meade County",
+  "fips_code": "20119",
+  "county_seat": "Meade",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Miami County",
+  "fips_code": "20121",
+  "county_seat": "Paola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mitchell County",
+  "fips_code": "20123",
+  "county_seat": "Beloit",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "20125",
+  "county_seat": "Independence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morris County",
+  "fips_code": "20127",
+  "county_seat": "Council Grove",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morton County",
+  "fips_code": "20129",
+  "county_seat": "Elkhart",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nemaha County",
+  "fips_code": "20131",
+  "county_seat": "Seneca",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Neosho County",
+  "fips_code": "20133",
+  "county_seat": "Erie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ness County",
+  "fips_code": "20135",
+  "county_seat": "Ness City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Norton County",
+  "fips_code": "20137",
+  "county_seat": "Norton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Osage County",
+  "fips_code": "20139",
+  "county_seat": "Lyndon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Osborne County",
+  "fips_code": "20141",
+  "county_seat": "Osborne",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ottawa County",
+  "fips_code": "20143",
+  "county_seat": "Minneapolis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pawnee County",
+  "fips_code": "20145",
+  "county_seat": "Larned",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Phillips County",
+  "fips_code": "20147",
+  "county_seat": "Phillipsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pottawatomie County",
+  "fips_code": "20149",
+  "county_seat": "Westmoreland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pratt County",
+  "fips_code": "20151",
+  "county_seat": "Pratt",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rawlins County",
+  "fips_code": "20153",
+  "county_seat": "Atwood",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Reno County",
+  "fips_code": "20155",
+  "county_seat": "Hutchinson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Republic County",
+  "fips_code": "20157",
+  "county_seat": "Belleville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rice County",
+  "fips_code": "20159",
+  "county_seat": "Lyons",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Riley County",
+  "fips_code": "20161",
+  "county_seat": "Manhattan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rooks County",
+  "fips_code": "20163",
+  "county_seat": "Stockton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rush County",
+  "fips_code": "20165",
+  "county_seat": "La Crosse",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Russell County",
+  "fips_code": "20167",
+  "county_seat": "Russell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Saline County",
+  "fips_code": "20169",
+  "county_seat": "Salina",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Scott County",
+  "fips_code": "20171",
+  "county_seat": "Scott City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sedgwick County",
+  "fips_code": "20173",
+  "county_seat": "Wichita",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Seward County",
+  "fips_code": "20175",
+  "county_seat": "Liberal",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Shawnee County",
+  "fips_code": "20177",
+  "county_seat": "Topeka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sheridan County",
+  "fips_code": "20179",
+  "county_seat": "Hoxie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sherman County",
+  "fips_code": "20181",
+  "county_seat": "Goodland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Smith County",
+  "fips_code": "20183",
+  "county_seat": "Smith Center",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stafford County",
+  "fips_code": "20185",
+  "county_seat": "Saint John",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stanton County",
+  "fips_code": "20187",
+  "county_seat": "Johnson City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Stevens County",
+  "fips_code": "20189",
+  "county_seat": "Hugoton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sumner County",
+  "fips_code": "20191",
+  "county_seat": "Wellington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Thomas County",
+  "fips_code": "20193",
+  "county_seat": "Colby",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Trego County",
+  "fips_code": "20195",
+  "county_seat": "WaKeeney",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wabaunsee County",
+  "fips_code": "20197",
+  "county_seat": "Alma",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wallace County",
+  "fips_code": "20199",
+  "county_seat": "Sharon Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "20201",
+  "county_seat": "Washington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wichita County",
+  "fips_code": "20203",
+  "county_seat": "Leoti",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wilson County",
+  "fips_code": "20205",
+  "county_seat": "Fredonia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Woodson County",
+  "fips_code": "20207",
+  "county_seat": "Yates Center",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wyandotte County",
+  "fips_code": "20209",
+  "county_seat": "Kansas City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_015_0000_article/008_015_0092b_section/008_015_0092b_k/",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

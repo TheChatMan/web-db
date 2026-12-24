@@ -1,0 +1,68 @@
+[
+  {
+    "trail_id": "TRL-NE-001",
+    "name": "Cowboy Recreation and Nature Trail",
+    "aliases": [
+      "Cowboy Trail"
+    ],
+    "manager": "Nebraska Game and Parks Commission",
+    "counties": [
+      "Madison",
+      "Antelope",
+      "Holt",
+      "Brown",
+      "Cherry",
+      "Sheridan",
+      "Dawes"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "NGPC: Class I, II, III e-bikes are permitted. Motorized vehicles, UTVs, ATVs, tractors, etc. are not permitted. 167 NAC 9 covers the Cowboy Recreation and Nature Trail and Lied Bridge as state recreation trails. Counties listed are those of communities named on the NGPC page (Norfolk, Neligh, O'Neill, Ainsworth, Long Pine, Valentine, Rushville, Chadron); the trail may cross other counties.",
+    "quote": "Class I, II, III e-bikes are permitted.",
+    "source_url": "https://outdoornebraska.gov/?p=673",
+    "source_label": "NGPC, Cowboy Trail page",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-NE-002",
+    "name": "City of Lincoln trails (including MoPac Trail, Jamaica North Trail, Rock Island Trail)",
+    "aliases": [
+      "MoPac Trail",
+      "Jamaica North Trail",
+      "Rock Island Trail"
+    ],
+    "manager": "City of Lincoln Parks and Recreation",
+    "counties": [
+      "Lancaster"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "Electric bicycles are allowed on trail if they meet the definition of bicycle in Lincoln's code; electric foot scooters, mopeds, and gas powered bicycles are prohibited. Maximum trail speed 25 mph unless otherwise posted. See NE-MU-001 for the code nuance.",
+    "quote": "Electric bicycles are allowed on trail if they meet the definition of bicycle in Lincoln's code.",
+    "source_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Trails",
+    "source_label": "City of Lincoln, Trails page",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-NE-003",
+    "name": "State recreation trails (Cowboy Recreation and Nature Trail and Lied Bridge)",
+    "aliases": [
+      "Lied Bridge"
+    ],
+    "manager": "Nebraska Game and Parks Commission",
+    "counties": [],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "167 NAC 9, 001.01A1: State Recreation Trails are for non-motorized recreational use only. 167 NAC 8, 001.03B: Class I e-bikes permitted on designated trails unless otherwise posted; Class II and III e-bikes may be permitted as posted.",
+    "quote": "State Recreation Trails are for non-motorized recreational use only.",
+    "source_url": "https://rules.nebraska.gov/api/fileStorage/GetAsByteArray/chapter-pdfs/167%20NAC%209%20(06-04-2025)_Official.pdf",
+    "source_label": "167 NAC 9, State Recreation Trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  }
+]
