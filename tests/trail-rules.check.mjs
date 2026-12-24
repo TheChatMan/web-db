@@ -68,6 +68,13 @@ test("DuPage keeps the forest preserve default and shows the County DOT trail no
   assert.match(model.official[0].quote, /All classes of electric bicycles are currently allowed/);
 });
 
+test("Oakland keeps the county parks default and shows the Paint Creek trail note", () => {
+  const model = countyOverrideModel("Oakland County", "mi");
+  assert.deepEqual(ids(model), ["TRL-MI-002"]);
+  assert.match(model.official[0].rule_summary, /Class 1 and Class 2/);
+  assert.match(model.official[0].quote, /Class 2 electric bicycle use for everyone/);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

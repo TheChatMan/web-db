@@ -38,7 +38,7 @@ function splitSides(rules, place) {
   const state = [];
   for (const rule of rules) {
     const group = groupName(rule, place);
-    if (group === "DNR") dnr.push(rule);
+    if (group === "DNR" || group === "Agency") dnr.push(rule);
     else if (group === "State") state.push(rule);
     else if (group !== "Municipality") county.push(rule);
   }
@@ -89,7 +89,7 @@ function countyDnrClash(local, dnr, classId) {
 function notesFor(rows, classId, place) {
   const local = rows.filter((rule) => {
     const group = groupName(rule, place);
-    return group !== "DNR" && group !== "State" && group !== "Municipality";
+    return group !== "DNR" && group !== "Agency" && group !== "State" && group !== "Municipality";
   });
   const dnr = rows.filter((rule) => groupName(rule, place) === "DNR");
   const scoped = [...local, ...dnr];

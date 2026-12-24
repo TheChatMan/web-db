@@ -3,6 +3,7 @@
  *
  * Usage: npm run map -- wi
  *        npm run map -- il
+ *        npm run map -- mi
  *
  * The GeoJSON is a one-time extract of US Census Bureau cartographic
  * boundary file cb_2023_us_county_20m, projected and simplified so later
@@ -19,6 +20,12 @@
  *     -simplify 8% keep-shapes \
  *     -proj "+proj=aea +lat_1=38 +lat_2=41.5 +lat_0=39.75 +lon_0=-89.5 +datum=WGS84" \
  *     -o format=geojson precision=50 data/states/il/il-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "26"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=42.8 +lat_2=47.2 +lat_0=45 +lon_0=-85.5 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/mi/mi-counties.geojson
  */
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";

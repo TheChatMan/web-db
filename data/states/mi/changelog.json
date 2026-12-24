@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "MI-ST-001..010",
+    "change": "Initial entry of Michigan statewide e-bike statutes (MCL 257.13e, MCL 257.662a, MCL 324.72105). No amendments after 2017 PA 138/139 appear in the section histories.",
+    "source": "legislature.mi.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MI-DNR-001..005, MI-HCMA-001..003, MI-USFS-001..002, MI-NPS-001..003",
+    "change": "Initial entry of Michigan DNR e-bike policy and LUOD 4.1b/5.27 (2024), Mackinac Island State Park rule, Huron-Clinton Metroparks rules, USFS national policy, Hiawatha National Forest rule, and NPS rules for Sleeping Bear Dunes, Pictured Rocks, and Isle Royale.",
+    "source": "michigan.gov/dnr; metroparks.com; fs.usda.gov; nps.gov; mackinacparks.com"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MI-CO-001..014, MI-MU-001..003",
+    "change": "Initial entry of 8 verified county park policies (Oakland, Kent, Ottawa, Ingham, Genesee, Grand Traverse, Berrien, Saginaw) and 3 municipal notices (City of Mackinac Island, City of Monroe, City of Marquette); 75 counties In progress.",
+    "source": "Official county park and municipal sources"
+  }
+]

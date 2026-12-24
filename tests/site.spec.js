@@ -131,6 +131,7 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-core.xml");
   expect(index).toContain("/sitemap-wi.xml");
   expect(index).toContain("/sitemap-il.xml");
+  expect(index).toContain("/sitemap-mi.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -239,6 +240,11 @@ test("axe is clean on every page type", async ({ page }) => {
     "/il/will/",
     "/il/adams/",
     "/il/state-law/",
+    "/mi/",
+    "/mi/oakland/",
+    "/mi/kent/",
+    "/mi/mackinac/",
+    "/mi/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -350,6 +356,8 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/il/cook/")).toBe(1);
   expect(await letterPages("/il/dupage/")).toBe(1);
   expect(await letterPages("/il/will/")).toBe(1);
+  expect(await letterPages("/mi/oakland/")).toBe(1);
+  expect(await letterPages("/mi/kent/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1008,6 +1016,36 @@ test("Illinois Cook, DuPage, and Will pages render verified rules", async ({ pag
   await expect(page.getByRole("heading", { level: 1 })).toContainText("I&M Canal State Trail");
 });
 
+test("Michigan Oakland, Kent, and Mackinac pages render verified rules", async ({ page }) => {
+  await page.goto("/mi/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Michigan");
+  await expectClean(page);
+
+  await page.goto("/mi/oakland/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Oakland County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#MI-CO-001")).toBeVisible();
+  await expect(page.locator("#MI-CO-002")).toBeVisible();
+  await expect(page.locator("#MI-HCMA-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-MI-002']")).toContainText("Paint Creek Trail");
+  await expect(page.locator("[data-trail-override='TRL-MI-002']")).toContainText("Class 1 and Class 2");
+
+  await page.goto("/mi/kent/");
+  await expect(page.locator("#MI-CO-003")).toBeVisible();
+  await expect(page.locator("#MI-CO-004")).toBeVisible();
+
+  await page.goto("/mi/mackinac/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Mackinac County");
+  await expect(page.locator("[data-county-answer]")).toContainText("Pending verification");
+  await expect(page.locator("[data-muni-note]")).toBeVisible();
+  await expect(page.locator("[data-muni-note]")).toContainText("City of Mackinac Island");
+  await expect(page.locator("#MI-DNR-005")).toBeVisible();
+  await expect(page.locator("#MI-MU-001")).toBeVisible();
+
+  await page.goto("/mi/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DNR");
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1053,6 +1091,11 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.goto("/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/il\/cook\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 42.6389, longitude: -83.2910 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/mi\/oakland\/c1\/$/);
 
   await context.setGeolocation({ latitude: 39.7684, longitude: -86.1581 });
   await page.goto("/wi/");

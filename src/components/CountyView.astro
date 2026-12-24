@@ -32,12 +32,13 @@ const agency = state.agency_label;
 const labels = {
   State: "State",
   DNR: agency,
+  Agency: "Agency",
   County: unit,
   Municipality: "Municipality",
   "Trail/Tribal": "Trail and tribal",
 };
 const applies = (rule) => !deep || mapClasses(rule.applies_to).ids.includes(Number(classId));
-const localGroups = ["County", "Municipality", "Trail/Tribal"];
+const localGroups = ["County", "Municipality", "Agency", "Trail/Tribal"];
 const baselineGroups = ["State", "DNR"];
 const limitRules = model.pending
   ? []
