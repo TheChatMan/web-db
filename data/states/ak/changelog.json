@@ -1,0 +1,26 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "AK-ST-001..004",
+  "change": "Initial entry of Alaska statewide status: no statutory e-bike definition or three-class framework; motor-driven cycle defined by engine displacement (AS 28.90.990(a)(22)); bicycle defined as propelled exclusively by human power (13 AAC 40.010); bicycle rules of the road and equipment (13 AAC 02.385 to 02.420, 13 AAC 04.320 to 04.355). HB 8 (33rd Legislature) vetoed 07/20/2023; no e-bike bill enacted in the 34th Legislature.",
+  "source": "akleg.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "AK-ASP-001..002",
+  "change": "Initial entry of Alaska State Parks e-bike rules, 11 AAC 12.115 and definitions in 11 AAC 12.990(15), including Chugach State Park listed trails.",
+  "source": "akleg.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "AK-USFS-001; AK-NPS-001..007; AK-BLM-001",
+  "change": "Initial entry of federal land rules: USFS national policy (Chugach and Tongass NF), NPS national e-bike regulation, compendiums for Denali, Kenai Fjords, Glacier Bay, Wrangell-St. Elias, Klondike Gold Rush NHP, and Sitka NHP, and BLM national FAQ.",
+  "source": "fs.usda.gov; nps.gov; blm.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "AK-CO-001..002",
+  "change": "Initial entry of unified municipality rules: Anchorage Municipal Code (AO 2024-51(S), 7-30-2024) and Juneau Ordinance 2026-45(am) (adopted November 16, 2026). Anchorage and Juneau marked Verified; other 28 boroughs and census areas In progress.",
+  "source": "ecode360.com; juneau.org"
+ }
+]

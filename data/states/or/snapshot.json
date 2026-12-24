@@ -1,0 +1,60 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 36,
+      "sha256": "3c6b3e9cfb9038419728198628eaed9be3cd1c7e557e0d9a641dea91ca0893b1"
+    },
+    "rules.json": {
+      "rows": 26,
+      "sha256": "f5f27244701e1d57ddd145636c8d9d229d0a8a87795d0cc1e8956c106f6e4114"
+    },
+    "sources.json": {
+      "rows": 31,
+      "sha256": "165f02ad353bb92e87d103bd31c8fdfec048ebaef2e866cc40d0e9fb77007698"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "db37243ce948ebba28a2aa86a565ea1a2b41ef934623c314fd1a4dd70a307984"
+    }
+  },
+  "verified": 1,
+  "pending": [
+    "Baker",
+    "Benton",
+    "Clackamas",
+    "Clatsop",
+    "Columbia",
+    "Coos",
+    "Crook",
+    "Curry",
+    "Deschutes",
+    "Douglas",
+    "Gilliam",
+    "Grant",
+    "Harney",
+    "Jackson",
+    "Jefferson",
+    "Josephine",
+    "Klamath",
+    "Lake",
+    "Lane",
+    "Lincoln",
+    "Linn",
+    "Malheur",
+    "Marion",
+    "Morrow",
+    "Multnomah",
+    "Polk",
+    "Sherman",
+    "Tillamook",
+    "Umatilla",
+    "Union",
+    "Wallowa",
+    "Wasco",
+    "Washington",
+    "Wheeler",
+    "Yamhill"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

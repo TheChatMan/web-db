@@ -181,6 +181,35 @@ test("Bernalillo shows the Paseo del Bosque note and Santa Fe matching row is no
   assert.equal(countyOverrideModel("Santa Fe County", "nm"), null);
 });
 
+test("Spokane shows the Centennial Trail note and King matching row is not an override box", () => {
+  const spokane = countyOverrideModel("Spokane County", "wa");
+  assert.deepEqual(ids(spokane), ["TRL-WA-002"]);
+  assert.match(spokane.official[0].rule_summary, /Spokane County Parks prohibits Class 2/);
+  assert.equal(countyOverrideModel("King County", "wa"), null);
+});
+
+test("Hood River matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Hood River County", "or"), null);
+});
+
+test("Marin shows the Point Reyes Class 1 note and Alameda matching row is not an override box", () => {
+  const marin = countyOverrideModel("Marin County", "ca");
+  assert.deepEqual(ids(marin), ["TRL-CA-003", "TRL-CA-004", "TRL-CA-005"]);
+  assert.match(marin.official.find((row) => row.trail_id === "TRL-CA-004").rule_summary, /Only Class 1/);
+  assert.equal(countyOverrideModel("Alameda County", "ca"), null);
+});
+
+test("Anchorage matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Anchorage Municipality", "ak"), null);
+});
+
+test("Hawaii County shows the Crater Rim Trail note and Honolulu matching row is not an override box", () => {
+  const hawaii = countyOverrideModel("Hawaii County", "hi");
+  assert.deepEqual(ids(hawaii), ["TRL-HI-002"]);
+  assert.match(hawaii.official[0].rule_summary, /Class 1 and 3/);
+  assert.equal(countyOverrideModel("Honolulu County", "hi"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

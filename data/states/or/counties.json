@@ -1,0 +1,326 @@
+[
+ {
+  "county_name": "Baker County",
+  "fips_code": "41001",
+  "county_seat": "Baker City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Benton County",
+  "fips_code": "41003",
+  "county_seat": "Corvallis",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clackamas County",
+  "fips_code": "41005",
+  "county_seat": "Oregon City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clatsop County",
+  "fips_code": "41007",
+  "county_seat": "Astoria",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Columbia County",
+  "fips_code": "41009",
+  "county_seat": "Saint Helens",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coos County",
+  "fips_code": "41011",
+  "county_seat": "Coquille",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crook County",
+  "fips_code": "41013",
+  "county_seat": "Prineville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Curry County",
+  "fips_code": "41015",
+  "county_seat": "Gold Beach",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Deschutes County",
+  "fips_code": "41017",
+  "county_seat": "Bend",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Douglas County",
+  "fips_code": "41019",
+  "county_seat": "Roseburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gilliam County",
+  "fips_code": "41021",
+  "county_seat": "Condon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grant County",
+  "fips_code": "41023",
+  "county_seat": "Canyon City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Harney County",
+  "fips_code": "41025",
+  "county_seat": "Burns",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hood River County",
+  "fips_code": "41027",
+  "county_seat": "Hood River",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.hoodrivercounty.gov/?Type=B_BASIC&SEC=%7B0D9E9729-161D-4FA2-801F-8735B547071D%7D",
+  "ordinance_host": "Hood River County Forestry Department, Recreation Trails page, Electric Bicycle & Electric Moto Policy: Class 1 e-bikes allowed on HRC non-motorized and motorized trails managed by the Forestry Department; all other classes only on HRC trails designated for motorized use"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "41029",
+  "county_seat": "Medford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "41031",
+  "county_seat": "Madras",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Josephine County",
+  "fips_code": "41033",
+  "county_seat": "Grants Pass",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Klamath County",
+  "fips_code": "41035",
+  "county_seat": "Klamath Falls",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lake County",
+  "fips_code": "41037",
+  "county_seat": "Lakeview",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lane County",
+  "fips_code": "41039",
+  "county_seat": "Eugene",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "41041",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Linn County",
+  "fips_code": "41043",
+  "county_seat": "Albany",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Malheur County",
+  "fips_code": "41045",
+  "county_seat": "Vale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "41047",
+  "county_seat": "Salem",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Morrow County",
+  "fips_code": "41049",
+  "county_seat": "Heppner",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Multnomah County",
+  "fips_code": "41051",
+  "county_seat": "Portland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Polk County",
+  "fips_code": "41053",
+  "county_seat": "Dallas",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sherman County",
+  "fips_code": "41055",
+  "county_seat": "Moro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tillamook County",
+  "fips_code": "41057",
+  "county_seat": "Tillamook",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Umatilla County",
+  "fips_code": "41059",
+  "county_seat": "Pendleton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "41061",
+  "county_seat": "La Grande",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wallowa County",
+  "fips_code": "41063",
+  "county_seat": "Enterprise",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wasco County",
+  "fips_code": "41065",
+  "county_seat": "The Dalles",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "41067",
+  "county_seat": "Hillsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wheeler County",
+  "fips_code": "41069",
+  "county_seat": "Fossil",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yamhill County",
+  "fips_code": "41071",
+  "county_seat": "McMinnville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.oregonlegislature.gov/bills_laws/ors/ors801.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

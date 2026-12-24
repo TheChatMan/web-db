@@ -1,0 +1,73 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 58,
+      "sha256": "47742238d1e4747f52b36e7bfd627fa7007391a9641f8e5769c8204e2ae961ad"
+    },
+    "rules.json": {
+      "rows": 38,
+      "sha256": "1d547f6dc7ded76ad9574b33c6e668eabaccc53b87d5955b3e824863ac0f2ada"
+    },
+    "sources.json": {
+      "rows": 47,
+      "sha256": "c8df79609dc004e32b547810256d34e4acc8f952e2b709d74965f16fe32a771a"
+    },
+    "changelog.json": {
+      "rows": 5,
+      "sha256": "4c30305198a5a232770de43a6b8e0b7c96eac91dcfc6925d211c7b709ba72778"
+    }
+  },
+  "verified": 10,
+  "pending": [
+    "Alpine",
+    "Amador",
+    "Butte",
+    "Calaveras",
+    "Colusa",
+    "Del Norte",
+    "El Dorado",
+    "Fresno",
+    "Glenn",
+    "Humboldt",
+    "Imperial",
+    "Inyo",
+    "Kern",
+    "Kings",
+    "Lake",
+    "Lassen",
+    "Los Angeles",
+    "Madera",
+    "Mariposa",
+    "Mendocino",
+    "Merced",
+    "Modoc",
+    "Mono",
+    "Napa",
+    "Nevada",
+    "Placer",
+    "Plumas",
+    "Riverside",
+    "San Benito",
+    "San Bernardino",
+    "San Francisco",
+    "San Joaquin",
+    "San Luis Obispo",
+    "Santa Barbara",
+    "Santa Cruz",
+    "Shasta",
+    "Sierra",
+    "Siskiyou",
+    "Solano",
+    "Stanislaus",
+    "Sutter",
+    "Tehama",
+    "Trinity",
+    "Tulare",
+    "Tuolumne",
+    "Ventura",
+    "Yolo",
+    "Yuba"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

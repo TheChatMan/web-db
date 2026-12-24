@@ -1,0 +1,53 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 30,
+      "sha256": "850f6a61e652122de75e3d6eca2e35d2c8556f4123c57483f19842626841760c"
+    },
+    "rules.json": {
+      "rows": 17,
+      "sha256": "5e9bd3584af907ca06f955828af68e124fc179d1f61b9967927dc9e3fdc607e2"
+    },
+    "sources.json": {
+      "rows": 28,
+      "sha256": "60e3bcc84034c22194df6f875c68d99ed8ad9bb1fce485976bf454ab96d96422"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "87eda675cd47b7eaa097470c589e95b5ea84d1c2ddcdc391e642a90453ac0e06"
+    }
+  },
+  "verified": 2,
+  "pending": [
+    "Aleutians East",
+    "Aleutians West",
+    "Bethel",
+    "Bristol Bay",
+    "Chugach",
+    "Copper River",
+    "Denali",
+    "Dillingham",
+    "Fairbanks North Star",
+    "Haines",
+    "Hoonah-Angoon",
+    "Kenai Peninsula",
+    "Ketchikan Gateway",
+    "Kodiak Island",
+    "Kusilvak",
+    "Lake and Peninsula",
+    "Matanuska-Susitna",
+    "Nome",
+    "North Slope",
+    "Northwest Arctic",
+    "Petersburg",
+    "Prince of Wales-Hyder",
+    "Sitka",
+    "Skagway",
+    "Southeast Fairbanks",
+    "Wrangell",
+    "Yakutat",
+    "Yukon-Koyukuk"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

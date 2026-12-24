@@ -1,0 +1,125 @@
+[
+ {
+  "trail_id": "TRL-HI-001",
+  "name": "Chain of Craters Road and Crater Rim Drive",
+  "aliases": [
+   "Chain of Craters Road",
+   "Crater Rim Drive"
+  ],
+  "manager": "Hawaii Volcanoes National Park (NPS)",
+  "counties": [
+   "Hawaii"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The Hawaii Volcanoes bike page lists Crater Rim Drive and Chain of Craters Road among locations where bikes may be ridden, and says all areas in the park open to bicycles are also open to e-bikes. The compendium allows bicycles and Class 1, 2, and 3 electric bicycles on park roads and in parking areas open to motor vehicle use by the public.",
+  "quote": "All areas in the park that are open to bicycles are also open to e-bikes.",
+  "source_url": "https://www.nps.gov/havo/planyourvisit/bike.htm",
+  "source_label": "Hawaii Volcanoes NP, Bike In The Park",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "HI-NPS-002",
+  "supplements": [
+   {
+    "quote": "Bicycles and Class 1, 2, and 3 electric bicycles are allowed on park roads and in parking areas that are open to motor vehicle use by the public.",
+    "source_url": "https://www.nps.gov/havo/learn/management/superintendents-compendium.htm"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-HI-002",
+  "name": "Crater Rim Trail (paved portions)",
+  "aliases": [
+   "Crater Rim Trail"
+  ],
+  "manager": "Hawaii Volcanoes National Park (NPS)",
+  "counties": [
+   "Hawaii"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The compendium allows bicycles and Class 1 and 3 electric bicycles on paved portions of the Crater Rim Trail between Kilauea Military Camp and Uekahuna and between Volcano House and the dirt trail leading to the Resource Management Road, with dismount-and-walk sections near Kupinai Pali. It does not list Class 2 for these trails, while the park bike page says all areas open to bicycles are also open to e-bikes. Unlisted frontcountry and backcountry trails are closed to bicycle and e-bike traffic.",
+  "quote": "Bicycles and Class 1 and 3 electric bicycles are allowed on the following trails and administrative roads",
+  "source_url": "https://www.nps.gov/havo/learn/management/superintendents-compendium.htm",
+  "source_label": "Hawaii Volcanoes NP Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "HI-NPS-002",
+  "supplements": [
+   {
+    "quote": "All frontcountry and backcountry trails not listed here are CLOSED to bicycle and e-bike traffic.",
+    "source_url": "https://www.nps.gov/havo/planyourvisit/bike.htm"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-HI-003",
+  "name": "Haleakala Crater Road (Haleakala Highway)",
+  "aliases": [
+   "Haleakala Highway",
+   "Haleakala summit road"
+  ],
+  "manager": "Haleakala National Park (NPS)",
+  "counties": [
+   "Maui"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The Haleakala compendium allows bicycles only on roads designated for motor vehicles and prohibits them on any trail, and allows e-bikes where traditional bicycles are allowed. Using the electric motor without pedaling is prohibited except where public motor vehicles are allowed. The park bicycling page says there is no bike path.",
+  "quote": "E-bikes are allowed to operate within Haleakala National Park where traditional bicycles are allowed.",
+  "source_url": "https://www.nps.gov/hale/learn/management/compendium.htm",
+  "source_label": "Haleakala NP Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "HI-NPS-003",
+  "supplements": [
+   {
+    "quote": "There is no bike path. You will be sharing a narrow, winding mountain road with cars and buses.",
+    "source_url": "https://www.nps.gov/hale/planyourvisit/bicyclinginformation.htm"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-HI-004",
+  "name": "Pearl Harbor Historic Trail",
+  "aliases": [
+   "Pearl Harbor Bike Path"
+  ],
+  "manager": "City and County of Honolulu Department of Transportation Services",
+  "counties": [
+   "Honolulu"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The City and County of Honolulu DTS announced completion of the first renovated segment of the Pearl Harbor Historic Trail bike path in Aiea on October 1, 2025. No trail-specific official e-bike rule was found; Honolulu Ordinance 26-21 bicycle path rules and state law apply generally.",
+  "quote": "",
+  "source_url": "https://www.honolulu.gov/dts/first-segment-of-pearl-harbor-historic-trail-bike-path-improvements-completed-in-%CA%BBaiea/",
+  "source_label": "Honolulu DTS news release, October 1, 2025",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-HI-005",
+  "name": "Ke Ala Hele Makalae (Kauai Path)",
+  "aliases": [
+   "Kauai Coastal Path",
+   "Kapaa Bike Path"
+  ],
+  "manager": "County of Kauai Department of Parks and Recreation",
+  "counties": [
+   "Kauai"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "A March 18, 2026 Kauai County release from the Department of Parks and Recreation reports storm debris closures and reopening of a portion of Ke Ala Hele Makalae in Kapaa. No official county page stating an e-bike rule for the path was found; Kauai County Code 16-16.8 and state law apply generally.",
+  "quote": "",
+  "source_url": "https://www.kauai.gov/County-Press-Releases/Portion-of-Ke-Ala-Hele-Mak%C4%81lae-closed-until-further-notice-03.16.26",
+  "source_label": "County of Kauai press release, March 18, 2026",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ }
+]

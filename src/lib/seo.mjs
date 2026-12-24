@@ -1,5 +1,7 @@
 export function countyPageTitle(countyName) {
-  return `${countyName} e-bike rules | US eBike Database`;
+  const full = `${countyName} e-bike rules | US eBike Database`;
+  if (full.length <= 60) return full;
+  return `${countyName} e-bike rules`;
 }
 
 export function trailPageDescription(label, name, banner) {

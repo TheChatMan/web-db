@@ -26,6 +26,12 @@ test("jurisdiction units pluralize as County, Borough, and Parish", () => {
   assert.equal(isJurisdictionUnit("District"), false);
   assert.equal(slugify("North Slope Borough", "Borough"), "north-slope");
   assert.equal(shortName("North Slope Borough", "Borough"), "North Slope");
+  assert.equal(slugify("Juneau City and Borough", "Borough"), "juneau");
+  assert.equal(shortName("Juneau City and Borough", "Borough"), "Juneau");
+  assert.equal(slugify("Anchorage Municipality", "Borough"), "anchorage");
+  assert.equal(shortName("Anchorage Municipality", "Borough"), "Anchorage");
+  assert.equal(slugify("Aleutians West Census Area", "Borough"), "aleutians-west");
+  assert.equal(shortName("Aleutians West Census Area", "Borough"), "Aleutians West");
   assert.equal(slugify("Orleans Parish", "Parish"), "orleans");
   assert.equal(shortName("Orleans Parish", "Parish"), "Orleans");
   assert.equal(slugify("Waukesha County", "County"), "waukesha");

@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "CA-ST-001..010",
+  "change": "Initial entry of California statewide e-bike law: CVC 312.5 as amended by SB 1271 (effective January 1, 2025), CVC 21207.5 as amended by AB 1909 (effective January 1, 2023, removing the statewide Class 3 path prohibition), CVC 21213 and 21212, CVC 24016 (AB 1774, AB 545), SB 1271 battery testing (Health and Safety Code 26300 et seq.), Marin (AB 1778), San Diego County (AB 2234) and San Mateo County (AB 2595, effective January 1, 2027) pilots, and 2026 bills AB 2346 and SB 1167 (effective January 1, 2027).",
+  "source": "leginfo.legislature.ca.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "CA-CSP-001..002",
+  "change": "Initial entry of California State Parks: FAQ stating no single statewide e-bike policy and trail-by-trail designation, and Inland Empire District Superintendent Order 950-21-003.",
+  "source": "parks.ca.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "CA-NPS-001..008; CA-USFS-001..003; CA-BLM-001",
+  "change": "Initial entry of federal land rules: NPS national regulation, Yosemite, Sequoia and Kings Canyon, Joshua Tree, Redwood, Point Reyes, Golden Gate NRA, Death Valley; USFS national policy, Tahoe NF, Lake Tahoe Basin Management Unit; BLM national FAQ.",
+  "source": "nps.gov; fs.usda.gov; blm.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "CA-CO-001..009",
+  "change": "Initial entry of county and regional park district rules. Verified: Alameda and Contra Costa (EBRPD), Marin, Monterey, Orange, Sacramento, San Diego, San Mateo (Midpen), Santa Clara, Sonoma. Other 48 counties In progress.",
+  "source": "ebparks.org; marincounty.gov; monterey county ordinance; ocparks.com; saccounty.gov; sdparks.org; openspace.org; santaclaracounty.gov; sonomacounty.ca.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "CA-MU-001..005",
+  "change": "Initial entry of municipal notices: City of San Diego (O-2026-142, under 12), Carlsbad (minimum age 12), Mill Valley and San Anselmo (Marin Class 2 pilot), City of Sacramento. City rules do not change county banners.",
+  "source": "sandiego.gov; carlsbadca.gov; cityofmillvalley.gov; sananselmo.gov; cityofsacramento.gov"
+ }
+]

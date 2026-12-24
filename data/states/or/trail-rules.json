@@ -1,0 +1,58 @@
+[
+ {
+  "trail_id": "TRL-OR-001",
+  "name": "Historic Columbia River Highway State Trail",
+  "aliases": [
+   "HCRH State Trail",
+   "Twin Tunnels segment"
+  ],
+  "manager": "Oregon Parks and Recreation Department",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "OPRD says e-bikes are allowed on the state trail; electric scooters, mountain boards, electric unicycles and similar devices are not allowed. Classes not named. County list left empty because the page does not name counties.",
+  "quote": "E-bikes are allowed on the state trail.",
+  "source_url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=113",
+  "source_label": "OPRD, Historic Columbia River Highway State Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OR-OPRD-005"
+ },
+ {
+  "trail_id": "TRL-OR-002",
+  "name": "Banks-Vernonia State Trail",
+  "aliases": [
+   "Banks-Vernonia Trail"
+  ],
+  "manager": "Oregon Parks and Recreation Department",
+  "counties": [
+   "Washington",
+   "Columbia"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The trail FAQ says e-bikes may be operated on roads and trails eight feet or wider unless otherwise posted and that the trail fits that designation, but the FAQ still uses the pre-2025 definition and the eight-foot rule removed on July 1, 2025. Current access follows OAR 736-010-0026. The page names Washington and Columbia counties.",
+  "quote": "Currently the Banks-Vernonia State Trail fits that designation.",
+  "source_url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=104",
+  "source_label": "OPRD, Banks-Vernonia State Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OR-OPRD-006"
+ },
+ {
+  "trail_id": "TRL-OR-003",
+  "name": "Elijah Bristow State Park trails",
+  "aliases": [],
+  "manager": "Oregon Parks and Recreation Department",
+  "counties": [],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "E-bikes are not allowed on the trails within Elijah Bristow State Park, stricter than the general OPRD rule allowing e-bikes on trails where bicycles are allowed.",
+  "quote": "Electric-assisted bicycles (e-bikes) are not allowed on the trails within Elijah Bristow State Park.",
+  "source_url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=60",
+  "source_label": "OPRD, Elijah Bristow State Park",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "OR-OPRD-004"
+ }
+]

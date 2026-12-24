@@ -149,6 +149,11 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-wy.xml");
   expect(index).toContain("/sitemap-nv.xml");
   expect(index).toContain("/sitemap-nm.xml");
+  expect(index).toContain("/sitemap-wa.xml");
+  expect(index).toContain("/sitemap-or.xml");
+  expect(index).toContain("/sitemap-ca.xml");
+  expect(index).toContain("/sitemap-ak.xml");
+  expect(index).toContain("/sitemap-hi.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -338,6 +343,26 @@ test("axe is clean on every page type", async ({ page }) => {
     "/nm/santa-fe/",
     "/nm/bernalillo/",
     "/nm/state-law/",
+    "/wa/",
+    "/wa/king/",
+    "/wa/adams/",
+    "/wa/state-law/",
+    "/or/",
+    "/or/hood-river/",
+    "/or/baker/",
+    "/or/state-law/",
+    "/ca/",
+    "/ca/alameda/",
+    "/ca/alpine/",
+    "/ca/state-law/",
+    "/ak/",
+    "/ak/anchorage/",
+    "/ak/aleutians-east/",
+    "/ak/state-law/",
+    "/hi/",
+    "/hi/honolulu/",
+    "/hi/hawaii/",
+    "/hi/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -469,6 +494,11 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/wy/teton/")).toBe(1);
   expect(await letterPages("/nv/clark/")).toBe(1);
   expect(await letterPages("/nm/santa-fe/")).toBe(1);
+  expect(await letterPages("/wa/king/")).toBe(1);
+  expect(await letterPages("/or/hood-river/")).toBe(1);
+  expect(await letterPages("/ca/alameda/")).toBe(1);
+  expect(await letterPages("/ak/anchorage/")).toBe(1);
+  expect(await letterPages("/hi/honolulu/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1613,6 +1643,123 @@ test("New Mexico Santa Fe and Bernalillo pages render verified rules", async ({ 
   await expect(page.getByText("NMSA 1978, 66-1-4.5(A)").first()).toBeVisible();
 });
 
+test("Washington King and Adams pages render verified rules", async ({ page }) => {
+  await page.goto("/wa/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Washington");
+  await expectClean(page);
+
+  await page.goto("/wa/king/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("King County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#WA-CO-001")).toBeVisible();
+
+  await page.goto("/wa/adams/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adams County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/wa/spokane/");
+  await expect(page.locator("#WA-CO-004")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-WA-002']")).toContainText("Spokane River Centennial");
+
+  await page.goto("/wa/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("RCW 46.04.169").first()).toBeVisible();
+});
+
+test("Oregon Hood River and Baker pages render verified rules", async ({ page }) => {
+  await page.goto("/or/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Oregon");
+  await expectClean(page);
+
+  await page.goto("/or/hood-river/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hood River County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#OR-CO-001")).toBeVisible();
+
+  await page.goto("/or/baker/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Baker County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/or/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("ORS 801.258").first()).toBeVisible();
+});
+
+test("California Alameda and Alpine pages render verified rules", async ({ page }) => {
+  await page.goto("/ca/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("California");
+  await expectClean(page);
+
+  await page.goto("/ca/alameda/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Alameda County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#CA-CO-001")).toBeVisible();
+
+  await page.goto("/ca/alpine/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Alpine County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ca/marin/");
+  await expect(page.locator("#CA-CO-002")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-CA-004']")).toContainText("Point Reyes");
+
+  await page.goto("/ca/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and CSP");
+  await expect(page.getByText("CVC 312.5").first()).toBeVisible();
+});
+
+test("Alaska Anchorage and Aleutians East pages render verified rules", async ({ page }) => {
+  await page.goto("/ak/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Alaska");
+  await expect(page.getByRole("heading", { name: "Boroughs by name" })).toBeVisible();
+  await expectClean(page);
+
+  await page.goto("/ak/anchorage/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Anchorage Municipality");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#AK-CO-001")).toBeVisible();
+
+  await page.goto("/ak/aleutians-east/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Aleutians East Borough");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ak/juneau/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Juneau City and Borough");
+  await expect(page.locator("#AK-CO-002")).toBeVisible();
+
+  await page.goto("/ak/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and AK State Parks");
+  await expect(page.getByText("AS 28.90.990").first()).toBeVisible();
+});
+
+test("Hawaii Honolulu and Hawaii County pages render verified rules", async ({ page }) => {
+  await page.goto("/hi/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hawaii");
+  await expectClean(page);
+
+  await page.goto("/hi/honolulu/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Honolulu County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#HI-CO-001")).toBeVisible();
+
+  await page.goto("/hi/hawaii/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hawaii County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-trail-override='TRL-HI-002']")).toContainText("Crater Rim");
+
+  await page.goto("/hi/kauai/");
+  await expect(page.locator("#HI-CO-003")).toBeVisible();
+
+  await page.goto("/hi/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DLNR");
+  await expect(page.getByText("HRS 291C-1").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1730,6 +1877,31 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await expect(page).toHaveURL(/\/mt\/missoula\/c1\/$/);
 
   await context.setGeolocation({ latitude: 47.6062, longitude: -122.3321 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/wa\/king\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 45.7054, longitude: -121.5215 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/or\/hood-river\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 37.8044, longitude: -122.2712 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/ca\/alameda\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 61.2181, longitude: -149.9003 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/ak\/anchorage\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 21.3069, longitude: -157.8583 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/hi\/honolulu\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 40.7128, longitude: -74.0060 });
   await page.goto("/wi/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");

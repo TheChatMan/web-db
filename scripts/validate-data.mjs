@@ -225,10 +225,14 @@ async function validateState(state) {
   if (/wheel\s*&\s*sprocket/i.test(JSON.stringify(trailRules))) fail(`${prefix} trail rules name a retailer`);
 
   const email = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i;
-  const phone = /\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b/;
+  const phone = /\b\d{3}[-.\s]\d{3}[-.\s]\d{4}\b/g;
   const blob = JSON.stringify({ counties, rules, sources, changelog });
   if (email.test(blob)) fail(`${prefix} email address found in data`);
-  if (phone.test(blob)) fail(`${prefix} phone number found in data`);
+  const phones = [...blob.matchAll(phone)].filter((match) => {
+    const before = blob.slice(Math.max(0, match.index - 40), match.index);
+    return !/(?:OAR\b|ruleNumber=)/i.test(before);
+  });
+  if (phones.length) fail(`${prefix} phone number found in data`);
 
   const shapeCount = state.map.shape_count || counties.length;
   if (mapData.counties?.length !== shapeCount) fail(`${prefix} county map does not have ${shapeCount} shapes`);

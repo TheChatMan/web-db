@@ -1,0 +1,353 @@
+[
+  {
+    "county_name": "Adams County",
+    "fips_code": "53001",
+    "county_seat": "Ritzville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Asotin County",
+    "fips_code": "53003",
+    "county_seat": "Asotin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Benton County",
+    "fips_code": "53005",
+    "county_seat": "Prosser",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Chelan County",
+    "fips_code": "53007",
+    "county_seat": "Wenatchee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clallam County",
+    "fips_code": "53009",
+    "county_seat": "Port Angeles",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clark County",
+    "fips_code": "53011",
+    "county_seat": "Vancouver",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Columbia County",
+    "fips_code": "53013",
+    "county_seat": "Dayton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cowlitz County",
+    "fips_code": "53015",
+    "county_seat": "Kelso",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "53017",
+    "county_seat": "Waterville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ferry County",
+    "fips_code": "53019",
+    "county_seat": "Republic",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Franklin County",
+    "fips_code": "53021",
+    "county_seat": "Pasco",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Garfield County",
+    "fips_code": "53023",
+    "county_seat": "Pomeroy",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grant County",
+    "fips_code": "53025",
+    "county_seat": "Ephrata",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grays Harbor County",
+    "fips_code": "53027",
+    "county_seat": "Montesano",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Island County",
+    "fips_code": "53029",
+    "county_seat": "Coupeville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "53031",
+    "county_seat": "Port Townsend",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "King County",
+    "fips_code": "53033",
+    "county_seat": "Seattle",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://aqua.kingcounty.gov/council/clerk/code/10_Title_7.htm",
+    "ordinance_host": "King County Code 7.12.315 (Ord. 19771, 2024): Class 1 and Class 2 electric-assisted bicycles and micromobility devices only on regional trails and paved pathways within park areas unless prohibited; Class 3 not on any trails or pathways within park areas; 15 mph or less on regional and backcountry trails unless posted"
+  },
+  {
+    "county_name": "Kitsap County",
+    "fips_code": "53035",
+    "county_seat": "Port Orchard",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kittitas County",
+    "fips_code": "53037",
+    "county_seat": "Ellensburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Klickitat County",
+    "fips_code": "53039",
+    "county_seat": "Goldendale",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lewis County",
+    "fips_code": "53041",
+    "county_seat": "Chehalis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lincoln County",
+    "fips_code": "53043",
+    "county_seat": "Davenport",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mason County",
+    "fips_code": "53045",
+    "county_seat": "Shelton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Okanogan County",
+    "fips_code": "53047",
+    "county_seat": "Okanogan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pacific County",
+    "fips_code": "53049",
+    "county_seat": "South Bend",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pend Oreille County",
+    "fips_code": "53051",
+    "county_seat": "Newport",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pierce County",
+    "fips_code": "53053",
+    "county_seat": "Tacoma",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://pierce.county.codes/PCC/14.08.090",
+    "ordinance_host": "Pierce County Code 14.08.030 and 14.08.090: micromobility devices, defined to include Class 1 and 2 electric bicycles, permitted on roads, sidewalks, paths, or trails in the park system unless otherwise prohibited; 15 mph on regional trails, 10 mph on other trails unless posted"
+  },
+  {
+    "county_name": "San Juan County",
+    "fips_code": "53055",
+    "county_seat": "Friday Harbor",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Skagit County",
+    "fips_code": "53057",
+    "county_seat": "Mount Vernon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Skamania County",
+    "fips_code": "53059",
+    "county_seat": "Stevenson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Snohomish County",
+    "fips_code": "53061",
+    "county_seat": "Everett",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.snohomishcountywa.gov/1263",
+    "ordinance_host": "Snohomish County Parks Rules, Policies, and Regulations: Class 1 and Class 2 electric-assist bicycles on shared-use regional trail paths (Centennial, Interurban, Whitehorse); Class 3 not permitted on a shared-use path"
+  },
+  {
+    "county_name": "Spokane County",
+    "fips_code": "53063",
+    "county_seat": "Spokane",
+    "county_website_url": "",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.spokanecounty.gov/1399/Rules-Regulations",
+    "ordinance_host": "Spokane County Parks Rules and Regulations: Class 1 and 3 e-bikes allowed in county parks and on single track natural trail systems under pedal assist where bicycles are permitted when approved by the Parks Director, unless posted; Class 2 e-bikes and e-motorcycles prohibited in County Parks outside of parking lots"
+  },
+  {
+    "county_name": "Stevens County",
+    "fips_code": "53065",
+    "county_seat": "Colville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Thurston County",
+    "fips_code": "53067",
+    "county_seat": "Olympia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wahkiakum County",
+    "fips_code": "53069",
+    "county_seat": "Cathlamet",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Walla Walla County",
+    "fips_code": "53071",
+    "county_seat": "Walla Walla",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Whatcom County",
+    "fips_code": "53073",
+    "county_seat": "Bellingham",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Whitman County",
+    "fips_code": "53075",
+    "county_seat": "Colfax",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Yakima County",
+    "fips_code": "53077",
+    "county_seat": "Yakima",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]

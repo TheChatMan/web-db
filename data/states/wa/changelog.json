@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "WA-ST-001..012",
+    "change": "Initial entry of Washington electric-assisted bicycle law (RCW 46.04.169, 46.04.330, 46.20.500, 46.37.530, 46.37.690, 46.61.710). 2026 c 159 (ESSB 6110), effective June 11, 2026, added RCW 46.04.169(2) exclusions.",
+    "source": "app.leg.wa.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "WA-SP-001..003; WA-DNR-001",
+    "change": "Initial entry of Washington State Parks e-bike information sheet and DNR e-bike rules.",
+    "source": "parks.wa.gov; dnr.wa.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "WA-NPS-001..005; WA-USFS-001",
+    "change": "Initial entry of federal land rules. Lake Roosevelt NRA wording does not name e-bike classes and is marked Unverified.",
+    "source": "nps.gov; fs.usda.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "WA-CO-001..004; WA-MU-001..004",
+    "change": "Initial entry of King, Pierce, Snohomish, and Spokane County rules and city notices for Seattle, Bellevue, Tacoma, and Bellingham.",
+    "source": "King County Code; Pierce County Code; Snohomish County; Spokane County; city websites and codes"
+  }
+]

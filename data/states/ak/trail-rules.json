@@ -1,0 +1,108 @@
+[
+ {
+  "trail_id": "TRL-AK-001",
+  "name": "Indian to Girdwood paved trail (Bird to Gird)",
+  "aliases": [
+   "Bird to Gird Trail",
+   "Bird Creek to Girdwood trail"
+  ],
+  "manager": "Alaska Division of Parks and Outdoor Recreation (Chugach State Park)",
+  "counties": [
+   "Anchorage"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "11 AAC 12.115(h)(4)(H) lists the 'Indian to Girdwood paved trail' in Chugach State Park among trails where a bicycle, fat-tire bicycle, class-1 electric bicycle, and fat-tire class-1 electric bicycle may be ridden. The regulation does not use the name Bird to Gird.",
+  "quote": "Indian to Girdwood paved trail;",
+  "source_url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=11.12.100&secEnd=11.12.400",
+  "source_label": "11 AAC 12.115(h)(4)(H)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AK-ASP-002",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-AK-002",
+  "name": "Perseverance State Trail (Kaxdigoowu Heen Dei)",
+  "aliases": [
+   "Juneau"
+  ],
+  "manager": "Alaska Division of Parks and Outdoor Recreation (Perseverance State Trail)",
+  "counties": [
+   "Juneau"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "11 AAC 12.115(h)(8) allows a bicycle, fat-tire bicycle, class-1 electric bicycle, and fat-tire class-1 electric bicycle on Perseverance State Trail from the trailhead to Silverbow Basin, excluding the Mt. Juneau and Granite Creek Trail branches.",
+  "quote": "Perseverance State Trail, from the trailhead to Silverbow Basin, excluding the Mt. Juneau and Granite Creek Trail branches.",
+  "source_url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=11.12.100&secEnd=11.12.400",
+  "source_label": "11 AAC 12.115(h)(8)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AK-ASP-001",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-AK-003",
+  "name": "Denali Park Road and Roadside Bike Path",
+  "aliases": [
+   "Denali"
+  ],
+  "manager": "Denali National Park and Preserve (NPS)",
+  "counties": [
+   "Denali"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Denali compendium allows electric bicycles on the Denali Park Road and on the 2.3-mile multi-purpose Roadside Bike Path between the Nenana River Canyon Bridge and the Denali Visitor Center, with no additional e-bike restrictions.",
+  "quote": "Electric bicycles are allowed in the following locations:",
+  "source_url": "https://www.nps.gov/locations/alaska/upload/Denali-Superintendents-Compendium.pdf",
+  "source_label": "Denali Superintendent's Compendium, 36 CFR 4.30(i)(1)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AK-NPS-002",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-AK-004",
+  "name": "Tony Knowles Coastal Trail",
+  "aliases": [
+   "Coastal Trail"
+  ],
+  "manager": "Municipality of Anchorage",
+  "counties": [
+   "Anchorage"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Anchorage Municipal Code 9.04.010 includes an electric-assisted bicycle in the definition of bicycle, and 9.38.010(B) applies bicycle rules on sidewalks, trails, and pathways. No trail-specific official e-bike rule for the Tony Knowles Coastal Trail was confirmed in this pass (muni.org parks pages returned 403 to curl).",
+  "quote": "\"Bicycle\" means an electric-assisted bicycle, an electric-assisted scooter, or any device propelled solely by human power",
+  "source_url": "https://ecode360.com/49349446",
+  "source_label": "Anchorage Municipal Code 9.04.010",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AK-CO-001",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-AK-005",
+  "name": "Chester Creek Trail",
+  "aliases": [
+   "Chester Creek"
+  ],
+  "manager": "Municipality of Anchorage",
+  "counties": [
+   "Anchorage"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Anchorage Municipal Code 9.04.010 includes an electric-assisted bicycle in the definition of bicycle, and 9.38.010(B) applies bicycle rules on sidewalks, trails, and pathways. No trail-specific official e-bike rule for the Chester Creek Trail was confirmed in this pass.",
+  "quote": "The provisions of this chapter applicable to bicycles shall also apply whenever a bicycle is operated upon any sidewalk, trail, or pathway",
+  "source_url": "https://ecode360.com/49351074",
+  "source_label": "Anchorage Municipal Code 9.38.010(B)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "AK-CO-001",
+  "supplements": []
+ }
+]

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 5,
+      "sha256": "65b4d2b3af9890a9a22b5c0e0e2dd2081d912c1ff171503a380ff2b9026bdeac"
+    },
+    "rules.json": {
+      "rows": 18,
+      "sha256": "49a1e3c2dadde1cc846d6846559e5346ff6c44cb902dfec8687670cf1192a644"
+    },
+    "sources.json": {
+      "rows": 22,
+      "sha256": "798a8cacff5c0d02b1c889343aba8d0b5de35ed9fa8f86e54ccfb2464bfb121e"
+    },
+    "changelog.json": {
+      "rows": 4,
+      "sha256": "26d03d8ca599338f444d9b8f2a69a53ead02ddd3c27a02cac34c7803eb42cf3f"
+    }
+  },
+  "verified": 2,
+  "pending": [
+    "Hawaii",
+    "Kalawao",
+    "Maui"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}
