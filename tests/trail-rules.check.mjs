@@ -210,6 +210,33 @@ test("Hawaii County shows the Crater Rim Trail note and Honolulu matching row is
   assert.equal(countyOverrideModel("Honolulu County", "hi"), null);
 });
 
+test("Travis matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Travis County", "tx"), null);
+});
+
+test("Miami-Dade shows the Shark Valley note and Pinellas matching row is not an override box", () => {
+  const miami = countyOverrideModel("Miami-Dade County", "fl");
+  assert.deepEqual(ids(miami), ["TRL-FL-006"]);
+  assert.match(miami.official[0].rule_summary, /Shark Valley Tram Road/);
+  assert.equal(countyOverrideModel("Pinellas County", "fl"), null);
+});
+
+test("Wake shows the Cary greenways note and Alamance matching rows are not override boxes", () => {
+  const wake = countyOverrideModel("Wake County", "nc");
+  assert.deepEqual(ids(wake), ["TRL-NC-005"]);
+  assert.match(wake.official[0].rule_summary, /only while pedaling/);
+  assert.equal(countyOverrideModel("Alamance County", "nc"), null);
+});
+
+test("Arlington shows W&OD and Mount Vernon notes and Fairfax city stays distinct", () => {
+  const arlington = countyOverrideModel("Arlington County", "va");
+  assert.deepEqual(ids(arlington), ["TRL-VA-001", "TRL-VA-002"]);
+  assert.match(arlington.official[0].rule_summary, /Class 3/);
+  const fairfax = countyOverrideModel("Fairfax County", "va");
+  assert.deepEqual(ids(fairfax), ["TRL-VA-001", "TRL-VA-002"]);
+  assert.equal(countyOverrideModel("Fairfax city", "va"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

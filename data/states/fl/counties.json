@@ -1,0 +1,605 @@
+[
+ {
+  "county_name": "Alachua County",
+  "fips_code": "12001",
+  "county_seat": "Gainesville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Baker County",
+  "fips_code": "12003",
+  "county_seat": "Macclenny",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bay County",
+  "fips_code": "12005",
+  "county_seat": "Panama City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bradford County",
+  "fips_code": "12007",
+  "county_seat": "Starke",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Brevard County",
+  "fips_code": "12009",
+  "county_seat": "Titusville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Broward County",
+  "fips_code": "12011",
+  "county_seat": "Fort Lauderdale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Calhoun County",
+  "fips_code": "12013",
+  "county_seat": "Blountstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Charlotte County",
+  "fips_code": "12015",
+  "county_seat": "Punta Gorda",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Citrus County",
+  "fips_code": "12017",
+  "county_seat": "Inverness",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clay County",
+  "fips_code": "12019",
+  "county_seat": "Green Cove Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Collier County",
+  "fips_code": "12021",
+  "county_seat": "East Naples",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://naples.granicus.com/services/legistar/download/pdf/3600007/2025-22.pdf",
+  "ordinance_host": "Collier County Ordinance No. 2025-22 amending the Collier County Pedestrian Safety Ordinance (adopted April 22, 2025)"
+ },
+ {
+  "county_name": "Columbia County",
+  "fips_code": "12023",
+  "county_seat": "Lake City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "DeSoto County",
+  "fips_code": "12027",
+  "county_seat": "Arcadia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dixie County",
+  "fips_code": "12029",
+  "county_seat": "Cross City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Duval County",
+  "fips_code": "12031",
+  "county_seat": "Jacksonville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Escambia County",
+  "fips_code": "12033",
+  "county_seat": "Pensacola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Flagler County",
+  "fips_code": "12035",
+  "county_seat": "Bunnell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "12037",
+  "county_seat": "Apalachicola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gadsden County",
+  "fips_code": "12039",
+  "county_seat": "Quincy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gilchrist County",
+  "fips_code": "12041",
+  "county_seat": "Trenton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Glades County",
+  "fips_code": "12043",
+  "county_seat": "Moore Haven",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Gulf County",
+  "fips_code": "12045",
+  "county_seat": "Port St. Joe",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hamilton County",
+  "fips_code": "12047",
+  "county_seat": "Jasper",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hardee County",
+  "fips_code": "12049",
+  "county_seat": "Wauchula",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hendry County",
+  "fips_code": "12051",
+  "county_seat": "LaBelle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hernando County",
+  "fips_code": "12053",
+  "county_seat": "Brooksville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Highlands County",
+  "fips_code": "12055",
+  "county_seat": "Sebring",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hillsborough County",
+  "fips_code": "12057",
+  "county_seat": "Tampa",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://teamhcso.com/ebikes",
+  "ordinance_host": "Hillsborough County Sheriff's Office e-bike page: Hillsborough County Micromobility Devices Ordinance 26-44 (adopted November 10, 2026) speed limits"
+ },
+ {
+  "county_name": "Holmes County",
+  "fips_code": "12059",
+  "county_seat": "Bonifay",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Indian River County",
+  "fips_code": "12061",
+  "county_seat": "Vero Beach",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jackson County",
+  "fips_code": "12063",
+  "county_seat": "Marianna",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "12065",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lafayette County",
+  "fips_code": "12067",
+  "county_seat": "Mayo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lake County",
+  "fips_code": "12069",
+  "county_seat": "Tavares",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lee County",
+  "fips_code": "12071",
+  "county_seat": "Fort Myers",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Leon County",
+  "fips_code": "12073",
+  "county_seat": "Tallahassee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Levy County",
+  "fips_code": "12075",
+  "county_seat": "Bronson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Liberty County",
+  "fips_code": "12077",
+  "county_seat": "Bristol",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "12079",
+  "county_seat": "Madison",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Manatee County",
+  "fips_code": "12081",
+  "county_seat": "Bradenton",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/code-enforcement-division-posts/2025/09/10/ridesmart",
+  "ordinance_host": "Manatee County Code Enforcement, Ride Smart guide: county e-bike ordinance (Ordinance No. 25-35)"
+ },
+ {
+  "county_name": "Marion County",
+  "fips_code": "12083",
+  "county_seat": "Ocala",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Martin County",
+  "fips_code": "12085",
+  "county_seat": "Stuart",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Miami-Dade County",
+  "fips_code": "12086",
+  "county_seat": "Miami",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "12087",
+  "county_seat": "Key West",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nassau County",
+  "fips_code": "12089",
+  "county_seat": "Fernandina Beach",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Okaloosa County",
+  "fips_code": "12091",
+  "county_seat": "Crestview",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Okeechobee County",
+  "fips_code": "12093",
+  "county_seat": "Okeechobee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orange County",
+  "fips_code": "12095",
+  "county_seat": "Orlando",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.orangecountyfl.net/CultureParks/Parks.aspx?m=dtlvw&d=44",
+  "ordinance_host": "Orange County Parks, West Orange Trail page: Class 1 and Class 2 e-bikes on Orange County paved trails; Class 3 prohibited from all Orange County trails"
+ },
+ {
+  "county_name": "Osceola County",
+  "fips_code": "12097",
+  "county_seat": "Kissimmee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Palm Beach County",
+  "fips_code": "12099",
+  "county_seat": "West Palm Beach",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://discover.pbc.gov/Lists/Newsroom/DispForm.aspx?ID=7463",
+  "ordinance_host": "Palm Beach County newsroom: Micromobility Device Ordinance adopted December 1, 2026"
+ },
+ {
+  "county_name": "Pasco County",
+  "fips_code": "12101",
+  "county_seat": "Dade City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pinellas County",
+  "fips_code": "12103",
+  "county_seat": "Clearwater",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://pinellas.gov/pinellas-county-trail-guide/",
+  "ordinance_host": "Pinellas County Pinellas Trail Guide: electric bikes listed as an exception to the motorized vehicle prohibition on the Pinellas Trail"
+ },
+ {
+  "county_name": "Polk County",
+  "fips_code": "12105",
+  "county_seat": "Bartow",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Putnam County",
+  "fips_code": "12107",
+  "county_seat": "Palatka",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Santa Rosa County",
+  "fips_code": "12113",
+  "county_seat": "Milton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sarasota County",
+  "fips_code": "12115",
+  "county_seat": "Sarasota",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Seminole County",
+  "fips_code": "12117",
+  "county_seat": "Sanford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Johns County",
+  "fips_code": "12109",
+  "county_seat": "St. Augustine",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Lucie County",
+  "fips_code": "12111",
+  "county_seat": "Fort Pierce",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sumter County",
+  "fips_code": "12119",
+  "county_seat": "Bushnell",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Suwannee County",
+  "fips_code": "12121",
+  "county_seat": "Live Oak",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Taylor County",
+  "fips_code": "12123",
+  "county_seat": "Perry",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "12125",
+  "county_seat": "Lake Butler",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Volusia County",
+  "fips_code": "12127",
+  "county_seat": "DeLand",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wakulla County",
+  "fips_code": "12129",
+  "county_seat": "Crawfordville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Walton County",
+  "fips_code": "12131",
+  "county_seat": "DeFuniak Springs",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "12133",
+  "county_seat": "Chipley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

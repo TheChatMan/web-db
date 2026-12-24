@@ -1,0 +1,32 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "FL-ST-001..008",
+  "change": "Initial entry of Florida statewide e-bike law: F.S. 316.003(23) three-class definition (motor of less than 750 W), F.S. 316.20655 including subsections (8) and (9) added by ch. 2025-149 (effective July 1, 2025) allowing local minimum age and photo ID ordinances, F.S. 316.2065(3)(d) helmet under 16 and (9), (10) sidewalk duties, F.S. 316.1995. 2026 CS/SB 382 was vetoed June 25, 2026. 2027 HB 17 and SB 106 are filed only (proposed effective July 1, 2027).",
+  "source": "leg.state.fl.us; flsenate.gov; laws.flrules.org"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "FL-FSP-001; FL-FFS-001",
+  "change": "Initial entry of Florida State Parks bike use guidelines and Florida Forest Service State Forest e-bike guidance (Class 1 on most State Forests).",
+  "source": "floridastateparks.org; fdacs.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "FL-NPS-001..006; FL-USFS-001..002",
+  "change": "Initial entry of federal land rules: NPS national regulation, Everglades NP, Biscayne NP, Canaveral NS, Big Cypress National Preserve, Gulf Islands NS; USFS national policy and National Forests in Florida.",
+  "source": "nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "FL-CO-001..006",
+  "change": "Initial entry of county rules. Verified: Pinellas, Orange, Hillsborough (Ordinance 26-44), Palm Beach (December 1, 2026 ordinance), Manatee (Ordinance 25-35), Collier (Ordinance 2025-22). Other 61 counties In progress.",
+  "source": "pinellas.gov; orangecountyfl.net; teamhcso.com; pbc.gov; mymanatee.org; Collier County ordinance"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "FL-MU-001..003",
+  "change": "Initial entry of municipal notices: City of Jacksonville (Ordinance 2026-0570-E), City of Miami Beach (effective July 22, 2027), City of Orlando. City rules do not change county banners.",
+  "source": "jacksonville.gov; miamibeachfl.gov; orlando.gov"
+ }
+]

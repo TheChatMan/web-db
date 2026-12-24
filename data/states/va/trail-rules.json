@@ -1,0 +1,135 @@
+[
+ {
+  "trail_id": "TRL-VA-001",
+  "name": "Washington and Old Dominion (W&OD) Trail",
+  "aliases": [
+   "W&OD Trail",
+   "W&OD Railroad Regional Park"
+  ],
+  "manager": "NOVA Parks (Northern Virginia Regional Park Authority)",
+  "counties": [
+   "Arlington",
+   "Fairfax",
+   "Loudoun",
+   "Falls Church city"
+  ],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "NOVA Parks regulation prohibits Class 3 electric power-assisted bicycles within W&OD Park, along with motorized vehicles with electric motors greater than 750 watts. Class 1 and Class 2 are not listed as prohibited. The posted regulation shows blank adoption dates.",
+  "quote": "Class 3 Electric Power Assisted Bicycle",
+  "source_url": "https://www.novaparks.com/sites/default/files/2026-10/W%26OD%20Park%20Regulation%20No.%202.0_10.21.26.pdf",
+  "source_label": "NOVA Parks, W&OD Park Regulation No. 2.0",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VA-MU-001"
+ },
+ {
+  "trail_id": "TRL-VA-002",
+  "name": "Mount Vernon Trail",
+  "aliases": [
+   "MVT"
+  ],
+  "manager": "National Park Service, George Washington Memorial Parkway",
+  "counties": [
+   "Arlington",
+   "Fairfax",
+   "Alexandria city"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The GWMP e-bike determination allows e-bikes where traditional bicycles are allowed, prohibits throttle-only movement except where motor vehicles are allowed, and sets a 15 mph speed limit for bikes on designated GWMP trails. It lists Jones Point Park trails (excluding the Mount Vernon Trail) among bicycle prohibitions. The Mount Vernon Trail page itself says motorized vehicles, including bicycles, are not allowed on the trail; the conflict is flagged.",
+  "quote": "George Washington Memorial Parkway, allows E-bikes where traditional bicycles are allowed.",
+  "source_url": "https://www.nps.gov/gwmp/learn/management/record-of-determination-for-allowing-e-bikes-within-george-washington-memorial-parkway.htm",
+  "source_label": "NPS GWMP, Record of Determination for allowing e-bikes",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VA-NPS-003",
+  "supplements": [
+   {
+    "quote": "Motorized vehicles, including skateboards, bicycles, scooters, and Segways are not allowed on the Mount Vernon Trail.",
+    "source_url": "https://www.nps.gov/gwmp/planyourvisit/mtvernontrail.htm",
+    "source_label": "NPS GWMP, Mount Vernon Trail"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-VA-003",
+  "name": "Virginia Capital Trail",
+  "aliases": [
+   "Capital Trail"
+  ],
+  "manager": "Virginia Capital Trail Foundation (steward)",
+  "counties": [
+   "Richmond city"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Virginia Capital Trail Foundation e-bike policy (January 1, 2026) supports Class 1 and Class 2 e-bikes on the trail, with a maximum recommended speed of 20 mph. Steward source, so status is steward-only. The trail runs from Richmond to Williamsburg; only Richmond city is listed pending a full jurisdiction list.",
+  "quote": "VCTF supports the use of Class 1 and 2 e-bikes on the Virginia Capital Trail.",
+  "source_url": "https://static1.squarespace.com/static/58ff9bded1758ed244a597c7/t/695e90706cba960a250e9351/1767805040755/VCTF+e-bike+policy.pdf",
+  "source_label": "Virginia Capital Trail Foundation, Electric Bicycle Policy",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-VA-004",
+  "name": "Virginia Creeper Trail",
+  "aliases": [
+   "Creeper Trail"
+  ],
+  "manager": "Town of Abingdon and Town of Damascus",
+  "counties": [
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Abingdon Town Code 54-53 permits electric-power-assisted bicycles on the Virginia Creeper Trail as an exception to the motorized vehicle ban. Classes are not distinguished.",
+  "quote": "Electric-power-assisted bicycles are permitted on the trail.",
+  "source_url": "https://ecode360.com/37177728",
+  "source_label": "Abingdon Town Code 54-53",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VA-MU-003"
+ },
+ {
+  "trail_id": "TRL-VA-005",
+  "name": "High Bridge Trail State Park",
+  "aliases": [
+   "High Bridge Trail"
+  ],
+  "manager": "Virginia Department of Conservation and Recreation, Virginia State Parks",
+  "counties": [
+   "Prince Edward"
+  ],
+  "source_type": "official",
+  "relation_to_county": "stricter",
+  "rule_summary": "High Bridge Trail is a Virginia State Park rail-trail. DCR says Virginia State Parks allow many Class I and Class II e-bikes on rail-trails, and 4VAC5-30-276 limits authorized e-bike use in state parks to Class 1 or Class 2 on designated bicycle paths.",
+  "quote": "Virginia State Parks allow many class I and class II e-bikes on rail-trails, and etiquette is especially important due to higher potential speeds.",
+  "source_url": "https://www.dcr.virginia.gov/state-parks/blog/trail-etiquette-on-virginia-state-parks-rails-to-trails",
+  "source_label": "DCR, Trail etiquette on Virginia State Parks rails-to-trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VA-DCR-001"
+ },
+ {
+  "trail_id": "TRL-VA-006",
+  "name": "Custis Trail",
+  "aliases": [
+   "Custis Memorial Parkway Trail"
+  ],
+  "manager": "Arlington County",
+  "counties": [
+   "Arlington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Arlington County trail rules say e-bikes are allowed on paved, multi-use trails and that natural trails allow no bicycles and no power-driven devices. The page does not name the Custis Trail specifically.",
+  "quote": "E-scooters, e-bikes, scooters, and regular bikes are allowed on the trails.",
+  "source_url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Locations/Off-street-trails/Trail-rules-and-regulations",
+  "source_label": "Arlington County, Trail Rules and Etiquette",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VA-CO-001"
+ }
+]

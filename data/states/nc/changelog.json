@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "NC-ST-001..011",
+  "change": "Initial entry of North Carolina electric assisted bicycle law. S.L. 2026-46 s. 19 (effective December 1, 2026) replaced the one-tier definition in G.S. 20-4.01(7a) with three classes, permits e-bikes on roadways, bicycle lanes and multiuse paths subject to local and DNCR rules, requires helmets for Class 3 riders and passengers under 18, and authorizes city and county regulation of multiuse paths and sidewalks. Helmet rule for bicycles under 16 (20-171.9), motor vehicle exclusion, and NCDOT statements on licensing and minimum age recorded.",
+  "source": "ncleg.gov; ncdot.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NC-DNCR-001..003; NC-NPS-001..005; NC-USFS-001..002",
+  "change": "Initial entry of State Parks rules (07 NCAC 13B .0507: Class 1 and 2 on designated bicycle areas, no throttle-only on bicycle trails, Class 3 not a bicycle), NPS rules for Great Smoky Mountains, Blue Ridge Parkway, Cape Hatteras, Cape Lookout and Wright Brothers, and Forest Service rules for the National Forests in North Carolina.",
+  "source": "reports.oah.state.nc.us; nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NC-CO-001..004; NC-MU-001..003",
+  "change": "Initial entry of county rules for Wake, Forsyth, New Hanover and Henderson (all Verified), plus municipal notices for Asheville, Cary and Raleigh. City notices do not change county banners.",
+  "source": "wake.gov; co.forsyth.nc.us; nhcgov.com; hendersoncountync.gov; ashevillenc.gov; carync.gov; raleighnc.gov"
+ }
+]

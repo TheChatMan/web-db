@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "VA-ST-001..010",
+  "change": "Initial entry of Virginia electric power-assisted bicycle law: 46.2-100 (three classes, motor input of no more than 750 watts), 46.2-904.1 (bicycle rights, no license or registration, labeling, Class 3 speedometer, path and trail authority, Class 3 helmet), 46.2-908.1 (Class 3 under 14 only with supervision by a person at least 18), 46.2-906.1 (local helmet option for 14 and younger, amended by 2026 Chapter 114), 46.2-904 and 46.2-905. 2026 HB 1120 (Chapter 737) created a DMV safety work group; HB 661 continued to 2027.",
+  "source": "law.lis.virginia.gov; lis.virginia.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "VA-VDOT-001; VA-DCR-001; VA-NPS-001..006; VA-USFS-001",
+  "change": "Initial entry of VDOT shared use path statement, DCR state park rule (Class 1 and 2 only on designated bicycle paths), NPS rules for Shenandoah, Blue Ridge Parkway, GWMP, Prince William Forest Park, Colonial NHP and Assateague Island, and Forest Service rule for the George Washington and Jefferson National Forests.",
+  "source": "vdot.virginia.gov; law.lis.virginia.gov; dcr.virginia.gov; nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "VA-CO-001..005; VA-MU-001..003",
+  "change": "Initial entry of Arlington County and Loudoun County rules and Alexandria, Charlottesville and Virginia Beach city rules (all Verified), plus notices for NOVA Parks W&OD Park Regulation No. 2.0, Fairfax County Park Authority guidelines, and Abingdon Town Code 54-53 (Virginia Creeper Trail).",
+  "source": "arlingtonva.us; loudoun.gov; alexandriava.gov; charlottesville.gov; virginiabeach.gov; novaparks.com; fairfaxcounty.gov; ecode360.com"
+ }
+]
