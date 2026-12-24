@@ -43,8 +43,8 @@ export function neighbors(slug, code) {
 function bannerRules(model, state) {
   return (model.local || []).filter((rule) => {
     if (rule.jurisdiction_level === "Municipality") return false;
-    // Michigan agency rows (metroparks, parks, federal lands) stay off the county banner.
-    if (state?.code === "mi" && rule.jurisdiction_level === "Agency") return false;
+    // Michigan and Minnesota agency rows (parks, federal lands) stay off the county banner.
+    if ((state?.code === "mi" || state?.code === "mn") && rule.jurisdiction_level === "Agency") return false;
     return true;
   });
 }

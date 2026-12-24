@@ -110,7 +110,8 @@ export function pageModel(county, rules, state) {
   const trails = shown.filter(
     (rule) => String(rule.rule_id).startsWith(trailPrefix) && ruleTouchesCounty(rule, short),
   );
-  groups.DNR = [...dnrGeneral, ...trails];
+  const dnrIds = new Set(dnrGeneral.map((rule) => rule.rule_id));
+  groups.DNR = [...dnrGeneral, ...trails.filter((rule) => !dnrIds.has(rule.rule_id))];
   const placed = new Set(groups.DNR.map((rule) => rule.rule_id));
   for (const rule of shown) {
     if (placed.has(rule.rule_id)) continue;

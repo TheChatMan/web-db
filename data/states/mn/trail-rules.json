@@ -1,0 +1,386 @@
+[
+  {
+    "trail_id": "TRL-MN-001",
+    "name": "Paul Bunyan State Trail",
+    "aliases": [
+      "Paul Bunyan Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Crow Wing",
+      "Cass",
+      "Hubbard",
+      "Beltrami"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-002",
+    "name": "Heartland State Trail",
+    "aliases": [
+      "Heartland Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Clay",
+      "Becker",
+      "Hubbard",
+      "Cass"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-003",
+    "name": "Root River State Trail",
+    "aliases": [
+      "Root River Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Fillmore",
+      "Houston"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-004",
+    "name": "Willard Munger State Trail",
+    "aliases": [
+      "Munger Trail",
+      "Willard Munger Trail System"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Pine",
+      "Carlton",
+      "St. Louis"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-005",
+    "name": "Luce Line State Trail",
+    "aliases": [
+      "Luce Line Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Hennepin",
+      "McLeod",
+      "Meeker"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-006",
+    "name": "Gateway State Trail",
+    "aliases": [
+      "Gateway Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Ramsey",
+      "Washington"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-007",
+    "name": "Gitchi-Gami State Trail",
+    "aliases": [
+      "Gitchi-Gami Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Lake",
+      "Cook"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older. Note: the DNR Gitchi-Gami State Trail page still says e-bike power output cannot exceed 1,000 watts, which conflicts with the 750 W state definition and the DNR e-bike page; flagged for DNR confirmation.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-008",
+    "name": "Cuyuna Lakes State Trail",
+    "aliases": [
+      "Cuyuna Lakes Trail"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Crow Wing",
+      "Aitkin"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Minnesota state trail: qualifying electric-assisted bicycles (Classes 1, 2, 3; not more than 750 W) are allowed on state trails, or wherever normal bicycles are allowed; operators must be 15 or older.",
+    "quote": "Electric-assist or pedal-assist bicycles are allowed on state trails, or wherever normal bicycles are allowed",
+    "source_url": "https://www.dnr.state.mn.us/state-trails/other-trail-uses.html",
+    "source_label": "Minnesota DNR, E-bikes, Segways and other uses on state trails",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-DNR-001"
+  },
+  {
+    "trail_id": "TRL-MN-009",
+    "name": "Lake Wobegon Trail",
+    "aliases": [
+      "Lake Wobegon Regional Trail"
+    ],
+    "manager": "Stearns County Parks",
+    "counties": [
+      "Stearns"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "County trail: the Stearns County Lake Wobegon Trail page lists the state electric-assisted bicycle definition and states the maximum speed limit is 20 miles per hour. Stearns County Trail Ordinance 594 treats electric-assisted bicycles as non-motorized.",
+    "quote": "Maximum speed limit is 20 miles per hour.",
+    "source_url": "https://www.stearnscountymn.gov/lake-wobegon-trail",
+    "source_label": "Stearns County, Lake Wobegon Trail",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MN-010",
+    "name": "Cannon Valley Trail",
+    "aliases": [
+      "CVT"
+    ],
+    "manager": "Cannon Valley Trail Joint Powers Board",
+    "counties": [
+      "Goodhue"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "Class 1 and Class 2 e-bikes are allowed on the Cannon Valley Trail. Class 3 e-bikes are not allowed. Speed limit for all wheeled devices is 20 mph. Wheel Pass required for riders 18 and older, April 1 to November 1.",
+    "quote": "Class 1 and Class 2 e-bikes are allowed on the Cannon Valley Trail. Class 3 e-bikes are not allowed.",
+    "source_url": "https://cannonvalleytrail.com/trail-ordinancepolicy/other-power-driven-mobility-devices-policy/",
+    "source_label": "Cannon Valley Trail, E-Bikes & Other Devices",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MN-011",
+    "name": "Mesabi Trail",
+    "aliases": [
+      "Mesabi Trail Corridor"
+    ],
+    "manager": "St. Louis and Lake Counties Regional Railroad Authority",
+    "counties": [
+      "St. Louis",
+      "Lake",
+      "Itasca"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Electric assist e-bikes meeting the state Class 1, 2, or 3 definition are allowed; e-motos are not. The trail follows guidelines established by the MN DNR. Wheel pass required for persons 18 and older using wheels.",
+    "quote": "Electric assist (E-bikes) are allowed on the Trail, e-motos are not.",
+    "source_url": "https://mesabitrail.com/plan-your-trip/trail-use-policies/",
+    "source_label": "Mesabi Trail Use, Rules & Regulations",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "",
+    "supplements": [
+      {
+        "quote": "The Mesabi Trail follows guidelines established by the MN DNR",
+        "source_url": "https://mesabitrail.com/about/e-bikes/"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-MN-012",
+    "name": "Three Rivers Park District Trails",
+    "aliases": [
+      "Three Rivers regional trails"
+    ],
+    "manager": "Three Rivers Park District",
+    "counties": [
+      "Hennepin"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "E-bikes can be used wherever traditional bicycles are allowed, including regional trails, paved in-park trails and singletrack trails, if they meet the state definition and requirements. E-motos are prohibited.",
+    "quote": "E-bikes (electric-assist or pedal-assist bicycles) can be used wherever traditional bicycles are allowed within Three Rivers, including regional trails, paved in-park trails and singletrack trails",
+    "source_url": "https://www.threeriversparks.org/activity/biking",
+    "source_label": "Three Rivers Park District, Biking",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-MN-013",
+    "name": "Cuyuna Country State Recreation Area Mountain Bike Trails",
+    "aliases": [
+      "Cuyuna singletrack",
+      "Cuyuna Country SRA"
+    ],
+    "manager": "Minnesota DNR",
+    "counties": [
+      "Crow Wing"
+    ],
+    "source_type": "official",
+    "relation_to_county": "unverified",
+    "rule_summary": "No Cuyuna-specific e-bike rule is published on the DNR mountain bike page. State law lets the managing agency regulate e-bikes on natural-surface nonmotorized trails and bike parks. Check posted signs.",
+    "quote": "",
+    "source_url": "https://www.dnr.state.mn.us/state-parks/cuyuna/mtn-biking.html",
+    "source_label": "Minnesota DNR, Mountain bike trails at Cuyuna Country SRA",
+    "checked": "2026-12-24",
+    "status": "unverified",
+    "site_page": "MN-DNR-T-001"
+  },
+  {
+    "trail_id": "TRL-MN-014",
+    "name": "Superior National Forest Trails",
+    "aliases": [
+      "Superior NF"
+    ],
+    "manager": "USDA Forest Service",
+    "counties": [
+      "Cook",
+      "Lake",
+      "St. Louis"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "Class 1, 2, and 3 e-bikes are allowed on open motorized trails and roads; e-bikes are not allowed on non-motorized trails. The Forest Service classifies e-bikes as motorized vehicles.",
+    "quote": "Class 1, 2, and 3 e-bikes are allowed on open motorized trails and roads on the Superior National Forest.",
+    "source_url": "https://www.fs.usda.gov/r09/superior/recreation/opportunities/biking",
+    "source_label": "USDA Forest Service, Superior National Forest Biking and E-Biking",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-USFS-001",
+    "supplements": [
+      {
+        "quote": "E-bikes are not allowed on non-motorized trails",
+        "source_url": "https://www.fs.usda.gov/r09/superior/recreation/opportunities/biking"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-MN-015",
+    "name": "Boundary Waters Canoe Area Wilderness",
+    "aliases": [
+      "BWCAW"
+    ],
+    "manager": "USDA Forest Service",
+    "counties": [
+      "Cook",
+      "Lake",
+      "St. Louis"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "Wilderness: no bicycles. BWCAW rules bar other motorized or mechanized equipment; NPS states both traditional bikes and e-bikes are prohibited in wilderness areas under federal statute.",
+    "quote": "No other motorized or mechanized equipment (including pontoon boats, paddle boats, sailboats and sailboards) is allowed.",
+    "source_url": "https://www.fs.usda.gov/r09/superior/wilderness/boundary-waters-canoe-area-wilderness-rules-and-regulations",
+    "source_label": "USDA Forest Service, BWCAW Rules and Regulations",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-USFS-002",
+    "supplements": [
+      {
+        "quote": "Under Federal statute, both traditional bikes and e-bikes are prohibited in wilderness areas.",
+        "source_url": "https://www.nps.gov/subjects/biking/e-bikes.htm"
+      }
+    ]
+  },
+  {
+    "trail_id": "TRL-MN-016",
+    "name": "Chippewa National Forest Trails",
+    "aliases": [
+      "Chippewa NF",
+      "Migizi Trail"
+    ],
+    "manager": "USDA Forest Service",
+    "counties": [
+      "Cass",
+      "Itasca",
+      "Beltrami"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "Electric bikes are allowed on Chippewa National Forest roads and trails designated for motorized use.",
+    "quote": "Electric bikes are an increasingly popular way to enjoy the outdoors and are allowed on Chippewa National Forest roads and trails that are designated for motorized use.",
+    "source_url": "https://www.fs.usda.gov/r09/chippewa/recreation/opportunities/biking",
+    "source_label": "USDA Forest Service, Chippewa National Forest Biking and E-Biking",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-USFS-003"
+  },
+  {
+    "trail_id": "TRL-MN-017",
+    "name": "Rainy Lake Recreation Trail (Voyageurs National Park)",
+    "aliases": [
+      "Rainy Lake trail"
+    ],
+    "manager": "National Park Service",
+    "counties": [
+      "St. Louis",
+      "Koochiching"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "All three classes of electric bikes are allowed where traditional bicycles are allowed, including the Rainy Lake Recreation Trail.",
+    "quote": "All three (3) classes of electric bikes are allowed in Voyageurs National Park where traditional bicycles are allowed, this includes all paved Park roads and paved parking areas open to the public and the Rainy Lake Recreation Trail.",
+    "source_url": "https://www.nps.gov/voya/learn/management/superintendents-compendium.htm",
+    "source_label": "Voyageurs National Park Superintendent's Compendium",
+    "checked": "2026-12-24",
+    "status": "verified",
+    "site_page": "MN-NPS-001"
+  }
+]

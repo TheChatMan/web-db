@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-24",
+    "rule_id": "MN-ST-001..009",
+    "change": "Initial entry of Minnesota statewide e-bike statutes (Minn. Stat. 169.011 subds. 15a-15c, 27, 45a; 169.222 subds. 6a-6b; 160.263 subd. 2(b); 85.015 subd. 1d; 85.018), including 2024 Laws ch. 127 changes (multiple mode e-bikes, third-party battery testing, bike parks). Revisor history shows no 2025-2026 amendment to these e-bike subdivisions.",
+    "source": "revisor.mn.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MN-DNR-001..003, MN-DNR-T-001",
+    "change": "Initial entry of Minnesota DNR state trail e-bike rule, state park and state forest bicycle rules, and Cuyuna Country SRA note (no Cuyuna-specific e-bike rule published).",
+    "source": "dnr.state.mn.us; revisor.mn.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MN-USFS-001..003, MN-NPS-001..003",
+    "change": "Initial entry of Superior National Forest, BWCAW, Chippewa National Forest, Voyageurs, Pipestone, and Mississippi NRRA e-bike rules. Grand Portage National Monument compendium could not be loaded (timeouts), so no Grand Portage rule was entered.",
+    "source": "fs.usda.gov; nps.gov"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "MN-CO-001..007, MN-MU-001..002",
+    "change": "Initial entry of 7 verified county park/trail rules (Anoka, Dakota, Ramsey, Sherburne, Stearns, Washington, Wright) and 2 Municipality-level notices (Three Rivers Park District in Hennepin; City of Duluth in St. Louis). 80 counties In progress.",
+    "source": "Official county park ordinances and agency pages"
+  }
+]
