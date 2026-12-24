@@ -10,7 +10,7 @@ import VerifiedStamp from "./VerifiedStamp.astro";
 import { CLASS_2_LOCAL_NOTE, CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { mapClasses } from "../lib/classes.mjs";
-import { ORDINANCE_FIELD, httpUrl, slugify } from "../lib/rules.mjs";
+import { httpUrl, ordinanceHref, slugify } from "../lib/rules.mjs";
 import { countyHref, stateHref, stateLawHref } from "../lib/paths.mjs";
 import { creditsForCounty, handleLabel, neighbors } from "../lib/place.mjs";
 import { defaultState, unitPlural } from "../lib/states.mjs";
@@ -21,7 +21,10 @@ const state = view.state || defaultState();
 const banner = classes[Number(classId) - 1];
 const base = countyHref(slug, undefined, state.code);
 const shareUrl = new URL(countyHref(slug, classId, state.code), Astro.site).href;
-const ordinance = county[ORDINANCE_FIELD];
+const ordinance = ordinanceHref(county);
+const ordinanceLabel = state.ordinance_label || "Code of ordinances list";
+const ordinanceNote = state.ordinance_note ?? " (WSLL list, not individually verified)";
+const muniNote = state.muni_note || `A city or village ordinance may be in effect in parts of this ${unit.toLowerCase()}.`;
 const near = neighbors(slug, state.code);
 const credits = creditsForCounty(slug);
 const unit = state.jurisdiction_unit;
@@ -85,7 +88,7 @@ const mapHome = stateHref(state.code);
 <AnswerBanner banner={banner} place={county.county_name} big />
 {municipalNotes.length > 0 && (
   <div class="muni-note" data-muni-note>
-    <p>A city or village ordinance may be in effect in parts of this {unit.toLowerCase()}.</p>
+    <p>{muniNote}</p>
     <ul>
       {municipalNotes.map((rule) => (
         <li>
@@ -154,8 +157,8 @@ const mapHome = stateHref(state.code);
 {httpUrl(county.county_website_url) && <p><a href={county.county_website_url}>{unit} website</a></p>}
 {ordinance && (
   <p>
-    <a href={ordinance}>Code of ordinances list</a>
-    <span class="muted"> (WSLL list, not individually verified)</span>
+    <a href={ordinance}>{ordinanceLabel}</a>
+    {ordinanceNote && <span class="muted">{ordinanceNote}</span>}
   </p>
 )}
 <section class="report">

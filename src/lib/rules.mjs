@@ -32,6 +32,12 @@ export function httpUrl(value) {
   return /^https?:\/\//i.test(String(value || "").trim());
 }
 
+export function ordinanceHref(county) {
+  const direct = String(county?.ordinance_url || "").trim();
+  if (httpUrl(direct)) return direct;
+  return String(county?.[ORDINANCE_FIELD] || "").trim();
+}
+
 export function sourceMode(rule) {
   const url = String(rule.source_url || "").trim();
   if (httpUrl(url)) return { type: "link", url };
@@ -89,18 +95,17 @@ export function pageModel(county, rules, state) {
     Municipality: [],
     "Trail/Tribal": [],
   };
-  if (!pending) {
-    const trails = shown.filter(
-      (rule) => String(rule.rule_id).startsWith(trailPrefix) && ruleTouchesCounty(rule, short),
-    );
-    groups.DNR = [...dnrGeneral, ...trails];
-    for (const rule of shown) {
-      if (!ruleTouchesCounty(rule, short)) continue;
-      const group = groupName(rule, state);
-      if (group === "State" || group === "DNR") continue;
-      groups[group].push(rule);
-    }
+  const trails = shown.filter(
+    (rule) => String(rule.rule_id).startsWith(trailPrefix) && ruleTouchesCounty(rule, short),
+  );
+  groups.DNR = [...dnrGeneral, ...trails];
+  for (const rule of shown) {
+    if (!ruleTouchesCounty(rule, short)) continue;
+    const group = groupName(rule, state);
+    if (group === "State" || group === "DNR") continue;
+    if (pending && group === "County") continue;
+    groups[group].push(rule);
   }
-  const local = [...groups.County, ...groups.Municipality, ...groups["Trail/Tribal"]];
+  const local = pending ? [] : [...groups.County, ...groups.Municipality, ...groups["Trail/Tribal"]];
   return { pending, short, groups, local };
 }

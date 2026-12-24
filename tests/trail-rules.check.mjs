@@ -61,6 +61,13 @@ test("reader lines use the table Yes or No and keep the raw row in the file", ()
   assert.notEqual(groups[0].basis, groups[1].basis);
 });
 
+test("DuPage keeps the forest preserve default and shows the County DOT trail note", () => {
+  const model = countyOverrideModel("DuPage County", "il");
+  assert.deepEqual(ids(model), ["TRL-IL-012"]);
+  assert.match(model.official[0].rule_summary, /all classes of electric bicycles are currently allowed/);
+  assert.match(model.official[0].quote, /All classes of electric bicycles are currently allowed/);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

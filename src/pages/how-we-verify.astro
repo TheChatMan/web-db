@@ -3,9 +3,9 @@ import Base from "../layouts/Base.astro";
 import { CLASS_2_STATUTE } from "../lib/class-copy.mjs";
 import { DISCLAIMER } from "../lib/copy.mjs";
 import { stateLawHref } from "../lib/paths.mjs";
-import { defaultState } from "../lib/states.mjs";
+import { liveStates } from "../lib/states.mjs";
 
-const live = defaultState();
+const live = liveStates();
 
 const description = "How US eBike Database checks e-bike rules against statutes, ordinances, DNR pages, and written county statements.";
 ---
@@ -18,7 +18,7 @@ const description = "How US eBike Database checks e-bike rules against statutes,
       The citation is the statute, code section, ordinance section, DNR page, or other text that was checked.
       The source is a link to that text when the text is public.
       The checked sources are listed on the <a href="/sources/">sources page</a>.
-      The statute and {live.agency_label} baseline is on the <a href={stateLawHref(live.code)}>state law page</a>.
+      Each live state has a statute and agency baseline on its <a href={stateLawHref(live[0].code)}>state law page</a>.
     </p>
     <p>
       A rule with no public link can still be shown when the source is a written statement from county staff.
@@ -31,7 +31,7 @@ const description = "How US eBike Database checks e-bike rules against statutes,
     </p>
     <p>
       Counties marked pending verification are still being researched.
-      Those pages do not guess a county rule. They list the state statute and the DNR rules that apply across Wisconsin, and they link to the error report.
+      Those pages do not guess a county rule. They list the state statute and the agency rules that apply across that state, and they link to the error report.
     </p>
     <p>
       Rules are checked against primary sources: ordinances, statutes, DNR pages, and written county statements.
@@ -40,7 +40,7 @@ const description = "How US eBike Database checks e-bike rules against statutes,
     </p>
     <h2 id="classes">What class is my bike?</h2>
     <p>
-      Wisconsin defines three classes in Wis. Stat. 340.01(15ph). An electric bicycle has fully operative pedals and a motor of 750 watts or less.
+      Wisconsin defines three classes in Wis. Stat. 340.01(15ph). An electric bicycle there has fully operative pedals and a motor of 750 watts or less. Illinois defines a low-speed electric bicycle in 625 ILCS 5/1-140.10 as a bicycle with fully operable pedals and an electric motor of less than 750 watts.
     </p>
     <ul>
       <li>Class 1: the motor assists only while you pedal, and it stops assisting at 20 mph.</li>

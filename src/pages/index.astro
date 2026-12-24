@@ -19,7 +19,7 @@ const primary = defaultState();
 const totals = verifiedTotals(primary.code);
 const counties = stateData(primary.code).counties;
 const countyRows = [...counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
-const showCountyDump = live.length < 2;
+const extraLive = live.filter((state) => state.code !== primary.code);
 const title = live.length === 1
   ? `Can I ride here? ${primary.name} e-bike rules | US eBike Database`
   : "Can I ride here? US e-bike rules | US eBike Database";
@@ -71,7 +71,7 @@ const stateItems = live.map((state) => ({
         <NearMe />
         <QuickJump stateCode={primary.code} showState={true} idPrefix="home-jump" />
       </div>
-      <p class="scope">{SCOPE}</p>
+      <p class="scope">{live.length === 1 ? SCOPE : "Look up state law, agency rules, and checked county rules for each live state. Check local signs."}</p>
     </div>
     <div class="hero-side">
       <StateTiles />
@@ -85,8 +85,20 @@ const stateItems = live.map((state) => ({
   </section>
   <section class="below">
     <h2>State law is the baseline</h2>
-    <p>Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} {primary.name} counties are verified.</p>
-    <p><a class="btn" href={stateHref(primary.code)}>See the map</a> <a class="btn ghost" href={stateLawHref(primary.code)}>State and {primary.agency_label} rules</a></p>
+    <p>Open a county for the local rule, the citation, and the day it was last checked. {live.map((state) => {
+      const row = verifiedTotals(state.code);
+      return `${row.verified} of ${row.total} ${state.name} counties are verified.`;
+    }).join(" ")}</p>
+    <p>
+      {live.map((state) => (
+        <>
+          <a class="btn" href={stateHref(state.code)}>{state.name} map</a>
+          {" "}
+          <a class="btn ghost" href={stateLawHref(state.code)}>{state.name} state and {state.agency_label} rules</a>
+          {" "}
+        </>
+      ))}
+    </p>
   </section>
   <section class="live-states" aria-labelledby="live-states-heading" id="live-states">
     <h2 id="live-states-heading">Live states</h2>
@@ -96,15 +108,30 @@ const stateItems = live.map((state) => ({
       items={stateItems}
     />
   </section>
-  {showCountyDump && (
-    <section class="home-counties" aria-labelledby="home-counties-heading" id="counties">
-      <h2 id="home-counties-heading">{primary.name} counties</h2>
-      <CountyDirectory
-        id="county-directory"
-        summary={`Browse all ${countyRows.length} ${primary.name} ${unitPlural(primary.jurisdiction_unit, true)}`}
-        items={countyItems}
-      />
-    </section>
-  )}
+  <section class="home-counties" aria-labelledby="home-counties-heading" id="counties">
+    <h2 id="home-counties-heading">{primary.name} counties</h2>
+    <CountyDirectory
+      id="county-directory"
+      summary={`Browse all ${countyRows.length} ${primary.name} ${unitPlural(primary.jurisdiction_unit, true)}`}
+      items={countyItems}
+    />
+  </section>
+  {extraLive.map((state) => {
+    const rows = [...stateData(state.code).counties].sort((a, b) => a.county_name.localeCompare(b.county_name));
+    const items = rows.map((county) => ({
+      name: county.county_name,
+      href: countyHref(slugify(county.county_name, state.jurisdiction_unit), undefined, state.code),
+    }));
+    return (
+      <section class="home-counties" aria-labelledby={`home-counties-${state.code}`} id={`counties-${state.code}`}>
+        <h2 id={`home-counties-${state.code}`}>{state.name} counties</h2>
+        <CountyDirectory
+          id={`county-directory-${state.code}`}
+          summary={`Browse all ${rows.length} ${state.name} ${unitPlural(state.jurisdiction_unit, true)}`}
+          items={items}
+        />
+      </section>
+    );
+  })}
   <noscript><p>JavaScript is off. The map lists every county.</p></noscript>
 </Base>

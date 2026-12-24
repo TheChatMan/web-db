@@ -15,16 +15,28 @@ export function trailSlug(name, state) {
     .replace(/^-|-$/g, "");
 }
 
+function trailName(rule, state) {
+  const labeled = trailLabel(rule.jurisdiction_name, state);
+  const agency = String(state?.agency_name_prefix || state?.state_agency_name || "").trim();
+  if (labeled && labeled !== agency && labeled !== state?.state_agency_name) return labeled;
+  const loc = String(rule.location_type || "");
+  const match = loc.match(/\(([^)]+)\)/);
+  return match ? match[1] : labeled || loc;
+}
+
 export function trailRecords(code) {
   const { state, rules } = pack(code);
   const prefix = state.trail_rule_prefix || "DNR-T-";
   const rows = rules
     .filter((rule) => isDisplayable(rule) && String(rule.rule_id).startsWith(prefix))
-    .map((rule) => ({
-      rule,
-      slug: trailSlug(rule.jurisdiction_name, state),
-      name: trailLabel(rule.jurisdiction_name, state),
-    }));
+    .map((rule) => {
+      const name = trailName(rule, state);
+      return {
+        rule,
+        slug: trailSlug(name, state),
+        name,
+      };
+    });
   const seen = new Map();
   for (const row of rows) {
     if (seen.has(row.slug)) row.slug = `${row.slug}-${row.rule.rule_id.toLowerCase()}`;

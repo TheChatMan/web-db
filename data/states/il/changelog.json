@@ -1,0 +1,32 @@
+[
+  {
+    "date": "2026-12-23",
+    "rule_id": "IL-ST-001..009",
+    "change": "Initial entry of Illinois statewide e-bike statutes (625 ILCS 5/1-140.10, 5/11-1517, and P.A. 104-854 / SB 3484 eff. 2027-01-01)",
+    "source": "ilga.gov"
+  },
+  {
+    "date": "2026-12-23",
+    "rule_id": "IL-DNR-001, IDNR-T-001..004, IL-USFS-001",
+    "change": "Initial entry of IDNR statewide e-bike rule (17 Ill. Adm. Code 110.165), 4 major IDNR state trails, and Shawnee National Forest USFS policy",
+    "source": "17 Ill. Adm. Code 110.165; dnr.illinois.gov; fs.usda.gov"
+  },
+  {
+    "date": "2026-12-23",
+    "rule_id": "IL-CO-001..012, IL-MU-001..002",
+    "change": "Initial entry of 8 verified Illinois county/forest-preserve/transit-district policies (Cook, Lake, DuPage, Kane, McHenry, Will, Kendall, Madison), 2 Cook County municipal notices (Evanston, Chicago/Chicago Park District), and 94 In-progress counties",
+    "source": "Official county forest preserve, conservation, transit, and municipal sources"
+  },
+  {
+    "date": "2026-12-23",
+    "rule_id": "IL-CO-013..015, IL-MU-003..004",
+    "change": "Pass 2 downstate sweep: verified Boone (Conservation District Ord. 91), LaSalle (County Parks rules) and St. Clair (SCCTD Trail Use Rules); added Municipality notices for Peoria Park District and Springfield Park District; added trail rows for SCCTD trails, LaSalle County park trails, and Kickapoo Rail Trail (steward-only, e-bikes under consideration). Verified counties now 11; In progress 91.",
+    "source": "bccdil.org; lasallecountyil.gov; scctd.org; peoriaparks.org; springfieldparks.org; onekrt.org"
+  },
+  {
+    "date": "2026-12-24",
+    "rule_id": "TRL-IL-012",
+    "change": "Kept the Forest Preserve District of DuPage County Class 1 and Class 2 rule as the DuPage County default, and added a trail note for DuPage County Division of Transportation and Illinois Prairie Path, which allow Class 1, 2, and 3 with a recommended 15 mph speed.",
+    "source": "dupageco.org; ipp.org; dupageforest.org"
+  }
+]

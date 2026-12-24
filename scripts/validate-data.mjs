@@ -10,7 +10,7 @@ import { liveStates } from "../src/lib/states.mjs";
 import { trailRecords } from "../src/lib/trails.mjs";
 import {
   GROUP_ORDER,
-  ORDINANCE_FIELD,
+  ordinanceHref,
   httpUrl,
   isPlaceholderCitation,
   pageModel,
@@ -112,7 +112,7 @@ async function validateState(state) {
     if (county.county_website_url && !httpUrl(county.county_website_url)) {
       fail(`${prefix} ${county.county_name} website is not http(s)`);
     }
-    if (!httpUrl(county[ORDINANCE_FIELD])) fail(`${prefix} ${county.county_name} ordinance list is not http(s)`);
+    if (!httpUrl(ordinanceHref(county))) fail(`${prefix} ${county.county_name} ordinance list is not http(s)`);
     const slug = slugify(county.county_name, unit);
     if (slugs.has(slug)) fail(`${prefix} duplicate slug ${slug}`);
     slugs.add(slug);

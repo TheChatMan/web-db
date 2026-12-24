@@ -69,7 +69,7 @@ const dates = shown.map((rule) => rule.last_verified_date).filter(Boolean).sort(
     </section>
     <section id="trails">
       <h2>State trail list</h2>
-      <p>Each line is a {state.agency_label} trail row. Open it for the citation and the verified date. Three properties have more than one row.</p>
+      <p>Each line is a {state.agency_label} trail row. Open it for the citation and the verified date.{parkHubs(state.code).length ? " Three properties have more than one row." : ""}</p>
       <ul class="trail-jump">
         {parkHubs(state.code).map((hub) => (
           <li><a href={parkHref(hub.slug, state.code)}>{hub.title} segments</a></li>

@@ -58,7 +58,8 @@ test("llms.txt files list live states, verified counties, trails, and verify lin
   assert.match(national, /How we verify/);
   assert.match(national, /\/how-we-verify\//);
   assert.match(national, /\/sources\//);
-  assert.match(national, /City, village and town ordinances are not covered/);
+  assert.match(national, /Wisconsin/);
+  assert.match(llmsStateTxt("wi"), /City, village and town ordinances are not covered/);
   for (const state of live) {
     assert.match(national, new RegExp(`/${state.code}/`));
     assert.match(national, new RegExp(`/data/${state.code}-rules\\.json`));

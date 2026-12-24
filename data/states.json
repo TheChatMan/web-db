@@ -47,6 +47,34 @@
         "DNR-T-071": "Northern Highland-American Legion State Forest: 6-mile mountain bike trail, mixed with non-constructed bike trails, DNR-T-071",
         "DNR-T-072": "Peninsula State Park: 20-mile mountain bike trail, DNR-T-072"
       }
+    },
+    {
+      "code": "il",
+      "name": "Illinois",
+      "status": "live",
+      "jurisdiction_unit": "County",
+      "state_agency_name": "IL DNR",
+      "agency_label": "IDNR",
+      "agency_name_prefix": "Illinois DNR",
+      "agency_rule_prefix": "IL-DNR-",
+      "trail_rule_prefix": "IDNR-T-",
+      "last_verified": "2026-12-23",
+      "map": {
+        "paths": "county-paths.json",
+        "simple": "il-counties-s.json",
+        "geojson": "il-counties.geojson",
+        "shape_count": 102,
+        "statefp": "17",
+        "source": "US Census Bureau cartographic boundary cb_2023_us_county_20m, STATEFP 17, simplified",
+        "proj": { "lat1": 38, "lat2": 41.5, "lat0": 39.75, "lon0": -89.5 }
+      },
+      "class_statute_url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K1-140.10",
+      "class_statute_label": "625 ILCS 5/1-140.10",
+      "scope": "Covers Illinois state law, Illinois DNR lands, and checked county forest preserve, conservation district, and transit district rules. Check local signs.",
+      "county_scope": "Covers Illinois state law, Illinois DNR lands, and checked county forest preserve, conservation district, and transit district rules. A city or park district notice may apply in parts of the county. Check local signs.",
+      "ordinance_label": "Official rule source",
+      "ordinance_note": "",
+      "muni_note": "A city or park district notice may apply in parts of this county."
     }
   ]
 }

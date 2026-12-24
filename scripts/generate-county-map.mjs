@@ -1,21 +1,39 @@
 /**
- * Rebuild data/states/wi/county-paths.json from data/states/wi/wi-counties.geojson.
+ * Rebuild county-paths.json and the simplified county map for one live state.
+ *
+ * Usage: npm run map -- wi
+ *        npm run map -- il
  *
  * The GeoJSON is a one-time extract of US Census Bureau cartographic
- * boundary file cb_2023_us_county_20m, STATEFP 55, projected and simplified
- * so later builds do not use the network:
+ * boundary file cb_2023_us_county_20m, projected and simplified so later
+ * builds do not use the network:
  *
  *   npx mapshaper cb_2023_us_county_20m.shp \
  *     -filter 'STATEFP == "55"' \
  *     -simplify 8% keep-shapes \
  *     -proj "+proj=aea +lat_1=42.5 +lat_2=47.5 +lat_0=45 +lon_0=-90 +datum=WGS84" \
  *     -o format=geojson precision=50 data/states/wi/wi-counties.geojson
+ *
+ *   npx mapshaper cb_2023_us_county_20m.shp \
+ *     -filter 'STATEFP == "17"' \
+ *     -simplify 8% keep-shapes \
+ *     -proj "+proj=aea +lat_1=38 +lat_2=41.5 +lat_0=39.75 +lon_0=-89.5 +datum=WGS84" \
+ *     -o format=geojson precision=50 data/states/il/il-counties.geojson
  */
 import { readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const root = join(import.meta.dirname, "..");
-const geo = JSON.parse(await readFile(join(root, "data", "states", "wi", "wi-counties.geojson"), "utf8"));
+const registry = JSON.parse(await readFile(join(root, "data", "states.json"), "utf8"));
+const requested = String(process.argv[2] || "wi").trim().toLowerCase();
+const state = (registry.states || []).find((row) => row.code === requested);
+if (!state) throw new Error(`unknown state ${requested}`);
+if (!state.map?.geojson || !state.map?.paths || !state.map?.simple) {
+  throw new Error(`${requested} map config is incomplete`);
+}
+
+const dir = join(root, "data", "states", state.code);
+const geo = JSON.parse(await readFile(join(dir, state.map.geojson), "utf8"));
 const features = geo.features.map((feature) => {
   const geometry = feature.geometry;
   const rings = [];
@@ -98,10 +116,19 @@ const counties = features.map((feature) => {
 });
 counties.sort((a, b) => a.name.localeCompare(b.name));
 
+const source = state.map.source
+  || `US Census Bureau cartographic boundary cb_2023_us_county_20m, STATEFP ${state.map.statefp || ""}, simplified`.replace(/, STATEFP ,/, ",");
 const payload = {
   viewBox: `0 0 ${viewWidth.toFixed(2)} ${viewHeight.toFixed(2)}`,
-  source: "US Census Bureau cartographic boundary cb_2023_us_county_20m, STATEFP 55, simplified",
+  source,
   counties,
 };
-await writeFile(join(root, "data", "states", "wi", "county-paths.json"), `${JSON.stringify(payload, null, 2)}\n`);
-console.log(`Wrote ${counties.length} county paths.`);
+await writeFile(join(dir, state.map.paths), `${JSON.stringify(payload, null, 2)}\n`);
+
+const simple = {
+  w: viewWidth,
+  h: Number(viewHeight.toFixed(1)),
+  counties: counties.map((county) => [county.fips, county.name, county.d]),
+};
+await writeFile(join(dir, state.map.simple), `${JSON.stringify(simple)}\n`);
+console.log(`Wrote ${counties.length} county paths for ${state.name}.`);

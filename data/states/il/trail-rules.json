@@ -1,0 +1,277 @@
+[
+  {
+    "trail_id": "TRL-IL-001",
+    "name": "Palos Trail System",
+    "aliases": [
+      "Palos Single Track",
+      "Palos Mountain Bike Trails"
+    ],
+    "manager": "Forest Preserves of Cook County",
+    "counties": [
+      "Cook"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "No e-bikes allowed (Class 1, 2, or 3 prohibited on unpaved single-track trails).",
+    "quote": "The Palos Trail System and Paul Douglas Trail are the only designated single track trails in the Forest Preserves. These unpaved trails are narrow and designed for mountain biking and hiking. E-bikes are not allowed on these trails.",
+    "source_url": "https://fpdcc.com/things-to-do/bicycling/",
+    "source_label": "Forest Preserves of Cook County Bicycling page",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-002",
+    "name": "Paul Douglas Trail",
+    "aliases": [
+      "Paul Douglas Single Track"
+    ],
+    "manager": "Forest Preserves of Cook County",
+    "counties": [
+      "Cook"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "No e-bikes allowed (Class 1, 2, or 3 prohibited on unpaved single-track trail).",
+    "quote": "The Palos Trail System and Paul Douglas Trail are the only designated single track trails in the Forest Preserves. These unpaved trails are narrow and designed for mountain biking and hiking. E-bikes are not allowed on these trails.",
+    "source_url": "https://fpdcc.com/things-to-do/bicycling/",
+    "source_label": "Forest Preserves of Cook County Bicycling page",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-003",
+    "name": "Shawnee National Forest Trails",
+    "aliases": [
+      "Lake Glendale-Dixon Springs Trail System",
+      "Shawnee NF"
+    ],
+    "manager": "USDA Forest Service",
+    "counties": [
+      "Jackson",
+      "Johnson",
+      "Union",
+      "Pope",
+      "Saline",
+      "Hardin",
+      "Gallatin",
+      "Alexander",
+      "Massac"
+    ],
+    "source_type": "official",
+    "relation_to_county": "stricter",
+    "rule_summary": "No e-bikes allowed on any Shawnee National Forest trail or off-road; allowed only on roads open to motor vehicles.",
+    "quote": "E-bikes are allowed only on roads open to motor vehicles. E-bikes are not allowed off-road. Nor are they authorized on the Lake Glendale-Dixon Springs trail system or on Shawnee National Forest trails because they are considered a motorized vehicle.",
+    "source_url": "https://www.fs.usda.gov/r09/shawnee/recreation/opportunities/biking",
+    "source_label": "Shawnee National Forest Biking and E-Biking (USFS)",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-004",
+    "name": "Illinois & Michigan Canal State Trail",
+    "aliases": [
+      "I&M Canal State Trail",
+      "I and M Canal"
+    ],
+    "manager": "Illinois DNR",
+    "counties": [
+      "Will",
+      "Grundy",
+      "LaSalle"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "relation_counties": [
+      "Will"
+    ],
+    "rule_summary": "IDNR state trail rule applies: Class 1, 2, and 3 low-speed e-bikes allowed on posted bicycle trail up to 20 mph (differs from Will County Forest Preserves' Class 1-only rule).",
+    "quote": "It shall be unlawful for any person to ride a bicycle or low-speed electric bicycle as defined by Section 1-140.10 of the Illinois Vehicle Code [625 ILCS 5] on Department-owned, -leased or -managed property or facilities: a) except upon a roadway designated for vehicular use, parking lot, or posted bicycle trail... b) upon any road, path, bicycle trail, or drive in any manner that is greater than 20 M.P.H. unless otherwise posted.",
+    "source_url": "https://dnr.illinois.gov/recreation/greenwaysandtrails/imcanal.html",
+    "source_label": "IDNR I&M Canal State Trail & 17 Ill. Adm. Code 110.165",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": "IDNR-T-001"
+  },
+  {
+    "trail_id": "TRL-IL-005",
+    "name": "Hennepin Canal Parkway State Trail",
+    "aliases": [
+      "Hennepin Canal State Trail"
+    ],
+    "manager": "Illinois DNR",
+    "counties": [
+      "Bureau",
+      "Henry",
+      "Rock Island",
+      "Whiteside",
+      "Lee"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "IDNR state trail rule applies: Class 1, 2, and 3 low-speed e-bikes allowed on posted bicycle trail up to 20 mph unless otherwise posted.",
+    "quote": "It shall be unlawful for any person to ride a bicycle or low-speed electric bicycle as defined by Section 1-140.10 of the Illinois Vehicle Code [625 ILCS 5] on Department-owned, -leased or -managed property or facilities: a) except upon a roadway designated for vehicular use, parking lot, or posted bicycle trail... b) upon any road, path, bicycle trail, or drive in any manner that is greater than 20 M.P.H. unless otherwise posted.",
+    "source_url": "https://dnr.illinois.gov/recreation/greenwaysandtrails/hennepincanal.html",
+    "source_label": "IDNR Hennepin Canal State Trail & 17 Ill. Adm. Code 110.165",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": "IDNR-T-002"
+  },
+  {
+    "trail_id": "TRL-IL-006",
+    "name": "Tunnel Hill State Trail",
+    "aliases": [
+      "Tunnel Hill Trail"
+    ],
+    "manager": "Illinois DNR",
+    "counties": [
+      "Saline",
+      "Williamson",
+      "Johnson",
+      "Pulaski"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "IDNR state trail rule applies: Class 1, 2, and 3 low-speed e-bikes allowed on posted bicycle trail up to 20 mph unless otherwise posted.",
+    "quote": "It shall be unlawful for any person to ride a bicycle or low-speed electric bicycle as defined by Section 1-140.10 of the Illinois Vehicle Code [625 ILCS 5] on Department-owned, -leased or -managed property or facilities: a) except upon a roadway designated for vehicular use, parking lot, or posted bicycle trail... b) upon any road, path, bicycle trail, or drive in any manner that is greater than 20 M.P.H. unless otherwise posted.",
+    "source_url": "https://dnr.illinois.gov/recreation/greenwaysandtrails/tunnelhill.html",
+    "source_label": "IDNR Tunnel Hill State Trail & 17 Ill. Adm. Code 110.165",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": "IDNR-T-003"
+  },
+  {
+    "trail_id": "TRL-IL-007",
+    "name": "Rock Island Trail State Park",
+    "aliases": [
+      "Rock Island Trail"
+    ],
+    "manager": "Illinois DNR",
+    "counties": [
+      "Peoria",
+      "Stark"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "IDNR state trail rule applies: Class 1, 2, and 3 low-speed e-bikes allowed on posted bicycle trail up to 20 mph unless otherwise posted.",
+    "quote": "It shall be unlawful for any person to ride a bicycle or low-speed electric bicycle as defined by Section 1-140.10 of the Illinois Vehicle Code [625 ILCS 5] on Department-owned, -leased or -managed property or facilities: a) except upon a roadway designated for vehicular use, parking lot, or posted bicycle trail... b) upon any road, path, bicycle trail, or drive in any manner that is greater than 20 M.P.H. unless otherwise posted.",
+    "source_url": "https://dnr.illinois.gov/recreation/greenwaysandtrails/rockisland.html",
+    "source_label": "IDNR Rock Island Trail State Park & 17 Ill. Adm. Code 110.165",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": "IDNR-T-004"
+  },
+  {
+    "trail_id": "TRL-IL-008",
+    "name": "MCT Trails",
+    "aliases": [
+      "Madison County Transit Trails"
+    ],
+    "manager": "Madison County Transit",
+    "counties": [
+      "Madison"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Pedal-assist low-speed electric bicycles allowed; 15 mph maximum speed limit.",
+    "quote": "Permitted Uses: Walking, running, rollerblading, skating, skateboarding, bicycling, including pedal assist electric bicycles, and bicycle trailers... Maximum speed is 15 mph.",
+    "source_url": "https://www.mcttrails.org/trail_rules",
+    "source_label": "Madison County Transit MCT Trails Rules",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-009",
+    "name": "SCCTD Trails (MetroBikeLink)",
+    "aliases": [
+      "MetroBikeLink",
+      "St. Clair County Transit District Trails"
+    ],
+    "manager": "St. Clair County Transit District",
+    "counties": [
+      "St. Clair"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "Pedal-assist electric bicycles permitted; throttle-only Class 2 not addressed; sunrise to sunset.",
+    "quote": "Walking, running, rollerblading, skating, skateboarding, bicycling, including pedal assist electric bicycles, bicycle trailers, electric scooters, segways, hover boards, and \"one wheel\" devices are permitted.",
+    "source_url": "https://scctd.org/scctd-trail-use-rules/",
+    "source_label": "SCCTD Trail Use Rules",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-010",
+    "name": "LaSalle County Park Trails (Catlin and Shabbona)",
+    "aliases": [
+      "Catlin Park trails",
+      "Shabbona Park trails"
+    ],
+    "manager": "LaSalle County Parks",
+    "counties": [
+      "LaSalle"
+    ],
+    "source_type": "official",
+    "relation_to_county": "matches",
+    "rule_summary": "No e-bikes of any class, and no bicycles, on county park trails, turf, or green areas.",
+    "quote": "It shall be unlawful to operate any class of e-bike on any trail, turf, or green area. ... Bicycles and E-bikes are not allowed on Trails.",
+    "source_url": "https://lasallecountyil.gov/DocumentCenter/View/680/LaSalle-County-Park-Regulations-and-Rules-PDF",
+    "source_label": "LaSalle County Parks Rules and Regulations (2026-02-05)",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-011",
+    "name": "Kickapoo Rail Trail",
+    "aliases": [
+      "KRT"
+    ],
+    "manager": "Kickapoo Rail Trail (onekrt.org)",
+    "counties": [
+      "Champaign",
+      "Vermilion"
+    ],
+    "source_type": "steward",
+    "relation_to_county": "unverified",
+    "rule_summary": "The trail FAQ says e-bikes are currently under consideration; no e-bike rule is stated.",
+    "quote": "No motorized vehicles are allowed other than for maintenance or accessibility purposes. E-bikes are currently under consideration.",
+    "source_url": "https://www.onekrt.org/faqs",
+    "source_label": "Kickapoo Rail Trail FAQs",
+    "checked": "2026-12-23",
+    "status": "steward-only",
+    "site_page": ""
+  },
+  {
+    "trail_id": "TRL-IL-012",
+    "name": "Illinois Prairie Path",
+    "aliases": [
+      "Prairie Path",
+      "DuPage County DOT trails"
+    ],
+    "manager": "DuPage County Division of Transportation",
+    "counties": [
+      "DuPage"
+    ],
+    "source_type": "official",
+    "relation_to_county": "differs",
+    "rule_summary": "DuPage County Division of Transportation says all classes of electric bicycles are currently allowed, with a recommended safe travel speed of 15 mph or less. This differs from the Forest Preserve District of DuPage County default, which allows Class 1 and Class 2 only and prohibits Class 3.",
+    "quote": "All classes of electric bicycles are currently allowed but should keep to the recommended safe travel speed of 15 mph or less.",
+    "source_url": "https://www.dupageco.org/government/departments/transportation/getting_around/bikeways_and_trails/rules_of_the_trail.php",
+    "source_label": "DuPage County Division of Transportation Rules of the Trail",
+    "checked": "2026-12-23",
+    "status": "verified",
+    "site_page": "",
+    "supplements": [
+      {
+        "quote": "No motorized vehicles are allowed (county law). Exceptions: Power-assisted wheelchairs and ebikes are allowed on DuPage County trails but only Class 1, 2 and 3 (750 Watt maximum).",
+        "source_url": "https://ipp.org/trail-etiquette/",
+        "source_label": "Illinois Prairie Path trail etiquette"
+      }
+    ]
+  }
+]

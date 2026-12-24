@@ -1,0 +1,920 @@
+[
+  {
+    "county_name": "Adams County",
+    "fips_code": "17001",
+    "county_seat": "Quincy",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Alexander County",
+    "fips_code": "17003",
+    "county_seat": "Cairo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bond County",
+    "fips_code": "17005",
+    "county_seat": "Greenville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Boone County",
+    "fips_code": "17007",
+    "county_seat": "Belvidere",
+    "county_website_url": "https://www.bccdil.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.bccdil.org/wp-content/uploads/2026/03/Ordinance-91_03_18_2026.pdf",
+    "ordinance_host": "Boone County Conservation District"
+  },
+  {
+    "county_name": "Brown County",
+    "fips_code": "17009",
+    "county_seat": "Mount Sterling",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Bureau County",
+    "fips_code": "17011",
+    "county_seat": "Princeton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Calhoun County",
+    "fips_code": "17013",
+    "county_seat": "Hardin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Carroll County",
+    "fips_code": "17015",
+    "county_seat": "Mount Carroll",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cass County",
+    "fips_code": "17017",
+    "county_seat": "Virginia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Champaign County",
+    "fips_code": "17019",
+    "county_seat": "Urbana",
+    "county_website_url": "https://www.champaignforests.org",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.champaignforests.org/Portals/0/adam/Content/rgc15fVO406rRglhx1mriA/Link/RulesRegulationOrdinance.pdf",
+    "ordinance_host": "Champaign County Forest Preserve District"
+  },
+  {
+    "county_name": "Christian County",
+    "fips_code": "17021",
+    "county_seat": "Taylorville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clark County",
+    "fips_code": "17023",
+    "county_seat": "Marshall",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clay County",
+    "fips_code": "17025",
+    "county_seat": "Louisville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Clinton County",
+    "fips_code": "17027",
+    "county_seat": "Carlyle",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Coles County",
+    "fips_code": "17029",
+    "county_seat": "Charleston",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cook County",
+    "fips_code": "17031",
+    "county_seat": "Chicago",
+    "county_website_url": "https://fpdcc.com",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://fpdcc.com/about/rules-regulations/",
+    "ordinance_host": "Forest Preserves of Cook County"
+  },
+  {
+    "county_name": "Crawford County",
+    "fips_code": "17033",
+    "county_seat": "Robinson",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Cumberland County",
+    "fips_code": "17035",
+    "county_seat": "Toledo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "DeKalb County",
+    "fips_code": "17037",
+    "county_seat": "Sycamore",
+    "county_website_url": "https://dekalbcounty.org",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://dekalbcounty.org/wp-content/uploads/2018/11/ord-fp-2018-01.pdf",
+    "ordinance_host": "DeKalb County Forest Preserve District"
+  },
+  {
+    "county_name": "De Witt County",
+    "fips_code": "17039",
+    "county_seat": "Clinton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Douglas County",
+    "fips_code": "17041",
+    "county_seat": "Tuscola",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "DuPage County",
+    "fips_code": "17043",
+    "county_seat": "Wheaton",
+    "county_website_url": "https://www.dupageforest.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.dupageforest.org/things-to-do/recreational-activities/trails",
+    "ordinance_host": "Forest Preserve District of DuPage County"
+  },
+  {
+    "county_name": "Edgar County",
+    "fips_code": "17045",
+    "county_seat": "Paris",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Edwards County",
+    "fips_code": "17047",
+    "county_seat": "Albion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Effingham County",
+    "fips_code": "17049",
+    "county_seat": "Effingham",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fayette County",
+    "fips_code": "17051",
+    "county_seat": "Vandalia",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ford County",
+    "fips_code": "17053",
+    "county_seat": "Paxton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Franklin County",
+    "fips_code": "17055",
+    "county_seat": "Benton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Fulton County",
+    "fips_code": "17057",
+    "county_seat": "Lewistown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Gallatin County",
+    "fips_code": "17059",
+    "county_seat": "Shawneetown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Greene County",
+    "fips_code": "17061",
+    "county_seat": "Carrollton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Grundy County",
+    "fips_code": "17063",
+    "county_seat": "Morris",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hamilton County",
+    "fips_code": "17065",
+    "county_seat": "McLeansboro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hancock County",
+    "fips_code": "17067",
+    "county_seat": "Carthage",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Hardin County",
+    "fips_code": "17069",
+    "county_seat": "Elizabethtown",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Henderson County",
+    "fips_code": "17071",
+    "county_seat": "Oquawka",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Henry County",
+    "fips_code": "17073",
+    "county_seat": "Cambridge",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Iroquois County",
+    "fips_code": "17075",
+    "county_seat": "Watseka",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jackson County",
+    "fips_code": "17077",
+    "county_seat": "Murphysboro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jasper County",
+    "fips_code": "17079",
+    "county_seat": "Newton",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jefferson County",
+    "fips_code": "17081",
+    "county_seat": "Mount Vernon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jersey County",
+    "fips_code": "17083",
+    "county_seat": "Jerseyville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Jo Daviess County",
+    "fips_code": "17085",
+    "county_seat": "Galena",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Johnson County",
+    "fips_code": "17087",
+    "county_seat": "Vienna",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kane County",
+    "fips_code": "17089",
+    "county_seat": "Geneva",
+    "county_website_url": "https://kaneforest.com",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://kanecountyconnects.com/article/KaneCountyForestPreserve-E-Bikes",
+    "ordinance_host": "Kane County / Forest Preserve District of Kane County"
+  },
+  {
+    "county_name": "Kankakee County",
+    "fips_code": "17091",
+    "county_seat": "Kankakee",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Kendall County",
+    "fips_code": "17093",
+    "county_seat": "Yorkville",
+    "county_website_url": "https://kendallforest.com",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://kendallforest.com/pdf/general-rules-and-regulations-2026.pdf",
+    "ordinance_host": "Kendall County Forest Preserve District"
+  },
+  {
+    "county_name": "Knox County",
+    "fips_code": "17095",
+    "county_seat": "Galesburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lake County",
+    "fips_code": "17097",
+    "county_seat": "Waukegan",
+    "county_website_url": "https://www.lcfpd.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.lcfpd.org/safe-trails",
+    "ordinance_host": "Lake County Forest Preserves"
+  },
+  {
+    "county_name": "LaSalle County",
+    "fips_code": "17099",
+    "county_seat": "Ottawa",
+    "county_website_url": "https://www.lasallecountyil.gov",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://lasallecountyil.gov/DocumentCenter/View/680/LaSalle-County-Park-Regulations-and-Rules-PDF",
+    "ordinance_host": "LaSalle County Parks"
+  },
+  {
+    "county_name": "Lawrence County",
+    "fips_code": "17101",
+    "county_seat": "Lawrenceville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Lee County",
+    "fips_code": "17103",
+    "county_seat": "Dixon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Livingston County",
+    "fips_code": "17105",
+    "county_seat": "Pontiac",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Logan County",
+    "fips_code": "17107",
+    "county_seat": "Lincoln",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McDonough County",
+    "fips_code": "17109",
+    "county_seat": "Macomb",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "McHenry County",
+    "fips_code": "17111",
+    "county_seat": "Woodstock",
+    "county_website_url": "https://www.mccdistrict.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.mccdistrict.org/about_us/public_information/public_safety___site_rules.php",
+    "ordinance_host": "McHenry County Conservation District"
+  },
+  {
+    "county_name": "McLean County",
+    "fips_code": "17113",
+    "county_seat": "Bloomington",
+    "county_website_url": "https://www.normalil.gov",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.normalil.gov/Faq.aspx?QID=392",
+    "ordinance_host": "Town of Normal / Constitution Trail"
+  },
+  {
+    "county_name": "Macon County",
+    "fips_code": "17115",
+    "county_seat": "Decatur",
+    "county_website_url": "https://www.maconccd.org",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.maconccd.org/wp-content/uploads/MCCD-Rules-Regulations.pdf",
+    "ordinance_host": "Macon County Conservation District"
+  },
+  {
+    "county_name": "Macoupin County",
+    "fips_code": "17117",
+    "county_seat": "Carlinville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Madison County",
+    "fips_code": "17119",
+    "county_seat": "Edwardsville",
+    "county_website_url": "https://www.mcttrails.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.mcttrails.org/trail_rules",
+    "ordinance_host": "Madison County Transit"
+  },
+  {
+    "county_name": "Marion County",
+    "fips_code": "17121",
+    "county_seat": "Salem",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Marshall County",
+    "fips_code": "17123",
+    "county_seat": "Lacon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mason County",
+    "fips_code": "17125",
+    "county_seat": "Havana",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Massac County",
+    "fips_code": "17127",
+    "county_seat": "Metropolis",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Menard County",
+    "fips_code": "17129",
+    "county_seat": "Petersburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Mercer County",
+    "fips_code": "17131",
+    "county_seat": "Aledo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Monroe County",
+    "fips_code": "17133",
+    "county_seat": "Waterloo",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Montgomery County",
+    "fips_code": "17135",
+    "county_seat": "Hillsboro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Morgan County",
+    "fips_code": "17137",
+    "county_seat": "Jacksonville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Moultrie County",
+    "fips_code": "17139",
+    "county_seat": "Sullivan",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Ogle County",
+    "fips_code": "17141",
+    "county_seat": "Oregon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Peoria County",
+    "fips_code": "17143",
+    "county_seat": "Peoria",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Perry County",
+    "fips_code": "17145",
+    "county_seat": "Pinckneyville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Piatt County",
+    "fips_code": "17147",
+    "county_seat": "Monticello",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pike County",
+    "fips_code": "17149",
+    "county_seat": "Pittsfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pope County",
+    "fips_code": "17151",
+    "county_seat": "Golconda",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Pulaski County",
+    "fips_code": "17153",
+    "county_seat": "Mound City",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Putnam County",
+    "fips_code": "17155",
+    "county_seat": "Hennepin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Randolph County",
+    "fips_code": "17157",
+    "county_seat": "Chester",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Richland County",
+    "fips_code": "17159",
+    "county_seat": "Olney",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Rock Island County",
+    "fips_code": "17161",
+    "county_seat": "Rock Island",
+    "county_website_url": "https://www.ricfpd.org",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ricfpd.org/activities/biking/",
+    "ordinance_host": "Rock Island County Forest Preserve District"
+  },
+  {
+    "county_name": "St. Clair County",
+    "fips_code": "17163",
+    "county_seat": "Belleville",
+    "county_website_url": "https://scctd.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://scctd.org/scctd-trail-use-rules/",
+    "ordinance_host": "St. Clair County Transit District"
+  },
+  {
+    "county_name": "Saline County",
+    "fips_code": "17165",
+    "county_seat": "Harrisburg",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Sangamon County",
+    "fips_code": "17167",
+    "county_seat": "Springfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Schuyler County",
+    "fips_code": "17169",
+    "county_seat": "Rushville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Scott County",
+    "fips_code": "17171",
+    "county_seat": "Winchester",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Shelby County",
+    "fips_code": "17173",
+    "county_seat": "Shelbyville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stark County",
+    "fips_code": "17175",
+    "county_seat": "Toulon",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Stephenson County",
+    "fips_code": "17177",
+    "county_seat": "Freeport",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Tazewell County",
+    "fips_code": "17179",
+    "county_seat": "Pekin",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Union County",
+    "fips_code": "17181",
+    "county_seat": "Jonesboro",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Vermilion County",
+    "fips_code": "17183",
+    "county_seat": "Danville",
+    "county_website_url": "https://vccd.org",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://vccd.org/about/ordinance/",
+    "ordinance_host": "Vermilion County Conservation District"
+  },
+  {
+    "county_name": "Wabash County",
+    "fips_code": "17185",
+    "county_seat": "Mount Carmel",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Warren County",
+    "fips_code": "17187",
+    "county_seat": "Monmouth",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Washington County",
+    "fips_code": "17189",
+    "county_seat": "Nashville",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Wayne County",
+    "fips_code": "17191",
+    "county_seat": "Fairfield",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "White County",
+    "fips_code": "17193",
+    "county_seat": "Carmi",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Whiteside County",
+    "fips_code": "17195",
+    "county_seat": "Morrison",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Will County",
+    "fips_code": "17197",
+    "county_seat": "Joliet",
+    "county_website_url": "https://www.reconnectwithnature.org",
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.reconnectwithnature.org/activities/biking",
+    "ordinance_host": "Forest Preserve District of Will County"
+  },
+  {
+    "county_name": "Williamson County",
+    "fips_code": "17199",
+    "county_seat": "Marion",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  },
+  {
+    "county_name": "Winnebago County",
+    "fips_code": "17201",
+    "county_seat": "Rockford",
+    "county_website_url": "https://www.winnebagoforest.org",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.winnebagoforest.org/bicycling",
+    "ordinance_host": "Forest Preserves of Winnebago County"
+  },
+  {
+    "county_name": "Woodford County",
+    "fips_code": "17203",
+    "county_seat": "Eureka",
+    "county_website_url": "",
+    "research_status": "In progress",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K11-1517",
+    "ordinance_host": "Pending county ordinance lookup"
+  }
+]
