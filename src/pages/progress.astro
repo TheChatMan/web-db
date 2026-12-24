@@ -5,11 +5,14 @@ import StateTiles from "../components/StateTiles.astro";
 import { formatDate } from "../lib/format.mjs";
 import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
 import { crumbList, jsonLd, webPage } from "../lib/schema.mjs";
+import { liveStates } from "../lib/states.mjs";
 
+const live = liveStates();
 const totals = verifiedTotals();
+const remaining = 50 - live.length;
 const pct = Math.round((totals.verified / totals.total) * 100);
-const title = "Wisconsin first. 49 to go. | US eBike Database";
-const description = `${totals.verified} of ${totals.total} Wisconsin counties have verified e-bike rules. The other states are still planned.`;
+const title = `${live.length} live ${live.length === 1 ? "state" : "states"}. ${remaining} to go. | US eBike Database`;
+const description = `${live.map((state) => state.name).join(" and ")} ${live.length === 1 ? "is" : "are"} live. ${totals.verified} of ${totals.total} Wisconsin counties have verified e-bike rules.`;
 const url = new URL("/progress/", Astro.site).href;
 const milestones = [25, 50, 75, 100];
 ---
@@ -18,7 +21,7 @@ const milestones = [25, 50, 75, 100];
   title={title}
   description={description}
   canonicalPath="/progress/"
-  ogAlt={`Wisconsin first. 49 states to go. ${totals.verified} of ${totals.total} counties verified.`}
+  ogAlt={`${live.length} live states. ${remaining} to go. ${totals.verified} of ${totals.total} Wisconsin counties verified.`}
   jsonLd={jsonLd([
     crumbList([
       { name: "Home", url: new URL("/", Astro.site).href },
@@ -31,10 +34,14 @@ const milestones = [25, 50, 75, 100];
 >
   <div class="page gs">
     <p class="eyebrow">Progress map</p>
-    <h1>Wisconsin first. 49 to go.</h1>
-    <p>Every state gets its own checked rules, one county at a time. Wisconsin is live. The next state is chosen from rider requests.</p>
+    <h1>{live.length} live {live.length === 1 ? "state" : "states"}. {remaining} to go.</h1>
+    <p>Every state gets its own checked rules, one county at a time. {live.map((state) => state.name).join(" and ")} {live.length === 1 ? "is" : "are"} live. The next state is chosen from rider requests.</p>
     <StateTiles />
     <p class="big3"><b>{totals.verified}</b> of {totals.total} Wisconsin counties verified</p>
+    {live.filter((state) => state.code !== "wi").map((state) => {
+      const row = verifiedTotals(state.code);
+      return <p class="big3"><b>{row.verified}</b> of {row.total} {state.name} counties verified</p>;
+    })}
     <svg class="prog-svg" viewBox="0 0 100 8" role="img" aria-label={`${totals.verified} of ${totals.total} counties verified`}>
       <rect width="100" height="8" rx="4" fill="var(--surf2)"></rect>
       <rect width={pct} height="8" rx="4" fill="var(--st-accent)"></rect>
@@ -49,10 +56,10 @@ const milestones = [25, 50, 75, 100];
     </ul>
     <ShareActions payload={{
       kind: "progress",
-      headline: "49 to go",
-      place: "Wisconsin first",
-      title: "Wisconsin first. 49 to go.",
-      text: `Wisconsin first. 49 to go. ${totals.verified} of ${totals.total} counties verified. Check yours:`,
+      headline: `${remaining} to go`,
+      place: `${live.length} live states`,
+      title: `${live.length} live states. ${remaining} to go.`,
+      text: `${live.length} live states. ${remaining} to go. ${totals.verified} of ${totals.total} Wisconsin counties verified. Check yours:`,
       url,
       status: "ok",
       stamp: "Checked",

@@ -63,7 +63,7 @@ function nationalHeader() {
     "",
     "> Free lookup of e-bike rules for Class 1, Class 2 and Class 3 e-bikes, by state, county, state trail and state park. Each rule carries its citation, a link to the source, and the date it was last checked. A Chatman.Solutions project run by Jameson Chatman.",
     "",
-    `Scope: ${SCOPE}`,
+    `Scope: ${live.map((state) => state.scope || SCOPE).join(" ")}`,
     "",
     DISCLAIMER,
     "",

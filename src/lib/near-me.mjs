@@ -10,13 +10,8 @@ const WGS84_F = 1 / 298.257223563;
 const WGS84_E2 = WGS84_F * (2 - WGS84_F);
 const WGS84_E = Math.sqrt(WGS84_E2);
 
-// Matches the one-time mapshaper projection in scripts/generate-county-map.mjs.
-const AEA = {
-  lat1: (42.5 * Math.PI) / 180,
-  lat2: (47.5 * Math.PI) / 180,
-  lat0: (45 * Math.PI) / 180,
-  lon0: (-90 * Math.PI) / 180,
-};
+// Default matches the Wisconsin mapshaper projection in scripts/generate-county-map.mjs.
+const WI_PROJ = { lat1: 42.5, lat2: 47.5, lat0: 45, lon0: -90 };
 
 function mFn(sinPhi, cosPhi) {
   return cosPhi / Math.sqrt(1 - WGS84_E2 * sinPhi * sinPhi);
@@ -28,18 +23,26 @@ function qFn(phi) {
   return (1 - WGS84_E2) * (sinPhi / (1 - WGS84_E2 * sinPhi * sinPhi) - (1 / (2 * WGS84_E)) * Math.log((1 - eSin) / (1 + eSin)));
 }
 
-const AEA_N = (() => {
+function albersConstants(proj) {
+  const AEA = {
+    lat1: (Number(proj.lat1) * Math.PI) / 180,
+    lat2: (Number(proj.lat2) * Math.PI) / 180,
+    lat0: (Number(proj.lat0) * Math.PI) / 180,
+    lon0: (Number(proj.lon0) * Math.PI) / 180,
+  };
   const m1 = mFn(Math.sin(AEA.lat1), Math.cos(AEA.lat1));
   const m2 = mFn(Math.sin(AEA.lat2), Math.cos(AEA.lat2));
-  return (m1 * m1 - m2 * m2) / (qFn(AEA.lat2) - qFn(AEA.lat1));
-})();
-const AEA_C = mFn(Math.sin(AEA.lat1), Math.cos(AEA.lat1)) ** 2 + AEA_N * qFn(AEA.lat1);
-const AEA_RHO0 = (WGS84_A * Math.sqrt(AEA_C - AEA_N * qFn(AEA.lat0))) / AEA_N;
+  const n = (m1 * m1 - m2 * m2) / (qFn(AEA.lat2) - qFn(AEA.lat1));
+  const c = mFn(Math.sin(AEA.lat1), Math.cos(AEA.lat1)) ** 2 + n * qFn(AEA.lat1);
+  const rho0 = (WGS84_A * Math.sqrt(c - n * qFn(AEA.lat0))) / n;
+  return { AEA, n, c, rho0 };
+}
 
-export function invertAlbers(x, y) {
-  const rho = Math.sign(AEA_N) * Math.hypot(x, AEA_RHO0 - y);
-  const theta = Math.atan2(x, AEA_RHO0 - y);
-  const q = (AEA_C - (rho * rho * AEA_N * AEA_N) / (WGS84_A * WGS84_A)) / AEA_N;
+export function invertAlbers(x, y, proj = WI_PROJ) {
+  const { AEA, n, c, rho0 } = albersConstants(proj);
+  const rho = Math.sign(n) * Math.hypot(x, rho0 - y);
+  const theta = Math.atan2(x, rho0 - y);
+  const q = (c - (rho * rho * n * n) / (WGS84_A * WGS84_A)) / n;
   let phi = Math.asin(Math.max(-1, Math.min(1, q / 2)));
   for (let i = 0; i < 12; i += 1) {
     const sinPhi = Math.sin(phi);
@@ -52,7 +55,7 @@ export function invertAlbers(x, y) {
     }
     phi = next;
   }
-  const lon = AEA.lon0 + theta / AEA_N;
+  const lon = AEA.lon0 + theta / n;
   return [(lon * 180) / Math.PI, (phi * 180) / Math.PI];
 }
 
@@ -121,6 +124,7 @@ export function nearMePayload() {
     const geo = JSON.parse(readFileSync(join(stateDir(state.code), geoName), "utf8"));
     const pack = stateData(state.code);
     const index = countyIndex(pack.counties, state.jurisdiction_unit);
+    const proj = state.map?.proj || WI_PROJ;
     const counties = [];
     const allPoints = [];
     for (const feature of geo.features || []) {
@@ -130,7 +134,7 @@ export function nearMePayload() {
         || index.byName.get(String(props.NAME || "").toLowerCase());
       if (!county) continue;
       const rings = ringsFromGeometry(feature.geometry).map((ring) => ring.map(([x, y]) => {
-        const [lon, lat] = invertAlbers(x, y);
+        const [lon, lat] = invertAlbers(x, y, proj);
         const point = [roundCoord(lon), roundCoord(lat)];
         allPoints.push(point);
         return point;

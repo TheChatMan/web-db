@@ -46,9 +46,12 @@ const description = "Tell US eBike Database about a wrong citation, a changed or
         <select name="county" required>
           <option value="">Choose a county</option>
           <option value="wisconsin">Not a county yet</option>
-          {rows.map(({ county, state }) => (
-            <option value={slugify(county.county_name, state.jurisdiction_unit)}>{county.county_name}</option>
-          ))}
+          {rows.map(({ county, state }) => {
+            const slug = slugify(county.county_name, state.jurisdiction_unit);
+            const value = state.code === "wi" ? slug : `${state.code}/${slug}`;
+            const label = liveStates().length > 1 ? `${county.county_name}, ${state.name}` : county.county_name;
+            return <option value={value}>{label}</option>;
+          })}
         </select>
       </label>
       <label>

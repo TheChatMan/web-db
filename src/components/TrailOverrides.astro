@@ -1,11 +1,18 @@
 ---
+import { stateData } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { trailHref } from "../lib/paths.mjs";
 import { basisGroups, displayQuotes, countyOverrideModel, scopeLine, tableLines, trailPageForRuleId } from "../lib/trail-rules.mjs";
 
 const { countyName, stateCode } = Astro.props;
 const model = countyOverrideModel(countyName, stateCode);
-const scope = model ? scopeLine([model.short], stateCode) : "";
+const state = stateData(stateCode).state;
+
+function rowScope(row) {
+  if (!model) return "";
+  if (row.manager === state.agency_name_prefix) return scopeLine([model.short], stateCode);
+  return `Managed by ${row.manager}. This trail rule differs from ${model.short} ${state.jurisdiction_unit}'s rule.`;
+}
 
 function hrefFor(row) {
   const page = trailPageForRuleId(row.site_page, stateCode);
@@ -29,8 +36,8 @@ function hrefFor(row) {
                 </p>
                 <p class="who">{row.manager}</p>
                 {row.rule_summary && <p>{row.rule_summary}</p>}
-                {tableLines(row).map((line) => <p data-trail-table>{line}</p>)}
-                <p data-trail-scope>{scope}</p>
+                {tableLines(row, stateCode).map((line) => <p data-trail-table>{line}</p>)}
+                <p data-trail-scope>{rowScope(row)}</p>
                 <p class="meta">
                   <a href={row.source_url}>{row.source_label || "Source"}</a>
                   {" "}Checked {formatDate(row.checked)}.
