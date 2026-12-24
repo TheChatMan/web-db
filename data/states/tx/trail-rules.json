@@ -1,0 +1,103 @@
+[
+ {
+  "trail_id": "TRL-TX-001",
+  "name": "Ann and Roy Butler Hike-and-Bike Trail",
+  "aliases": [
+   "Butler Trail",
+   "Lady Bird Lake Trail"
+  ],
+  "manager": "The Trail Conservancy (trail steward) with City of Austin",
+  "counties": [
+   "Travis"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The Trail Conservancy FAQ says electric bikes are permitted under 10 mph on the Butler Trail, while motorized vehicles including electric scooters are not permitted. Steward source, so status is steward-only.",
+  "quote": "Electric bikes are permitted under 10 MPH.",
+  "source_url": "https://thetrailconservancy.org/visit-the-trail/faqs/",
+  "source_label": "The Trail Conservancy, Trail Rules & FAQs",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-TX-002",
+  "name": "Katy Trail (Dallas)",
+  "aliases": [
+   "Katy Trail"
+  ],
+  "manager": "Friends of the Katy Trail (steward); City of Dallas park",
+  "counties": [
+   "Dallas"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The steward rules list a 10 mph speed limit, no motorized vehicles, and the instruction to disengage electric bicycles. The page does not state whether e-bikes may be ridden with motor engaged.",
+  "quote": "Disengage electric bicycles",
+  "source_url": "https://katytraildallas.org/trail-info/",
+  "source_label": "Friends of the Katy Trail, Trail Information",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-TX-003",
+  "name": "Trinity Trails (Fort Worth)",
+  "aliases": [
+   "Trinity River Trails"
+  ],
+  "manager": "Trinity Trails (steward)",
+  "counties": [
+   "Tarrant"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "matches",
+  "rule_summary": "The Trinity Trails FAQ says personal motorized vehicles are prohibited, including ATVs, golf carts and motorcycles, and that pedal assist bikes are permitted on the trails. Throttle use is not addressed.",
+  "quote": "Pedal Assist bikes are permitted on the trails.",
+  "source_url": "https://trinitytrailsfw.com/faqs/",
+  "source_label": "Trinity Trails, FAQs",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-TX-004",
+  "name": "Mission Reach Hike and Bike Trail (San Antonio River)",
+  "aliases": [
+   "Mission Reach"
+  ],
+  "manager": "National Park Service, San Antonio Missions NHP; San Antonio River Authority",
+  "counties": [
+   "Bexar"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "The NPS Mission Reach page says dedicated paved pathways connecting the missions along the river are reserved for pedestrians only; it does not state an e-bike rule. E-bike use in the park follows the SAAN compendium (TX-NPS-004).",
+  "quote": "Dedicated paved pathways that connect the missions along the river are reserved for pedestrians only.",
+  "source_url": "https://www.nps.gov/saan/planyourvisit/hikebike.htm",
+  "source_label": "NPS San Antonio Missions NHP, Hike and Bike Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "TX-NPS-004"
+ },
+ {
+  "trail_id": "TRL-TX-005",
+  "name": "City of Austin Urban Trails",
+  "aliases": [
+   "Austin Urban Trails"
+  ],
+  "manager": "City of Austin",
+  "counties": [
+   "Travis"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "City of Austin says e-bikes are allowed on Urban Trails.",
+  "quote": "Yes, electric bikes (e-bikes) are allowed on Urban Trails.",
+  "source_url": "https://www.austintexas.gov/urbantrails",
+  "source_label": "City of Austin, Urban Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "TX-MU-001"
+ }
+]

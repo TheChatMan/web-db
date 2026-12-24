@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "TX-ST-001..009",
+  "change": "Initial entry of Texas electric bicycle law: Transportation Code 664.001 to 664.004 (three classes, fewer than 750 watts, labeling, speedometer), 541.201(11) motor vehicle exclusion, 551.002, 551.106 local authority limits, 551.107 motor cutoff and Class 3 age 15. No statewide e-bike helmet rule found. 2025 HB 4089 and SB 1865 did not advance.",
+  "source": "statutes.capitol.texas.gov; capitol.texas.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "TX-TPWD-001..002; TX-NPS-001..004; TX-USFS-001..002",
+  "change": "Initial entry of TPWD state park rules (no e-bikes on park trails, all classes; allowed on park roads), NPS rules for Big Bend, Guadalupe Mountains, Padre Island and San Antonio Missions, and Forest Service policy for the National Forests and Grasslands in Texas.",
+  "source": "tpwd.texas.gov; nps.gov; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "TX-CO-001..002; TX-MU-001..003",
+  "change": "Initial entry of Travis County Code 232.017 and Williamson County Parks trail rules (both counties Verified), plus notices for City of Austin Urban Trails, Dallas Park and Recreation, and Hays County WCID 1 & 2.",
+  "source": "traviscountytx.gov; wilcotx.gov; austintexas.gov; dallasparks.org; hayswcid.org"
+ }
+]

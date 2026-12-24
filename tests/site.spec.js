@@ -154,6 +154,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-ca.xml");
   expect(index).toContain("/sitemap-ak.xml");
   expect(index).toContain("/sitemap-hi.xml");
+  expect(index).toContain("/sitemap-tx.xml");
+  expect(index).toContain("/sitemap-fl.xml");
+  expect(index).toContain("/sitemap-nc.xml");
+  expect(index).toContain("/sitemap-va.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -247,7 +251,7 @@ test("dark home class picker passes axe", async ({ page }) => {
 });
 
 test("axe is clean on every page type", async ({ page }) => {
-  test.setTimeout(180000);
+  test.setTimeout(300000);
   const paths = [
     "/",
     "/wi/",
@@ -363,6 +367,24 @@ test("axe is clean on every page type", async ({ page }) => {
     "/hi/honolulu/",
     "/hi/hawaii/",
     "/hi/state-law/",
+    "/tx/",
+    "/tx/travis/",
+    "/tx/harris/",
+    "/tx/state-law/",
+    "/fl/",
+    "/fl/orange/",
+    "/fl/alachua/",
+    "/fl/state-law/",
+    "/nc/",
+    "/nc/wake/",
+    "/nc/alamance/",
+    "/nc/state-law/",
+    "/va/",
+    "/va/arlington/",
+    "/va/accomack/",
+    "/va/fairfax/",
+    "/va/fairfax-city/",
+    "/va/state-law/",
     "/progress/",
     "/how-we-verify/",
     "/sources/",
@@ -499,6 +521,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/ca/alameda/")).toBe(1);
   expect(await letterPages("/ak/anchorage/")).toBe(1);
   expect(await letterPages("/hi/honolulu/")).toBe(1);
+  expect(await letterPages("/tx/travis/")).toBe(1);
+  expect(await letterPages("/fl/orange/")).toBe(1);
+  expect(await letterPages("/nc/wake/")).toBe(1);
+  expect(await letterPages("/va/arlington/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -1760,6 +1786,116 @@ test("Hawaii Honolulu and Hawaii County pages render verified rules", async ({ p
   await expect(page.getByText("HRS 291C-1").first()).toBeVisible();
 });
 
+test("Texas Travis and Harris pages render verified rules", async ({ page }) => {
+  await page.goto("/tx/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Texas");
+  await expectClean(page);
+
+  await page.goto("/tx/travis/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Travis County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#TX-CO-001")).toBeVisible();
+
+  await page.goto("/tx/harris/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Harris County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/tx/williamson/");
+  await expect(page.locator("#TX-CO-002")).toBeVisible();
+
+  await page.goto("/tx/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Texas Transportation Code 664.001").first()).toBeVisible();
+});
+
+test("Florida Orange and Alachua pages render verified rules", async ({ page }) => {
+  await page.goto("/fl/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Florida");
+  await expectClean(page);
+
+  await page.goto("/fl/orange/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Orange County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#FL-CO-002")).toBeVisible();
+
+  await page.goto("/fl/alachua/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Alachua County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/fl/pinellas/");
+  await expect(page.locator("#FL-CO-001")).toBeVisible();
+
+  await page.goto("/fl/miami-dade/");
+  await expect(page.locator("[data-trail-override='TRL-FL-006']")).toContainText("Shark Valley");
+
+  await page.goto("/fl/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and FSP");
+  await expect(page.getByText("F.S. 316.003(23)").first()).toBeVisible();
+});
+
+test("North Carolina Wake and Alamance pages render verified rules", async ({ page }) => {
+  await page.goto("/nc/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("North Carolina");
+  await expectClean(page);
+
+  await page.goto("/nc/wake/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Wake County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NC-CO-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-NC-005']")).toContainText("Cary greenways");
+
+  await page.goto("/nc/alamance/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Alamance County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/nc/forsyth/");
+  await expect(page.locator("#NC-CO-002")).toBeVisible();
+
+  await page.goto("/nc/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("N.C.G.S. 20-4.01(7a)").first()).toBeVisible();
+});
+
+test("Virginia Arlington and independent city pages keep distinct slugs", async ({ page }) => {
+  await page.goto("/va/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Virginia");
+  await expectClean(page);
+
+  await page.goto("/va/arlington/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Arlington County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#VA-CO-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-VA-001']")).toContainText("W&OD");
+
+  await page.goto("/va/accomack/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Accomack County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/va/fairfax/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Fairfax County");
+
+  await page.goto("/va/fairfax-city/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Fairfax city");
+
+  await page.goto("/va/richmond/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Richmond County");
+
+  await page.goto("/va/richmond-city/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Richmond city");
+
+  await page.goto("/va/virginia-beach-city/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Virginia Beach city");
+  await expect(page.locator("#VA-CO-005")).toBeVisible();
+
+  await page.goto("/va/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and State Parks");
+  await expect(page.getByText("Va. Code 46.2-100").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -1900,6 +2036,26 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.goto("/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/hi\/honolulu\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 30.2672, longitude: -97.7431 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/tx\/travis\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 28.5383, longitude: -81.3792 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/fl\/orange\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 35.7796, longitude: -78.6382 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/nc\/wake\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 38.8816, longitude: -77.0910 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/va\/arlington\/c1\/$/);
 
   await context.setGeolocation({ latitude: 40.7128, longitude: -74.0060 });
   await page.goto("/wi/");

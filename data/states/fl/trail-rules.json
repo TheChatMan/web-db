@@ -1,0 +1,126 @@
+[
+ {
+  "trail_id": "TRL-FL-001",
+  "name": "Pinellas Trail",
+  "aliases": [
+   "Pinellas Trail Loop"
+  ],
+  "manager": "Pinellas County Parks and Conservation Resources",
+  "counties": [
+   "Pinellas"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Pinellas County lists electric bikes among the exceptions to the motorized vehicle prohibition on the Pinellas Trail, states e-bikes are classified as bicycles under F.S. 316.20655, and requires riders younger than 16 to wear a helmet.",
+  "quote": "Motorized vehicles (except EPAMD, electric bikes, electric wheelchairs, maintenance, law enforcement and emergency vehicles) are prohibited.",
+  "source_url": "https://pinellas.gov/pinellas-county-trail-guide/",
+  "source_label": "Pinellas County, Pinellas Trail Guide",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "FL-CO-001",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-FL-002",
+  "name": "Legacy Trail",
+  "aliases": [
+   "Sarasota County Legacy Trail"
+  ],
+  "manager": "Sarasota County Parks, Recreation and Natural Resources",
+  "counties": [
+   "Sarasota"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "No official Sarasota County page stating an e-bike rule for the Legacy Trail was checked successfully in this pass (county site pages did not load for this check). Left unverified rather than guessed.",
+  "quote": "",
+  "source_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.20655.html",
+  "source_label": "F.S. 316.20655 (state default; trail rule not verified)",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-FL-003",
+  "name": "Withlacoochee State Trail",
+  "aliases": [],
+  "manager": "Florida State Parks",
+  "counties": [
+   "Citrus",
+   "Hernando",
+   "Pasco"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "State trail managed by Florida State Parks. The trail page does not state an e-bike rule; the Florida State Parks Guidelines for Bike Use say human powered with electric assist bikes are allowed but may be operated only as described in F.S. 316.003 and 316.1995.",
+  "quote": "Human powered with electric assist bikes are allowed but may be operated only as described in Sections 316.003 and 316.1995, F.S.",
+  "source_url": "https://www.floridastateparks.org/guidelines-bike-use",
+  "source_label": "Florida State Parks, Guidelines for Bike Use",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "FL-FSP-001",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-FL-004",
+  "name": "West Orange Trail",
+  "aliases": [],
+  "manager": "Orange County Parks",
+  "counties": [
+   "Orange"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Orange County states Class 1 and Class 2 e-bikes may be operated on Orange County paved trails, and Class 3 e-bikes are prohibited from all Orange County trails.",
+  "quote": "Class 1 and Class 2 electric bikes (e-bikes) may be operated on Orange County paved trails.",
+  "source_url": "https://www.orangecountyfl.net/CultureParks/Parks.aspx?m=dtlvw&d=44",
+  "source_label": "Orange County Parks, West Orange Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "FL-CO-002",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-FL-005",
+  "name": "Florida Keys Overseas Heritage Trail",
+  "aliases": [
+   "FKOHT"
+  ],
+  "manager": "Florida State Parks",
+  "counties": [
+   "Monroe"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "State trail managed by Florida State Parks. The trail page does not state an e-bike rule; the Florida State Parks Guidelines for Bike Use say human powered with electric assist bikes are allowed but may be operated only as described in F.S. 316.003 and 316.1995.",
+  "quote": "Human powered with electric assist bikes are allowed but may be operated only as described in Sections 316.003 and 316.1995, F.S.",
+  "source_url": "https://www.floridastateparks.org/guidelines-bike-use",
+  "source_label": "Florida State Parks, Guidelines for Bike Use",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "FL-FSP-001",
+  "supplements": []
+ },
+ {
+  "trail_id": "TRL-FL-006",
+  "name": "Shark Valley Tram Road",
+  "aliases": [
+   "Shark Valley Loop"
+  ],
+  "manager": "Everglades National Park (NPS)",
+  "counties": [
+   "Miami-Dade"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Everglades National Park permits e-bikes with fully operable pedals and an electric motor of less than 750 watts on trails and public roads where traditional bicycles are allowed, with a 15 mph speed limit on the Shark Valley Tram Road and 10 mph on all trails. Fully electric (no pedaling required) bicycles are only permitted on public roadways.",
+  "quote": "Speed limit is 10 miles per hour on all trails and 15 miles per hour on the Shark Valley Tram Road.",
+  "source_url": "https://www.nps.gov/ever/planyourvisit/biking.htm",
+  "source_label": "Everglades National Park, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "FL-NPS-002",
+  "supplements": []
+ }
+]

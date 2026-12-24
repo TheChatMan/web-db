@@ -1,0 +1,143 @@
+[
+ {
+  "trail_id": "TRL-NC-001",
+  "name": "American Tobacco Trail (Wake County section)",
+  "aliases": [
+   "ATT"
+  ],
+  "manager": "Wake County Parks, Recreation and Open Space",
+  "counties": [
+   "Wake",
+   "Durham",
+   "Chatham"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Wake County says e-bikes (bicycles with an integrated electric motor used to assist propulsion) are permitted on the Wake County section of the American Tobacco Trail. This matches the Wake County PROS policy treating electric assisted bicycles as bicycles.",
+  "quote": "In addition, e-bikes (bicycles with an integrated electric motor used to assist propulsion) are permitted.",
+  "source_url": "https://www.wake.gov/departments-government/parks-recreation-open-space/all-parks-trails/american-tobacco-trail/american-tobacco-trail-everyones-welcome",
+  "source_label": "Wake County Government, American Tobacco Trail, Everyone's Welcome",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NC-CO-001"
+ },
+ {
+  "trail_id": "TRL-NC-002",
+  "name": "Ecusta Trail",
+  "aliases": [
+   "Ecusta Rail Trail"
+  ],
+  "manager": "Henderson County (rules adopted by RTAC)",
+  "counties": [
+   "Henderson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Henderson County Ecusta Trail Rules say pedal-assist e-bikes are permitted, speed limit 15 mph unless posted otherwise. The Ecusta Trail steward e-bike guide says Class 1 pedal-assist e-bikes are allowed and Class 2 throttle bikes are not allowed.",
+  "quote": "Pedal-assist e-bikes are permitted.",
+  "source_url": "https://www.hendersoncountync.gov/1601/Ecusta-Trail-Rules",
+  "source_label": "Henderson County, Ecusta Trail Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NC-CO-004",
+  "supplements": [
+   {
+    "quote": "Class 2: These bikes also include a throttle that allows riders to move forward without pedaling. These bikes are not allowed on the trail.",
+    "source_url": "https://www.ecustatrail.org/news/ecusta-trail-e-bike-guide/",
+    "source_label": "Ecusta Trail, Ecusta Trail E-bike Guide (steward)"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-NC-003",
+  "name": "Blue Ridge Parkway motor road",
+  "aliases": [
+   "Blue Ridge Parkway"
+  ],
+  "manager": "National Park Service, Blue Ridge Parkway",
+  "counties": [
+   "Alleghany",
+   "Ashe",
+   "Watauga",
+   "Avery",
+   "Mitchell",
+   "Yancey",
+   "McDowell",
+   "Buncombe",
+   "Haywood",
+   "Jackson",
+   "Transylvania",
+   "Henderson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "NPS says bicycles, including mountain bikes and e-bikes, may be ridden only on paved road surfaces and parking areas and are prohibited on trails or walkways.",
+  "quote": "Bicycles, including mountain bikes and e-bikes, may be ridden only on paved road surfaces and parking areas.",
+  "source_url": "https://www.nps.gov/thingstodo/biking-blue-ridge.htm",
+  "source_label": "NPS, Bicycle the Blue Ridge Parkway",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NC-NPS-002"
+ },
+ {
+  "trail_id": "TRL-NC-004",
+  "name": "Capital Area Greenway (Raleigh)",
+  "aliases": [
+   "Raleigh Greenway System",
+   "Neuse River Greenway"
+  ],
+  "manager": "City of Raleigh Parks, Recreation and Cultural Resources",
+  "counties": [
+   "Wake"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Raleigh greenway rules prohibit motorized vehicles on greenways and set a 10 mph trail speed limit, but do not name e-bikes. Neuse River Greenway is part of the Raleigh system; no separate e-bike rule was verified for it.",
+  "quote": "Motorized vehicles are prohibited on greenways",
+  "source_url": "https://raleighnc.gov/parks-and-recreation/services/all-about-raleighs-greenways/greenway-safety-and-rules",
+  "source_label": "City of Raleigh, Greenway Safety and Rules",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NC-MU-003"
+ },
+ {
+  "trail_id": "TRL-NC-005",
+  "name": "Cary greenways",
+  "aliases": [
+   "Cary Greenway System"
+  ],
+  "manager": "Town of Cary",
+  "counties": [
+   "Wake"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Cary allows e-bikes on Town greenways only while pedaling (propelled at least partly by human power), under Cary Code Section 34-15(b), with a 15 mph speed limit. Wake County policy treats electric assisted bicycles as bicycles on county trails.",
+  "quote": "Only e-bikes may use Cary greenways, and only while you are pedaling.",
+  "source_url": "https://www.carync.gov/?navid=6832",
+  "source_label": "Town of Cary, E-Bikes, E-Mopeds and E-Motorcycles in Cary",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NC-MU-002"
+ },
+ {
+  "trail_id": "TRL-NC-006",
+  "name": "Thermal Belt Rail Trail",
+  "aliases": [
+   "Thermal Belt Rail-Trail"
+  ],
+  "manager": "Thermal Belt Rail Trail (trail organization)",
+  "counties": [
+   "Rutherford"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The trail organization rules prohibit motorized vehicles except motorized wheelchairs and electric, pedal-assisted bikes that meet the provisions of federal electric bicycle law HR 727.",
+  "quote": "Except for motorized wheelchairs, electric, pedal-assisted bikes that meet the provisions of federal electric bicycle law HR 727",
+  "source_url": "https://www.thermalbeltrailtrail.com/trail-info",
+  "source_label": "Thermal Belt Rail Trail, Trail Rules",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": ""
+ }
+]
