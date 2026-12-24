@@ -854,8 +854,13 @@ test("homepage stays compact and mobile Map and Counties leave the top of /", as
 
   await page.goto("/");
   const browseBefore = await page.locator("#browse-states").evaluate((el) => el.getBoundingClientRect().top);
+  await expect(page.locator(".tabbar a").filter({ hasText: "Home" })).toHaveClass(/on/);
   await countiesTab.click();
   await expect(page).toHaveURL(/\/#browse-states$/);
+  await expect(countiesTab).toHaveClass(/on/);
+  await expect(countiesTab).toHaveAttribute("aria-current", "page");
+  await expect(page.locator(".tabbar a").filter({ hasText: "Home" })).not.toHaveClass(/on/);
+  await expect(page.locator(".tabbar a").filter({ hasText: "Home" })).not.toHaveAttribute("aria-current", "page");
   await expect(page.locator("#browse-states")).toBeInViewport();
   await expect(page.getByRole("heading", { name: "Live states" })).toBeInViewport();
   await expect(page.locator("section.home-counties")).toHaveCount(1);
@@ -876,6 +881,11 @@ test("homepage stays compact and mobile Map and Counties leave the top of /", as
   await page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ }).click();
   await expect(page).toHaveURL(/\/wi\/#counties$/);
   await expect(page.locator("#counties")).toBeVisible();
+  await page.goto("/wi/");
+  await page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ }).click();
+  await expect(page).toHaveURL(/\/wi\/#counties$/);
+  await expect(page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ })).toHaveClass(/on/);
+  await expect(page.locator(".tabbar a").filter({ hasText: "Map" })).not.toHaveClass(/on/);
 });
 
 test("footer social links, contact form, and wide map columns", async ({ page }) => {
@@ -2005,6 +2015,8 @@ test("homepage stays compact with one county browse dropdown", async ({ page }) 
   await page.goto("/");
   await page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ }).click();
   await expect(page).toHaveURL(/\/#browse-states$/);
+  await expect(page.locator(".tabbar a").filter({ hasText: /Counties|Places|Boroughs|Parishes/ })).toHaveClass(/on/);
+  await expect(page.locator(".tabbar a").filter({ hasText: "Home" })).not.toHaveClass(/on/);
   await expect(page.locator("#browse-states")).toBeInViewport();
   await expect(page.locator("#browse-counties-state")).toBeInViewport();
   await expectClean(page);
