@@ -2,6 +2,9 @@
 import Base from "../layouts/Base.astro";
 import { SCOPE } from "../lib/copy.mjs";
 import ClassPicker from "../components/ClassPicker.astro";
+import CountyDirectory from "../components/CountyDirectory.astro";
+import NearMe from "../components/NearMe.astro";
+import QuickJump from "../components/QuickJump.astro";
 import StateTiles from "../components/StateTiles.astro";
 import Icon from "../components/Icon.astro";
 import { stateData } from "../lib/data.mjs";
@@ -9,7 +12,7 @@ import { snapshotDate, verifiedTotals } from "../lib/place.mjs";
 import { countyHref, stateHref, stateLawHref } from "../lib/paths.mjs";
 import { slugify } from "../lib/rules.mjs";
 import { crumbList, jsonLd, ORG_ID, webPage } from "../lib/schema.mjs";
-import { defaultState, liveStates } from "../lib/states.mjs";
+import { defaultState, liveStates, unitPlural } from "../lib/states.mjs";
 
 const live = liveStates();
 const primary = defaultState();
@@ -35,9 +38,17 @@ const graph = [
     publisher: { "@id": ORG_ID },
   },
 ];
+const countyItems = countyRows.map((county) => ({
+  name: county.county_name,
+  href: countyHref(slugify(county.county_name, primary.jurisdiction_unit), undefined, primary.code),
+}));
+const stateItems = live.map((state) => ({
+  name: state.name,
+  href: stateHref(state.code),
+}));
 ---
 
-<Base title={title} description={description} canonicalPath="/" jsonLd={jsonLd(graph)} active="home" scripts={["/scripts/search.js", "/scripts/picker.js"]} stateCode={primary.code}>
+<Base title={title} description={description} canonicalPath="/" jsonLd={jsonLd(graph)} active="home" scripts={["/scripts/search.js", "/scripts/picker.js", "/scripts/jump.js"]} stateCode={primary.code}>
   <section class="hero">
     <div class="hero-in">
       <p class="eyebrow">{live.length === 1 ? `${primary.name} first. ${50 - live.length} to go.` : "Pick a live state."}</p>
@@ -54,6 +65,10 @@ const graph = [
         <p id="search-status" class="vh" aria-live="polite"></p>
         <p id="search-miss" class="search-miss" hidden></p>
       </form>
+      <div class="quick-tools">
+        <NearMe />
+        <QuickJump stateCode={primary.code} showState={true} idPrefix="home-jump" />
+      </div>
       <p class="scope">{SCOPE}</p>
       <p class="lbl">Your e-bike class</p>
       <ClassPicker current="1" />
@@ -73,26 +88,22 @@ const graph = [
     <p>Open a county for the local rule, the citation, and the day it was last checked. {totals.verified} of {totals.total} {primary.name} counties are verified.</p>
     <p><a class="btn" href={stateHref(primary.code)}>See the map</a> <a class="btn ghost" href={stateLawHref(primary.code)}>State and {primary.agency_label} rules</a></p>
   </section>
-  <section class="live-states" aria-labelledby="live-states-heading">
+  <section class="live-states" aria-labelledby="live-states-heading" id="live-states">
     <h2 id="live-states-heading">Live states</h2>
-    <ul>
-      {live.map((state) => (
-        <li>
-          <a href={stateHref(state.code)}>{state.name}</a>
-        </li>
-      ))}
-    </ul>
+    <CountyDirectory
+      id="live-states-directory"
+      summary="Browse live states"
+      items={stateItems}
+    />
   </section>
   {showCountyDump && (
-    <section class="home-counties" aria-labelledby="home-counties-heading">
+    <section class="home-counties" aria-labelledby="home-counties-heading" id="counties">
       <h2 id="home-counties-heading">{primary.name} counties</h2>
-      <ul>
-        {countyRows.map((county) => (
-          <li>
-            <a href={countyHref(slugify(county.county_name, primary.jurisdiction_unit), undefined, primary.code)}>{county.county_name}</a>
-          </li>
-        ))}
-      </ul>
+      <CountyDirectory
+        id="county-directory"
+        summary={`Browse all ${countyRows.length} ${primary.name} ${unitPlural(primary.jurisdiction_unit, true)}`}
+        items={countyItems}
+      />
     </section>
   )}
   <noscript><p>JavaScript is off. The map lists every county.</p></noscript>

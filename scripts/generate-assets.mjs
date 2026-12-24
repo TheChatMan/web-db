@@ -1,7 +1,9 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { Resvg } from "@resvg/resvg-js";
+import { nearMePayload } from "../src/lib/near-me.mjs";
 
 await mkdir(new URL("../public/icons/", import.meta.url), { recursive: true });
+await writeFile(new URL("../public/near-me.json", import.meta.url), JSON.stringify(nearMePayload()));
 
 const iconSvg = await readFile(new URL("../public/favicon.svg", import.meta.url));
 const pin = iconSvg.toString().replace(/^[\s\S]*?<rect[\s\S]*?\/>/, "").replace("</svg>", "");

@@ -1,0 +1,51 @@
+---
+const {
+  id = "county-directory",
+  summary,
+  items = [],
+  labelledBy = "",
+} = Astro.props;
+
+const rows = [...items].sort((a, b) => a.name.localeCompare(b.name));
+const groups = [];
+for (const item of rows) {
+  const letter = (item.name[0] || "#").toUpperCase();
+  const last = groups[groups.length - 1];
+  if (!last || last.letter !== letter) groups.push({ letter, items: [item] });
+  else last.items.push(item);
+}
+const prefix = `${id}-letter`;
+---
+<details class="az-dir" id={id}>
+  <summary>{summary}</summary>
+  {groups.length > 0 && (
+    <nav class="az-jump" aria-label="Jump to letter">
+      {groups.map((group) => (
+        <a href={`#${prefix}-${group.letter}`}>{group.letter}</a>
+      ))}
+    </nav>
+  )}
+  {groups.map((group) => (
+    <section class="az-group" aria-labelledby={labelledBy || undefined}>
+      <h3 id={`${prefix}-${group.letter}`}>{group.letter}</h3>
+      <ul>
+        {group.items.map((item) => (
+          <li
+            id={item.rowId}
+            data-search-row={item.search ? "" : undefined}
+            data-terms={item.terms || undefined}
+          >
+            <a href={item.href}>
+              {item.detail ? (
+                <>
+                  <span>{item.name} {item.seat ? <span class="seat">{item.seat}</span> : null}</span>
+                  <span>{item.detail}</span>
+                </>
+              ) : item.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</details>

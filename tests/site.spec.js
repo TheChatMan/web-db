@@ -793,6 +793,9 @@ test("footer social links, contact form, and wide map columns", async ({ page })
   }
 
   async function expectWideColumns() {
+    await page.locator("#county-directory").evaluate((el) => {
+      el.open = true;
+    });
     const box = await columnBoxes();
     expect(box.list.x).toBeGreaterThan(box.map.x + box.map.width - 2);
     expect(box.sheet.x).toBeGreaterThan(box.list.x + box.list.width - 2);
@@ -974,4 +977,87 @@ test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }
   await expect(page.locator("[data-trail-supplement]")).toContainText("A state trail pass is required for riders 16 years of age and older.");
   await expect(page.locator("[data-trail-note]")).not.toContainText("Jefferson");
   await expect(page.locator("[data-trail-note]")).not.toContainText("Walworth");
+});
+
+test("quick-jump dropdowns open a county or trail in two taps", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await expect(page.locator("#county-search")).toBeVisible();
+  await expect(page.locator(".picker")).toBeVisible();
+  await expect(page.locator("#home-jump-state")).toBeVisible();
+  await expect(page.locator("#home-jump-place")).toBeVisible();
+  await page.locator("#home-jump-state").selectOption("/wi/");
+  await expect(page).toHaveURL(/\/wi\/$/);
+  await page.goto("/");
+  await page.locator("#home-jump-place").selectOption("/wi/waukesha/");
+  await expect(page).toHaveURL(/\/wi\/waukesha\/c1\/$/);
+  await page.goto("/wi/");
+  await expect(page.locator("#map-search")).toBeVisible();
+  await expect(page.locator(".mapbar .picker")).toBeVisible();
+  await page.locator("#map-jump-place").selectOption("/wi/trail/badger-state-trail/");
+  await expect(page).toHaveURL(/\/wi\/trail\/badger-state-trail\/c1\/$/);
+  const overflowHome = await page.goto("/").then(() => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth));
+  expect(overflowHome).toBeLessThanOrEqual(1);
+  await page.goto("/wi/");
+  const overflowMap = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflowMap).toBeLessThanOrEqual(1);
+  await expectClean(page);
+});
+
+test("near me matches a Wisconsin county and falls back outside or when denied", async ({ page, context }) => {
+  await context.grantPermissions(["geolocation"]);
+  await context.setGeolocation({ latitude: 43.0389, longitude: -87.9065 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page).toHaveURL(/\/wi\/milwaukee\/c1\/$/);
+
+  await context.setGeolocation({ latitude: 41.8781, longitude: -87.6298 });
+  await page.goto("/wi/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");
+  await expect(page).toHaveURL(/\/wi\/$/);
+
+  await context.clearPermissions();
+  await page.addInitScript(() => {
+    navigator.geolocation.getCurrentPosition = function (_success, error) {
+      error({ code: 1, message: "denied", PERMISSION_DENIED: 1 });
+    };
+  });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Use my location" }).click();
+  await expect(page.locator("[data-near-status]")).toHaveText("Location permission was denied. Search or pick a county instead.");
+  await expectClean(page);
+});
+
+test("A-Z county directory stays collapsed and keeps every county link in the HTML", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  const homeDir = page.locator("#county-directory");
+  await expect(homeDir).toBeVisible();
+  expect(await homeDir.evaluate((el) => el.open)).toBe(false);
+  await expect(page.locator("#live-states-directory")).toBeVisible();
+  expect(await page.locator("#live-states-directory").evaluate((el) => el.open)).toBe(false);
+  const homeHtml = await page.content();
+  for (const county of counties) {
+    expect(homeHtml).toContain(`href="/wi/${slugify(county.county_name)}/"`);
+  }
+  await homeDir.locator("summary").click();
+  expect(await homeDir.evaluate((el) => el.open)).toBe(true);
+  await expect(homeDir.getByRole("link", { name: "Waukesha County" })).toBeVisible();
+  await homeDir.getByRole("link", { name: "W", exact: true }).click();
+  await expect(page.locator("#county-directory-letter-W")).toBeVisible();
+  await expectClean(page);
+
+  await page.goto("/wi/");
+  const mapDir = page.locator("#county-directory");
+  expect(await mapDir.evaluate((el) => el.open)).toBe(false);
+  const mapHtml = await page.content();
+  for (const county of counties) {
+    expect(mapHtml).toContain(`href="/wi/${slugify(county.county_name)}/"`);
+  }
+  await mapDir.locator("summary").click();
+  await expect(mapDir.getByRole("link", { name: /Waukesha County/ })).toBeVisible();
+  await expectClean(page);
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow).toBeLessThanOrEqual(1);
 });

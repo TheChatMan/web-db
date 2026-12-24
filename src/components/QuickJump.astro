@@ -1,0 +1,52 @@
+---
+import { stateData } from "../lib/data.mjs";
+import { countyHref, stateHref, trailHref } from "../lib/paths.mjs";
+import { slugify } from "../lib/rules.mjs";
+import { liveStates } from "../lib/states.mjs";
+import { trailRecords } from "../lib/trails.mjs";
+
+const { stateCode = "", showState = false, idPrefix = "jump" } = Astro.props;
+const live = liveStates();
+const code = stateCode || live[0]?.code || "";
+const pack = code ? stateData(code) : null;
+const unit = pack?.state.jurisdiction_unit || "County";
+const counties = pack
+  ? [...pack.counties].sort((a, b) => a.county_name.localeCompare(b.county_name))
+  : [];
+const trails = code
+  ? [...trailRecords(code)].sort((a, b) => a.name.localeCompare(b.name))
+  : [];
+---
+<div class="quick-jumps">
+  {showState && (
+    <label class="jump-field">
+      <span>State</span>
+      <select id={`${idPrefix}-state`} data-jump-select>
+        <option value="">Choose a state</option>
+        {live.map((state) => (
+          <option value={stateHref(state.code)}>{state.name}</option>
+        ))}
+      </select>
+    </label>
+  )}
+  <label class="jump-field">
+    <span>County or trail</span>
+    <select id={`${idPrefix}-place`} data-jump-select data-jump-place>
+      <option value="">Choose a county or trail</option>
+      {counties.length > 0 && (
+        <optgroup label="Counties">
+          {counties.map((county) => (
+            <option value={countyHref(slugify(county.county_name, unit), undefined, code)}>{county.county_name}</option>
+          ))}
+        </optgroup>
+      )}
+      {trails.length > 0 && (
+        <optgroup label="Trails">
+          {trails.map((trail) => (
+            <option value={trailHref(trail.slug, undefined, code)}>{trail.name}</option>
+          ))}
+        </optgroup>
+      )}
+    </select>
+  </label>
+</div>

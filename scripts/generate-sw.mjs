@@ -19,6 +19,8 @@ const precache = [
   "/scripts/mode.js",
   "/scripts/picker.js",
   "/scripts/search.js",
+  "/scripts/jump.js",
+  "/near-me.json",
   "/scripts/share-boot.js",
   "/scripts/share.js",
   "/scripts/register-sw.js",
