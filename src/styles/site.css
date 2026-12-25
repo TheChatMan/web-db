@@ -170,7 +170,14 @@ html[data-mode="dark"] .t-a .dnav a.on,
   text-transform: uppercase;
 }
 
-.s-home .hero-side { display: block; }
+.hero .hero-side {
+  display: block;
+  margin-top: 12px;
+}
+
+@media (min-width: 900px) {
+  .hero .hero-side { margin-top: 0; }
+}
 
 .page {
   padding: 8px 16px 24px;
