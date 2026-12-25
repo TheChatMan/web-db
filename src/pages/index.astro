@@ -15,7 +15,6 @@ import { defaultState, liveStates, liveUnitLabel, unitPlural } from "../lib/stat
 
 const live = liveStates();
 const primary = defaultState();
-const totals = verifiedTotals(primary.code);
 const liveTotals = live.reduce((sum, state) => {
   const row = verifiedTotals(state.code);
   return { verified: sum.verified + row.verified, total: sum.total + row.total };
@@ -78,11 +77,6 @@ const browseItems = live.map((state) => {
     </div>
     <div class="hero-side">
       <StateTiles />
-      <div class="stats">
-        <div><b>{totals.total}</b><span>{unitPlural(primary.jurisdiction_unit, true)}</span></div>
-        <div><b>{totals.verified}</b><span>verified</span></div>
-        <div><b>{totals.pending}</b><span>pending</span></div>
-      </div>
       {live.length === 1 && <p class="cap"><a href={stateHref(primary.code)}>Open the {primary.name} map</a></p>}
     </div>
   </section>

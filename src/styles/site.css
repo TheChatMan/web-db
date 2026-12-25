@@ -170,7 +170,14 @@ html[data-mode="dark"] .t-a .dnav a.on,
   text-transform: uppercase;
 }
 
-.s-home .hero-side { display: block; }
+.hero .hero-side {
+  display: block;
+  margin-top: 12px;
+}
+
+@media (min-width: 900px) {
+  .hero .hero-side { margin-top: 0; }
+}
 
 .page {
   padding: 8px 16px 24px;
@@ -1026,8 +1033,6 @@ html[data-mode="dark"] .donate-qr img {
   gap: 8px;
 }
 
-.hero .stats b { color: var(--ink); }
-.hero .stats span { color: var(--mut); }
 .hero .cap a { color: var(--hero-tx); font-weight: 700; }
 
 @media (prefers-reduced-motion: reduce) {
