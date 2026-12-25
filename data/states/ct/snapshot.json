@@ -1,0 +1,33 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 8,
+      "sha256": "1accbbebba4077a0d2e966ab429272ecc009644d469c61a05bd462776669bf90"
+    },
+    "rules.json": {
+      "rows": 16,
+      "sha256": "228f44a129a3b19722be34147fa5db704817b31bf9c048d1a4b3b09dc3a7a9a2"
+    },
+    "sources.json": {
+      "rows": 14,
+      "sha256": "7838ac58622a1b819a058f72b7f6f49105243ae190e8286c2d5e7940820bee90"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "50a9aa766776d1aed2cf30feb97ff6096e5a9dbe6d5bc86c1158d66d784ddded"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Fairfield",
+    "Hartford",
+    "Litchfield",
+    "Middlesex",
+    "New Haven",
+    "New London",
+    "Tolland",
+    "Windham"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

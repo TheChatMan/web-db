@@ -1,0 +1,101 @@
+[
+ {
+  "trail_id": "TRL-RI-001",
+  "name": "East Bay Bike Path",
+  "aliases": [
+   "East Bay Bicycle Path"
+  ],
+  "manager": "RIDOT / RIDEM (manager not confirmed)",
+  "counties": [
+   "Providence",
+   "Bristol",
+   "Newport"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Listed by RIDOT among Rhode Island bike paths. Under 250-RICR-100-00-7.9(E), Class 1 e-bikes are permitted on bicycle trails or paths under DEM Division of Parks & Recreation, and Class 2 and 3 are prohibited except on roadways inside Division of Parks properties unless DEM gives written permission. The managing agency for this path was not confirmed on an official page in this sprint.",
+  "source_url": "https://www.dot.ri.gov/travel/bikeri/",
+  "source_label": "RIDOT Bike Rhode Island",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "RI-DEM-001"
+ },
+ {
+  "trail_id": "TRL-RI-002",
+  "name": "Blackstone River Bikeway",
+  "aliases": [
+   "Blackstone River Greenway"
+  ],
+  "manager": "RIDEM / NPS Blackstone River Valley NHP (manager not confirmed)",
+  "counties": [
+   "Providence"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Listed by RIDOT among Rhode Island bike paths; the NPS page describes it as a paved bikepath from Worcester, MA, to India Point Park in Providence, RI, but states no e-bike rule. DEM rule 250-RICR-100-00-7.9(E) applies on bicycle trails or paths under DEM Division of Parks & Recreation.",
+  "source_url": "https://www.nps.gov/thingstodo/blackstone-river-greenway-and-bikeway.htm",
+  "source_label": "NPS Blackstone River Greenway and Bikeway",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "RI-DEM-001"
+ },
+ {
+  "trail_id": "TRL-RI-003",
+  "name": "William C. O'Neill Bike Path (South County Bike Path)",
+  "aliases": [
+   "South County Bike Path"
+  ],
+  "manager": "RIDEM (manager not confirmed)",
+  "counties": [
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Listed by RIDOT among Rhode Island bike paths. Under 250-RICR-100-00-7.9(E), Class 1 e-bikes are permitted on bicycle trails or paths under DEM Division of Parks & Recreation, and Class 2 and 3 are prohibited except on roadways inside Division of Parks properties unless DEM gives written permission. The managing agency for this path was not confirmed on an official page in this sprint.",
+  "source_url": "https://www.dot.ri.gov/travel/bikeri/",
+  "source_label": "RIDOT Bike Rhode Island",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "RI-DEM-001"
+ },
+ {
+  "trail_id": "TRL-RI-004",
+  "name": "Washington Secondary Bike Path",
+  "aliases": [
+   "Washington Secondary Rail Trail"
+  ],
+  "manager": "RIDEM (manager not confirmed)",
+  "counties": [
+   "Kent",
+   "Providence"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Listed by RIDOT among Rhode Island bike paths. Under 250-RICR-100-00-7.9(E), Class 1 e-bikes are permitted on bicycle trails or paths under DEM Division of Parks & Recreation, and Class 2 and 3 are prohibited except on roadways inside Division of Parks properties unless DEM gives written permission. The managing agency for this path was not confirmed on an official page in this sprint.",
+  "source_url": "https://www.dot.ri.gov/travel/bikeri/",
+  "source_label": "RIDOT Bike Rhode Island",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "RI-DEM-001"
+ },
+ {
+  "trail_id": "TRL-RI-005",
+  "name": "Sachuest Point National Wildlife Refuge trails",
+  "aliases": [
+   "Sachuest Point NWR"
+  ],
+  "manager": "U.S. Fish and Wildlife Service",
+  "counties": [
+   "Newport"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Bikes are not allowed on the trails or in the building.",
+  "source_url": "https://www.fws.gov/locations/sachuest-point-national-wildlife-refuge/plan-your-visit",
+  "source_label": "USFWS Sachuest Point National Wildlife Refuge, Plan Your Visit",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "RI-FWS-001",
+  "quote": "Bikes are not allowed on the trails or in the building."
+ }
+]

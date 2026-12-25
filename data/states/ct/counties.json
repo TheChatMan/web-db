@@ -1,0 +1,74 @@
+[
+ {
+  "county_name": "Fairfield County",
+  "fips_code": "09001",
+  "county_seat": "Bridgeport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "Hartford County",
+  "fips_code": "09003",
+  "county_seat": "Hartford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "Litchfield County",
+  "fips_code": "09005",
+  "county_seat": "Litchfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "Middlesex County",
+  "fips_code": "09007",
+  "county_seat": "Middletown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "New Haven County",
+  "fips_code": "09009",
+  "county_seat": "New Haven",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "New London County",
+  "fips_code": "09011",
+  "county_seat": "New London",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "Tolland County",
+  "fips_code": "09013",
+  "county_seat": "Tolland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ },
+ {
+  "county_name": "Windham County",
+  "fips_code": "09015",
+  "county_seat": "Putnam",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.cga.ct.gov/2026/sup/chap_246.htm",
+  "ordinance_host": "No county government in Connecticut; municipal ordinances pending lookup"
+ }
+]

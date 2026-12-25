@@ -1,0 +1,177 @@
+[
+ {
+  "trail_id": "TRL-VT-001",
+  "name": "Lamoille Valley Rail Trail",
+  "aliases": [
+   "LVRT"
+  ],
+  "manager": "Vermont Agency of Transportation (Vermont Rail Trails)",
+  "counties": [
+   "Caledonia",
+   "Franklin",
+   "Lamoille",
+   "Orleans",
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "All non-motorized uses are allowed and e-bikes are allowed. The trail links 18 towns from St. Johnsbury to Swanton across five counties. No county-level e-bike rule is verified in these counties.",
+  "quote": "All non-motorized uses are allowed. E-bikes are allowed.",
+  "source_url": "https://railtrails.vermont.gov/trails/lamoille-valley-rail-trail/",
+  "source_label": "Vermont Rail Trails, Lamoille Valley Rail Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-VTRANS-001"
+ },
+ {
+  "trail_id": "TRL-VT-002",
+  "name": "Missisquoi Valley Rail Trail",
+  "aliases": [
+   "MVRT"
+  ],
+  "manager": "Vermont Agency of Transportation (Vermont Rail Trails)",
+  "counties": [
+   "Franklin"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "All non-motorized uses are allowed and e-bikes are allowed. The 26.4-mile trail runs through Franklin County. No county-level e-bike rule is verified in these counties.",
+  "quote": "All non-motorized uses are allowed. E-bikes are allowed.",
+  "source_url": "https://railtrails.vermont.gov/trails/missisquoi-valley-rail-trail/",
+  "source_label": "Vermont Rail Trails, Missisquoi Valley Rail Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-VTRANS-001"
+ },
+ {
+  "trail_id": "TRL-VT-003",
+  "name": "Delaware & Hudson Rail Trail",
+  "aliases": [
+   "DHRT",
+   "D&H Rail Trail"
+  ],
+  "manager": "Vermont Agency of Transportation (Vermont Rail Trails)",
+  "counties": [
+   "Rutland"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes allowed; ATVs and other motorized recreation are not allowed. Runs through Castleton, Poultney, West Pawlet and Rupert. No county-level e-bike rule is verified in these counties.",
+  "quote": "E-bikes allowed.",
+  "source_url": "https://railtrails.vermont.gov/trails/delaware-hudson-rail-trail/",
+  "source_label": "Vermont Rail Trails, Delaware & Hudson Rail Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-VTRANS-001"
+ },
+ {
+  "trail_id": "TRL-VT-004",
+  "name": "Beebe Spur Rail Trail",
+  "aliases": [
+   "BSRT"
+  ],
+  "manager": "Vermont Agency of Transportation (Vermont Rail Trails)",
+  "counties": [
+   "Orleans"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes allowed. Runs through Newport and Derby to the Canadian border. No county-level e-bike rule is verified in these counties.",
+  "quote": "E-bikes allowed.",
+  "source_url": "https://railtrails.vermont.gov/trails/beebe-spur-rail-trail/",
+  "source_label": "Vermont Rail Trails, Beebe Spur Rail Trail",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-VTRANS-001"
+ },
+ {
+  "trail_id": "TRL-VT-005",
+  "name": "Green Mountain National Forest trails",
+  "aliases": [
+   "GMNF mountain bike trails"
+  ],
+  "manager": "USDA Forest Service, Green Mountain National Forest",
+  "counties": [
+   "Addison",
+   "Bennington",
+   "Rutland",
+   "Windham",
+   "Windsor"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "E-bikes (full electric motor power or pedal assist) are not allowed on non-motorized Forest Service trails, but are allowed on motorized trails and roads on the national forest. County list is approximate; confirm on the forest map. No county-level e-bike rule is verified in these counties.",
+  "quote": "are not allowed on non-motorized FS trails, but are allowed on motorized trails and roads on the national forest.",
+  "source_url": "https://www.fs.usda.gov/r09/gmfl/recreation/opportunities/biking",
+  "source_label": "USFS Green Mountain and Finger Lakes National Forests, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-USFS-001"
+ },
+ {
+  "trail_id": "TRL-VT-006",
+  "name": "Appalachian National Scenic Trail (Green Mountain National Forest)",
+  "aliases": [
+   "AT",
+   "Long Trail (shared sections)"
+  ],
+  "manager": "USDA Forest Service, Green Mountain National Forest; National Park Service",
+  "counties": [
+   "Addison",
+   "Bennington",
+   "Rutland",
+   "Windham",
+   "Windsor"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Using a bicycle or motorized vehicle is prohibited on the Appalachian Trail and its management area in the Green Mountain National Forest, except while crossing on another route where such use is permitted. County list is approximate. No county-level e-bike rule is verified in these counties.",
+  "quote": "Using a bicycle or motorized vehicle EXCEPT while crossing the trail on another route where such use is permitted.",
+  "source_url": "https://www.fs.usda.gov/r09/gmfl/alerts/appalachian-trail-and-long-trail-use-restrictions-green-mountain-national-forest-vt",
+  "source_label": "USFS, Appalachian Trail and Long Trail Use Restrictions",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-USFS-002"
+ },
+ {
+  "trail_id": "TRL-VT-007",
+  "name": "Marsh-Billings-Rockefeller NHP carriage roads and trails",
+  "aliases": [
+   "MABI carriage roads"
+  ],
+  "manager": "National Park Service, Marsh-Billings-Rockefeller National Historical Park",
+  "counties": [
+   "Windsor"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Bicycles are prohibited on all carriage roads and park trails, so e-bikes are not allowed there. Windsor County has no verified county-level e-bike rule.",
+  "quote": "Bicyles are prohibited on all carriage roads and park trails.",
+  "source_url": "https://www.nps.gov/mabi/faqs.htm",
+  "source_label": "NPS Marsh-Billings-Rockefeller NHP, FAQs",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-NPS-001"
+ },
+ {
+  "trail_id": "TRL-VT-008",
+  "name": "Burlington Greenway (Island Line Trail)",
+  "aliases": [
+   "Burlington Greenway Multi-Use Path",
+   "Island Line Trail"
+  ],
+  "manager": "City of Burlington, Parks, Recreation & Waterfront",
+  "counties": [
+   "Chittenden"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Burlington Code section 6-3(a) allows electric bicycles upon multi-use paths and shared-use paths. The city Greenway page states e-motos, motorcycles and unauthorized vehicles are not allowed and cyclists must yield to people walking. This is a city rule; Chittenden County stays In progress.",
+  "quote": "bicycles, electric bicycles, motor-assisted bicycles, micromobility devices, and motor-assisted micromobility devices are allowed upon bike paths, bike lanes, bicycle and pedestrian pathways, multi-use paths, shared-use paths, and in crosswalks.",
+  "source_url": "https://ecode360.com/51804348",
+  "source_label": "Burlington Code chapter 6, section 6-3",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "VT-MU-001"
+ }
+]

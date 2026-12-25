@@ -1,0 +1,128 @@
+[
+ {
+  "county_name": "Addison County",
+  "fips_code": "50001",
+  "county_seat": "Middlebury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bennington County",
+  "fips_code": "50003",
+  "county_seat": "Bennington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Caledonia County",
+  "fips_code": "50005",
+  "county_seat": "St. Johnsbury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chittenden County",
+  "fips_code": "50007",
+  "county_seat": "Burlington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Essex County",
+  "fips_code": "50009",
+  "county_seat": "Guildhall",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "50011",
+  "county_seat": "St. Albans",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grand Isle County",
+  "fips_code": "50013",
+  "county_seat": "North Hero",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lamoille County",
+  "fips_code": "50015",
+  "county_seat": "Hyde Park",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orange County",
+  "fips_code": "50017",
+  "county_seat": "Chelsea",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orleans County",
+  "fips_code": "50019",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rutland County",
+  "fips_code": "50021",
+  "county_seat": "Rutland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "50023",
+  "county_seat": "Montpelier",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Windham County",
+  "fips_code": "50025",
+  "county_seat": "Newfane",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Windsor County",
+  "fips_code": "50027",
+  "county_seat": "Woodstock",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.vermont.gov/statutes/section/23/013/01136a",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

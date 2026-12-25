@@ -1,0 +1,160 @@
+[
+ {
+  "trail_id": "TRL-ME-001",
+  "name": "Acadia National Park carriage roads",
+  "aliases": [
+   "Acadia carriage roads"
+  ],
+  "manager": "National Park Service, Acadia National Park",
+  "counties": [
+   "Hancock"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Class 1 E-bikes are permitted on carriage roads. Class 2 and 3 are not allowed. No bicycle may exceed 20 mph on the carriage roads.",
+  "source_url": "https://www.nps.gov/acad/planyourvisit/bicycling.htm",
+  "source_label": "NPS Acadia National Park, Bicycling",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ME-NPS-001",
+  "quote": "Class 1 E-bikes are permitted on carriage roads. Class 2 and 3 are not allowed."
+ },
+ {
+  "trail_id": "TRL-ME-002",
+  "name": "Schoodic bike paths (Acadia National Park, Schoodic District)",
+  "aliases": [
+   "Schoodic Peninsula bike paths"
+  ],
+  "manager": "National Park Service, Acadia National Park",
+  "counties": [
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "The NPS article says Class 1 e-bikes are allowed where traditional bicycles are allowed in Acadia, and Class 2 and Class 3 e-bikes continue to be prohibited on the carriage roads and Schoodic bike paths; the speed limit on carriage roads and Schoodic bike paths was reduced from 25 mph to 20 mph.",
+  "source_url": "https://www.nps.gov/articles/ebikes-prohibited.htm",
+  "source_label": "NPS article, Only Class 1 e-Bikes Allowed on Acadia's Carriage Roads",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ME-NPS-001",
+  "quote": "Class 2 e-bikes continue to be prohibited on the carriage roads and Schoodic bike paths because they can be powered by a throttle that does not require the rider to pedal."
+ },
+ {
+  "trail_id": "TRL-ME-003",
+  "name": "Down East Sunrise Trail",
+  "aliases": [
+   "DEST"
+  ],
+  "manager": "Maine Bureau of Parks and Lands",
+  "counties": [
+   "Hancock",
+   "Washington"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Listed by the Bureau of Parks and Lands as a multi-use rail trail. The trail page says motorized users must yield to non-motorized users and points to Rules for State Parks and Historic Sites; it states no e-bike specific rule. State law 29-A M.R.S. section 2063(14)(F) applies to bicycle and multi-use paths.",
+  "source_url": "http://www.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=94",
+  "source_label": "Maine Bureau of Parks and Lands, Down East Sunrise Trail",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "ME-BPL-001"
+ },
+ {
+  "trail_id": "TRL-ME-004",
+  "name": "Baxter State Park roads and Dwelley Pond Trail",
+  "aliases": [
+   "Baxter State Park"
+  ],
+  "manager": "Baxter State Park Authority",
+  "counties": [
+   "Piscataquis"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Unless further restricted for safety reasons, bicycle use within the Park shall be restricted to maintained roads and the Dwelley Pond Trail. Bicycle use is allowed on the Abol Stream Trail December 1 to April 1. E-bikes are not mentioned separately.",
+  "source_url": "https://baxterstatepark.org/wp-content/uploads/2024/03/Chapter-1-Rules-and-Regs-2024.docx.pdf",
+  "source_label": "Baxter State Park Rules and Regulations, Chapter 1 (2024)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "ME-BSP-001",
+  "quote": "bicycle use within the Park shall be restricted to maintained"
+ },
+ {
+  "trail_id": "TRL-ME-005",
+  "name": "Kennebec River Rail Trail",
+  "aliases": [
+   "KRRT"
+  ],
+  "manager": "Not confirmed on an official page in this sprint",
+  "counties": [
+   "Kennebec"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "No official government page stating an e-bike rule for this trail was checked in this sprint. State law 29-A M.R.S. section 2063(14)(F) applies to bicycle and multi-use paths: Class 1 and 2 allowed unless the path authority prohibits them; Class 3 not allowed unless within a highway or roadway or authorized.",
+  "source_url": "https://www.maine.gov/dacf/parks/trail_activities/biking.shtml",
+  "source_label": "Maine Bureau of Parks and Lands, Biking",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-ME-006",
+  "name": "Eastern Trail",
+  "aliases": [
+   "Eastern Trail, southern Maine"
+  ],
+  "manager": "Not confirmed on an official page in this sprint",
+  "counties": [
+   "York",
+   "Cumberland"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "No official government page stating an e-bike rule for this trail was checked in this sprint. State law 29-A M.R.S. section 2063(14)(F) applies to bicycle and multi-use paths.",
+  "source_url": "https://www.maine.gov/dacf/parks/trail_activities/biking.shtml",
+  "source_label": "Maine Bureau of Parks and Lands, Biking",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-ME-007",
+  "name": "Mountain Division Trail",
+  "aliases": [
+   "Mountain Division Line trail"
+  ],
+  "manager": "Not confirmed on an official page in this sprint",
+  "counties": [
+   "Cumberland",
+   "Oxford"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "No official government page stating an e-bike rule for this trail was checked in this sprint. State law 29-A M.R.S. section 2063(14)(F) applies to bicycle and multi-use paths, including the natural surface rule in (F)(3).",
+  "source_url": "https://www.maine.gov/dacf/parks/trail_activities/biking.shtml",
+  "source_label": "Maine Bureau of Parks and Lands, Biking",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": ""
+ },
+ {
+  "trail_id": "TRL-ME-008",
+  "name": "White Mountain National Forest trails and roads (Maine portion)",
+  "aliases": [
+   "WMNF"
+  ],
+  "manager": "USDA Forest Service",
+  "counties": [
+   "Oxford"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "The White Mountain National Forest Biking and E-Biking page says all trails, roads and travel corridors are open to mountain bikes except in Wilderness areas, on the Appalachian Trail, or where otherwise posted; it states no separate e-bike rule. The national Forest Service statement allows Class 1, 2 and 3 e-bikes on motorized trails and roads.",
+  "source_url": "https://www.fs.usda.gov/r09/whitemountain/recreation/opportunities/biking",
+  "source_label": "USDA Forest Service, White Mountain National Forest, Biking and E-Biking",
+  "checked": "2026-12-24",
+  "status": "unverified",
+  "site_page": "ME-USFS-001"
+ }
+]

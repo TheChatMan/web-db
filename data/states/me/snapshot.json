@@ -1,0 +1,41 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 16,
+      "sha256": "c12159d17725836ce1c321f7d8abc439789e842d92e36579df7784dc12ec0e99"
+    },
+    "rules.json": {
+      "rows": 19,
+      "sha256": "9affb504a6afc8ce55999ffad2fca9d67864bbe01010a68dc3e6efb001284cf8"
+    },
+    "sources.json": {
+      "rows": 20,
+      "sha256": "87966bed0cec8a85a0d0d96e324f8618e37b170eb530a219c547709385cc3964"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "143c304780a7b66b9cd5d8137521709a7cd42a7187b0f1de73cf313822f63a68"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Androscoggin",
+    "Aroostook",
+    "Cumberland",
+    "Franklin",
+    "Hancock",
+    "Kennebec",
+    "Knox",
+    "Lincoln",
+    "Oxford",
+    "Penobscot",
+    "Piscataquis",
+    "Sagadahoc",
+    "Somerset",
+    "Waldo",
+    "Washington",
+    "York"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

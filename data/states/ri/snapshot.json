@@ -1,0 +1,30 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 5,
+      "sha256": "4b98fbf7e59c25285e51013e95e0ad9ef43af85006888bd5b5a8c0265caffe2a"
+    },
+    "rules.json": {
+      "rows": 16,
+      "sha256": "2b6dab788ec0fb55dc64229ab3e1599840eba946e5bad6b22e6a9fa031a9225a"
+    },
+    "sources.json": {
+      "rows": 22,
+      "sha256": "12292bab677d687566d20ebdc4455b83e3f95b7f45281342484babb43c3e23f9"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "40e8ca4fb02b66aecdc909c5384c54a10be5bcf3b264768c353ec05ba4e5a73e"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Bristol",
+    "Kent",
+    "Newport",
+    "Providence",
+    "Washington"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

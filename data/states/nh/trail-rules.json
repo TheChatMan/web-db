@@ -1,0 +1,201 @@
+[
+ {
+  "trail_id": "TRL-NH-001",
+  "name": "Franconia Notch State Park Recreational Trail",
+  "aliases": [
+   "Franconia Notch Bike Path"
+  ],
+  "manager": "NH State Parks (DNCR)",
+  "counties": [
+   "Grafton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Paved trail paralleling the I-93 Parkway, listed by DNCR among recommended bicycling trails. DNCR policy: Class 1 and 2 e-bikes can be used on DNCR managed trails where traditional bikes are allowed; Class 3 bicycles are permitted only on Class III recreational roads, park roads, and rail trails. DNCR lists bicycle use as not recommended in Franconia Notch State Park except the bike path.",
+  "quote": "This paved trail parallels the Parkway.",
+  "source_url": "https://www.nhstateparks.org/things-to-do/biking",
+  "source_label": "NH State Parks, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-DNCR-001"
+ },
+ {
+  "trail_id": "TRL-NH-002",
+  "name": "Northern Recreational Rail Trail",
+  "aliases": [
+   "Northern Rail Trail"
+  ],
+  "manager": "NH State Parks, Bureau of Trails (DNCR)",
+  "counties": [
+   "Merrimack",
+   "Grafton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "State-owned rail trail, 59.3 miles, Boscawen to Lebanon, listed as a non-motorized rail trail with snowmobile use. As a state rail trail, DNCR policy permits Class 3 bicycles on it, and Class 1 and 2 e-bikes can be used where traditional bikes are allowed.",
+  "quote": "Northern Recreational Rail Trail (Boscawen-Lebanon) 59.3 miles",
+  "source_url": "https://www.nhstateparks.org/find-parks-trails/recreational-rail-trails",
+  "source_label": "NH State Parks, Recreational Rail Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-DNCR-002",
+  "supplements": [
+   {
+    "quote": "Class 3 bicycles are permitted only on Class III recreational roads, park roads, and rail trails.",
+    "source_url": "https://www.nhstateparks.org/things-to-do/biking",
+    "source_label": "NH State Parks, Biking"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-NH-003",
+  "name": "Presidential Recreational Rail Trail",
+  "aliases": [
+   "Presidential Rail Trail"
+  ],
+  "manager": "NH State Parks, Bureau of Trails (DNCR)",
+  "counties": [
+   "Coos"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "State-owned rail trail, 18.3 miles, Jefferson to Gorham, listed under motorized use with snow cover only. As a state rail trail, DNCR policy permits Class 3 bicycles on it, and Class 1 and 2 e-bikes can be used where traditional bikes are allowed.",
+  "quote": "Presidential Recreational Rail Trail (Jefferson-Gorham) 18.3 miles",
+  "source_url": "https://www.nhstateparks.org/find-parks-trails/recreational-rail-trails",
+  "source_label": "NH State Parks, Recreational Rail Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-DNCR-002"
+ },
+ {
+  "trail_id": "TRL-NH-004",
+  "name": "Ashuelot Recreational Rail Trail",
+  "aliases": [
+   "Ashuelot Rail Trail"
+  ],
+  "manager": "NH State Parks, Bureau of Trails (DNCR)",
+  "counties": [
+   "Cheshire"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "State-owned rail trail, 21 miles, Keene to Winchester, listed as a non-motorized rail trail with snowmobile use. As a state rail trail, DNCR policy permits Class 3 bicycles on it, and Class 1 and 2 e-bikes can be used where traditional bikes are allowed.",
+  "quote": "Ashuelot Recreational Rail Trail (Keene-Winchester) 21 miles",
+  "source_url": "https://www.nhstateparks.org/find-parks-trails/recreational-rail-trails",
+  "source_label": "NH State Parks, Recreational Rail Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-DNCR-002"
+ },
+ {
+  "trail_id": "TRL-NH-005",
+  "name": "Rockingham Recreational Rail Trail, Portsmouth Branch",
+  "aliases": [
+   "NH Seacoast Greenway (Rockingham Rail Trail Portsmouth Branch)"
+  ],
+  "manager": "NH State Parks, Bureau of Trails (DNCR)",
+  "counties": [
+   "Hillsborough",
+   "Rockingham"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "State-owned rail trail, 25.3 miles, Manchester to Newfields, listed as a non-motorized rail trail with snowmobile use. As a state rail trail, DNCR policy permits Class 3 bicycles on it, and Class 1 and 2 e-bikes can be used where traditional bikes are allowed.",
+  "quote": "Rockingham Recreational Rail Trail, Portsmouth Branch (Manchester-Newfields) -25.3 miles",
+  "source_url": "https://www.nhstateparks.org/find-parks-trails/recreational-rail-trails",
+  "source_label": "NH State Parks, Recreational Rail Trails",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-DNCR-002"
+ },
+ {
+  "trail_id": "TRL-NH-006",
+  "name": "Bear Brook State Park trails",
+  "aliases": [
+   "Bear Brook State Park"
+  ],
+  "manager": "NH State Parks (DNCR)",
+  "counties": [
+   "Merrimack"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "DNCR lists over 40 miles of designated trails and roads in Bear Brook State Park (Allenstown) for bicycling. DNCR policy: Class 1 and 2 e-bikes can be used on DNCR managed trails where traditional bikes are allowed; Class 3 only on Class III recreational roads, park roads, and rail trails; 20 mph unless signed otherwise.",
+  "quote": "Over 40 miles of designated trails and roads in the park offer year-round adventure.",
+  "source_url": "https://www.nhstateparks.org/things-to-do/biking",
+  "source_label": "NH State Parks, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-DNCR-001"
+ },
+ {
+  "trail_id": "TRL-NH-007",
+  "name": "Saint-Gaudens National Historical Park roads and trails",
+  "aliases": [
+   "Saint-Gaudens NHP"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Sullivan"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Bicycles (including ebikes) are permitted in the parking lots and on the paved and gravel roadways; grassy areas, gardens, meadows, pedestrian walkways and the nature trails are closed to bicycles (including ebikes).",
+  "quote": "Grassy areas, gardens, meadows, pedestrian walkways and the nature trails are closed to bicycles (including ebikes).",
+  "source_url": "https://www.nps.gov/saga/learn/management/superintendent-s-compendium.htm",
+  "source_label": "NPS Saint-Gaudens NHP, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-NPS-001"
+ },
+ {
+  "trail_id": "TRL-NH-008",
+  "name": "Appalachian National Scenic Trail (New Hampshire section)",
+  "aliases": [
+   "Appalachian Trail; AT"
+  ],
+  "manager": "National Park Service",
+  "counties": [
+   "Grafton",
+   "Coos"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Bicycles, motorcycles and other motor vehicles are prohibited on the Appalachian National Scenic Trail.",
+  "quote": "The use of bicycles, motorcycles or other motor vehicles is prohibited.",
+  "source_url": "https://www.ecfr.gov/current/title-36/chapter-I/part-7/section-7.100",
+  "source_label": "36 CFR 7.100 (eCFR)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-NPS-002"
+ },
+ {
+  "trail_id": "TRL-NH-009",
+  "name": "White Mountain National Forest trails and roads",
+  "aliases": [
+   "WMNF"
+  ],
+  "manager": "USDA Forest Service",
+  "counties": [
+   "Carroll",
+   "Coos",
+   "Grafton"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Mountain bikes are allowed on trails, roads and travel corridors except in Wilderness, on the Appalachian Trail, or where posted. E-bikes are managed as motor vehicles; Class 1, 2 and 3 e-bikes are allowed on motorized trails and roads, and non-motorized trails need a designation before e-bike use.",
+  "quote": "Class 1, 2, and 3 e-bikes are allowed on motorized trails and roads on national forests and grasslands.",
+  "source_url": "https://www.fs.usda.gov/visit/e-bikes",
+  "source_label": "US Forest Service, Electric Bicycle Use",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NH-USFS-001",
+  "supplements": [
+   {
+    "quote": "except in Congressionally designated Wilderness areas, on the Appalachian Trail, or where otherwise posted.",
+    "source_url": "https://www.fs.usda.gov/r09/whitemountain/recreation/opportunities/biking",
+    "source_label": "White Mountain National Forest, Biking and E-Biking"
+   }
+  ]
+ }
+]

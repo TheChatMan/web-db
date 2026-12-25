@@ -333,6 +333,47 @@ test("Massachusetts unverified trail rows are not override boxes", () => {
   assert.equal(countyOverrideModel("Nantucket County", "ma"), null);
 });
 
+test("Connecticut unverified trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Hartford County", "ct"), null);
+  assert.equal(countyOverrideModel("Fairfield County", "ct"), null);
+  assert.equal(countyOverrideModel("New Haven County", "ct"), null);
+});
+
+test("Newport shows the Sachuest Point trail note and Providence matching rows stay hidden", () => {
+  const newport = countyOverrideModel("Newport County", "ri");
+  assert.deepEqual(ids(newport), ["TRL-RI-005"]);
+  assert.match(newport.official[0].rule_summary, /Bikes are not allowed/);
+  assert.equal(countyOverrideModel("Providence County", "ri"), null);
+  assert.equal(countyOverrideModel("Washington County", "ri"), null);
+});
+
+test("Sullivan shows the Saint-Gaudens note and Hillsborough matching rows stay hidden", () => {
+  const sullivan = countyOverrideModel("Sullivan County", "nh");
+  assert.deepEqual(ids(sullivan), ["TRL-NH-007"]);
+  assert.match(sullivan.official[0].rule_summary, /Saint-Gaudens|nature trails/);
+  const grafton = countyOverrideModel("Grafton County", "nh");
+  assert.deepEqual(ids(grafton), ["TRL-NH-008", "TRL-NH-009"]);
+  assert.equal(countyOverrideModel("Hillsborough County", "nh"), null);
+  assert.equal(countyOverrideModel("Merrimack County", "nh"), null);
+});
+
+test("Vermont unverified trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Chittenden County", "vt"), null);
+  assert.equal(countyOverrideModel("Windsor County", "vt"), null);
+  assert.equal(countyOverrideModel("Washington County", "vt"), null);
+});
+
+test("Hancock shows the Acadia carriage road note and Cumberland matching rows stay hidden", () => {
+  const hancock = countyOverrideModel("Hancock County", "me");
+  assert.deepEqual(ids(hancock), ["TRL-ME-001"]);
+  assert.match(hancock.official[0].rule_summary, /Class 1 E-bikes are permitted on carriage roads/);
+  const piscataquis = countyOverrideModel("Piscataquis County", "me");
+  assert.deepEqual(ids(piscataquis), ["TRL-ME-004"]);
+  assert.match(piscataquis.official[0].rule_summary, /Dwelley Pond Trail|maintained roads/);
+  assert.equal(countyOverrideModel("Cumberland County", "me"), null);
+  assert.equal(countyOverrideModel("Washington County", "me")?.official.map((row) => row.trail_id).join(","), "TRL-ME-002");
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);
