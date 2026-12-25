@@ -1,0 +1,35 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 10,
+      "sha256": "5b9a0a7461e211ebd9dd3ea334c53cdfb9b042f49b5b717d3950edee86bee94a"
+    },
+    "rules.json": {
+      "rows": 15,
+      "sha256": "5a453c2638e404238a6d270c1c5a6efc0c78cfba6971a15c7e7dcae8010f13e6"
+    },
+    "sources.json": {
+      "rows": 28,
+      "sha256": "49c6a89e91bf42cfb79eef2f8cc3c76620375ba67c234892229b7d6aa34698df"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "5ad8f22e789f86bfff65e13ef75b5c59906ef6266c973a76ea309292ad111b91"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Belknap",
+    "Carroll",
+    "Cheshire",
+    "Coos",
+    "Grafton",
+    "Hillsborough",
+    "Merrimack",
+    "Rockingham",
+    "Strafford",
+    "Sullivan"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

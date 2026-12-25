@@ -175,6 +175,11 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-ny.xml");
   expect(index).toContain("/sitemap-nj.xml");
   expect(index).toContain("/sitemap-ma.xml");
+  expect(index).toContain("/sitemap-ct.xml");
+  expect(index).toContain("/sitemap-ri.xml");
+  expect(index).toContain("/sitemap-nh.xml");
+  expect(index).toContain("/sitemap-vt.xml");
+  expect(index).toContain("/sitemap-me.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -479,6 +484,32 @@ test("axe is clean on every page type", async ({ page }) => {
     "/ma/suffolk/",
     "/ma/nantucket/",
     "/ma/state-law/",
+    "/ct/",
+    "/ct/hartford/",
+    "/ct/fairfield/",
+    "/ct/new-haven/",
+    "/ct/state-law/",
+    "/ri/",
+    "/ri/providence/",
+    "/ri/newport/",
+    "/ri/washington/",
+    "/ri/state-law/",
+    "/nh/",
+    "/nh/hillsborough/",
+    "/nh/cheshire/",
+    "/nh/rockingham/",
+    "/nh/sullivan/",
+    "/nh/state-law/",
+    "/vt/",
+    "/vt/chittenden/",
+    "/vt/windsor/",
+    "/vt/washington/",
+    "/vt/state-law/",
+    "/me/",
+    "/me/cumberland/",
+    "/me/hancock/",
+    "/me/piscataquis/",
+    "/me/state-law/",
     "/progress/",
     "/map/",
     "/how-we-verify/",
@@ -636,6 +667,11 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/ny/new-york/")).toBe(1);
   expect(await letterPages("/nj/essex/")).toBe(1);
   expect(await letterPages("/ma/middlesex/")).toBe(1);
+  expect(await letterPages("/ct/hartford/")).toBe(1);
+  expect(await letterPages("/ri/providence/")).toBe(1);
+  expect(await letterPages("/nh/hillsborough/")).toBe(1);
+  expect(await letterPages("/vt/chittenden/")).toBe(1);
+  expect(await letterPages("/me/cumberland/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -2476,6 +2512,134 @@ test("New Jersey Bergen and Essex pages render the 2026 statute overhaul", async
   await expect(page.getByText("P.L.2025, c.285").first()).toBeVisible();
 });
 
+test("Connecticut Hartford and Fairfield pages stay pending with municipal notices", async ({ page }) => {
+  await page.goto("/ct/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Connecticut");
+  await expectClean(page);
+
+  await page.goto("/ct/hartford/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hartford County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ct/fairfield/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Fairfield County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#CT-MU-001")).toBeVisible();
+
+  await page.goto("/ct/new-haven/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New Haven County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+
+  await page.goto("/ct/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and CT DEEP");
+  await expect(page.getByText("Conn. Gen. Stat. section 14-1").first()).toBeVisible();
+});
+
+test("Rhode Island Providence and Newport pages stay pending with refuge notes", async ({ page }) => {
+  await page.goto("/ri/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Rhode Island");
+  await expectClean(page);
+
+  await page.goto("/ri/providence/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Providence County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ri/newport/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Newport County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#RI-FWS-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-RI-005']")).toContainText("Sachuest Point");
+
+  await page.goto("/ri/washington/");
+  await expect(page.locator("#RI-MUN-001")).toBeVisible();
+  await expect(page.locator("#RI-FWS-002")).toBeVisible();
+
+  await page.goto("/ri/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and DEM");
+  await expect(page.getByText("R.I. Gen. Laws 31-19.7-1").first()).toBeVisible();
+});
+
+test("New Hampshire Hillsborough and Cheshire pages stay pending with city notices", async ({ page }) => {
+  await page.goto("/nh/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New Hampshire");
+  await expectClean(page);
+
+  await page.goto("/nh/hillsborough/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hillsborough County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/nh/cheshire/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Cheshire County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("#NH-MU-001")).toBeVisible();
+
+  await page.goto("/nh/rockingham/");
+  await expect(page.locator("#NH-MU-002")).toBeVisible();
+
+  await page.goto("/nh/sullivan/");
+  await expect(page.locator("[data-trail-override='TRL-NH-007']")).toContainText("Saint-Gaudens");
+
+  await page.goto("/nh/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and NH DNCR");
+  await expect(page.getByText("RSA 259:27-a").first()).toBeVisible();
+});
+
+test("Vermont Chittenden and Windsor pages stay pending with municipal and park notes", async ({ page }) => {
+  await page.goto("/vt/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Vermont");
+  await expectClean(page);
+
+  await page.goto("/vt/chittenden/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Chittenden County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#VT-MU-001")).toBeVisible();
+
+  await page.goto("/vt/windsor/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Windsor County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("#VT-NPS-001")).toBeVisible();
+
+  await page.goto("/vt/washington/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Washington County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+
+  await page.goto("/vt/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and VT FPR");
+  await expect(page.getByText("23 V.S.A. section 4(46)").first()).toBeVisible();
+});
+
+test("Maine Cumberland and Hancock pages stay pending with municipal and park notes", async ({ page }) => {
+  await page.goto("/me/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Maine");
+  await expectClean(page);
+
+  await page.goto("/me/cumberland/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Cumberland County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#ME-MUN-001")).toBeVisible();
+
+  await page.goto("/me/hancock/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Hancock County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("#ME-MUN-002")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-ME-001']")).toContainText("Acadia");
+
+  await page.goto("/me/piscataquis/");
+  await expect(page.locator("#ME-BSP-001")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-ME-004']")).toContainText("Baxter");
+
+  await page.goto("/me/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and BPL");
+  await expect(page.getByText("29-A M.R.S. section 101(22-B)").first()).toBeVisible();
+});
+
 test("Massachusetts Middlesex and Nantucket pages stay pending with municipal notices", async ({ page }) => {
   await page.goto("/ma/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Massachusetts");
@@ -2663,7 +2827,7 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/va\/arlington\/c1\/$/);
 
-  await context.setGeolocation({ latitude: 41.7658, longitude: -72.6734 });
+  await context.setGeolocation({ latitude: 43.6532, longitude: -79.3832 });
   await page.goto("/wi/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");

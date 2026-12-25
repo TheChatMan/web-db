@@ -1,0 +1,129 @@
+[
+ {
+  "trail_id": "TRL-CT-001",
+  "name": "Air Line State Park Trail",
+  "aliases": [
+   "Air Line Trail"
+  ],
+  "manager": "Connecticut DEEP, State Parks and Forests",
+  "counties": [
+   "Middlesex",
+   "New London",
+   "Tolland",
+   "Windham"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DEEP describes the Air Line State Park Trail as a multi-use trail stretching fifty miles from Thompson to Portland and says mountain bikes can be used on all designated multi-use trails unless posted otherwise. The page has no e-bike-specific text. Connecticut section 14-289k applies: class 3 e-bikes may not be ridden on bicycle or multiuse trails or paths; class 2 e-bikes may not be ridden on natural-surface nonmotorized trails unless local ordinance permits; class 1 is not restricted by section 14-289k(d) since October 1, 2025.",
+  "quote": "Mountain bikes can be used on all designated multi-use trails unless posted otherwise.",
+  "source_url": "https://ctparks.com/parks/air-line-state-park-trail",
+  "source_label": "Air Line State Park Trail, CT State Parks and Forests",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CT-ST-004"
+ },
+ {
+  "trail_id": "TRL-CT-002",
+  "name": "Farmington Canal Heritage Trail (Farmington Canal Greenway State Park section)",
+  "aliases": [
+   "Farmington Canal State Park Trail",
+   "Farmington Canal Trail"
+  ],
+  "manager": "Connecticut DEEP, State Parks and Forests (state park section); towns manage other sections",
+  "counties": [
+   "New Haven",
+   "Hartford"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DEEP describes the Farmington Canal State Park Trail in Cheshire and Hamden as part of the Farmington Canal Heritage Trail from Suffield to New Haven and as a non-motorized multi-use trail. The page has no e-bike-specific text. Connecticut section 14-289k applies: class 3 e-bikes may not be ridden on bicycle or multiuse trails or paths; class 2 e-bikes may not be ridden on natural-surface nonmotorized trails unless local ordinance permits; class 1 is not restricted by section 14-289k(d) since October 1, 2025.",
+  "quote": "The non-motorized multi-use trail follows the path of the Farmington Canal",
+  "source_url": "https://ctparks.com/parks/farmington-canal-greenway-state-park",
+  "source_label": "Farmington Canal Greenway State Park, CT State Parks and Forests",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CT-ST-004"
+ },
+ {
+  "trail_id": "TRL-CT-003",
+  "name": "Hop River State Park Trail",
+  "aliases": [
+   "Hop River Trail"
+  ],
+  "manager": "Connecticut DEEP, State Parks and Forests",
+  "counties": [
+   "Hartford",
+   "Tolland"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DEEP describes the Hop River State Park Trail as following a former railroad line over twenty miles through Manchester, Vernon, Bolton, Coventry, Andover and Columbia. The page has no e-bike-specific text. Connecticut section 14-289k applies: class 3 e-bikes may not be ridden on bicycle or multiuse trails or paths; class 2 e-bikes may not be ridden on natural-surface nonmotorized trails unless local ordinance permits; class 1 is not restricted by section 14-289k(d) since October 1, 2025.",
+  "quote": "Follow a former railroad line over twenty miles through the towns of Manchester, Vernon, Bolton, Coventry, Andover, and Columbia",
+  "source_url": "https://ctparks.com/parks/hop-river-state-park-trail",
+  "source_label": "Hop River State Park Trail, CT State Parks and Forests",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CT-ST-004"
+ },
+ {
+  "trail_id": "TRL-CT-004",
+  "name": "Larkin State Park Trail",
+  "aliases": [
+   "Larkin Trail"
+  ],
+  "manager": "Connecticut DEEP, State Parks and Forests",
+  "counties": [
+   "New Haven"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DEEP describes Larkin as a 10.3-mile linear trail in Middlebury, Naugatuck, Oxford and Southbury that serves walkers, joggers, bikers and hikers; a large section from Kettletown Road in Southbury to Christian Street in Oxford remains closed after the August 2024 flooding. The page has no e-bike-specific text. Connecticut section 14-289k applies: class 3 e-bikes may not be ridden on bicycle or multiuse trails or paths; class 2 e-bikes may not be ridden on natural-surface nonmotorized trails unless local ordinance permits; class 1 is not restricted by section 14-289k(d) since October 1, 2025.",
+  "quote": "Larkin's ten miles now also serve walkers, joggers, bikers, and hikers.",
+  "source_url": "https://ctparks.com/parks/larkin-state-park-trail",
+  "source_label": "Larkin State Park Trail, CT State Parks and Forests",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CT-ST-004"
+ },
+ {
+  "trail_id": "TRL-CT-005",
+  "name": "Moosup Valley State Park Trail",
+  "aliases": [
+   "Moosup Valley Trail"
+  ],
+  "manager": "Connecticut DEEP, State Parks and Forests",
+  "counties": [
+   "Windham"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DEEP describes the 5.8-mile Moosup Valley State Park Trail through Plainfield and Sterling as part of the planned East Coast Greenway and states that no ATV, UTV, motorcycle or any other motorized use is allowed on the trail. The page does not say how e-bikes are treated. Connecticut section 14-289k applies: class 3 e-bikes may not be ridden on bicycle or multiuse trails or paths; class 2 e-bikes may not be ridden on natural-surface nonmotorized trails unless local ordinance permits; class 1 is not restricted by section 14-289k(d) since October 1, 2025.",
+  "quote": "No ATV, UTV, motorcycle, or any other motorized use allowed on the trail",
+  "source_url": "https://ctparks.com/parks/moosup-valley-state-park-trail",
+  "source_label": "Moosup Valley State Park Trail, CT State Parks and Forests",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CT-ST-004"
+ },
+ {
+  "trail_id": "TRL-CT-006",
+  "name": "Appalachian Trail (Connecticut section)",
+  "aliases": [
+   "AT"
+  ],
+  "manager": "National Park Service Appalachian Trail; Connecticut DEEP park policies",
+  "counties": [
+   "Litchfield",
+   "Hartford"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "CT State Parks and Forests park policies state that Connecticut Blue-Blazed Hiking Trails and the National Park Service Appalachian Trail are limited to hiking except where they overlap a multiple use trail.",
+  "quote": "Connecticut Blue-Blazed Hiking Trails and the National Park Service Appalachian Trail are limited to hiking except where they overlap a multiple use trail.",
+  "source_url": "https://ctparks.com/park-policies",
+  "source_label": "Connecticut State Parks and Forests, Park Policies",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "CT-DEEP-001"
+ }
+]

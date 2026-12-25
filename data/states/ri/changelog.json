@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "RI-ST-001..010",
+  "change": "Initial Rhode Island dataset. Rhode Island uses a three-class system effective July 1, 2024 (P.L. 2024, ch. 172 and ch. 173). Definition 31-1-3(g): two-wheel, motor rated not more than 2 (S.A.E.) horsepower, maximum speed not more than 28 mph. Helmet under 21 (31-19.7-3); no operation under 16 and no registration (31-3-2.2). No 2025 or 2026 public law on electric bicycles found; 2026 H 7789 Sub A passed the House June 8, 2026, referred to Senate Judiciary June 9, 2026, not enacted.",
+  "source": "webserver.rilegislature.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "RI-DEM-001..002; RI-FWS-001..003",
+  "change": "DEM rule 250-RICR-100-00-7.9(E), amendment effective 05/12/2025: Class 1 permitted on DEM Division of Parks bicycle trails or paths; Class 2 and 3 prohibited on DEM properties and paths except roadways inside Division of Parks properties unless written permission. USFWS Sachuest Point, Ninigret and Trustom Pond refuges do not allow bicycles on trails. No NPS e-bike rule found for Roger Williams National Memorial or Blackstone River Valley NHP.",
+  "source": "rules.sos.ri.gov; fws.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "(counties); RI-MUN-001",
+  "change": "All 5 counties set to In progress. Rhode Island has no county government. New Shoreham sidewalk and crosswalk ban on electric motorized bicycles (31-19-12) recorded as a municipal notice; Washington County not flipped. Providence and Newport codes on Municode returned HTTP 403 to curl and were not checked; Narragansett not checked.",
+  "source": "webserver.rilegislature.gov; ecode360.com"
+ }
+]

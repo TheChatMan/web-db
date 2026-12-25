@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "CT-ST-001..012",
+  "change": "Initial entry of Connecticut electric bicycle law from the 2026 Supplement: section 14-1(31) definition (not more than 750 watts since October 1, 2026 per PA 26-24), class definitions, section 14-289k operating, trail, Class 3 age and all-ages helmet rules as amended by PA 25-159, sidewalks, equipment, local authority, licensing exemption, and 2025/2026 legislative history.",
+  "source": "cga.ct.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "CT-DOT-001; CT-DEEP-001; CT-NPS-001",
+  "change": "Initial entry of CTDOT e-bike safety handout, DEEP state park trail policies (no e-bike-specific policy found), and NPS Weir Farm NHP compendium (Class 1 and 2 on public roads and visitor parking lot).",
+  "source": "portal.ct.gov; ctparks.com; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "CT-MU-001; (counties)",
+  "change": "All 8 legacy counties (us-atlas FIPS 09001 to 09015) set to In progress because Connecticut has no county government. Greenwich Police e-bike notice recorded as a municipal notice in Fairfield County, which stays In progress.",
+  "source": "greenwichct.gov"
+ }
+]

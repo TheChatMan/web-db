@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "ME-ST-001..012",
+  "change": "Initial Maine dataset, state 50 of 50. Maine uses the three-class system (PL 2019, c. 349). 29-A M.R.S. section 101(22-B): 2-wheel or 3-wheel, fully operable pedals, electric motor of less than 750 watts. Section 2063(14): no license, registration or financial responsibility; Class 1 and 2 allowed where bicycles are allowed unless the path authority prohibits; Class 3 not on bicycle paths unless within a highway or roadway or authorized; no e-bikes on nonmotorized natural surface paths unless authorized; Class 2 and 3 operators must be 16 or older; helmet under 16. Last amendment to section 2063 is PL 2021, c. 86. 2025 LD 1258 (PL 2025, c. 317) only affects Electric Vehicle Fund incentives; no 133rd Legislature bill with bicycle in the title found.",
+  "source": "legislature.maine.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "ME-NPS-001; ME-BPL-001..002; ME-BSP-001; ME-USFS-001",
+  "change": "Acadia National Park: Class 1 only on carriage roads and Schoodic bike paths, 20 mph; all classes where motor vehicles are allowed. BPL park rules confine bicycles to designated roads and trails; Public Lands rules bar off-road travel by wheeled vehicles; no e-bike specific BPL text found. Baxter State Park restricts bicycles to maintained roads and the Dwelley Pond Trail. USFS allows Class 1, 2 and 3 e-bikes on motorized trails and roads.",
+  "source": "nps.gov; maine.gov/dacf; baxterstatepark.org; fs.usda.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "(counties); ME-MUN-001..002",
+  "change": "All 16 counties set to In progress; no county-level e-bike rule found. South Portland Chapter 4 amended April 7, 2026 (Ord. No. 20-25/26) to include Class 1 and Class 2 electric bicycles in Bicycle; Bar Harbor sidewalk rule for bicycles. Both recorded as municipal notices. Portland city code chapters 18, 25 and 28 checked: no electric bicycle text found. Bangor not checked.",
+  "source": "southportland.gov; ecode360.com; content.civicplus.com"
+ }
+]

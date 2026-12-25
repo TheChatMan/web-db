@@ -1,0 +1,92 @@
+[
+ {
+  "county_name": "Belknap County",
+  "fips_code": "33001",
+  "county_seat": "Laconia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carroll County",
+  "fips_code": "33003",
+  "county_seat": "Ossipee",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cheshire County",
+  "fips_code": "33005",
+  "county_seat": "Keene",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Coos County",
+  "fips_code": "33007",
+  "county_seat": "Lancaster",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Grafton County",
+  "fips_code": "33009",
+  "county_seat": "North Haverhill",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hillsborough County",
+  "fips_code": "33011",
+  "county_seat": "Nashua",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Merrimack County",
+  "fips_code": "33013",
+  "county_seat": "Concord",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Rockingham County",
+  "fips_code": "33015",
+  "county_seat": "Brentwood",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Strafford County",
+  "fips_code": "33017",
+  "county_seat": "Dover",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sullivan County",
+  "fips_code": "33019",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://gc.nh.gov/rsa/html/XXI/265/265-144-a.htm",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

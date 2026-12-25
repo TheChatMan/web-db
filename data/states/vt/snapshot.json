@@ -1,0 +1,39 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 14,
+      "sha256": "6d479d99f23e74644605f5f5062237d2208e681f7d1034702ff6958ea4b26a73"
+    },
+    "rules.json": {
+      "rows": 16,
+      "sha256": "7732d20471e2751c34b857430bd7c67738a5e043a2c75ce6a52e4b1b15e3dfce"
+    },
+    "sources.json": {
+      "rows": 21,
+      "sha256": "7361bbd1bd289c7d942e1fe4ba97aec1a0bcbcd1e1961967a5a92064f6acb3e0"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "7f68180a475b4d4193ce1735d72c61a0e0cb43139be3b7df096099b78261137b"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Addison",
+    "Bennington",
+    "Caledonia",
+    "Chittenden",
+    "Essex",
+    "Franklin",
+    "Grand Isle",
+    "Lamoille",
+    "Orange",
+    "Orleans",
+    "Rutland",
+    "Washington",
+    "Windham",
+    "Windsor"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

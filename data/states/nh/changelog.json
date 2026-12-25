@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "NH-ST-001..008",
+  "change": "Initial entry of New Hampshire e-bike law: RSA 259:27-a (electric bicycle = pedaled vehicle with electric motor of less than 750 watts, 3 classes; 2019, 93:3, eff. Aug. 18, 2019), RSA 259:6 (bicycle includes electric bicycle), RSA 265:144-a (bicycle rights and duties; no license, registration or insurance; labels; path rules for Class 1, 2 and 3; natural surface trails; Class 3 age 16+, helmet under 18, speedometer), RSA 265:144 (helmet under 16, reflective apparel). 2025 HB 715 voted Inexpedient to Legislate March 6, 2025. 2026 HB 1533 and HB 1410 referred for interim study February 19, 2026 and recommended for future legislation October 20, 2026. No enacted 2025 or 2026 change.",
+  "source": "gc.nh.gov (RSA and bill dockets, read via web fetch; gc.nh.gov refuses connections from the box)"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NH-DNCR-001..002; NH-USFS-001; NH-NPS-001..002",
+  "change": "Initial entry of DNCR e-bike policy on state parks, forests and rail trails (Class 1 and 2 where traditional bikes allowed; Class 3 only on Class III recreational roads, park roads and rail trails; 20 mph), USFS White Mountain National Forest (e-bikes as motor vehicles), NPS Saint-Gaudens NHP 2026 compendium, and 36 CFR 7.100 Appalachian Trail.",
+  "source": "nhstateparks.org; fs.usda.gov; nps.gov; ecfr.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NH-MU-001..002; (counties)",
+  "change": "All 10 counties In progress: no county-level e-bike rule found. Keene (downtown sidewalk ban, city police page) and Portsmouth (Section 7.501 sidewalk bicycle rule) recorded as municipal notices. Dover Chapter 53 has no e-bike text. Portsmouth Article XIX covers only shared-vehicle parking.",
+  "source": "keenenh.gov; files.portsmouthnh.gov; ecode360.com"
+ }
+]

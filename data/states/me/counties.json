@@ -1,0 +1,146 @@
+[
+ {
+  "county_name": "Androscoggin County",
+  "fips_code": "23001",
+  "county_seat": "Auburn",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Aroostook County",
+  "fips_code": "23003",
+  "county_seat": "Houlton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cumberland County",
+  "fips_code": "23005",
+  "county_seat": "Portland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "23007",
+  "county_seat": "Farmington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hancock County",
+  "fips_code": "23009",
+  "county_seat": "Ellsworth",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kennebec County",
+  "fips_code": "23011",
+  "county_seat": "Augusta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Knox County",
+  "fips_code": "23013",
+  "county_seat": "Rockland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lincoln County",
+  "fips_code": "23015",
+  "county_seat": "Wiscasset",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oxford County",
+  "fips_code": "23017",
+  "county_seat": "Paris",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Penobscot County",
+  "fips_code": "23019",
+  "county_seat": "Bangor",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Piscataquis County",
+  "fips_code": "23021",
+  "county_seat": "Dover-Foxcroft",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sagadahoc County",
+  "fips_code": "23023",
+  "county_seat": "Bath",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Somerset County",
+  "fips_code": "23025",
+  "county_seat": "Skowhegan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Waldo County",
+  "fips_code": "23027",
+  "county_seat": "Belfast",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "23029",
+  "county_seat": "Machias",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "York County",
+  "fips_code": "23031",
+  "county_seat": "Alfred",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://legislature.maine.gov/statutes/29-A/title29-Asec2063.html",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

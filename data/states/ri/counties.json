@@ -1,0 +1,47 @@
+[
+ {
+  "county_name": "Bristol County",
+  "fips_code": "44001",
+  "county_seat": "Bristol",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-1/31-1-23.htm",
+  "ordinance_host": "No county government in Rhode Island; local ordinances are municipal or town"
+ },
+ {
+  "county_name": "Kent County",
+  "fips_code": "44003",
+  "county_seat": "East Greenwich",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-1/31-1-23.htm",
+  "ordinance_host": "No county government in Rhode Island; local ordinances are municipal or town"
+ },
+ {
+  "county_name": "Newport County",
+  "fips_code": "44005",
+  "county_seat": "Newport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-1/31-1-23.htm",
+  "ordinance_host": "No county government in Rhode Island; local ordinances are municipal or town"
+ },
+ {
+  "county_name": "Providence County",
+  "fips_code": "44007",
+  "county_seat": "Providence",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-1/31-1-23.htm",
+  "ordinance_host": "No county government in Rhode Island; local ordinances are municipal or town"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "44009",
+  "county_seat": "South Kingstown (village of West Kingston)",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://webserver.rilegislature.gov/Statutes/TITLE31/31-1/31-1-23.htm",
+  "ordinance_host": "No county government in Rhode Island; local ordinances are municipal or town"
+ }
+]

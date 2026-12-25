@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "VT-ST-001..010",
+  "change": "Initial entry of Vermont electric bicycle law: 23 V.S.A. section 4(46) (three classes, electric motor of less than 750 watts; not a motor vehicle), section 4(45)(B) motor-assisted bicycle category (electric motor up to 1,000 watts outside the three classes), section 1136a (bicycle rights and duties; registration, license and insurance exemptions; paths and natural surface trails; Class 3 operators 16+; equipment and labeling), no statewide helmet law found. Enacted by 2021 Act 40. No 2025-2026 amendment to section 1136a; 2025 Act 43 added rail trail use rules (5 V.S.A. section 3408a) allowing e-bikes as permitted by State rules; 2026 Act 168 defined electric cargo bicycle for charging provisions.",
+  "source": "legislature.vermont.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "VT-FPR-001; VT-VTRANS-001; VT-USFS-001..002; VT-NPS-001",
+  "change": "Initial entry of agency and federal rules: FPR Policy #4 (1991) and the October 28, 2025 draft e-bike policy update (not shown as adopted), VTrans rail trails (e-bikes permitted), Green Mountain National Forest (e-bikes not on non-motorized FS trails), AT/LT restrictions, Marsh-Billings-Rockefeller NHP (bicycles prohibited on carriage roads and trails).",
+  "source": "fpr.vermont.gov; railtrails.vermont.gov; fs.usda.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "VT-MU-001; (counties)",
+  "change": "All 14 counties In progress: no county-level e-bike rule verified (Vermont county governments have limited functions). Burlington Code chapter 6 (amended June 15, 2026) recorded as a municipal notice.",
+  "source": "ecode360.com"
+ }
+]
