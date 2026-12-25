@@ -19,7 +19,8 @@ async function expectClean(page) {
 test("home search finds Waukesha and the class control is reachable", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Can I ride");
-  await expect(page.getByText("67", { exact: true }).first()).toBeVisible();
+  await expect(page.locator(".hero-side .tilemap")).toBeVisible();
+  await expect(page.locator(".stats")).toHaveCount(0);
   await expectClean(page);
   await page.locator("#county-search").fill("Waukesha");
   await expect(page.locator("#search-results a")).toHaveCount(1);
