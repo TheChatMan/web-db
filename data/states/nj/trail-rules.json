@@ -1,0 +1,170 @@
+[
+ {
+  "trail_id": "TRL-NJ-001",
+  "name": "Sandy Hook Multi Use Path",
+  "aliases": [
+   "Sandy Hook MUP"
+  ],
+  "manager": "National Park Service, Gateway National Recreation Area",
+  "counties": [
+   "Monmouth"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "Class 1 and Class 2 e-bikes are allowed on most routes open to traditional bicycles in the Sandy Hook Unit, including the Multi Use Paths, with 10 mph posted on the MUPs; Class 3 e-bikes are not allowed on park trails or MUPs. Monmouth County park trails separately allow class I and II electric pedal-assisted bicycles; NPS rules govern Sandy Hook.",
+  "quote": "Class1 and class 2 e-bikes provide assistance to the operator only up to 20 miles per hour.",
+  "source_url": "https://www.nps.gov/gate/learn/management/superintendent-s-compendium.htm",
+  "source_label": "NPS Gateway NRA, Superintendent's Compendium",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-NPS-002",
+  "supplements": [
+   {
+    "quote": "Class 1 and Class 2 E-bikes are also allowed on routes open to traditional bicycles throughout Gateway.",
+    "source_url": "https://www.nps.gov/gate/planyourvisit/bicycling.htm",
+    "source_label": "NPS Gateway NRA, Bicycling"
+   }
+  ]
+ },
+ {
+  "trail_id": "TRL-NJ-002",
+  "name": "Delaware Water Gap National Recreation Area park roads",
+  "aliases": [
+   "DWGNRA"
+  ],
+  "manager": "National Park Service, Delaware Water Gap National Recreation Area",
+  "counties": [
+   "Sussex",
+   "Warren"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Electric bicycles are authorized on park roads and parking areas open to public motor vehicle use. The McDade Recreational Trail, where e-bikes are allowed at 15 mph, is on the Pennsylvania side. Sussex and Warren counties have no verified county-level e-bike rule.",
+  "quote": "electric bikes, or E-Bikes are authorized for use in the park.",
+  "source_url": "https://www.nps.gov/dewa/planyourvisit/biking.htm",
+  "source_label": "NPS Delaware Water Gap NRA, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-NPS-001"
+ },
+ {
+  "trail_id": "TRL-NJ-003",
+  "name": "Monmouth County Park System trails (including county-managed trails)",
+  "aliases": [
+   "MCPS trails"
+  ],
+  "manager": "Monmouth County Park System",
+  "counties": [
+   "Monmouth"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Class I and class II electric, pedal-assisted bicycles are excepted from the ban on motorized vehicles on trails on Park Land; motorized bikes (moped) are limited to roadways, drives and parking areas.",
+  "quote": "except for class I and class II electric, pedal-assisted bicycles and electric scooters that meet the provisions of N.J.S.A 39:4-14.16.",
+  "source_url": "https://www.co.monmouth.nj.us/documents/132/general-rules-and-regs-january-2024-web.pdf",
+  "source_label": "Monmouth County Park System Rules and Regulations",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-CO-002"
+ },
+ {
+  "trail_id": "TRL-NJ-004",
+  "name": "Morris County Park Commission trails",
+  "aliases": [
+   "MCPC trails"
+  ],
+  "manager": "Morris County Park Commission",
+  "counties": [
+   "Morris"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Low-speed electric bicycles (Classes 1 and 2) are permitted in park areas and on trails where regular bicycles are permitted; motorized bicycles may access facilities but not trails and walkways.",
+  "quote": "Motorized bicycles are only permitted for use to access Park Commission facilities but not",
+  "source_url": "https://www.morrisparks.net/wp-content/uploads/2026/07/Policy-Bicycling-revised-01-24-22.pdf",
+  "source_label": "Morris County Park Commission, Bicycling Policy",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-CO-003"
+ },
+ {
+  "trail_id": "TRL-NJ-005",
+  "name": "Bergen County park paths and multi-use paths",
+  "aliases": [
+   "Bergen County Parks"
+  ],
+  "manager": "Bergen County Department of Parks",
+  "counties": [
+   "Bergen"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Motor-driven vehicles or devices, defined to include electric-powered devices with a helper motor, may not be operated on park paths, multi-use or shared-use paths, sidewalks or designated pedestrian paths unless authorized by the County.",
+  "quote": "except upon a permanent or duly authorized temporary driveway.",
+  "source_url": "https://bergencountynj.gov/wp-content/uploads/2026/08/Parks-System-Rules-Regulations-2026.pdf",
+  "source_label": "Bergen County Parks System Rules and Regulations (2026)",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-CO-001"
+ },
+ {
+  "trail_id": "TRL-NJ-006",
+  "name": "Union County park paths and trails",
+  "aliases": [
+   "Union County parks"
+  ],
+  "manager": "County of Union",
+  "counties": [
+   "Union"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Low-speed e-bikes, motorized bicycles and e-scooters are not permitted on County park property, including bike paths and footpaths; they may be ridden on public roadways within County parks.",
+  "quote": "Yes. Pedal-powered bicycles remain permitted where bikes are allowed.",
+  "source_url": "https://ucnj.org/outreach/ban-on-e-bikes-and-e-scooters-in-union-county-parks/",
+  "source_label": "County of Union, Ban on E-Bikes and E-Scooters in Union County Parks",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-CO-004"
+ },
+ {
+  "trail_id": "TRL-NJ-007",
+  "name": "Hoboken Waterfront Walkway",
+  "aliases": [
+   "Hoboken waterfront promenade"
+  ],
+  "manager": "City of Hoboken",
+  "counties": [
+   "Hudson"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "Riding a low-speed electric bicycle or motorized bicycle is prohibited on listed portions of the waterfront promenade and Waterfront Walkway; bike lanes or roadways along the waterfront are not included. Hudson County has no verified county-level e-bike rule.",
+  "quote": "This prohibition shall not include bike lanes or roadways along the waterfront.",
+  "source_url": "https://ecode360.com/15237087",
+  "source_label": "Hoboken City Code section 190-50",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-MU-001"
+ },
+ {
+  "trail_id": "TRL-NJ-008",
+  "name": "Asbury Park Boardwalk",
+  "aliases": [
+   "Asbury Park boardwalk"
+  ],
+  "manager": "City of Asbury Park",
+  "counties": [
+   "Monmouth"
+  ],
+  "source_type": "official",
+  "relation_to_county": "differs",
+  "rule_summary": "E-bikes are prohibited on Asbury Park beaches and the boardwalk at all times (City Ordinance 2025-8). This is a city rule for the boardwalk.",
+  "quote": "Violations may result in a $150 fine in accordance with City Ordinance 2025-8.",
+  "source_url": "https://www.cityofasburypark.com/523/Bikes-Vehicles-on-Boardwalk",
+  "source_label": "City of Asbury Park, Bikes & Vehicles on Boardwalk",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "NJ-MU-002"
+ }
+]

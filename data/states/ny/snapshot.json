@@ -1,0 +1,80 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 62,
+      "sha256": "321b40328dc631232d679419d2e4ecad89b30cebe49170d2904ba47075e2cf3e"
+    },
+    "rules.json": {
+      "rows": 22,
+      "sha256": "f52fe960c1afeb2c3027af2054745b23c2c11f7b5bbf818463fd673fd9a8b3c0"
+    },
+    "sources.json": {
+      "rows": 22,
+      "sha256": "d23acc14f38bdc40607b95b6cffab15a8eb6221ba3e20c2d42514da74429e43c"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "ed29df21dbe4a7ef2941e81fb9df518c823aae75ed92b022c9f49680712547a4"
+    }
+  },
+  "verified": 7,
+  "pending": [
+    "Albany",
+    "Allegany",
+    "Broome",
+    "Cattaraugus",
+    "Cayuga",
+    "Chautauqua",
+    "Chemung",
+    "Chenango",
+    "Clinton",
+    "Columbia",
+    "Cortland",
+    "Delaware",
+    "Dutchess",
+    "Erie",
+    "Essex",
+    "Franklin",
+    "Fulton",
+    "Genesee",
+    "Greene",
+    "Hamilton",
+    "Herkimer",
+    "Jefferson",
+    "Lewis",
+    "Livingston",
+    "Madison",
+    "Monroe",
+    "Montgomery",
+    "Nassau",
+    "Niagara",
+    "Oneida",
+    "Onondaga",
+    "Ontario",
+    "Orange",
+    "Orleans",
+    "Oswego",
+    "Otsego",
+    "Putnam",
+    "Rensselaer",
+    "Rockland",
+    "Saratoga",
+    "Schenectady",
+    "Schoharie",
+    "Schuyler",
+    "Seneca",
+    "St. Lawrence",
+    "Steuben",
+    "Sullivan",
+    "Tioga",
+    "Tompkins",
+    "Ulster",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Wyoming",
+    "Yates"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

@@ -1,0 +1,129 @@
+[
+ {
+  "trail_id": "TRL-PA-001",
+  "name": "Pine Creek Rail Trail",
+  "aliases": [
+   "Pine Creek Trail"
+  ],
+  "manager": "Pennsylvania DCNR, Tioga State Forest and Tiadaghton State Forest",
+  "counties": [
+   "Tioga",
+   "Lycoming"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "DCNR states e-bikes are permitted on the Pine Creek Rail Trail if they meet the specifications, that the trail is classified as a non-motorized trail, and that the department e-bike policy prohibits using the electric motor (throttle) exclusively without pedaling. Tioga and Lycoming counties have no verified county-level e-bike rule.",
+  "quote": "E-bikes are permitted on the Pine Creek Rail Trail, provided they meet the specifications.",
+  "source_url": "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-forests/find-a-forest/tioga/biking",
+  "source_label": "DCNR, Biking in Tioga State Forest",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "PA-DCNR-001"
+ },
+ {
+  "trail_id": "TRL-PA-002",
+  "name": "York County Heritage Rail Trail County Park",
+  "aliases": [
+   "Heritage Rail Trail",
+   "Northern Central Rail Trail"
+  ],
+  "manager": "York County Parks",
+  "counties": [
+   "York"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "York County permits Class 1 (pedal assist only) e-bikes on the Heritage Rail Trail; Class 2 and Class 3 are prohibited. York County is Verified on this county-level rule.",
+  "quote": "Class 1 (pedal assist only) e-bikes are permitted on the Heritage Rail Trail.",
+  "source_url": "https://yorkcountypa.gov/1004/York-County-Heritage-Rail-Trail-Park",
+  "source_label": "York County, Heritage Rail Trail County Park",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "PA-CO-002"
+ },
+ {
+  "trail_id": "TRL-PA-003",
+  "name": "Schuylkill River Trail (Montgomery County sections)",
+  "aliases": [
+   "SRT"
+  ],
+  "manager": "Montgomery County Parks, Trails and Historic Sites",
+  "counties": [
+   "Montgomery"
+  ],
+  "source_type": "official",
+  "relation_to_county": "matches",
+  "rule_summary": "Montgomery County Ordinance 25-2 applies to county trails, including the Schuylkill River Trail sections owned or leased and operated by the county: e-bikes no more than 100 pounds, motor no more than 750 watts, operational pedals, and 15 mph maximum.",
+  "quote": "The speed of bicycles as well as other small mobility devices with electric assist such as E-bikes,",
+  "source_url": "https://assets.montgomerycountypa.gov/files/Ordinance-25-2---Amended-Parks-Rules-and-Regulations-51752.pdf",
+  "source_label": "Montgomery County Ordinance No. 25-2",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "PA-CO-001"
+ },
+ {
+  "trail_id": "TRL-PA-004",
+  "name": "McDade Recreational Trail",
+  "aliases": [
+   "MRT"
+  ],
+  "manager": "National Park Service, Delaware Water Gap National Recreation Area",
+  "counties": [
+   "Monroe",
+   "Pike"
+  ],
+  "source_type": "official",
+  "relation_to_county": "unverified",
+  "rule_summary": "NPS permits e-bikes on the McDade Recreational Trail with a 15 mph speed restriction. Monroe and Pike counties have no verified county-level e-bike rule.",
+  "quote": "E-Bikes are permitted on the McDade Recreational Trail, but with a speed restriction of 15 miles per hour",
+  "source_url": "https://www.nps.gov/dewa/planyourvisit/biking.htm",
+  "source_label": "NPS Delaware Water Gap NRA, Biking",
+  "checked": "2026-12-24",
+  "status": "verified",
+  "site_page": "PA-NPS-001"
+ },
+ {
+  "trail_id": "TRL-PA-005",
+  "name": "Great Allegheny Passage (Pennsylvania sections)",
+  "aliases": [
+   "GAP"
+  ],
+  "manager": "Great Allegheny Passage trail organizations",
+  "counties": [
+   "Allegheny",
+   "Westmoreland",
+   "Fayette",
+   "Somerset"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The GAP trail site says power-driven mobility devices not specifically designed for disabilities may be used in Pennsylvania if motors are 750 watts or less, devices weigh less than 100 lbs, are no more than 36 inches wide and have fully operating pedals. This is a trail-organization page, not a government source.",
+  "quote": "Motors on electric vehicles are 750 watts or less",
+  "source_url": "https://gaptrail.org/before-you-go/rules-and-safety/",
+  "source_label": "Great Allegheny Passage, Rules and Safety",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": null
+ },
+ {
+  "trail_id": "TRL-PA-006",
+  "name": "Schuylkill River Trail (Berks and Schuylkill counties)",
+  "aliases": [
+   "SRT"
+  ],
+  "manager": "Schuylkill River Greenways National Heritage Area (trail steward)",
+  "counties": [
+   "Berks",
+   "Schuylkill"
+  ],
+  "source_type": "steward",
+  "relation_to_county": "unverified",
+  "rule_summary": "The steward rules for the Berks and Schuylkill county sections (adopted August 2022) permit an e-bike if it has a motor less than 750 watts and does not have the capacity to be self-propelled, and e-bikes may not exceed the 15 mph speed limit. Steward source, not county government.",
+  "quote": "An e-bike is permitted on the trail if it has a motor less than 750 Watts and does not have the capacity to be self-propelled.",
+  "source_url": "https://schuylkillriver.org/interactive-map/schuylkill-river-trail-rules-and-regulations/srt-rules-english",
+  "source_label": "Schuylkill River Trail Rules and Regulations (Berks and Schuylkill Counties)",
+  "checked": "2026-12-24",
+  "status": "steward-only",
+  "site_page": null
+ }
+]

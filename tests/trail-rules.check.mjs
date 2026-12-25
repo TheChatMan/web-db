@@ -305,6 +305,34 @@ test("Fayette matching trail rows are not override boxes", () => {
   assert.equal(countyOverrideModel("Kanawha County", "wv"), null);
 });
 
+test("Pennsylvania matching trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Montgomery County", "pa"), null);
+  assert.equal(countyOverrideModel("York County", "pa"), null);
+  assert.equal(countyOverrideModel("Allegheny County", "pa"), null);
+});
+
+test("Westchester shows the trailway e-bike ban and New York County matching rows stay hidden", () => {
+  const westchester = countyOverrideModel("Westchester County", "ny");
+  assert.deepEqual(ids(westchester), ["TRL-NY-009"]);
+  assert.match(westchester.official[0].rule_summary, /No motorized vehicles\/e-bikes/);
+  assert.equal(countyOverrideModel("New York County", "ny"), null);
+  assert.equal(countyOverrideModel("Albany County", "ny"), null);
+});
+
+test("Monmouth shows Sandy Hook and Asbury Park notes and Bergen matching rows stay hidden", () => {
+  const monmouth = countyOverrideModel("Monmouth County", "nj");
+  assert.deepEqual(ids(monmouth), ["TRL-NJ-001", "TRL-NJ-008"]);
+  assert.match(monmouth.official[0].rule_summary, /Sandy Hook/);
+  assert.equal(countyOverrideModel("Bergen County", "nj"), null);
+  assert.equal(countyOverrideModel("Essex County", "nj"), null);
+});
+
+test("Massachusetts unverified trail rows are not override boxes", () => {
+  assert.equal(countyOverrideModel("Middlesex County", "ma"), null);
+  assert.equal(countyOverrideModel("Suffolk County", "ma"), null);
+  assert.equal(countyOverrideModel("Nantucket County", "ma"), null);
+});
+
 test("Northern Unit names its three property counties", () => {
   const page = trailPageForRuleId("DNR-T-067");
   const model = trailPageModel("DNR-T-067", page.name);

@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "NJ-ST-001..008",
+  "change": "Initial entry of New Jersey e-bike law as amended by P.L.2025, c.285 (approved January 19, 2026): low-speed electric bicycle redefined as a two-wheeled pedal-assist bicycle up to 20 mph; throttle e-bikes and 21 to 28 mph e-bikes fall under motorized bicycle; new electric motorized bicycle definition; registration required for low-speed electric bicycles and motorized bicycles; minimum age 15 and license required; insurance for motorized bicycles; six-month compliance window; section 4 effective January 1, 2027. No later enacted e-bike chapter law found through P.L.2026, c.112.",
+  "source": "lis.njleg.state.nj.us; pub.njleg.state.nj.us; nj.gov/mvc"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NJ-DEP-001..002; NJ-NPS-001..002",
+  "change": "Initial entry of State Park Service Code N.J.A.C. 7:2-2.25 and 7:2-3.9 (courtesy copy; no e-bike-specific text; dep.nj.gov blocked by bot check), NPS Delaware Water Gap NRA and NPS Gateway NRA Sandy Hook Unit.",
+  "source": "nj.gov/dep/njstateparkpolice; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NJ-CO-001..004; NJ-MU-001..003; (counties)",
+  "change": "Bergen (2026 Parks System Rules), Monmouth (January 22, 2024 rules), Morris (Bicycling Policy revised January 24, 2022) and Union (Executive Order 2025-01) set to Verified on county park rules. Other 17 counties In progress. Hoboken, Asbury Park and Harrington Park recorded as municipal notices. Point Pleasant Beach Ordinance 2026-14 copy shows blank adoption lines; Ocean City boardwalk ordinance copy is numbered 23-XX with blank dates; neither recorded. Somerset County park rules returned HTTP 403.",
+  "source": "bergencountynj.gov; co.monmouth.nj.us; morrisparks.net; ucnj.org; ecode360.com; cityofasburypark.com"
+ }
+]

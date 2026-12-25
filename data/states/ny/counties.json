@@ -1,0 +1,560 @@
+[
+ {
+  "county_name": "Albany County",
+  "fips_code": "36001",
+  "county_seat": "Albany",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Allegany County",
+  "fips_code": "36003",
+  "county_seat": "Belmont",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bronx County",
+  "fips_code": "36005",
+  "county_seat": "the Bronx",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://nyc.gov/e-bikes",
+  "ordinance_host": "New York City (NYC DOT e-bike rules; 15 mph NYC e-bike speed limit effective October 24, 2025). NYC municipal rules govern all five borough counties."
+ },
+ {
+  "county_name": "Broome County",
+  "fips_code": "36007",
+  "county_seat": "Binghamton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cattaraugus County",
+  "fips_code": "36009",
+  "county_seat": "Little Valley",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cayuga County",
+  "fips_code": "36011",
+  "county_seat": "Auburn",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chautauqua County",
+  "fips_code": "36013",
+  "county_seat": "Mayville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chemung County",
+  "fips_code": "36015",
+  "county_seat": "Elmira",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chenango County",
+  "fips_code": "36017",
+  "county_seat": "Norwich",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clinton County",
+  "fips_code": "36019",
+  "county_seat": "Plattsburgh",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Columbia County",
+  "fips_code": "36021",
+  "county_seat": "Hudson",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cortland County",
+  "fips_code": "36023",
+  "county_seat": "Cortland",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Delaware County",
+  "fips_code": "36025",
+  "county_seat": "Delhi",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dutchess County",
+  "fips_code": "36027",
+  "county_seat": "Poughkeepsie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Erie County",
+  "fips_code": "36029",
+  "county_seat": "Buffalo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Essex County",
+  "fips_code": "36031",
+  "county_seat": "Elizabethtown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "36033",
+  "county_seat": "Malone",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fulton County",
+  "fips_code": "36035",
+  "county_seat": "Johnstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Genesee County",
+  "fips_code": "36037",
+  "county_seat": "Batavia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "36039",
+  "county_seat": "Catskill",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Hamilton County",
+  "fips_code": "36041",
+  "county_seat": "Lake Pleasant",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Herkimer County",
+  "fips_code": "36043",
+  "county_seat": "Herkimer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "36045",
+  "county_seat": "Watertown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Kings County",
+  "fips_code": "36047",
+  "county_seat": "Brooklyn",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://nyc.gov/e-bikes",
+  "ordinance_host": "New York City (NYC DOT e-bike rules; 15 mph NYC e-bike speed limit effective October 24, 2025). NYC municipal rules govern all five borough counties."
+ },
+ {
+  "county_name": "Lewis County",
+  "fips_code": "36049",
+  "county_seat": "Lowville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Livingston County",
+  "fips_code": "36051",
+  "county_seat": "Geneseo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Madison County",
+  "fips_code": "36053",
+  "county_seat": "Wampsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "36055",
+  "county_seat": "Rochester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "36057",
+  "county_seat": "Fonda",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Nassau County",
+  "fips_code": "36059",
+  "county_seat": "Mineola",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "New York County",
+  "fips_code": "36061",
+  "county_seat": "Manhattan",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://nyc.gov/e-bikes",
+  "ordinance_host": "New York City (NYC DOT e-bike rules; 15 mph NYC e-bike speed limit effective October 24, 2025). NYC municipal rules govern all five borough counties."
+ },
+ {
+  "county_name": "Niagara County",
+  "fips_code": "36063",
+  "county_seat": "Lockport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oneida County",
+  "fips_code": "36065",
+  "county_seat": "Utica",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Onondaga County",
+  "fips_code": "36067",
+  "county_seat": "Syracuse",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ontario County",
+  "fips_code": "36069",
+  "county_seat": "Canandaigua",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orange County",
+  "fips_code": "36071",
+  "county_seat": "Goshen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Orleans County",
+  "fips_code": "36073",
+  "county_seat": "Albion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Oswego County",
+  "fips_code": "36075",
+  "county_seat": "Oswego",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Otsego County",
+  "fips_code": "36077",
+  "county_seat": "Cooperstown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Putnam County",
+  "fips_code": "36079",
+  "county_seat": "Carmel",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Queens County",
+  "fips_code": "36081",
+  "county_seat": "Queens",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://nyc.gov/e-bikes",
+  "ordinance_host": "New York City (NYC DOT e-bike rules; 15 mph NYC e-bike speed limit effective October 24, 2025). NYC municipal rules govern all five borough counties."
+ },
+ {
+  "county_name": "Rensselaer County",
+  "fips_code": "36083",
+  "county_seat": "Troy",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Richmond County",
+  "fips_code": "36085",
+  "county_seat": "Staten Island",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://nyc.gov/e-bikes",
+  "ordinance_host": "New York City (NYC DOT e-bike rules; 15 mph NYC e-bike speed limit effective October 24, 2025). NYC municipal rules govern all five borough counties."
+ },
+ {
+  "county_name": "Rockland County",
+  "fips_code": "36087",
+  "county_seat": "New City",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Saratoga County",
+  "fips_code": "36091",
+  "county_seat": "Ballston Spa",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Schenectady County",
+  "fips_code": "36093",
+  "county_seat": "Schenectady",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Schoharie County",
+  "fips_code": "36095",
+  "county_seat": "Schoharie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Schuyler County",
+  "fips_code": "36097",
+  "county_seat": "Watkins Glen",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Seneca County",
+  "fips_code": "36099",
+  "county_seat": "Waterloo",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "St. Lawrence County",
+  "fips_code": "36089",
+  "county_seat": "Canton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Steuben County",
+  "fips_code": "36101",
+  "county_seat": "Bath",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Suffolk County",
+  "fips_code": "36103",
+  "county_seat": "Riverhead",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/49107203",
+  "ordinance_host": "Suffolk County Code Chapter 319, Article IX, Operation of Electric Scooters and Electric Assist Bicycles (L.L. No. 6-2026, adopted 12-16-2025; amended by L.L. No. 14-2026, 3-10-2026)"
+ },
+ {
+  "county_name": "Sullivan County",
+  "fips_code": "36105",
+  "county_seat": "Monticello",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tioga County",
+  "fips_code": "36107",
+  "county_seat": "Owego",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tompkins County",
+  "fips_code": "36109",
+  "county_seat": "Ithaca",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Ulster County",
+  "fips_code": "36111",
+  "county_seat": "Kingston",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "36113",
+  "county_seat": "Queensbury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "36115",
+  "county_seat": "Fort Edward",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "36117",
+  "county_seat": "Lyons",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Westchester County",
+  "fips_code": "36119",
+  "county_seat": "White Plains",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://parks.westchestergov.com/trailways",
+  "ordinance_host": "Westchester County Parks, Trailways for Hiking and Biking (Bronx River Pathway and Westchester County Trailway: No motorized vehicles/e-bikes)"
+ },
+ {
+  "county_name": "Wyoming County",
+  "fips_code": "36121",
+  "county_seat": "Warsaw",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Yates County",
+  "fips_code": "36123",
+  "county_seat": "Penn Yan",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.nysenate.gov/legislation/laws/VAT/102-C",
+  "ordinance_host": "Pending county ordinance lookup"
+ }
+]

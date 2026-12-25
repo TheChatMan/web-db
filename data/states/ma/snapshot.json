@@ -1,0 +1,39 @@
+{
+  "files": {
+    "counties.json": {
+      "rows": 14,
+      "sha256": "0829525a571ee8669ab3c2262ab5e768400e418227a5bf606c615b2552106bd6"
+    },
+    "rules.json": {
+      "rows": 14,
+      "sha256": "33986193b97b606996ee39875c2fc849d476bf21641756d1a0abcb44c2a07ce7"
+    },
+    "sources.json": {
+      "rows": 13,
+      "sha256": "63a66de586c45fce0b8b9c568c269bb5a793918c254c0fbd0450614db2b652ae"
+    },
+    "changelog.json": {
+      "rows": 3,
+      "sha256": "b33135821e58be218543b95c382ae97be6f36c7c5d6d26fcb91225284fe48e6f"
+    }
+  },
+  "verified": 0,
+  "pending": [
+    "Barnstable",
+    "Berkshire",
+    "Bristol",
+    "Dukes",
+    "Essex",
+    "Franklin",
+    "Hampden",
+    "Hampshire",
+    "Middlesex",
+    "Nantucket",
+    "Norfolk",
+    "Plymouth",
+    "Suffolk",
+    "Worcester"
+  ],
+  "placeholder_ids": [],
+  "on_file_ids": []
+}

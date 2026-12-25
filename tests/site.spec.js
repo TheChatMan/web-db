@@ -171,6 +171,10 @@ test("pending counties show pending verification and no county answer", async ({
   expect(index).toContain("/sitemap-ok.xml");
   expect(index).toContain("/sitemap-de.xml");
   expect(index).toContain("/sitemap-wv.xml");
+  expect(index).toContain("/sitemap-pa.xml");
+  expect(index).toContain("/sitemap-ny.xml");
+  expect(index).toContain("/sitemap-nj.xml");
+  expect(index).toContain("/sitemap-ma.xml");
   const stateMap = await page.request.get("/sitemap-wi.xml");
   const body = await stateMap.text();
   expect(body).not.toContain("/wi/barron/");
@@ -455,6 +459,26 @@ test("axe is clean on every page type", async ({ page }) => {
     "/wv/barbour/",
     "/wv/ohio/",
     "/wv/state-law/",
+    "/pa/",
+    "/pa/montgomery/",
+    "/pa/york/",
+    "/pa/allegheny/",
+    "/pa/state-law/",
+    "/ny/",
+    "/ny/new-york/",
+    "/ny/westchester/",
+    "/ny/albany/",
+    "/ny/state-law/",
+    "/nj/",
+    "/nj/bergen/",
+    "/nj/monmouth/",
+    "/nj/essex/",
+    "/nj/state-law/",
+    "/ma/",
+    "/ma/middlesex/",
+    "/ma/suffolk/",
+    "/ma/nantucket/",
+    "/ma/state-law/",
     "/progress/",
     "/map/",
     "/how-we-verify/",
@@ -608,6 +632,10 @@ test("glance matrix fits a phone and the print sheet is one letter page", async 
   expect(await letterPages("/ok/oklahoma/")).toBe(1);
   expect(await letterPages("/de/new-castle/")).toBe(1);
   expect(await letterPages("/wv/kanawha/")).toBe(1);
+  expect(await letterPages("/pa/allegheny/")).toBe(1);
+  expect(await letterPages("/ny/new-york/")).toBe(1);
+  expect(await letterPages("/nj/essex/")).toBe(1);
+  expect(await letterPages("/ma/middlesex/")).toBe(1);
 });
 
 test("county pages note municipal ordinances without changing the county banner", async ({ page }) => {
@@ -2361,6 +2389,119 @@ test("West Virginia Kanawha and Barbour pages render pending counties", async ({
   await expect(page.getByText("W. Va. Code 17C-1-70").first()).toBeVisible();
 });
 
+test("Pennsylvania Montgomery and York pages render verified county rules", async ({ page }) => {
+  await page.goto("/pa/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Pennsylvania");
+  await expectClean(page);
+
+  await page.goto("/pa/montgomery/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Montgomery County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#PA-CO-001")).toBeVisible();
+
+  await page.goto("/pa/york/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("York County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#PA-CO-002")).toBeVisible();
+
+  await page.goto("/pa/allegheny/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Allegheny County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/pa/bucks/");
+  await expect(page.locator("#PA-MU-001")).toBeVisible();
+
+  await page.goto("/pa/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and PA DCNR");
+  await expect(page.getByText("75 Pa.C.S. section 102").first()).toBeVisible();
+});
+
+test("New York New York County and Westchester pages render verified rules", async ({ page }) => {
+  await page.goto("/ny/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New York");
+  await expectClean(page);
+
+  await page.goto("/ny/new-york/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New York County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NY-CO-001")).toBeVisible();
+
+  await page.goto("/ny/westchester/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Westchester County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NY-CO-005")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-NY-009']")).toContainText("Westchester County Trailway");
+
+  await page.goto("/ny/albany/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Albany County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/ny/nassau/");
+  await expect(page.locator("#NY-MU-001")).toBeVisible();
+
+  await page.goto("/ny/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and NYS Parks");
+  await expect(page.getByText("N.Y. Veh. & Traf. Law section 102-c").first()).toBeVisible();
+});
+
+test("New Jersey Bergen and Essex pages render the 2026 statute overhaul", async ({ page }) => {
+  await page.goto("/nj/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("New Jersey");
+  await expectClean(page);
+
+  await page.goto("/nj/bergen/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Bergen County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NJ-CO-001")).toBeVisible();
+
+  await page.goto("/nj/monmouth/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Monmouth County");
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NJ-CO-002")).toBeVisible();
+  await expect(page.locator("[data-trail-override='TRL-NJ-001']")).toContainText("Sandy Hook Multi Use Path");
+  await expect(page.locator("[data-trail-override='TRL-NJ-008']")).toContainText("Asbury Park");
+
+  await page.goto("/nj/essex/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Essex County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+
+  await page.goto("/nj/hudson/");
+  await expect(page.locator("#NJ-MU-001")).toBeVisible();
+
+  await page.goto("/nj/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and NJ State Park Service");
+  await expect(page.getByText("P.L.2025, c.285").first()).toBeVisible();
+});
+
+test("Massachusetts Middlesex and Nantucket pages stay pending with municipal notices", async ({ page }) => {
+  await page.goto("/ma/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Massachusetts");
+  await expectClean(page);
+
+  await page.goto("/ma/middlesex/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Middlesex County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#MA-MU-002")).toBeVisible();
+
+  await page.goto("/ma/suffolk/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Suffolk County");
+  await expect(page.getByText("Pending verification").first()).toBeVisible();
+  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("#MA-MU-001")).toBeVisible();
+
+  await page.goto("/ma/nantucket/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Nantucket County");
+  await expect(page.locator("#MA-MU-003")).toBeVisible();
+
+  await page.goto("/ma/state-law/");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("State and MA DCR");
+  await expect(page.getByText("M.G.L. c. 90, section 1").first()).toBeVisible();
+});
+
 test("Southern Unit trail page lists Emma Carlin and John Muir", async ({ page }) => {
   await page.goto("/wi/trail/kettle-moraine-state-forest-southern-unit/");
   await expect(page.locator("[data-trail-aliases]")).toHaveText("Includes Emma Carlin and John Muir trails.");
@@ -2522,7 +2663,7 @@ test("near me matches a Wisconsin county and falls back outside or when denied",
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page).toHaveURL(/\/va\/arlington\/c1\/$/);
 
-  await context.setGeolocation({ latitude: 40.7128, longitude: -74.0060 });
+  await context.setGeolocation({ latitude: 41.7658, longitude: -72.6734 });
   await page.goto("/wi/");
   await page.getByRole("button", { name: "Use my location" }).click();
   await expect(page.locator("[data-near-status]")).toHaveText("You are outside the live states. Search or pick a live state instead.");

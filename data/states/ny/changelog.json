@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-24",
+  "rule_id": "NY-ST-001..010",
+  "change": "Initial entry of New York bicycle with electric assist law: VTL 102-c (three classes; motor less than 750 watts; Class 3 is 25 mph and solely within a city of one million or more), VTL 1242 (age 16, local authority, public lands default ban, sidewalk ban, 30 mph road rule, 20/25 mph operating caps, labels, lamp requirement for sales effective December 14, 2027), VTL 1238(5-c) (helmet for all Class 3 operators), 2024 battery standards law (S.154F/A.4938-D, effective October 9, 2024), and pending 2026 S9362 (registration and plates; in committee).",
+  "source": "nysenate.gov; dmv.ny.gov; assembly.state.ny.us"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NY-OPR-001; NY-DEC-001; NY-HRVG-001; NY-CANAL-001; NY-NPS-001..002",
+  "change": "Initial entry of agency rules: OPRHP OPR-POL-032 (effective June 4, 2026), NYSDEC biking page, Hudson River Valley Greenway AHET policy, NYS Canal Corporation trail rules, NPS Gateway NRA and Fire Island NS.",
+  "source": "parks.ny.gov; dec.ny.gov; hudsongreenway.ny.gov; canals.ny.gov; nps.gov"
+ },
+ {
+  "date": "2026-12-24",
+  "rule_id": "NY-CO-001..005; NY-MU-001; (counties)",
+  "change": "Bronx, Kings, New York, Queens and Richmond set to Verified on NYC rules (NYC DOT 15 mph limit effective October 24, 2025; NYC Parks pilot; Local Law 39 of 2023 UL 2849 sales rule). Suffolk set to Verified on County Code Chapter 319 Article IX (L.L. No. 6-2026, amended L.L. No. 14-2026). Westchester set to Verified on Westchester County Parks trailway rule (no e-bikes). Other 55 counties In progress. Nassau County stays In progress: a Cedarhurst village notice describes a Nassau County ban on Class 2 and 3 e-bikes, but the county text was not found on an official county page; recorded as NY-MU-001. Albany County Local Law E (reported October 2026) was seen only in news, not on an official county page, so Albany stays In progress.",
+  "source": "nyc.gov; ecode360.com; parks.westchestergov.com; cedarhurst.gov"
+ }
+]

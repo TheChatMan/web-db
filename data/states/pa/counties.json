@@ -1,0 +1,605 @@
+[
+ {
+  "county_name": "Adams County",
+  "fips_code": "42001",
+  "county_seat": "Gettysburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Allegheny County",
+  "fips_code": "42003",
+  "county_seat": "Pittsburgh",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Armstrong County",
+  "fips_code": "42005",
+  "county_seat": "Kittanning",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Beaver County",
+  "fips_code": "42007",
+  "county_seat": "Beaver",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bedford County",
+  "fips_code": "42009",
+  "county_seat": "Bedford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Berks County",
+  "fips_code": "42011",
+  "county_seat": "Reading",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Blair County",
+  "fips_code": "42013",
+  "county_seat": "Hollidaysburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bradford County",
+  "fips_code": "42015",
+  "county_seat": "Towanda",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Bucks County",
+  "fips_code": "42017",
+  "county_seat": "Doylestown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Butler County",
+  "fips_code": "42019",
+  "county_seat": "Butler",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cambria County",
+  "fips_code": "42021",
+  "county_seat": "Ebensburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cameron County",
+  "fips_code": "42023",
+  "county_seat": "Emporium",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Carbon County",
+  "fips_code": "42025",
+  "county_seat": "Jim Thorpe",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Centre County",
+  "fips_code": "42027",
+  "county_seat": "Bellefonte",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Chester County",
+  "fips_code": "42029",
+  "county_seat": "West Chester",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clarion County",
+  "fips_code": "42031",
+  "county_seat": "Clarion",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clearfield County",
+  "fips_code": "42033",
+  "county_seat": "Clearfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Clinton County",
+  "fips_code": "42035",
+  "county_seat": "Lock Haven",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Columbia County",
+  "fips_code": "42037",
+  "county_seat": "Bloomsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Crawford County",
+  "fips_code": "42039",
+  "county_seat": "Meadville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Cumberland County",
+  "fips_code": "42041",
+  "county_seat": "Carlisle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Dauphin County",
+  "fips_code": "42043",
+  "county_seat": "Harrisburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Delaware County",
+  "fips_code": "42045",
+  "county_seat": "Media",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Elk County",
+  "fips_code": "42047",
+  "county_seat": "Ridgway",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Erie County",
+  "fips_code": "42049",
+  "county_seat": "Erie",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fayette County",
+  "fips_code": "42051",
+  "county_seat": "Uniontown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Forest County",
+  "fips_code": "42053",
+  "county_seat": "Tionesta",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Franklin County",
+  "fips_code": "42055",
+  "county_seat": "Chambersburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Fulton County",
+  "fips_code": "42057",
+  "county_seat": "McConnellsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Greene County",
+  "fips_code": "42059",
+  "county_seat": "Waynesburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Huntingdon County",
+  "fips_code": "42061",
+  "county_seat": "Huntingdon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Indiana County",
+  "fips_code": "42063",
+  "county_seat": "Indiana",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Jefferson County",
+  "fips_code": "42065",
+  "county_seat": "Brookville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Juniata County",
+  "fips_code": "42067",
+  "county_seat": "Mifflintown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lackawanna County",
+  "fips_code": "42069",
+  "county_seat": "Scranton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lancaster County",
+  "fips_code": "42071",
+  "county_seat": "Lancaster",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lawrence County",
+  "fips_code": "42073",
+  "county_seat": "New Castle",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lebanon County",
+  "fips_code": "42075",
+  "county_seat": "Lebanon",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lehigh County",
+  "fips_code": "42077",
+  "county_seat": "Allentown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Luzerne County",
+  "fips_code": "42079",
+  "county_seat": "Wilkes-Barre",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Lycoming County",
+  "fips_code": "42081",
+  "county_seat": "Williamsport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "McKean County",
+  "fips_code": "42083",
+  "county_seat": "Smethport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mercer County",
+  "fips_code": "42085",
+  "county_seat": "Mercer",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Mifflin County",
+  "fips_code": "42087",
+  "county_seat": "Lewistown",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Monroe County",
+  "fips_code": "42089",
+  "county_seat": "Stroudsburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Montgomery County",
+  "fips_code": "42091",
+  "county_seat": "Norristown",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://assets.montgomerycountypa.gov/files/Ordinance-25-2---Amended-Parks-Rules-and-Regulations-51752.pdf",
+  "ordinance_host": "Montgomery County Ordinance No. 25-2, Parks Rules and Regulations (enacted August 14, 2025), rule 20 Bicycles and E-bikes: e-bikes no more than 100 pounds, motor no more than 750 watts, operational pedals, 15 mph max on county parks and trails"
+ },
+ {
+  "county_name": "Montour County",
+  "fips_code": "42093",
+  "county_seat": "Danville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Northampton County",
+  "fips_code": "42095",
+  "county_seat": "Easton",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Northumberland County",
+  "fips_code": "42097",
+  "county_seat": "Sunbury",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Perry County",
+  "fips_code": "42099",
+  "county_seat": "New Bloomfield",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Philadelphia County",
+  "fips_code": "42101",
+  "county_seat": "Philadelphia",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Pike County",
+  "fips_code": "42103",
+  "county_seat": "Milford",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Potter County",
+  "fips_code": "42105",
+  "county_seat": "Coudersport",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Schuylkill County",
+  "fips_code": "42107",
+  "county_seat": "Pottsville",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Snyder County",
+  "fips_code": "42109",
+  "county_seat": "Middleburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Somerset County",
+  "fips_code": "42111",
+  "county_seat": "Somerset",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Sullivan County",
+  "fips_code": "42113",
+  "county_seat": "LaPorte",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Susquehanna County",
+  "fips_code": "42115",
+  "county_seat": "Montrose",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Tioga County",
+  "fips_code": "42117",
+  "county_seat": "Wellsboro",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Union County",
+  "fips_code": "42119",
+  "county_seat": "Lewisburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Venango County",
+  "fips_code": "42121",
+  "county_seat": "Franklin",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Warren County",
+  "fips_code": "42123",
+  "county_seat": "Warren",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Washington County",
+  "fips_code": "42125",
+  "county_seat": "Washington",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wayne County",
+  "fips_code": "42127",
+  "county_seat": "Honesdale",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Westmoreland County",
+  "fips_code": "42129",
+  "county_seat": "Greensburg",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "Wyoming County",
+  "fips_code": "42131",
+  "county_seat": "Tunkhannock",
+  "county_website_url": "",
+  "research_status": "In progress",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
+  "ordinance_host": "Pending county ordinance lookup"
+ },
+ {
+  "county_name": "York County",
+  "fips_code": "42133",
+  "county_seat": "York",
+  "county_website_url": "",
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://yorkcountypa.gov/1004/York-County-Heritage-Rail-Trail-Park",
+  "ordinance_host": "York County Heritage Rail Trail County Park page: Class 1 (pedal assist only) e-bikes permitted on the Heritage Rail Trail, the only county park where e-bikes are permitted; Class 2 and 3 prohibited"
+ }
+]
