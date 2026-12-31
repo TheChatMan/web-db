@@ -89,6 +89,7 @@ const mapHome = stateHref(state.code);
 <AnswerBanner banner={banner} place={county.county_name} big />
 {municipalNotes.length > 0 && (
   <div class="muni-note" data-muni-note>
+    <p class="muni-kicker">Municipal ordinances</p>
     <p>{muniNote}</p>
     <ul>
       {municipalNotes.map((rule) => (
@@ -155,12 +156,18 @@ const mapHome = stateHref(state.code);
     );
   })}
 </div>
-{httpUrl(county.county_website_url) && <p><a href={county.county_website_url}>{unit} website</a></p>}
-{ordinance && (
-  <p>
-    <a href={ordinance}>{ordinanceLabel}</a>
-    {ordinanceNote && <span class="muted">{ordinanceNote}</span>}
-  </p>
+{(httpUrl(county.county_website_url) || ordinance) && (
+  <div class="county-links">
+    {httpUrl(county.county_website_url) && (
+      <a href={county.county_website_url}>{unit} website</a>
+    )}
+    {ordinance && (
+      <p class="county-ord">
+        <a href={ordinance}>{ordinanceLabel}</a>
+        {ordinanceNote && <span class="muted">{ordinanceNote}</span>}
+      </p>
+    )}
+  </div>
 )}
 <section class="report">
   <h2>Spot a change? Tell us.</h2>

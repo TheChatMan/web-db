@@ -177,10 +177,20 @@ html[data-mode="dark"] .t-a .dnav a.on,
 
 @media (min-width: 900px) {
   .hero .hero-side { margin-top: 0; }
+  .hero .quick-jumps,
+  .hero .quick-jumps:not(:has(#home-jump-state)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .page {
   padding: 8px 16px 24px;
+  min-width: 0;
+  max-width: 100%;
+}
+.page .rules,
+.page section {
+  min-width: 0;
 }
 
 main h1,
@@ -545,9 +555,12 @@ main {
     align-items: end;
   }
 
-  .quick-jumps,
-  .quick-jumps:not(:has(#home-jump-state)) {
+  .quick-jumps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quick-jumps:not(:has(select[id$="-state"])) {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .az-group ul {
@@ -764,6 +777,11 @@ main {
 .stamp.pend svg { width: 16px; height: 16px; }
 
 .neighbors { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.neighbors a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
 .mini-answers { margin-top: 8px; }
 .how { margin: 16px 0; }
 .how summary { min-height: 44px; font-weight: 800; cursor: pointer; }
@@ -951,6 +969,12 @@ html[data-mode="dark"] .donate-qr img {
   margin: 0 0 16px;
   padding-left: 1.2em;
 }
+.key-limits a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
 
 .muni-note {
   margin: 12px 0 16px;
@@ -962,9 +986,69 @@ html[data-mode="dark"] .donate-qr img {
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+.muni-kicker {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mut);
+}
 .muni-note p { margin: 0 0 8px; }
-.muni-note ul { margin: 0; padding-left: 1.2em; }
-.muni-note a { overflow-wrap: anywhere; }
+.muni-note ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.muni-note li { min-width: 0; max-width: 100%; }
+.muni-note a,
+.muni-note span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 2px solid var(--line);
+  border-radius: 99px;
+  background: var(--surf2);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.muni-note a { color: var(--brand-ink2); }
+
+.county-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 16px 0 8px;
+  min-width: 0;
+}
+.county-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: var(--surf);
+  color: var(--brand-ink2);
+  font-weight: 800;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.county-ord {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+.county-ord .muted { font-size: 13px; }
 
 .trail-overrides {
   margin: 16px 0;
@@ -978,9 +1062,17 @@ html[data-mode="dark"] .donate-qr img {
 .trail-overrides ul { list-style: none; margin: 0; padding: 0; }
 .trail-overrides li { padding: 12px 0; border-top: 1px solid var(--line); }
 .trail-overrides li:first-child { border-top: 0; }
-.trail-overrides p { margin: 4px 0; }
+.trail-overrides p { margin: 4px 0; overflow-wrap: anywhere; }
 .trail-overrides q,
 .trail-note q { display: block; margin: 6px 0; font-size: 14.5px; }
+.trail-overrides a,
+.trail-note a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
 .trail-name { font-weight: 800; }
 .trail-overrides .who,
 .trail-note .who { color: var(--mut); font-size: 13.5px; }

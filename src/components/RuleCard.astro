@@ -20,16 +20,19 @@ const recordIndex = source.type === "link"
   : -1;
 const record = recordIndex >= 0 ? sources[recordIndex] : null;
 const report = `/report-error/?county=${countySlug}&rule=${rule.rule_id}`;
+const sourceLabel = record ? record.source_name : `Read source for ${rule.rule_id}`;
 ---
 
 <article class={`rule st-${tone}`} data-rule data-classes={mapped.ids.join(" ")} id={rule.rule_id} hidden={hidden}>
   <div class="r-ic"><Icon name={icon} /></div>
   <div class="r-b">
-    <div class="r-t"><b>{rule.jurisdiction_name}</b></div>
-    <p class="meta">{rule.location_type}</p>
-    <p>As recorded: {rule.allowed}</p>
-    <p>{rule.rule_summary}</p>
-    {rule.conditions && <p><strong>Conditions.</strong> {rule.conditions}</p>}
+    <div class="r-t">
+      <b>{rule.jurisdiction_name}</b>
+      <span class={`r-status st-${tone}`}>{rule.allowed}</span>
+    </div>
+    <p class="meta r-where">{rule.location_type}</p>
+    <p class="r-sum">{rule.rule_summary}</p>
+    {rule.conditions && <p class="r-cond"><strong>Conditions.</strong> {rule.conditions}</p>}
     <p class="applies">
       Applies to: {rule.applies_to}
       {!mapped.confident && " (shown for every class; the source text does not name one)"}
@@ -37,6 +40,11 @@ const report = `/report-error/?county=${countySlug}&rule=${rule.rule_id}`;
     <div class="cite-strip">
       <span class="cl">Source</span>
       <span class="cite" data-citation>{rule.citation}</span>
+      {source.type === "link" ? (
+        <a class="source-link" data-source-link href={source.url}>{sourceLabel}</a>
+      ) : (
+        <span class="source-onfile" data-source-onfile>Source: written statement from county staff, on file</span>
+      )}
     </div>
     <div class="r-foot">
       {showsCheckedBadge(rule) ? (
@@ -44,18 +52,13 @@ const report = `/report-error/?county=${countySlug}&rule=${rule.rule_id}`;
       ) : (
         <span class="meta">Needs verification</span>
       )}
-      {source.type === "link" ? (
-        <a class="source-link" data-source-link href={source.url}>
-          {record ? record.source_name : `Read source for ${rule.rule_id}`}
-        </a>
-      ) : (
-        <span data-source-onfile>Source: written statement from county staff, on file</span>
-      )}
-      {record && <a href={`/sources/#source-${recordIndex}`}>Source list</a>}
-      <a href={report}><Icon name="flag" small /> Report an error</a>
+      {record && <a class="r-sec" href={`/sources/#source-${recordIndex}`}>Source list</a>}
+      <a class="r-sec" href={report}><Icon name="flag" small /> Report an error</a>
     </div>
-    {rule.effective_date && <p class="meta">Effective {formatDate(rule.effective_date)}</p>}
-    {credit && <p>Verified with help from {handleLabel(credit.handle)}</p>}
-    <p class="meta">{rule.rule_id}</p>
+    <p class="r-meta meta">
+      {rule.effective_date && <span>Effective {formatDate(rule.effective_date)}</span>}
+      {credit && <span>Verified with help from {handleLabel(credit.handle)}</span>}
+      <span>{rule.rule_id}</span>
+    </p>
   </div>
 </article>
