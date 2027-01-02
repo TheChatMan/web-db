@@ -1063,6 +1063,8 @@ html[data-mode="dark"] .donate-qr img {
 .trail-overrides li { padding: 12px 0; border-top: 1px solid var(--line); }
 .trail-overrides li:first-child { border-top: 0; }
 .trail-overrides p { margin: 4px 0; overflow-wrap: anywhere; }
+.trail-overrides .trail-sum,
+.trail-note .trail-sum { margin: 6px 0 8px; font-size: 15px; line-height: 1.45; color: var(--ink); }
 .trail-overrides q,
 .trail-note q { display: block; margin: 6px 0; font-size: 14.5px; }
 .trail-overrides a,
@@ -1073,6 +1075,8 @@ html[data-mode="dark"] .donate-qr img {
   font-weight: 700;
   overflow-wrap: anywhere;
 }
+.trail-cite { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 2px; }
+.trail-cite .source-link { font-weight: 800; }
 .trail-name { font-weight: 800; }
 .trail-overrides .who,
 .trail-note .who { color: var(--mut); font-size: 13.5px; }

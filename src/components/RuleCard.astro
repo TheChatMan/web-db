@@ -1,11 +1,11 @@
 ---
 import Icon from "./Icon.astro";
 import VerifiedStamp from "./VerifiedStamp.astro";
-import { sources } from "../lib/data.mjs";
+import { allLiveSources } from "../lib/data.mjs";
 import { mapClasses } from "../lib/classes.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { creditForRule, handleLabel } from "../lib/place.mjs";
-import { showsCheckedBadge, sourceMode } from "../lib/rules.mjs";
+import { httpUrl, showsCheckedBadge, sourceMode } from "../lib/rules.mjs";
 import { verdict } from "../lib/status.mjs";
 
 const { rule, countySlug = "", hidden = false } = Astro.props;
@@ -15,12 +15,17 @@ const source = sourceMode(rule);
 const credit = creditForRule(rule.rule_id);
 const icon = kind === "yes" ? "ok" : kind === "no" ? "no" : "cond";
 const tone = kind === "yes" ? "ok" : kind === "no" ? "no" : "cond";
+const sources = allLiveSources();
 const recordIndex = source.type === "link"
   ? sources.findIndex((item) => String(item.url || "").trim() === source.url)
   : -1;
 const record = recordIndex >= 0 ? sources[recordIndex] : null;
 const report = `/report-error/?county=${countySlug}&rule=${rule.rule_id}`;
-const sourceLabel = record ? record.source_name : `Read source for ${rule.rule_id}`;
+const localLevel = ["County", "Municipality", "Borough", "Parish"].includes(String(rule.jurisdiction_level || ""));
+const fallbackLabel = localLevel ? "Official ordinance" : "Read official source";
+const named = String(record?.source_name || "").trim();
+const sourceLabel = named && !httpUrl(named) ? named : fallbackLabel;
+const checked = showsCheckedBadge(rule);
 ---
 
 <article class={`rule st-${tone}`} data-rule data-classes={mapped.ids.join(" ")} id={rule.rule_id} hidden={hidden}>
@@ -32,14 +37,24 @@ const sourceLabel = record ? record.source_name : `Read source for ${rule.rule_i
     </div>
     <p class="meta r-where">{rule.location_type}</p>
     <p class="r-sum">{rule.rule_summary}</p>
-    {rule.conditions && <p class="r-cond"><strong>Conditions.</strong> {rule.conditions}</p>}
+    {rule.conditions && (
+      <p class="r-cond">
+        <span class="r-k">Conditions</span>
+        {rule.conditions}
+      </p>
+    )}
     <p class="applies">
-      Applies to: {rule.applies_to}
+      <span class="r-k">Applies to</span>
+      {rule.applies_to}
       {!mapped.confident && " (shown for every class; the source text does not name one)"}
     </p>
     <div class="cite-strip">
-      <span class="cl">Source</span>
+      <span class="cl">Legal Citation & Source</span>
       <span class="cite" data-citation>{rule.citation}</span>
+      <div class="cite-dates">
+        {checked && <span class="date-chip">Checked {formatDate(rule.last_verified_date)}</span>}
+        {rule.effective_date && <span class="date-chip">Effective {formatDate(rule.effective_date)}</span>}
+      </div>
       {source.type === "link" ? (
         <a class="source-link" data-source-link href={source.url}>{sourceLabel}</a>
       ) : (
@@ -47,7 +62,7 @@ const sourceLabel = record ? record.source_name : `Read source for ${rule.rule_i
       )}
     </div>
     <div class="r-foot">
-      {showsCheckedBadge(rule) ? (
+      {checked ? (
         <VerifiedStamp date={rule.last_verified_date} small label="Rule checked" />
       ) : (
         <span class="meta">Needs verification</span>
