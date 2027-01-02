@@ -12,6 +12,7 @@ export function coreSitemapEntries() {
     ["/", updated],
     ["/progress/", updated],
     ["/how-we-verify/", updated],
+    ["/guides/ebike-classes/", updated],
     ["/changelog/", updated],
     ["/contributors/", updated],
     ["/sources/", updated],

@@ -786,6 +786,28 @@ main {
 .how { margin: 16px 0; }
 .how summary { min-height: 44px; font-weight: 800; cursor: pointer; }
 
+.state-guide { padding-top: 8px; }
+.state-guide h2 { margin-top: 8px; }
+.guide-block { margin: 16px 0; }
+.guide-block h3,
+.guide-faq h3,
+.guide-page h3 { font-size: 1.15rem; margin: 12px 0 8px; }
+.guide-block ul,
+.guide-states,
+.guide-classes { padding-left: 1.2rem; }
+.guide-block li,
+.guide-states li { margin: 0 0 12px; }
+.guide-block p,
+.guide-states p { margin: 0 0 4px; }
+.guide-classes { list-style: none; padding-left: 0; display: grid; gap: 12px; }
+.guide-classes li { border: var(--bw) solid var(--line); background: var(--surf); padding: 12px; }
+.guide-faq details { border-top: 1px solid var(--line); padding: 8px 0; }
+.guide-faq summary { min-height: 44px; font-weight: 700; cursor: pointer; }
+.guide-page .guide-states { max-width: 72ch; }
+@media (min-width: 720px) {
+  .guide-classes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 .s-map { height: auto; overflow: visible; display: flex; flex-direction: column; }
 .mapcard.big { min-height: 460px; }
 .map-note { margin: 8px 0 0; text-align: center; color: var(--mut); font-size: 13px; }
