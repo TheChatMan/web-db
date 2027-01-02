@@ -23,8 +23,8 @@ test("home search finds Waukesha and the class control is reachable", async ({ p
   await expect(page.locator(".stats")).toHaveCount(0);
   await expectClean(page);
   await page.locator("#county-search").fill("Waukesha");
-  await expect(page.locator("#search-results a")).toHaveCount(1);
-  await expect(page.locator("#search-results a")).toContainText("Waukesha County");
+  await expect(page.locator("#search-results a").filter({ hasText: "Waukesha County" }).first()).toBeVisible();
+  await expect(page.locator("#search-results a").first()).toContainText("Waukesha");
   await page.locator("#county-search").focus();
   const outline = await page.locator("#county-search").evaluate((el) => getComputedStyle(el).outlineStyle);
   expect(outline).not.toBe("none");
@@ -2957,4 +2957,59 @@ test("A-Z county directory stays collapsed and keeps every county link in the HT
     expect(laHtml).toContain(`href="/la/${slugify(parish.county_name, "Parish")}/"`);
   }
   await expectClean(page);
+});
+
+test("home search stays lean until focus and finds Delafield", async ({ page }) => {
+  const searchRequests = [];
+  page.on("request", (request) => {
+    if (request.url().includes("/search/")) searchRequests.push(request.url());
+  });
+  await page.goto("/");
+  await expect(page.locator("#county-search")).toHaveAttribute("placeholder", "Search city, county, park, or trail...");
+  await expect(page.locator("#county-search")).toHaveAttribute("data-search-scope", "all");
+  expect(searchRequests.filter((url) => url.includes("/search/all.json"))).toEqual([]);
+  await page.locator("#county-search").focus();
+  await expect.poll(() => searchRequests.some((url) => url.includes("/search/all.json"))).toBe(true);
+  await page.locator("#county-search").fill("Delafield");
+  const hit = page.locator("#search-results a").filter({ hasText: "Delafield, WI · Waukesha County" });
+  await expect(hit.first()).toBeVisible();
+  await expect(hit.first()).toContainText("City");
+  await hit.first().click();
+  await expect(page).toHaveURL(/\/wi\/waukesha\/c1\/#DEL-001$/);
+  await expect(page.locator("#DEL-001")).toBeVisible();
+});
+
+test("home search finds a non-Wisconsin city across live states", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#county-search").fill("Evanston");
+  const evanston = page.locator("#search-results a").filter({ hasText: "Evanston, IL · Cook County" });
+  await expect(evanston.first()).toBeVisible();
+  await evanston.first().click();
+  await expect(page).toHaveURL(/\/il\/cook\/c1\/#IL-MU-001$/);
+
+  await page.goto("/");
+  await page.locator("#county-search").fill("Austin TX");
+  const austin = page.locator("#search-results a").filter({ hasText: /Austin, TX · / });
+  await expect(austin.first()).toBeVisible();
+  await austin.first().click();
+  await expect(page).toHaveURL(/\/tx\/[a-z0-9-]+\/c1\/(?:#TX-MU-001)?$/);
+});
+
+test("home search finds the Hank Aaron State Trail", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#county-search").fill("Hank Aaron");
+  const trail = page.locator("#search-results a").filter({ hasText: "Hank Aaron" });
+  await expect(trail.first()).toBeVisible();
+  await expect(trail.first()).toContainText("Trail");
+  await expect(trail.first()).toHaveAttribute("href", /\/wi\/trail\/.+\/c[123]\//);
+});
+
+test("state search finds a city, county, park, or trail", async ({ page }) => {
+  await page.goto("/wi/");
+  await expect(page.locator("#map-search")).toHaveAttribute("placeholder", "Search city, county, park, or trail");
+  await page.locator("#map-search").fill("Delafield");
+  const hit = page.locator("#search-results a").filter({ hasText: "Delafield, WI · Waukesha County" });
+  await expect(hit.first()).toBeVisible();
+  await hit.first().click();
+  await expect(page).toHaveURL(/\/wi\/waukesha\/c1\/#DEL-001$/);
 });
