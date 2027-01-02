@@ -1,0 +1,126 @@
+---
+import Base from "../../layouts/Base.astro";
+import { classGuideFaqs, stateGuideModel } from "../../components/state-guide.mjs";
+import { CLASS_2_STATUTE } from "../../lib/class-copy.mjs";
+import { DISCLAIMER } from "../../lib/copy.mjs";
+import { stateHref, stateLawHref } from "../../lib/paths.mjs";
+import { crumbList, faq, jsonLd, webPage } from "../../lib/schema.mjs";
+import { liveStates } from "../../lib/states.mjs";
+
+const live = liveStates();
+const faqs = classGuideFaqs();
+const title = "Class 1, 2, and 3 e-bike guide | US eBike Database";
+const description = "Plain-English guide to Class 1, 2, and 3 e-bikes, 750 watt state definitions, class labels, and how state law sits above county, park, and trail rules.";
+const path = "/guides/ebike-classes/";
+const url = new URL(path, Astro.site).href;
+const wi = live.find((state) => state.code === "wi") || live[0];
+const wiModel = stateGuideModel(wi);
+const wiDefinition = wiModel.definitions[0];
+---
+
+<Base
+  title={title}
+  description={description}
+  canonicalPath={path}
+  jsonLd={jsonLd([
+    crumbList([
+      { name: "Home", url: new URL("/", Astro.site).href },
+      { name: "Class 1, 2, and 3 guide", url },
+    ]),
+    webPage({ url, name: title, description }),
+    faq(faqs),
+  ])}
+>
+  <div class="page prose guide-page">
+    <h1>Class 1, 2, and 3 e-bike guide</h1>
+    <p>
+      This page explains the three-class e-bike framework used on this site, then points to each live state's checked statute.
+      Posted signs and official sources control. This site is not legal advice.
+    </p>
+
+    <h2>The three classes</h2>
+    <p>
+      {wiDefinition
+        ? `${wiDefinition.rule_summary} Citation: ${wiDefinition.citation}.`
+        : "Open a live state law page for the checked class definition."}
+    </p>
+    <ul class="guide-classes">
+      <li>
+        <h3>Class 1</h3>
+        <p>The motor assists only while you pedal, and it stops assisting at 20 mph.</p>
+      </li>
+      <li>
+        <h3>Class 2</h3>
+        <p>{CLASS_2_STATUTE.replace(/^Class 2: /, "")}</p>
+      </li>
+      <li>
+        <h3>Class 3</h3>
+        <p>The motor assists only while you pedal, and it stops assisting at 28 mph. In Wisconsin, riders under 16 may not operate one, and a Class 3 bike needs a speedometer.</p>
+      </li>
+    </ul>
+    <p>
+      Those Class 1, 2, and 3 lines follow the Wisconsin statute used above.
+      Some live states use different names, a single-tier definition, or no statewide class system.
+      The list below quotes each state's checked definition.
+    </p>
+
+    <h2>Motor wattage</h2>
+    <p>
+      Wisconsin defines an electric bicycle as a bicycle with fully operative pedals and an electric motor of 750 watts or less.
+      Many other live states set a 750 watt limit in their own statute wording.
+      Oregon defines a Class 1, Class 2, or Class 3 electric assisted bicycle and the current Oregon text sets no wattage limit.
+      Montana uses a single-tier definition and does not use Class 1, Class 2, or Class 3.
+      Alaska Statutes Title 28 do not define an electric bicycle or a three-class system.
+      Kentucky has no statewide electric bicycle definition and no three-class e-bike system.
+    </p>
+
+    <h2>How to identify your bike's class</h2>
+    <p>
+      Wisconsin requires manufacturers and distributors to permanently affix a label showing the class number, the speed at which the motor stops assisting, and the motor wattage.
+      A person who modifies the e-bike to change class must affix a revised label.
+      Other live states list their own label rules on the state law page.
+      If the label is missing or you do not know the class, choose Not sure. The lookup then keeps every rule that might apply.
+    </p>
+
+    <h2>State law and local rules</h2>
+    <p>
+      State law is the baseline. County, park, and trail rules can add a local limit.
+      In Wisconsin, a person may ride an e-bike with the power unit in operation on a bikeway under municipal or county jurisdiction, unless a local ordinance prohibits it.
+      A municipality or county may prohibit motor-on use on bikeways under its jurisdiction, and DNR may do the same by rule on DNR bikeways.
+      Each state map states what that lookup covers. Check local signs.
+    </p>
+
+    <h2>Definitions on file for each live state</h2>
+    <ul class="guide-states">
+      {live.map((state) => {
+        const defs = stateGuideModel(state).definitions;
+        return (
+          <li>
+            <p>
+              <a href={stateHref(state.code)}>{state.name}</a>
+              {" · "}
+              <a href={stateLawHref(state.code)}>State law</a>
+              {state.class_statute_label && <> · {state.class_statute_label}</>}
+            </p>
+            {defs.length ? defs.map((rule) => (
+              <p class="meta">{rule.rule_summary} {rule.citation}.</p>
+            )) : (
+              <p class="meta">No statewide e-bike definition is listed in the checked state records.</p>
+            )}
+          </li>
+        );
+      })}
+    </ul>
+
+    <h2>Questions</h2>
+    <div class="guide-faq">
+      {faqs.map((item) => (
+        <details>
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))}
+    </div>
+    <p class="disc">{DISCLAIMER}</p>
+  </div>
+</Base>

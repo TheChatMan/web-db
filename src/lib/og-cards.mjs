@@ -60,6 +60,7 @@ export function cards() {
         : "US eBike Database progress.",
     },
     pageCard("how-we-verify", "How we verify", "ebike.chatman.solutions/how-we-verify", "How US eBike Database verifies e-bike rules"),
+    pageCard("guides/ebike-classes", "Class 1, 2, and 3 guide", "ebike.chatman.solutions/guides/ebike-classes", "Class 1, 2, and 3 e-bike guide"),
     pageCard("changelog", "Changelog", "ebike.chatman.solutions/changelog", "US eBike Database changelog"),
     pageCard("contributors", "Contributors", "ebike.chatman.solutions/contributors", "US eBike Database contributors"),
     pageCard("sources", "Sources", "ebike.chatman.solutions/sources", "US eBike Database sources"),

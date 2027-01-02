@@ -514,6 +514,7 @@ test("axe is clean on every page type", async ({ page }) => {
     "/progress/",
     "/map/",
     "/how-we-verify/",
+    "/guides/ebike-classes/",
     "/sources/",
     "/changelog/",
     "/contributors/",
@@ -3015,4 +3016,67 @@ test("state search finds a city, county, park, or trail", async ({ page }) => {
   await expect(hit.first()).toBeVisible();
   await hit.first().click();
   await expect(page).toHaveURL(/\/wi\/waukesha\/c1\/#DEL-001$/);
+});
+
+async function jsonLdTypes(page) {
+  const blocks = await page.locator('script[type="application/ld+json"]').allTextContents();
+  return blocks.flatMap((block) => {
+    const data = JSON.parse(block);
+    return (data["@graph"] || [data]).map((item) => item["@type"]);
+  });
+}
+
+test("class guide page has FAQ JSON-LD, breadcrumbs, and a footer link", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator("footer a[href='/guides/ebike-classes/']")).toBeVisible();
+  await expect(page.locator("header a[href='/guides/ebike-classes/']")).toHaveCount(0);
+
+  const response = await page.goto("/guides/ebike-classes/");
+  expect(response?.ok()).toBeTruthy();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Class 1, 2, and 3 e-bike guide");
+  await expect(page.getByRole("heading", { level: 3, name: "Class 1" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 3, name: "Class 2" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 3, name: "Class 3" })).toBeVisible();
+  await expect(page.getByText("750 watts or less").first()).toBeVisible();
+  await expect(page.locator(".guide-states a[href='/wi/']")).toBeVisible();
+  await expect(page.locator(".guide-states a[href='/ak/']")).toBeVisible();
+  const types = await jsonLdTypes(page);
+  expect(types).toContain("FAQPage");
+  expect(types).toContain("BreadcrumbList");
+  const faq = JSON.parse(await page.locator('script[type="application/ld+json"]').nth(1).textContent())["@graph"]
+    .find((item) => item["@type"] === "FAQPage");
+  expect(faq.mainEntity.length).toBeGreaterThanOrEqual(5);
+  expect(faq.mainEntity[0].name).toMatch(/Class 1/);
+  await expectClean(page);
+
+  const sitemap = await page.request.get("/sitemap-core.xml");
+  expect(await sitemap.text()).toContain("/guides/ebike-classes/");
+  expect((await page.request.get("/og/guides/ebike-classes.png")).status()).toBe(200);
+});
+
+test("state map pages keep the map first and add a verified law summary", async ({ page }) => {
+  await page.goto("/wi/");
+  const map = page.locator(".mapwrap");
+  const guide = page.locator("#state-guide");
+  await expect(map).toBeVisible();
+  await expect(guide).toBeVisible();
+  const mapBox = await map.boundingBox();
+  const guideBox = await guide.boundingBox();
+  expect(mapBox && guideBox && guideBox.y > mapBox.y).toBeTruthy();
+  await expect(guide.getByRole("heading", { level: 2 })).toContainText("Wisconsin e-bike law at a glance");
+  await expect(guide).toContainText("Wis. Stat. 340.01(15ph)");
+  await expect(guide).toContainText("No person under 16 may operate a Class 3 e-bike");
+  await expect(guide.locator("a[href='/wi/state-law/']")).toBeVisible();
+  const types = await jsonLdTypes(page);
+  expect(types).toContain("FAQPage");
+  expect(types).toContain("BreadcrumbList");
+  await guide.scrollIntoViewIfNeeded();
+  await expectClean(page);
+
+  await page.goto("/ak/");
+  await expect(page.locator("#state-guide")).toContainText("does not define 'electric bicycle'");
+  await expect(page.locator("#state-guide")).not.toContainText("750 watts or less, in one of 3 classes");
+  const akTypes = await jsonLdTypes(page);
+  expect(akTypes).toContain("FAQPage");
+  expect(akTypes).toContain("BreadcrumbList");
 });

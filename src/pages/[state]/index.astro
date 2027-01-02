@@ -7,11 +7,13 @@ import CountyMap from "../../components/CountyMap.astro";
 import Icon from "../../components/Icon.astro";
 import NearMe from "../../components/NearMe.astro";
 import QuickJump from "../../components/QuickJump.astro";
+import StateGuideSummary from "../../components/StateGuideSummary.astro";
+import { stateGuideFaqs, stateGuideModel } from "../../components/state-guide.mjs";
 import { searchBlob, stateData } from "../../lib/data.mjs";
 import { snapshotDate, verifiedTotals } from "../../lib/place.mjs";
 import { countyHref, stateHref, stateLawHref } from "../../lib/paths.mjs";
 import { isPendingStatus, slugify } from "../../lib/rules.mjs";
-import { crumbList, jsonLd, rulesDataset, webPage } from "../../lib/schema.mjs";
+import { crumbList, faq, jsonLd, rulesDataset, webPage } from "../../lib/schema.mjs";
 import { liveStates, unitPlural } from "../../lib/states.mjs";
 
 export function getStaticPaths() {
@@ -43,6 +45,7 @@ const countyItems = rows.map((county) => {
     terms: searchBlob(county, state.code),
   };
 });
+const guideFaqs = stateGuideFaqs(state, stateGuideModel(state));
 ---
 
 <Base
@@ -62,6 +65,7 @@ const countyItems = rows.map((county) => {
       dateModified: snapshotDate(state.code) || undefined,
       exportPath: `/data/${state.code}-rules.json`,
     }),
+    faq(guideFaqs),
   ])}
   active="map"
   scripts={["/scripts/search.js", "/scripts/picker.js", "/scripts/jump.js"]}
@@ -124,4 +128,5 @@ const countyItems = rows.map((county) => {
     />
     </section>
   </div>
+  <StateGuideSummary state={state} />
 </Base>

@@ -1,0 +1,121 @@
+---
+import { formatDate } from "../lib/format.mjs";
+import { stateLawHref } from "../lib/paths.mjs";
+import { stateGuideFaqs, stateGuideModel } from "./state-guide.mjs";
+
+const { state } = Astro.props;
+const model = stateGuideModel(state);
+const faqs = stateGuideFaqs(state, model);
+const lawHref = stateLawHref(state.code);
+---
+
+<section class="page state-guide" id="state-guide">
+  <h2>{state.name} e-bike law at a glance</h2>
+  <p>
+    These lines come from checked {state.name} state records and the state registry.
+    {state.last_verified && <> Registry last verified {formatDate(state.last_verified)}.</>}
+    County, park, and trail pages can add local rules.
+  </p>
+  {state.class_statute_label && (
+    <p>
+      Class statute:
+      {state.class_statute_url ? (
+        <a href={state.class_statute_url}>{state.class_statute_label}</a>
+      ) : (
+        <span>{state.class_statute_label}</span>
+      )}
+    </p>
+  )}
+  {model.definitions.length > 0 && (
+    <div class="guide-block">
+      <h3>Class framework, speed, and wattage</h3>
+      <ul>
+        {model.definitions.map((rule) => (
+          <li>
+            <p>{rule.rule_summary}</p>
+            <p class="meta">{rule.citation}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {model.ages.length > 0 && (
+    <div class="guide-block">
+      <h3>Age</h3>
+      <ul>
+        {model.ages.map((rule) => (
+          <li>
+            <p>{rule.rule_summary}</p>
+            <p class="meta">{rule.citation}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {model.helmets.length > 0 && (
+    <div class="guide-block">
+      <h3>Helmet</h3>
+      <ul>
+        {model.helmets.map((rule) => (
+          <li>
+            <p>{rule.rule_summary}</p>
+            <p class="meta">{rule.citation}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {model.labels.length > 0 && (
+    <div class="guide-block">
+      <h3>Class label</h3>
+      <ul>
+        {model.labels.map((rule) => (
+          <li>
+            <p>{rule.rule_summary}</p>
+            <p class="meta">{rule.citation}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {model.licenses.length > 0 && (
+    <div class="guide-block">
+      <h3>License, registration, and title</h3>
+      <ul>
+        {model.licenses.map((rule) => (
+          <li>
+            <p>{rule.rule_summary}</p>
+            <p class="meta">{rule.citation}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  {model.highlights.length > 0 && (
+    <div class="guide-block">
+      <h3>Other state-law highlights</h3>
+      <ul>
+        {model.highlights.map((rule) => (
+          <li>
+            <p>{rule.rule_summary}</p>
+            <p class="meta">{rule.citation}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  <p>
+    <a href={lawHref}>Read the full {state.name} statute and {state.agency_label} rules</a>
+    {" · "}
+    <a href="/guides/ebike-classes/">Class 1, 2, and 3 guide</a>
+  </p>
+  <div class="guide-faq">
+    <h3>Questions about {state.name} e-bike law</h3>
+    {faqs.map((item) => (
+      <details>
+        <summary>{item.question}</summary>
+        <p>{item.answer}</p>
+      </details>
+    ))}
+  </div>
+</section>
