@@ -1,0 +1,14 @@
+---
+description: Per-state snapshot files and validation
+globs: ["data/states/**"]
+alwaysApply: false
+---
+
+Read AGENTS.md and `data/README.md` and follow them.
+
+- `rules.json` holds displayable rules: `rule_id`, jurisdiction, `rule_summary`, `allowed`, `citation`, `source_url`, dates. Do not change source URLs or quotes unless the task is about them.
+- `counties.json` holds jurisdiction rows, slugs via `src/lib/rules.mjs`, and research status.
+- `sources.json` holds official source names and URLs used for citation labels and `/sources/`.
+- `trail-rules.json` holds trail overrides. Keep wording consistent. Link a county only when an official page names that county.
+- `counties.json`, `rules.json`, `sources.json`, and `changelog.json` are hashed. After a change, update that state's `snapshot.json` row counts and SHA-256 values to match the canonical JSON.
+- Run `npm run validate` after any `data/states/**` edit. Do not hand-edit a snapshot to hide a hash mismatch.

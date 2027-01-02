@@ -2,6 +2,7 @@
 import { stateData } from "../lib/data.mjs";
 import { formatDate } from "../lib/format.mjs";
 import { trailHref } from "../lib/paths.mjs";
+import { httpUrl } from "../lib/rules.mjs";
 import { basisGroups, displayQuotes, countyOverrideModel, scopeLine, tableLines, trailPageForRuleId } from "../lib/trail-rules.mjs";
 
 const { countyName, stateCode } = Astro.props;
@@ -17,6 +18,12 @@ function rowScope(row) {
 function hrefFor(row) {
   const page = trailPageForRuleId(row.site_page, stateCode);
   return page ? trailHref(page.slug, undefined, stateCode) : "";
+}
+
+function sourceLabel(row) {
+  const named = String(row.source_label || "").trim();
+  if (named && !httpUrl(named)) return named;
+  return "Read official source";
 }
 ---
 
@@ -35,13 +42,15 @@ function hrefFor(row) {
                   {href ? <a href={href}>{row.name}</a> : row.name}
                 </p>
                 <p class="who">{row.manager}</p>
-                {row.rule_summary && <p>{row.rule_summary}</p>}
+                {row.rule_summary && <p class="trail-sum">{row.rule_summary}</p>}
                 {tableLines(row, stateCode).map((line) => <p data-trail-table>{line}</p>)}
                 <p data-trail-scope>{rowScope(row)}</p>
-                <p class="meta">
-                  <a href={row.source_url}>{row.source_label || "Source"}</a>
-                  {" "}Checked {formatDate(row.checked)}.
-                </p>
+                <div class="trail-cite">
+                  {httpUrl(row.source_url) && (
+                    <a class="source-link" href={row.source_url}>{sourceLabel(row)}</a>
+                  )}
+                  {row.checked && <span class="date-chip">Checked {formatDate(row.checked)}</span>}
+                </div>
               </li>
             );
           })}
@@ -58,10 +67,12 @@ function hrefFor(row) {
               <p class="trail-name">{row.name}</p>
               <p class="who">{row.manager}</p>
               {displayQuotes(row).map((quote) => <q>{quote}</q>)}
-              <p class="meta">
-                <a href={row.source_url}>{row.source_label || "Source"}</a>
-                {" "}Checked {formatDate(row.checked)}.
-              </p>
+              <div class="trail-cite">
+                {httpUrl(row.source_url) && (
+                  <a class="source-link" href={row.source_url}>{sourceLabel(row)}</a>
+                )}
+                {row.checked && <span class="date-chip">Checked {formatDate(row.checked)}</span>}
+              </div>
             </li>
           ))}
         </ul>
