@@ -231,13 +231,13 @@
   "county": "Anne Arundel",
   "applies_to": "all",
   "location_type": "county regional trails and county parks",
-  "rule_summary": "The Anne Arundel County Police Department page says all three classes of legal electric bicycles (Class 1, Class 2, and Class 3) are permitted on Anne Arundel County's designated regional trail system, including the Baltimore & Annapolis (B&A) Trail, BWI Trail, Washington, Baltimore & Annapolis (WB&A) Trail, Broadneck Trail, and South Shore Trail, and riders must obey posted trail speed limits (typically 10 to 15 mph). In county parks, legal electric bicycles are permitted on paved park roadways open to vehicular traffic; operation on interior park trails or natural surface paths is restricted and requires an approved Medical Need Permit. Electric dirt bikes and E-Motos are prohibited on county trails and in parks.",
+  "rule_summary": "Anne Arundel County allows all three classes of legal e-bikes on park roadways and on the Regional Trail System (B&A, WB&A, BWI, Broadneck, South Shore). Interior trails allow them only with a Medical Need Permit. Regional trail speeds vary from 10 to 15 mph, and riders must obey posted limits. County Code section 14-2-115 bars operating a bicycle or electric bicycle in a recreation and park area above 10 mph unless a posted speed limit permits it, and allows electric bicycles in those areas only on paved roads, paved trails, or unpaved surfaces designated for such use. Section 14-1-101 is the definitions section. Gas and electric dirt bikes, including e-bikes without pedals, are prohibited.",
   "allowed": "Conditional",
-  "conditions": "All classes on designated regional trails, obey posted speed limits; interior park trails and natural surface paths restricted except with a Medical Need Permit",
-  "citation": "Anne Arundel County Police Department, Electric Bicycles and Electric Motorcycles: Know the Law",
-  "source_url": "https://www.aacounty.org/police-department/community-outreach/electric-bicycles-and-electric-motorcycles-know-law",
+  "conditions": "All classes on regional trails and paved park roads; interior trails only with a Medical Need Permit; 10 mph park default unless posted",
+  "citation": "Anne Arundel County Code sections 14-1-102 and 14-2-115; Department of Recreation and Parks rules",
+  "source_url": "https://www.aacounty.org/recreation-parks/about-us/rules-regulations-policies",
   "effective_date": "",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "MD-CO-004",
@@ -268,5 +268,35 @@
   "source_url": "https://oceancitymd.gov/oc/city-hall/ocean-city-ordinances/",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "MD-CO-005",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Carroll County Department of Recreation and Parks",
+  "county": "Carroll",
+  "applies_to": "all",
+  "location_type": "county park trails",
+  "rule_summary": "Carroll County Code section 94.036(B), as amended by Ordinance 2023-05, permits Class 1 e-bikes (low speed pedal-assisted electric bicycles) on certain trails designated by the county. Current county trail guidance says only Class I e-bikes are permitted on County trails. Section 94.032 sets a 15 mph maximum for riding or driving a vehicle in a park unless directed otherwise by traffic control devices, park employees, or park volunteers. This rule is limited to county park trails.",
+  "allowed": "Conditional",
+  "conditions": "Class 1 only on designated county park trails; 15 mph park maximum unless otherwise directed",
+  "citation": "Carroll County Code section 94.036(B) (Ord. 2023-05) and section 94.032",
+  "source_url": "https://codelibrary.amlegal.com/codes/carrollcounty/latest/carrollcounty_md/0-0-0-19563",
+  "effective_date": "2023-07-20",
+  "last_verified_date": "2026-12-30"
+ },
+ {
+  "rule_id": "MD-CO-006",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Howard County Department of Recreation and Parks",
+  "county": "Howard",
+  "applies_to": "all",
+  "location_type": "Howard County park roads, pathways, and trails",
+  "rule_summary": "Howard County Code sections 19.206 and 19.207 allow bicycles on park roads and on pathways or trails designated for bicycle riding, set a 10 mph maximum on a trail or pathway, and require children 16 or younger operating a bicycle on park property to wear an approved safety helmet. Maryland law includes electric bicycles in the definition of bicycle. The 10 mph limit applies on Howard County park trails and pathways, not countywide. Class 3 path limits follow state law, including the exceptions for a path within or adjacent to a highway right-of-way or a path where a local authority allows Class 3.",
+  "allowed": "Conditional",
+  "conditions": "Park trails and pathways 10 mph; helmet for riders 16 or younger on park property",
+  "citation": "Howard County Code sections 19.206 and 19.207(a)",
+  "source_url": "https://howardcounty-md.elaws.us/code/coor_title19_subtitle2_sec19.207",
+  "effective_date": "",
+  "last_verified_date": "2026-12-30"
  }
 ]

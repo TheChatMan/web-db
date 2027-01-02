@@ -313,5 +313,20 @@
   "source_url": "https://content.civicplus.com/api/assets/51335614-00e6-4c73-80f0-9124ebb26b72?scope=all",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "GA-CO-004",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Cobb County PARKS Department",
+  "county": "Cobb",
+  "applies_to": "all",
+  "location_type": "county park trails",
+  "rule_summary": "Cobb County Code section 90-63(i), from the Final Chapter 90 package approved September 27, 2022: no person shall use a Class II or Class III e-bike on any hard surface or soft surface trail in a county park or facility managed by the parks department. Class I e-bikes are allowed only on the Silver Comet Trail, Bob Callan Trail, and Noonday Creek Trail. The subsection's opening definition limits an e-bike to under 1,000 watts and a maximum speed of 20 mph, while the same subsection still defines and regulates Class III.",
+  "allowed": "Conditional",
+  "conditions": "Class I only on Silver Comet, Bob Callan, and Noonday Creek; Class II and III barred on county park trails",
+  "citation": "Cobb County Code Sec. 90-63(i); 2022 Sept Chapter 90 Amendments FINAL, approved 9-27-2022",
+  "source_url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/10572/1177899/pdf?forceDownload=true",
+  "effective_date": "2022-09-27",
+  "last_verified_date": "2026-12-30"
  }
 ]

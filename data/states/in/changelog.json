@@ -22,5 +22,11 @@
   "rule_id": "IN-CO-001..003, IN-MU-001..002",
   "change": "Initial entry of 3 verified county park rules (Hamilton, Lake, Porter) and 2 Municipality-level notices (City of Fort Wayne in Allen; City of Bloomington in Monroe). 89 counties In progress.",
   "source": "Official county park and city pages"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "IN-CO-001; IN-CO-004",
+  "change": "Hamilton County IN-CO-001 confirmed live. Added Hendricks County Parks micromobility policy. Hendricks marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

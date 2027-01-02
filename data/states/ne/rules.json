@@ -298,5 +298,20 @@
     "source_url": "https://www.cityofkearney.org/2292/Know-the-Rules",
     "effective_date": "2025-10-29",
     "last_verified_date": "2026-12-24"
+  },
+  {
+    "rule_id": "NE-NRD-001",
+    "jurisdiction_level": "Agency",
+    "jurisdiction_name": "Papio-Missouri River Natural Resources District",
+    "county": "Douglas; Sarpy",
+    "applies_to": "all",
+    "location_type": "Papio NRD recreation area trails",
+    "rule_summary": "Papio-Missouri River NRD Appendix K, effective March 8, 2018, prohibits motorized vehicles on recreation area trails except authorized handicap wheelchairs or bicycles as defined in the rules. A bicycle includes a device with fully operative pedals propelled by human power or an electric motor of not more than 750 watts and one brake horsepower, capable of a maximum design speed of no more than 20 mph on level ground. That definition covers Class 1 and Class 2 and excludes Class 3. The NRD does not use class labels. This is a district rule for listed recreation areas, not a Douglas County or Sarpy County ordinance. Prairie Queen is listed among district recreation areas and is managed for recreation by the City of Papillion.",
+    "allowed": "Conditional",
+    "conditions": "Electric bikes meeting the 750 watt, 1 bhp, 20 mph design-speed bicycle definition allowed on NRD trails; Class 3 excluded",
+    "citation": "Papio-Missouri River NRD Rules and Regulations Appendix K, sections 21(F) and 27(A)",
+    "source_url": "https://www.papionrd.org/wp-content/uploads/2025/01/Papio-NRD-Rules-Regulations-Appendix_K.pdf",
+    "effective_date": "2018-03-08",
+    "last_verified_date": "2026-12-30"
   }
 ]

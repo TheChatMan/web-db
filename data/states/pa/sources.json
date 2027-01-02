@@ -166,5 +166,19 @@
   "type": "State reference (county seats)",
   "last_checked": "2026-12-24",
   "quoted_text": "Gettysburg"
+ },
+ {
+  "source_name": "Bucks County Ordinance 170 as amended by 174",
+  "url": "https://www.buckscounty.gov/DocumentCenter/View/23254/Bucks-County-Ordinance-170-as-amended-by-174-Parks-Rules-and-Regulations",
+  "type": "County ordinance",
+  "last_checked": "2026-12-30",
+  "quoted_text": "On non-motorized trails, human power or pedal-assist only; not exceed 15 mph while using the electric motor."
+ },
+ {
+  "source_name": "Chester County Ordinance No. 2025-02",
+  "url": "https://www.chesco.org/DocumentCenter/View/80566",
+  "type": "County ordinance",
+  "last_checked": "2026-12-30",
+  "quoted_text": "E-Bike users shall propel their e-bikes by pedaling on trails; the use of throttle-only functionality is not permitted on trails."
  }
 ]

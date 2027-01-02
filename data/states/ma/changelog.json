@@ -16,5 +16,11 @@
   "rule_id": "MA-MU-001..003; (counties)",
   "change": "All 14 counties In progress: no county-level e-bike rule verified (most Massachusetts county governments are abolished or limited). Boston, Cambridge and Nantucket recorded as municipal notices.",
   "source": "boston.gov; cambridgema.gov; nantucket-ma.gov; ecode360.com"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "MA-ST-007",
+  "change": "Dropped the Cambridge attribution and cited M.G.L. c. 90, section 1.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

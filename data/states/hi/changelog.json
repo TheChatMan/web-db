@@ -22,5 +22,11 @@
   "rule_id": "HI-CO-001..003",
   "change": "Initial entry of county rules: Honolulu Ordinance 26-21 (2026) and Kauai County Code 16-16.8 (Ordinance 1183, 2025). Honolulu and Kauai marked Verified; Hawaii County, Kalawao, and Maui In progress. Maui Bill 16 (2026) had no confirmed final action.",
   "source": "hnldoc.ehawaii.gov; ecode360.com; mauicounty.legistar.com"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "HI-CO-001; HI-CO-002",
+  "change": "Corrected Honolulu effective dates from 2026-08-12 to 2026-08-20, the mayor approval date. Hawaii Act 259 rows were left unchanged.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

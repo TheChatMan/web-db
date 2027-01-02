@@ -328,5 +328,20 @@
   "source_url": "https://www.cedarhurst.gov/e-scooters-certain-e-bikes-prohibited-in-nassau-county/",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "NY-CO-006",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Albany County",
+  "county": "Albany",
+  "applies_to": "all",
+  "location_type": "countywide helmet requirement",
+  "rule_summary": "Albany County Code Chapter 288, Article III, the Albany County Electric Scooter and E-Bike Helmet Law, adopted November 8, 2021 by Local Law No. 9-2021. Section 288-21(B) says any individual operating or riding as a passenger on a bicycle with electric assist shall wear a helmet. There is no age limit. Section 288-21(C) says the helmet shall conform to the requirements established by the Commissioner of the New York State Department of Motor Vehicles. Other operating rules follow New York State law. Class 3 remains illegal outside New York City under state law.",
+  "allowed": "Conditional",
+  "conditions": "Helmet required for every e-bike operator and passenger, all ages",
+  "citation": "Albany County Code sections 288-18 to 288-21",
+  "source_url": "https://ecode360.com/38766782",
+  "effective_date": "2021-11-08",
+  "last_verified_date": "2026-12-30"
  }
 ]

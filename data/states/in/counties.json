@@ -283,9 +283,9 @@
   "fips_code": "18063",
   "county_seat": "Danville",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://iga.in.gov/ic/2026/Title_9.html",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://hendrickscountyparks.org/wp-content/uploads/2026/08/Hendricks-County-Parks-Micromobility-Vehicle-Policy.pdf",
+  "ordinance_host": "Hendricks County Parks micromobility policy, August 5, 2026"
  },
  {
   "county_name": "Henry County",

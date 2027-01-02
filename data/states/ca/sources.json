@@ -327,5 +327,47 @@
   "type": "Reference (county FIPS)",
   "last_checked": "2026-12-24",
   "quoted_text": "CA|06|001|01675839|Alameda County"
+ },
+ {
+  "source_name": "CVC 21201 Bicycle equipment",
+  "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=21201",
+  "type": "State statute",
+  "last_checked": "2026-12-30",
+  "quoted_text": "21201(f) An electric bicycle shall comply with paragraph (2) of subdivision (d) during all hours."
+ },
+ {
+  "source_name": "Marin County Parks, E-bikes and open space",
+  "url": "https://parks.marincounty.gov/ebike-openspace",
+  "type": "County parks page",
+  "last_checked": "2026-12-30",
+  "quoted_text": "Current MCOSD Code: Marin County Code currently prohibits visitors from using all vehicles with motors on MCOSD roads and trails."
+ },
+ {
+  "source_name": "Sacramento County Board of Supervisors ordinance updates, May 12, 2026",
+  "url": "https://www.saccounty.gov/content/saccounty/us/en/articles/2026-articles/saccounty-board-of-supervisors-adopts-ordinance-updates-to-prote.html",
+  "type": "County news release",
+  "last_checked": "2026-12-30",
+  "quoted_text": "At its Tuesday, May 12 meeting, the Sacramento County Board of Supervisors unanimously adopted a set of ordinance changes."
+ },
+ {
+  "source_name": "Riverside County Ordinance No. 995",
+  "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16320/1364637/pdf",
+  "type": "County ordinance",
+  "last_checked": "2026-12-30",
+  "quoted_text": "Class 1 and 2 electric bicycles may be ridden on sidewalks and trails except as follows."
+ },
+ {
+  "source_name": "Santa Cruz County Code Chapter 9.54",
+  "url": "https://ecode360.com/47529992",
+  "type": "County code",
+  "last_checked": "2026-12-30",
+  "quoted_text": "No person shall operate an electric bicycle on any sidewalk within the County's jurisdiction, unless that sidewalk is also a bikeway."
+ },
+ {
+  "source_name": "San Mateo County Ordinance No. 4923",
+  "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16029/1443220/pdf",
+  "type": "County ordinance",
+  "last_checked": "2026-12-30",
+  "quoted_text": "This Ordinance shall take effect on January 1, 2027."
  }
 ]

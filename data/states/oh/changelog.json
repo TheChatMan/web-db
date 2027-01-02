@@ -22,5 +22,11 @@
     "rule_id": "OH-CO-001..007",
     "change": "Initial entry of 7 verified countywide park district rules (Cuyahoga, Summit, Lake, Lorain, Lucas, Stark, Montgomery) and 3 trail rows. 81 counties In progress.",
     "source": "Official park district and trail publications"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "OH-ST-002; OH-ST-008; OH-USFS-001",
+    "change": "Filled verified empty conditions.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

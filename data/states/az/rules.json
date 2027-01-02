@@ -403,5 +403,20 @@
     "source_url": "https://www.codepublishing.com/AZ/Flagstaff/html/Flagstaff09/Flagstaff0905000.html",
     "effective_date": "",
     "last_verified_date": "2026-12-24"
+  },
+  {
+    "rule_id": "AZ-CO-005",
+    "jurisdiction_level": "County",
+    "jurisdiction_name": "Coconino County Parks and Recreation",
+    "county": "Coconino",
+    "applies_to": "all",
+    "location_type": "county park trails and bike park",
+    "rule_summary": "Coconino County Parks and Recreation rules dated December 9, 2025: Class 1 and Class 2 e-bikes are allowed on CCPR multi-use trails. Class 3 e-bikes are not permitted on park trails. Class 3 e-bikes are also barred on park trails, natural areas, sidewalks, and the bike park. The park speed limit is 20 mph or lower if posted. At the bike park, Class 1 and Class 2 are allowed; Class 3 and electric dirt bikes are prohibited.",
+    "allowed": "Conditional",
+    "conditions": "Class 1 and 2 on trails and bike park; Class 3 barred; 20 mph park speed limit",
+    "citation": "Coconino County Parks and Recreation Park and Event Facility Rules (December 9, 2025)",
+    "source_url": "https://www.coconino.az.gov/DocumentCenter/View/1337/CCPR-Park-and-Event-Facility-Rules-and-Policies-combined?bidId=",
+    "effective_date": "2025-12-09",
+    "last_verified_date": "2026-12-30"
   }
 ]

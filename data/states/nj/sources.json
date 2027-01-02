@@ -201,5 +201,19 @@
   "type": "State reference (county seats)",
   "last_checked": "2026-12-24",
   "quoted_text": "County Information"
+ },
+ {
+  "source_name": "Middlesex County Parks Rules and Regulations",
+  "url": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9649",
+  "type": "County parks rules",
+  "last_checked": "2026-12-30",
+  "quoted_text": "BICYCLE PATH: any path maintained for self-propelled vehicles; no motorized bikes."
+ },
+ {
+  "source_name": "Middlesex County Trails Mobility Policy 2026",
+  "url": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9539",
+  "type": "County parks policy",
+  "last_checked": "2026-12-30",
+  "quoted_text": "Applies only to persons with documented mobility disabilities; electric-assisted bicycles allowed on paved or aggregate trails up to walking speed, max 10 mph."
  }
 ]

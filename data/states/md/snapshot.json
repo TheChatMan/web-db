@@ -2,35 +2,33 @@
   "files": {
     "counties.json": {
       "rows": 24,
-      "sha256": "9dc55597de5d274b594305b4919f9f26f7a8ac0c43e26cb430ac7a38215a931c"
+      "sha256": "fd690690daf1a458ece56f14e8eea6a7e3faaddd7c9ccae123a2b9c4b67747ed"
     },
     "rules.json": {
-      "rows": 18,
-      "sha256": "87dc1622390b108dea12ec86d05df1f8a4ed3b49b9a93e5a997a132afeb2994c"
+      "rows": 20,
+      "sha256": "f5621ef877964deeb582d99911c13f9eb84b081ad04565e73121167d4117c537"
     },
     "sources.json": {
-      "rows": 28,
-      "sha256": "2e6a9c5ce8abe87d3fb043df62a174b959962da4a649eace73cc2fe143e6caa7"
+      "rows": 31,
+      "sha256": "a3bd3bed318496e14d743bcc389c37c40aae44eeda816b8dc263ea8dccd1e031"
     },
     "changelog.json": {
-      "rows": 3,
-      "sha256": "a15312b5b9fe15e69da5fe4ef4d3f5830f4b82f196c0531bc0a080eee4eb88f7"
+      "rows": 4,
+      "sha256": "aa2bbd1626544f0ec30625edc40f3f608fb60cac86a4c74942e08a5164b9f0e3"
     }
   },
-  "verified": 4,
+  "verified": 6,
   "pending": [
     "Allegany",
     "Baltimore",
     "Calvert",
     "Caroline",
-    "Carroll",
     "Cecil",
     "Charles",
     "Dorchester",
     "Frederick",
     "Garrett",
     "Harford",
-    "Howard",
     "Kent",
     "Queen Anne's",
     "Somerset",

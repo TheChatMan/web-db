@@ -22,5 +22,11 @@
     "rule_id": "NM-USFS-001..002; NM-BLM-001",
     "change": "Initial entry of federal land rules: USFS national policy, Gila National Forest, and BLM national FAQ. No NPS unit rule and no New Mexico State Parks e-bike rule verified in this pass.",
     "source": "fs.usda.gov; blm.gov"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "NM-ST-002",
+    "change": "Filled verified empty conditions.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

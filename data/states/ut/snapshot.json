@@ -2,22 +2,22 @@
   "files": {
     "counties.json": {
       "rows": 29,
-      "sha256": "637daa04eb6744ac6433e473a1016ea32488710111eeae19fb9c6cdda1fff65a"
+      "sha256": "29e4c23480070857016abc357b492d0ddd6af4068f1c6f04b052a559e84583a1"
     },
     "rules.json": {
-      "rows": 26,
-      "sha256": "c3f461b68531832805e54fce32f9d11d35a1745772600cdae7e615e78163f9d7"
+      "rows": 27,
+      "sha256": "c09a84ab618455b6f46cb437da494fe2ed4c05bebf98b94255908736c4350284"
     },
     "sources.json": {
-      "rows": 36,
-      "sha256": "00e3a6deccc54aa4cad65abed76143f1ab6b522f5b18291628a2d2ff581ef145"
+      "rows": 37,
+      "sha256": "b87ca6ccbf2d8381be12f04386b1c7acebe4349e001dc0fb5d5e723831e0bee0"
     },
     "changelog.json": {
-      "rows": 5,
-      "sha256": "1a1131be89b31c4aad07e2f9ed88ccafc43ba89430f0eeb4380a2db1e3279b75"
+      "rows": 6,
+      "sha256": "a297d5d3588b238f448d70868e58df6b6fe320291febcffd62a7452d982866be"
     }
   },
-  "verified": 1,
+  "verified": 2,
   "pending": [
     "Beaver",
     "Box Elder",
@@ -36,7 +36,6 @@
     "Morgan",
     "Piute",
     "Rich",
-    "Salt Lake",
     "San Juan",
     "Sanpete",
     "Sevier",

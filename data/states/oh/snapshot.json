@@ -6,15 +6,15 @@
     },
     "rules.json": {
       "rows": 21,
-      "sha256": "25697cedb366420890c79524c52d8086c85577d996a8fdee722fe8bfb856e4c7"
+      "sha256": "269a1ef3e854e99662c74f4210eb44ceefb9aa9f16b12be84eb5e3b43ab08770"
     },
     "sources.json": {
       "rows": 28,
       "sha256": "ca8b23934edf812c1b0e45b88ebfb15e709f2c4d461f68432adb330811b50d05"
     },
     "changelog.json": {
-      "rows": 4,
-      "sha256": "3b1beac93278e6cabbb6ccacd589877a9a8088b98c691bdf81e278a528048c9d"
+      "rows": 5,
+      "sha256": "9a70c23249c4b42cad6b637ee3e3d537451724b301abc6eef1422136c296d029"
     }
   },
   "verified": 7,

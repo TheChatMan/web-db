@@ -265,9 +265,9 @@
   "allowed": "Conditional",
   "conditions": "Designated trails only; all classes on park roads; Class 1 and 2 on paved, concrete, or gravel trails; Class 1 only on natural surface trails; 15 mph park speed limit",
   "citation": "Hamilton County Parks and Recreation, Parks Rules and Hours (E-Bikes)",
-  "source_url": "https://hamiltoncounty.in.gov/418/Parks-Rules-and-Hours",
+  "source_url": "https://www.hamiltoncounty.in.gov/418/Parks-Rules-and-Hours",
   "effective_date": "",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "IN-CO-002",
@@ -328,5 +328,20 @@
   "source_url": "https://bloomington.in.gov/parks/trails/b-line-trail",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "IN-CO-004",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Hendricks County Parks and Recreation",
+  "county": "Hendricks",
+  "applies_to": "all",
+  "location_type": "Gibbs Park, Vandalia Trail county section, and McCloud Nature Park",
+  "rule_summary": "Hendricks County Parks micromobility policy, adopted August 5, 2026, applies to McCloud Nature Park, W.S. Gibbs Memorial Park, and the department's section of the Vandalia Trail. At Gibbs, Class 1 and Class 2 e-bikes are allowed on the trails at a maximum of 15 mph. Class 3 is not allowed on Gibbs trails, but is allowed on roadways and parking lots at a maximum of 15 mph. On the department's section of the Vandalia Trail, Class 1 and Class 2 are allowed and Class 3 is not. Trails at McCloud Nature Park are not multipurpose trails, and bicycles and micromobility vehicles are not allowed. The Plainfield section of the Vandalia Trail is governed by the Town of Plainfield.",
+  "allowed": "Conditional",
+  "conditions": "Gibbs: Class 1 and 2 on trails at 15 mph; Class 3 roads and parking only; Vandalia county section: Class 1 and 2 only; McCloud: no bikes or e-bikes",
+  "citation": "Hendricks County Parks and Recreation Board, Micromobility Vehicles policy (adopted August 5, 2026)",
+  "source_url": "https://hendrickscountyparks.org/wp-content/uploads/2026/08/Hendricks-County-Parks-Micromobility-Vehicle-Policy.pdf",
+  "effective_date": "2026-08-05",
+  "last_verified_date": "2026-12-30"
  }
 ]

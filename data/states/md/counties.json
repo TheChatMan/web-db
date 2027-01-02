@@ -58,9 +58,9 @@
   "fips_code": "24013",
   "county_seat": "Westminster",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://codelibrary.amlegal.com/codes/carrollcounty/latest/carrollcounty_md/0-0-0-19563",
+  "ordinance_host": "Carroll County Code section 94.036(B)"
  },
  {
   "county_name": "Cecil County",
@@ -121,9 +121,9 @@
   "fips_code": "24027",
   "county_seat": "Ellicott City",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=11-117.1&enactments=false",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://howardcounty-md.elaws.us/code/coor_title19_subtitle2_sec19.207",
+  "ordinance_host": "Howard County Code sections 19.206 and 19.207"
  },
  {
   "county_name": "Kent County",

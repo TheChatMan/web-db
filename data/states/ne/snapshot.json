@@ -5,16 +5,16 @@
       "sha256": "8473bb16f9e1ef34ebe1cf5b1be9f6ce62756894fadf9d537651f921a37058c3"
     },
     "rules.json": {
-      "rows": 20,
-      "sha256": "1856d5beb8f90e08159a7f2439494b7d32e7eba719b48ee74bb03dd7758ac67d"
+      "rows": 21,
+      "sha256": "a45042f9baf9867d3305701d39dc07cc10b6297557ca76b92e2e52a2ee84651b"
     },
     "sources.json": {
-      "rows": 32,
-      "sha256": "b99bb8469035738edfbda52f5d05b0794416f6d1592765957390f764b73d7428"
+      "rows": 33,
+      "sha256": "3ca07e6c52712eadcedfb6fae49d88dccd9d2b33600d61f54a8dcbb533070c47"
     },
     "changelog.json": {
-      "rows": 4,
-      "sha256": "c7d4dc70657af9f545dfedfe249b60f1d1f190d98433687ebde94a4e48e8f555"
+      "rows": 5,
+      "sha256": "70a0ad0c534bf6ee0fd6129d437250f972eacd0f3baf6b4a65ae8976d450b11e"
     }
   },
   "verified": 0,

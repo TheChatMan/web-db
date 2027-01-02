@@ -22,5 +22,11 @@
   "rule_id": "OR-CO-001; OR-MU-001..003",
   "change": "Initial entry of the Hood River County Forestry Department e-bike policy and notices for Portland Parks and Recreation, Bend Park and Recreation District, and City of Bend.",
   "source": "hoodrivercounty.gov; portland.gov; bendparksandrec.org; bendoregon.gov"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "OR-MU-004; OR-CO-002",
+  "change": "Added THPRD Regional Trail System Class 1 rule as a Municipality-level district rule, and Jackson County Bear Creek Greenway 15 mph rule. Jackson marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

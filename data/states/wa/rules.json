@@ -448,5 +448,20 @@
     "source_url": "https://bellingham.municipal.codes/BMC/8.04.060",
     "effective_date": "",
     "last_verified_date": "2026-12-24"
+  },
+  {
+    "rule_id": "WA-CO-005",
+    "jurisdiction_level": "County",
+    "jurisdiction_name": "Whatcom County Parks and Recreation",
+    "county": "Whatcom",
+    "applies_to": "all",
+    "location_type": "county parks, trails, open spaces, and nature reserves",
+    "rule_summary": "Whatcom County Parks rules apply to all properties under Whatcom County Parks management unless otherwise specified, including parks, trails, open spaces, and nature reserves. Motorized vehicles, including motorbikes, motorcycles, and e-bikes, are prohibited except on designated roads and parking areas. Operating a bicycle on a trail is prohibited except on trails designated for such use (WCC 10.28).",
+    "allowed": "No",
+    "conditions": "E-bikes prohibited except on designated roads and parking areas",
+    "citation": "Whatcom County Parks Rules, Regulations and Policies; WCC 10.28",
+    "source_url": "https://www.whatcomcounty.us/3867/Park-Rules",
+    "effective_date": "",
+    "last_verified_date": "2026-12-30"
   }
 ]

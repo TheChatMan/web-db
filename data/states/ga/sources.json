@@ -152,5 +152,12 @@
   "type": "Reference (county FIPS)",
   "last_checked": "2026-12-24",
   "quoted_text": "STATE|STATEFP|COUNTYFP|COUNTYNS|COUNTYNAME|CLASSFP|FUNCSTAT"
+ },
+ {
+  "source_name": "Cobb County 2022 Chapter 90 Amendments FINAL",
+  "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/10572/1177899/pdf?forceDownload=true",
+  "type": "County ordinance package",
+  "last_checked": "2026-12-30",
+  "quoted_text": "Class I e-bikes will only be allowed on the Silver Comet Trail, Bob Callan Trail and Noonday Creek Trail."
  }
 ]

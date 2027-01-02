@@ -2,24 +2,23 @@
   "files": {
     "counties.json": {
       "rows": 64,
-      "sha256": "cb8cd57a6c7047dd422ffff68c07ed0ed35c24ca5a799fada2d19057d5b95a07"
+      "sha256": "b8af78674c06a4fe7050fedf650efe6599935ad46911f8c94ecd0d3851f0c99e"
     },
     "rules.json": {
-      "rows": 30,
-      "sha256": "5a55fb0e59039d34d6c2878efed3b555c8468e52bc1a5a3511d5e884dbe3aec5"
+      "rows": 32,
+      "sha256": "398158ebab003f8300e1342f17b10ccfee9e9eba6e5f15ee5a6da36db8919af1"
     },
     "sources.json": {
-      "rows": 25,
-      "sha256": "d74842f6330d5d78dab3e610560edb8b093ba663925d561840225024123ef359"
+      "rows": 27,
+      "sha256": "3ce6d649f086a1299f49f67c24235abafc63f49fe3e2d7f82acce75c1ef957ce"
     },
     "changelog.json": {
-      "rows": 4,
-      "sha256": "23c257fe6ba8b602b5f5e4d473ce9eeb74b5f5c2e09c228f5d79c1c75d241a3d"
+      "rows": 5,
+      "sha256": "9a2d3537498eed3622e509a34fffafa87751bbe6430818a40e68d19bd2f84e2a"
     }
   },
-  "verified": 10,
+  "verified": 12,
   "pending": [
-    "Adams",
     "Alamosa",
     "Archuleta",
     "Baca",
@@ -33,7 +32,6 @@
     "Custer",
     "Delta",
     "Dolores",
-    "Eagle",
     "Elbert",
     "Fremont",
     "Garfield",

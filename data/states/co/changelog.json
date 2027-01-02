@@ -22,5 +22,11 @@
     "rule_id": "CO-CO-001..010",
     "change": "Initial entry of county-level rules for Boulder, Jefferson, Larimer, Douglas, Arapahoe, El Paso, Summit, and Pitkin counties and the consolidated City and County of Denver and City and County of Broomfield. Eagle County stays In progress because its ECO Trails FAQ defers to state law rather than stating a county rule. Mesa County parks page showed no county e-bike rule.",
     "source": "county websites"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "CO-CO-003; CO-CO-011; CO-CO-012",
+    "change": "Updated Larimer to the 2026 regulations, prohibited act 10 and Section Z(4). Added Adams Rule 3(g) and Eagle County ECO Trails, with Class 3 attributed to state law. Adams and Eagle marked Verified.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

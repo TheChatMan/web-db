@@ -4,9 +4,9 @@
     "fips_code": "08001",
     "county_seat": "Brighton",
     "county_website_url": "",
-    "research_status": "In progress",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
-    "ordinance_host": "Pending county ordinance lookup"
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/rules-and-regulations/",
+    "ordinance_host": "Adams County Parks Rule 3(g)"
   },
   {
     "county_name": "Alamosa County",
@@ -175,9 +175,9 @@
     "fips_code": "08037",
     "county_seat": "Eagle",
     "county_website_url": "",
-    "research_status": "In progress",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://olls.info/crs/crs2026-title-42.pdf",
-    "ordinance_host": "Pending county ordinance lookup"
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.eaglecounty.us/departments___services/eco_trails/rules___etiquette.php",
+    "ordinance_host": "Eagle County ECO Trails Rules and Etiquette"
   },
   {
     "county_name": "El Paso County",

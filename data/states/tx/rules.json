@@ -68,11 +68,11 @@
   "location_type": "licensing and registration",
   "rule_summary": "Subtitles A, B, and D and Chapter 551A do not apply to the operation of an electric bicycle. The electric motor must disengage or cease to function when the operator stops pedaling or when the brakes are applied.",
   "allowed": "N/A (licensing)",
-  "conditions": "Motor must cut off when pedaling stops or brakes are applied",
+  "conditions": "No driver license, registration, title, or insurance required; motor must cut off when pedaling stops or brakes are applied",
   "citation": "Texas Transportation Code 551.107(a), (b)",
   "source_url": "https://statutes.capitol.texas.gov/Docs/TN/htm/TN.551.htm",
   "effective_date": "2019-09-01",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "TX-ST-006",

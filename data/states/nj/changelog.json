@@ -16,5 +16,11 @@
   "rule_id": "NJ-CO-001..004; NJ-MU-001..003; (counties)",
   "change": "Bergen (2026 Parks System Rules), Monmouth (January 22, 2024 rules), Morris (Bicycling Policy revised January 24, 2022) and Union (Executive Order 2025-01) set to Verified on county park rules. Other 17 counties In progress. Hoboken, Asbury Park and Harrington Park recorded as municipal notices. Point Pleasant Beach Ordinance 2026-14 copy shows blank adoption lines; Ocean City boardwalk ordinance copy is numbered 23-XX with blank dates; neither recorded. Somerset County park rules returned HTTP 403.",
   "source": "bergencountynj.gov; co.monmouth.nj.us; morrisparks.net; ucnj.org; ecode360.com; cityofasburypark.com"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "NJ-CO-003; NJ-CO-005",
+  "change": "Added the 2026 throttle wording note to Morris. Added Middlesex County Parks rules and Trails Mobility Policy 2026. Middlesex marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

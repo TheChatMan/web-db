@@ -2,22 +2,22 @@
   "files": {
     "counties.json": {
       "rows": 67,
-      "sha256": "359d92432deacc93e4d0a42a8dcd7ea9b939a63076ea6ffe9bc68a33721b51db"
+      "sha256": "6e7f72e50a78a9ac7af0b094de640f8e5642a19cacc7d372b896e1bd0e32c5b7"
     },
     "rules.json": {
-      "rows": 16,
-      "sha256": "a818a8ca2da0af73bf3a503c3e1d7ac1c2a97d9d48634d20c76ffb832b03186f"
+      "rows": 18,
+      "sha256": "2e464eec265f40af4df13f0648207e1ac010c4b94c4dcccf822e9727700ba120"
     },
     "sources.json": {
-      "rows": 24,
-      "sha256": "0243e4d022ef1511af395b5d71cc758f1aa75c2baf9120cff30e2e5b4cdac080"
+      "rows": 26,
+      "sha256": "f405e638fe96481f69e4cb34bc552c8e8de86a67180bc6497d66304349dce6e2"
     },
     "changelog.json": {
-      "rows": 3,
-      "sha256": "975872d6bd89db0647b9a239b9d8c75a81948cc73798ddfb732bff7f05730675"
+      "rows": 4,
+      "sha256": "9857b38a1d80ddeca02cac6a0b18deae49f72d1b2b29fdbee32de4af47ccd357"
     }
   },
-  "verified": 2,
+  "verified": 4,
   "pending": [
     "Adams",
     "Allegheny",
@@ -27,13 +27,11 @@
     "Berks",
     "Blair",
     "Bradford",
-    "Bucks",
     "Butler",
     "Cambria",
     "Cameron",
     "Carbon",
     "Centre",
-    "Chester",
     "Clarion",
     "Clearfield",
     "Clinton",

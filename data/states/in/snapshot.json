@@ -2,22 +2,22 @@
   "files": {
     "counties.json": {
       "rows": 92,
-      "sha256": "81834083cf53d37879bb1d6441c35dbef2dc4043e7e1ac458e0e0ecbafcc9ac1"
+      "sha256": "55aef5609d294c31ace596a5931e6bf063d720b83a6327b79c6910dddb2976d5"
     },
     "rules.json": {
-      "rows": 22,
-      "sha256": "72ae7e6fa3290ca6536cc85703251e726bbdfa0340b216fd4b2fe94f8e4a4316"
+      "rows": 23,
+      "sha256": "56a3db9887bd72cb113d9d7a4986c070e9fac5e3d06a7b87d0d1e0787f3cd72f"
     },
     "sources.json": {
-      "rows": 14,
-      "sha256": "6e1e025c17a46f26fc1feeb0a60c12f82d86d83cfbe392d602166837369dff30"
+      "rows": 15,
+      "sha256": "0b7404518974aae71b4661ea635dd86e4b950f9d14f2f409c809dd068bf46f9f"
     },
     "changelog.json": {
-      "rows": 4,
-      "sha256": "64f782849a73b70ef1a6d14d7af1cad87992c0705a5f87bf1b79884aaa0e9fbf"
+      "rows": 5,
+      "sha256": "6e725d935fb29e1694bdb66656eb3d3303111cc2acc629228c10405736cea979"
     }
   },
-  "verified": 3,
+  "verified": 4,
   "pending": [
     "Adams",
     "Allen",
@@ -49,7 +49,6 @@
     "Greene",
     "Hancock",
     "Harrison",
-    "Hendricks",
     "Henry",
     "Howard",
     "Huntington",

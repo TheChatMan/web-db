@@ -558,10 +558,13 @@ test("on-file rules use the staff statement label and placeholder citations stay
   await expect(page.locator("#WAL-001")).toContainText("Rule checked");
   await expect(page.locator("#WAL-002")).toContainText("Rule checked");
   await expect(page.locator("#WAL-003")).toContainText("Rule checked");
-  for (const [slug, id] of [["milwaukee", "WTO-001"], ["milwaukee", "GFD-001"], ["ozaukee", "FRE-001"], ["brown", "HOB-001"]]) {
-    await page.goto(`/wi/${slug}/`);
-    await expect(page.locator(`#${id}`)).toHaveCount(0);
-  }
+  await page.goto("/wi/milwaukee/");
+  await expect(page.locator("#GFD-001")).toHaveCount(0);
+  await expect(page.locator("#WTO-001")).toBeVisible();
+  await page.goto("/wi/ozaukee/");
+  await expect(page.locator("#FRE-001")).toBeVisible();
+  await page.goto("/wi/brown/");
+  await expect(page.locator("#HOB-001")).toBeVisible();
 });
 
 test("glance matrix fits a phone and the print sheet is one letter page", async ({ page }) => {
@@ -1696,8 +1699,8 @@ test("Colorado Denver and Adams pages render verified rules", async ({ page }) =
 
   await page.goto("/co/adams/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Adams County");
-  await expect(page.getByText("Pending verification").first()).toBeVisible();
-  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#CO-CO-011")).toBeVisible();
 
   await page.goto("/co/boulder/");
   await expect(page.locator("[data-trail-override='TRL-CO-001']")).toContainText("U.S. 36");
@@ -2472,8 +2475,8 @@ test("New York New York County and Westchester pages render verified rules", asy
 
   await page.goto("/ny/albany/");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Albany County");
-  await expect(page.getByText("Pending verification").first()).toBeVisible();
-  await expect(page.locator("[data-county-answer]")).toHaveCount(0);
+  await expect(page.locator("[data-county-answer]")).toBeVisible();
+  await expect(page.locator("#NY-CO-006")).toBeVisible();
 
   await page.goto("/ny/nassau/");
   await expect(page.locator("#NY-MU-001")).toBeVisible();

@@ -22,5 +22,11 @@
   "rule_id": "ND-MU-001..002",
   "change": "Initial entry of city notices: Mandan Ordinance 1489 (approved September 1, 2026) and Bismarck Ordinance 6680 action (September 8, 2026, final text unconfirmed). All 53 counties In progress; no county-level e-bike rule found.",
   "source": "City of Mandan and City of Bismarck CivicClerk records"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "ND-ST-002; ND-ST-006; ND-PRD-002",
+  "change": "Filled verified empty conditions.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

@@ -194,5 +194,26 @@
   "type": "State reference (county seats)",
   "last_checked": "2026-12-24",
   "quoted_text": "PRINCE GEORGE"
+ },
+ {
+  "source_name": "Anne Arundel County Recreation and Parks rules",
+  "url": "https://www.aacounty.org/recreation-parks/about-us/rules-regulations-policies",
+  "type": "County parks rules",
+  "last_checked": "2026-12-30",
+  "quoted_text": "All classes of e-bikes and electric scooters are allowed on park roadways and on the Regional Trail System."
+ },
+ {
+  "source_name": "Carroll County Code section 94.036",
+  "url": "https://codelibrary.amlegal.com/codes/carrollcounty/latest/carrollcounty_md/0-0-0-19563",
+  "type": "County code",
+  "last_checked": "2026-12-30",
+  "quoted_text": "Class 1 E-Bikes (low speed pedal-assisted electric bicycles) shall be permitted to ride on certain trails designated by the county."
+ },
+ {
+  "source_name": "Howard County Code section 19.207",
+  "url": "https://howardcounty-md.elaws.us/code/coor_title19_subtitle2_sec19.207",
+  "type": "County code",
+  "last_checked": "2026-12-30",
+  "quoted_text": "10 mph maximum on a trail or pathway; helmet for children 16 or younger on park property."
  }
 ]

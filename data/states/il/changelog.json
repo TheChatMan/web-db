@@ -28,5 +28,11 @@
     "rule_id": "TRL-IL-012",
     "change": "Kept the Forest Preserve District of DuPage County Class 1 and Class 2 rule as the DuPage County default, and added a trail note for DuPage County Division of Transportation and Illinois Prairie Path, which allow Class 1, 2, and 3 with a recommended 15 mph speed.",
     "source": "dupageco.org; ipp.org; dupageforest.org"
+  },
+  {
+    "date": "2027-01-01",
+    "rule_id": "IL-ST-010; IL-DNR-001; IL-CO-006; IL-CO-007; IL-MU-001",
+    "change": "Added 625 ILCS 5/1-146 motor-vehicle exclusion. Switched IL-DNR-001 to the official JCAR page. Kane County now cites the ordinance PDF and attributes the 15 mph trail speed to Kane County Connects. Evanston IL-MU-001 updated for P.A. 104-0854, effective January 1, 2027.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

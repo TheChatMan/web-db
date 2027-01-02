@@ -22,5 +22,11 @@
     "rule_id": "WA-CO-001..004; WA-MU-001..004",
     "change": "Initial entry of King, Pierce, Snohomish, and Spokane County rules and city notices for Seattle, Bellevue, Tacoma, and Bellingham.",
     "source": "King County Code; Pierce County Code; Snohomish County; Spokane County; city websites and codes"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "WA-CO-005",
+    "change": "Added Whatcom County Parks rule banning e-bikes except on designated roads and parking areas. Whatcom marked Verified.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

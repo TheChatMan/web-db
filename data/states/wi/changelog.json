@@ -682,5 +682,11 @@
     "rule_id": "WAL-004; BUR-002; POL-003",
     "change": "WAL-004 cites Walworth County Public Works Committee minutes from 2026-10-19 (item 8a) and 2026-07-20 (item 9b) and shows Rule checked. BUR-002 cites s. 38-21(12) plus the county park-rules page; item p is labeled an official agency page, not ordinance text, and shows no Rule checked badge. POL-003 cites Polk Co. Code ss. 26-49(15) and 26-27(d)(7) and shows Rule checked.",
     "source": "Owner-approved master sheet, checked 2026-12-09"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "HOB-001; FRE-001; WTO-001; MKE-003; CTG-001; GRD-001; CBY-001; ELK-001; empty conditions",
+    "change": "Replaced news links for Hobart, Fredonia, and Wauwatosa with official sources and corrected the Wauwatosa 20 mph motor-power wording. Pointed MKE-003 at Legistar file 26-628. Added Cottage Grove, Greendale, Colby, and Elkhart Lake municipal rules. Filled verified empty conditions except WIN-002, MKE-004, MAR-003, WAL-004, and BUR-002. Did not attach URLs to VER-003, WPC-002, or MAR-003.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

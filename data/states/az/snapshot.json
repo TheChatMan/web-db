@@ -2,26 +2,25 @@
   "files": {
     "counties.json": {
       "rows": 15,
-      "sha256": "37cab06721ebac1c13e2ca4f56d30403a76bb82374cec91b414ff1ba864d0443"
+      "sha256": "6ecbe48785048219c6765ed6c103c0bacdafe3df16553f5080ce5d905fea6329"
     },
     "rules.json": {
-      "rows": 27,
-      "sha256": "6d3b02e1eef29a46215d683adac9034587a62ceea5edbf0925965ac006e2d460"
+      "rows": 28,
+      "sha256": "36c99bf0cc0cc8a5863a0bae42f82edecc126f875712ecea0bb781ac2f45f5c6"
     },
     "sources.json": {
-      "rows": 28,
-      "sha256": "f7cfcc371a3f36c370801d4d1f614255407ba9dab1f99d5706a28b6ba77fb44b"
+      "rows": 29,
+      "sha256": "1be74e7b5fb45512900b934d540cc85599ce53477a2aa2c8052498436e6cf2c6"
     },
     "changelog.json": {
-      "rows": 5,
-      "sha256": "06cda82e6d73d3d228ef6cd65910b59f10657ad24321800e5b0ef461e7a0c007"
+      "rows": 6,
+      "sha256": "ebbb2d527cccb0790bdccd47e08edf5acd0f126e3a89595c2a2d2c997cb19848"
     }
   },
-  "verified": 3,
+  "verified": 4,
   "pending": [
     "Apache",
     "Cochise",
-    "Coconino",
     "Gila",
     "Graham",
     "Greenlee",

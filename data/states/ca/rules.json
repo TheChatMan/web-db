@@ -381,13 +381,13 @@
   "county": "Marin",
   "applies_to": "all",
   "location_type": "County-maintained pathways and open space preserves",
-  "rule_summary": "Marin County states that Class 1 or Class 2 e-bikes may be ridden on multi-use paved pathways maintained by the County of Marin, that the speed limit for all bicycles is 15 mph on County-maintained pathways (some 10 mph), and that a Class 3 e-bike cannot be ridden on a bike path and must be ridden in a bike lane or bike route and stay on public roadways and in parking lots within Parks facilities. Under the AB 1778 pilot, the County says riders must be 16 or older to ride a Class 2 e-bike and helmets are required for all ages, beginning July 1, 2025. Marin County Parks rules for open space preserves state that electric bicycles are not allowed on District lands (Marin County Open Space District lands).",
+  "rule_summary": "Marin County states that Class 1 or Class 2 e-bikes may be ridden on multi-use paved pathways maintained by the County of Marin, that the speed limit for all bicycles is 15 mph on County-maintained pathways (some 10 mph), and that a Class 3 e-bike cannot be ridden on a bike path. Under the AB 1778 pilot, riders must be 16 or older to ride a Class 2 e-bike and helmets are required for all ages, beginning July 1, 2025. Marin County Parks states that current Marin County Code prohibits visitors from using all vehicles with motors on Marin County Open Space District roads and trails. Other power-driven mobility devices for visitors with disabilities are allowed. A Class 1 open-space proposal remained under review as of November 2026.",
   "allowed": "Conditional",
   "conditions": "Class 1 and 2 on County-maintained paved pathways, 15 mph; Class 3 not on bike paths; e-bikes not allowed on Open Space District lands; Class 2 under 16 prohibited under the pilot",
-  "citation": "Marin County, E-bike laws to know; Marin County Parks, Rules and Regulations",
+  "citation": "Marin County, E-bike laws to know; Marin County Parks, E-bikes and open space",
   "source_url": "https://www.marincounty.gov/departments/executive/climate-and-sustainability/sustainability/electrify-marin/electric-transportation/micromobility/e-bike-laws-know",
   "effective_date": "",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "CA-CO-003",
@@ -414,10 +414,10 @@
   "rule_summary": "On County regional bikeways, bicycles and Class 1 and Class 2 e-bikes are permitted, with a speed limit of 10 mph, and helmets are required for riders under 18. Class 1 and 2 e-bikes are permitted on more than 75 miles of OC Parks paved bikeways. Due to safety concerns, all classes of e-bikes continue to be prohibited on unpaved trails within regional and wilderness parks.",
   "allowed": "Conditional",
   "conditions": "Class 1 and 2 on paved regional bikeways, 10 mph; all e-bike classes prohibited on unpaved trails in regional and wilderness parks",
-  "citation": "OC Parks, E-bikes in OC Parks",
+  "citation": "OC Parks, E-bikes in OC Parks; OCCO Sec. 2-5-29(g) and 2-5-29(n)",
   "source_url": "https://ocparks.com/e-bikes",
   "effective_date": "",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "CA-CO-005",
@@ -426,13 +426,13 @@
   "county": "Sacramento",
   "applies_to": "all",
   "location_type": "regional park trails including American River Parkway",
-  "rule_summary": "Sacramento County Regional Parks states that Class 3 e-bikes are not permitted in Regional Parks facilities, including the American River Parkway and Dry Creek Parkway trails, and that riders must be at least 16 years old to operate a Class 3 e-bike. A June 2026 enforcement release says Class 3 e-bikes are prohibited on the American River Parkway Trail, e-motorcycles are not permitted on the trail, and all trail users must comply with the posted 15 mph speed limit.",
+  "rule_summary": "Sacramento County Regional Parks states that Class 3 e-bikes are not permitted in Regional Parks facilities, including the American River Parkway and Dry Creek Parkway trails, and that riders must be at least 16 years old to operate a Class 3 e-bike. Class 1 and Class 2 e-bikes are allowed on Regional Parks multi-use trails where bicycles are permitted. The trail speed limit is 15 mph. On May 12, 2026, the Board of Supervisors adopted Sacramento County Ordinance SCC 1776, effective June 11, 2026, which updated penalties and restitution for park ordinance violations. SCC 1776 did not change the Class 3 provisions in sections 9.36.065 and 9.36.066.",
   "allowed": "Conditional",
   "conditions": "Class 3 e-bikes prohibited in Regional Parks facilities including American River Parkway and Dry Creek Parkway trails; 15 mph trail limit",
-  "citation": "Sacramento County, Back-to-School Season Brings More Young Riders to Local Trails; Park Rangers Conduct Targeted E-Bike Enforcement Operation",
-  "source_url": "https://www.saccounty.gov/content/saccounty/us/en/articles/2026-articles/back-to-school-season-brings-more-young-riders-to-local-trails-k.html",
-  "effective_date": "",
-  "last_verified_date": "2026-12-24"
+  "citation": "Sacramento County Code Ch. 9.36; SCC 1776 (adopted May 12, 2026; effective June 11, 2026)",
+  "source_url": "https://www.saccounty.gov/content/saccounty/us/en/articles/2026-articles/saccounty-board-of-supervisors-adopts-ordinance-updates-to-prote.html",
+  "effective_date": "2026-06-11",
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "CA-CO-006",
@@ -568,5 +568,65 @@
   "source_url": "https://www.cityofsacramento.gov/public-works/mobility-and-sustainability/transportation-planning/active_transportation/e-bike-and-scooter-guidelines/e-bike-safety-and-law.html",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "CA-ST-011",
+  "jurisdiction_level": "State",
+  "jurisdiction_name": "State of California",
+  "county": "Statewide",
+  "applies_to": "all",
+  "location_type": "equipment (rear reflector or light)",
+  "rule_summary": "Every electric bicycle must have a red reflector, or a solid or flashing red light with a built-in reflector, on the rear, visible from 500 feet, during all hours, including daytime. Added by AB 544 (Stats. 2025, Ch. 36), effective January 1, 2026. The code page now notes a later amendment by SB 1433 (Stats. 2026, Ch. 57), effective January 1, 2027; the subdivision (f) wording is unchanged.",
+  "allowed": "N/A (equipment)",
+  "conditions": "Rear red reflector or red light with built-in reflector, visible from 500 feet, required at all hours",
+  "citation": "CVC 21201(f) (added by AB 544, Stats. 2025, Ch. 36)",
+  "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=21201",
+  "effective_date": "2026-01-01",
+  "last_verified_date": "2026-12-30"
+ },
+ {
+  "rule_id": "CA-CO-010",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "County of Riverside",
+  "county": "Riverside",
+  "applies_to": "all",
+  "location_type": "county sidewalks, trails, and equestrian trails",
+  "rule_summary": "Riverside County Ordinance No. 995, adopted May 20, 2025 and effective June 18, 2025, allows Class 1 and Class 2 electric bicycles on sidewalks and trails except where a bicycle path or bikeway is available on the same roadway or within the same public facility. Class 2 is also barred on sidewalks in a business district, on bridge sidewalks, in pedestrian underpasses, on pedestrian overpasses, and on sidewalks adjacent to a school. Class 3 is prohibited on all sidewalks and trails unless posted signage specifically allows it. All electric bicycles are prohibited on equestrian trails and on trails in a Wine Country-Equestrian District. County parks also have a 15 mph vehicle speed rule in RivCo Code section 12.28.010.",
+  "allowed": "Conditional",
+  "conditions": "Class 1 and 2 on sidewalks and trails with listed exceptions; Class 3 prohibited unless signed; no e-bikes on equestrian trails",
+  "citation": "Riverside County Ordinance No. 995 (effective June 18, 2025)",
+  "source_url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16320/1364637/pdf",
+  "effective_date": "2025-06-18",
+  "last_verified_date": "2026-12-30"
+ },
+ {
+  "rule_id": "CA-CO-011",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "County of Santa Cruz",
+  "county": "Santa Cruz",
+  "applies_to": "all",
+  "location_type": "unincorporated county sidewalks and bikeways",
+  "rule_summary": "Santa Cruz County Code Chapter 9.54 (Ordinance 5451, 2024) prohibits operating an electric bicycle on any sidewalk in the County's jurisdiction unless that sidewalk is also a bikeway. Exceptions apply on sidewalks where no pedestrians are present and no bikeway exists along the route, and on sidewalks authorized for electric bicycle use by the Director and posted by signage. Walking a dismounted e-bike is not operation. A violation is an infraction. Ordinance 5525, adopted December 8, 2026, amends Chapter 9.08 speed limits and does not amend Chapter 9.54.",
+  "allowed": "Conditional",
+  "conditions": "No e-bike on a sidewalk unless it is also a bikeway, with listed exceptions",
+  "citation": "Santa Cruz County Code Chapter 9.54 (Ord. 5451, 2024)",
+  "source_url": "https://ecode360.com/47529992",
+  "effective_date": "2024",
+  "last_verified_date": "2026-12-30"
+ },
+ {
+  "rule_id": "CA-CO-012",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "County of San Mateo",
+  "county": "San Mateo",
+  "applies_to": "all",
+  "location_type": "unincorporated county roads, sidewalks, and public places",
+  "rule_summary": "San Mateo County Ordinance No. 4923 (Ayden's Ordinance) amends Chapter 7.80 on electric micromobility devices. It took effect January 1, 2027. It bars riding an illegal motorcycle and unsafe operation, including stunts and wheelies; sets sidewalk rules including a 5 mph limit where sidewalk riding is not otherwise prohibited; and sets fines of $50, $200, and $500. AB 2595, also effective January 1, 2027, authorizes a local authority in San Mateo County to prohibit a person under 12 from operating a Class 1 or Class 2 electric bicycle. Midpeninsula Regional Open Space District trail rules remain in CA-CO-007.",
+  "allowed": "Conditional",
+  "conditions": "Effective January 1, 2027: unsafe riding and illegal e-motorcycles barred; sidewalk speed not exceeding 5 mph where sidewalk riding is allowed",
+  "citation": "San Mateo County Ordinance No. 4923 (Ch. 7.80), effective January 1, 2027",
+  "source_url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16029/1443220/pdf",
+  "effective_date": "2027-01-01",
+  "last_verified_date": "2027-01-01"
  }
 ]

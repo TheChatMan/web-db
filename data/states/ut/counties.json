@@ -157,9 +157,9 @@
   "fips_code": "49035",
   "county_seat": "Salt Lake City",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://le.utah.gov/xcode/Title41/Chapter6A/41-6a-S1115.5.html",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.saltlakecounty.gov/parks-recreation/rules/",
+  "ordinance_host": "Salt Lake County Parks and Recreation rules, Ordinance 11.33.30(A)"
  },
  {
   "county_name": "San Juan County",

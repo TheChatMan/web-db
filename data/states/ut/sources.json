@@ -250,5 +250,12 @@
   "type": "Federal reference",
   "last_checked": "2026-12-24",
   "quoted_text": "UT|49|051|01448039|Wasatch County|H1|A"
+ },
+ {
+  "source_name": "Salt Lake County Parks and Recreation rules",
+  "url": "https://www.saltlakecounty.gov/parks-recreation/rules/",
+  "type": "County parks rules",
+  "last_checked": "2026-12-30",
+  "quoted_text": "20 mph max on paved and natural surface trails, and in public parks. Salt Lake County Ordinance 11.33.30(A)."
  }
 ]
