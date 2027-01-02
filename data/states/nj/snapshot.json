@@ -2,22 +2,22 @@
   "files": {
     "counties.json": {
       "rows": 21,
-      "sha256": "f89cd3910148898eacd83efff1257a6abe4b8cc591a03562fa97e60e29caa048"
+      "sha256": "45de678ef9ed152f01f0e1c91f719183840878c6daeed3f20f8950a2e3830739"
     },
     "rules.json": {
-      "rows": 19,
-      "sha256": "06abe94801178dd3ee375e66854d9b6b18c528dab811d263320753576c1fa55f"
+      "rows": 20,
+      "sha256": "2423079ef41ee36f32aba037196ff1b18c9f6ada579c7ce7370314c05dfd88a9"
     },
     "sources.json": {
-      "rows": 29,
-      "sha256": "73b5bcc72c5cf890cdf0116cc84c46c0eb56cb85c3eaece6c48d974ca679884b"
+      "rows": 31,
+      "sha256": "0b490f4d8073532210bcfb23bf0968fcfe43624e3774393e2bfa1693e2697d9e"
     },
     "changelog.json": {
-      "rows": 3,
-      "sha256": "83951d59beb8c27bc94743751066d36938469d68ba7138043e6c525c17ee81df"
+      "rows": 4,
+      "sha256": "3d225e525dc913ac30f503233aaf406b2971769f4a00fb229f8f5690a9426c70"
     }
   },
-  "verified": 4,
+  "verified": 5,
   "pending": [
     "Atlantic",
     "Burlington",
@@ -29,7 +29,6 @@
     "Hudson",
     "Hunterdon",
     "Mercer",
-    "Middlesex",
     "Ocean",
     "Passaic",
     "Salem",

@@ -22,5 +22,11 @@
     "rule_id": "NE-MU-001..002",
     "change": "Initial entry of city notices for Lincoln (Lancaster County) and Kearney (Buffalo County). No county-level e-bike rule was verified, so all 93 counties are In progress. Omaha Parks and Papio-Missouri River NRD pages returned HTTP 403 and are held for later confirmation.",
     "source": "lincoln.ne.gov; cityofkearney.org"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "NE-NRD-001",
+    "change": "Added Papio-Missouri River NRD Appendix K as an Agency rule covering listed Douglas and Sarpy recreation areas. Counties stay In progress because this is not a county ordinance.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

@@ -291,13 +291,13 @@
   "county": "Orange",
   "applies_to": "all",
   "location_type": "Orange County paved trails",
-  "rule_summary": "Class 1 and Class 2 electric bikes may be operated on Orange County paved trails. Class 3 e-bikes are prohibited from all Orange County trails. Traveling speeds in excess of 20 mph, or any speeds beyond which a controlled and safe stop cannot be made within 10 feet, are discouraged. Motorized vehicles are otherwise not allowed except law enforcement, emergency and maintenance vehicles.",
+  "rule_summary": "Orange County Parks trail rules allow Class 1 and Class 2 e-bikes on Orange County paved trails and prohibit Class 3 e-bikes from all Orange County trails. On September 29, 2026, the Orange County Board of County Commissioners adopted a micromobility ordinance. The county newsroom summary says legal e-bikes cannot exceed 10 mph on sidewalks, shared-use and multi-use paths, or 20 mph on roadways, road shoulders, bicycle lanes, bicycle paths and trails, unless a lower limit is posted. Electric motorcycles are prohibited from sidewalks, bicycle lanes, shared-use paths, and trails. The release is the county's official summary; no ordinance number is given.",
   "allowed": "Conditional",
-  "conditions": "Class 1 and 2 on paved trails; Class 3 prohibited on all county trails",
-  "citation": "Orange County Parks, West Orange Trail",
+  "conditions": "Class 1 and 2 on paved trails; Class 3 prohibited on county trails; 10 mph sidewalks and shared-use paths; 20 mph roads, bike lanes, and trails",
+  "citation": "Orange County Parks, West Orange Trail; Orange County micromobility ordinance adopted September 29, 2026",
   "source_url": "https://www.orangecountyfl.net/CultureParks/Parks.aspx?m=dtlvw&d=44",
   "effective_date": "",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "FL-CO-003",

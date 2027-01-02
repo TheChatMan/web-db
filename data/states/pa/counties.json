@@ -76,9 +76,9 @@
   "fips_code": "42017",
   "county_seat": "Doylestown",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.buckscounty.gov/DocumentCenter/View/23254/Bucks-County-Ordinance-170-as-amended-by-174-Parks-Rules-and-Regulations",
+  "ordinance_host": "Bucks County Ordinance 170 as amended by Ordinance 174"
  },
  {
   "county_name": "Butler County",
@@ -130,9 +130,9 @@
   "fips_code": "42029",
   "county_seat": "West Chester",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=75&div=00.&chpt=001.&sctn=002.&subsctn=000.",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.chesco.org/DocumentCenter/View/80566",
+  "ordinance_host": "Chester County Ordinance No. 2025-02"
  },
  {
   "county_name": "Clarion County",

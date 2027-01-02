@@ -96,13 +96,13 @@
   "county": "Statewide",
   "applies_to": "class 1; class 2",
   "location_type": "license, registration, insurance",
-  "rule_summary": "M.G.L. c. 90, section 1 states that the definition of \"Motor vehicles\" shall not include electric bicycles or motorized bicycles, and that the definition of \"motorized bicycle\" shall not include an electric bicycle. Electric bicycles are therefore not motor vehicles under chapter 90; the City of Cambridge e-bike page states that e-bikes are not considered motor vehicles and that no license, permit or registration is required.",
+  "rule_summary": "M.G.L. c. 90, section 1 states that the definition of \"Motor vehicles\" shall not include electric bicycles or motorized bicycles, and that the definition of \"motorized bicycle\" shall not include an electric bicycle. Electric bicycles are therefore not motor vehicles under chapter 90.",
   "allowed": "N/A (equipment)",
-  "conditions": "Not a motor vehicle; no license, permit or registration (per City of Cambridge summary of state law)",
-  "citation": "M.G.L. c. 90, section 1 (Motor vehicles; Motorized bicycle); City of Cambridge, Information about E-Bikes",
+  "conditions": "Not a motor vehicle under state law; no license, permit, or registration required",
+  "citation": "M.G.L. c. 90, section 1 (Motor vehicles; Motorized bicycle)",
   "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIV/Chapter90/Section1",
   "effective_date": "2022-08-10",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "MA-ST-008",

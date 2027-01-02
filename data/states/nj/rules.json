@@ -216,13 +216,13 @@
   "county": "Morris",
   "applies_to": "class 1; class 2",
   "location_type": "Morris County park areas, trails and walkways",
-  "rule_summary": "Bicycling Policy (revised January 24, 2022, Resolution 18-22): low-speed electric bicycles (Classes 1 and 2) are permitted in park areas and on trails where regular bicycles are permitted. Motorized bicycles are only permitted for use to access Park Commission facilities but not on trails and walkways. Bicycles are prohibited on all trails and walkways at listed facilities including Bamboo Brook, Fosterfields, the Frelinghuysen Arboretum, Pyramid Mountain and Willowwood Arboretum. The policy uses the pre-2026 definitions (low-speed electric bicycle of less than 750 watts, Class 1 and Class 2).",
+  "rule_summary": "Bicycling Policy (revised January 24, 2022, Resolution 18-22): low-speed electric bicycles (Classes 1 and 2 under the 2022 policy) are permitted in park areas and on trails where regular bicycles are permitted. Motorized bicycles are only permitted for use to access Park Commission facilities but not on trails and walkways. The policy uses the pre-2026 definitions. New Jersey P.L.2025, c.285, approved January 19, 2026, narrowed the statutory low-speed electric bicycle definition to pedal-assist only, ceasing at 20 mph, and treats a throttle-propelled electric bicycle as a motorized bicycle. The statute does not use the words Class 2. Until the Park Commission updates its policy, Class 1 remains clearly allowed on trails, while throttle e-bikes face the policy's motorized-bicycle trail ban.",
   "allowed": "Conditional",
-  "conditions": "Classes 1 and 2 where regular bicycles are permitted; motorized bicycles only to access facilities, not on trails and walkways",
+  "conditions": "2022 policy allows Classes 1 and 2 where regular bicycles are permitted; 2026 state law treats throttle-propelled electric bicycles as motorized bicycles, which the policy bars from trails",
   "citation": "Morris County Park Commission Policy and Procedure, Bicycling (revised 01/24/22)",
   "source_url": "https://www.morrisparks.net/wp-content/uploads/2026/07/Policy-Bicycling-revised-01-24-22.pdf",
   "effective_date": "2022-01-24",
-  "last_verified_date": "2026-12-24"
+  "last_verified_date": "2026-12-30"
  },
  {
   "rule_id": "NJ-CO-004",
@@ -283,5 +283,20 @@
   "source_url": "https://ecode360.com/HA0263/laws/LF2762217.pdf",
   "effective_date": "2026-07-13",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "NJ-CO-005",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Middlesex County Office of Parks and Recreation",
+  "county": "Middlesex",
+  "applies_to": "all",
+  "location_type": "county park paths and trails",
+  "rule_summary": "Middlesex County Parks Rules and Regulations, Resolution #25-1406-R adopted December 4, 2025, define a bicycle path as any path maintained for self-propelled vehicles, with no motorized bikes. Mopeds, motorized bikes, motorized scooters, electric skateboards, one wheels, and similar wheeled devices are limited to roadways, drives, and parking areas. The Trails Mobility Policy 2026 applies only to persons with documented mobility disabilities and allows electric-assisted bicycles on paved or aggregate trails and walkways up to walking speed, maximum 10 mph. Under P.L.2025, c.285, throttle e-bikes and 21 to 28 mph pedal-assist e-bikes fall under motorized bicycle. Class 1 riders should check posted park enforcement because the path definition says no motorized bikes.",
+  "allowed": "Conditional",
+  "conditions": "Bicycle paths for self-propelled vehicles; motorized bikes limited to roads, drives, and parking; ADA mobility exception up to 10 mph",
+  "citation": "Middlesex County Parks Rules and Regulations, Resolution #25-1406-R; Trails Mobility Policy 2026",
+  "source_url": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9649",
+  "effective_date": "2025-12-04",
+  "last_verified_date": "2026-12-30"
  }
 ]

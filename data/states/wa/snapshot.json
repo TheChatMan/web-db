@@ -2,22 +2,22 @@
   "files": {
     "counties.json": {
       "rows": 39,
-      "sha256": "78a4eabb7426828e72045bd44f4e4668a12842cd851a09269ede9034a06e5362"
+      "sha256": "d178888cf74a227a6f49904bfac5356304ceb6a78d87c7bb986abe0c939e026b"
     },
     "rules.json": {
-      "rows": 30,
-      "sha256": "d6d64ad34bf2d47e5439a0ed6cb850ee497ab2b5908fa0a27ef0d4f92f0d17f1"
+      "rows": 31,
+      "sha256": "8b55213ddecf973221052f81248acf7771dc988f8fdccbda814a00c29b40c190"
     },
     "sources.json": {
-      "rows": 28,
-      "sha256": "3f235d5a6a0c3d2d92b2103900cbe42adf3f4c9044306038d276a148482979f5"
+      "rows": 29,
+      "sha256": "aef769dd87221fc24ad7b9d1e316a26cf5bb4b61dc70f77a3b717ccae41181d9"
     },
     "changelog.json": {
-      "rows": 4,
-      "sha256": "ab736852d02b11b78bb0a1c24b7c2b9960d16ec56c5ef5360c702c69a035f717"
+      "rows": 5,
+      "sha256": "5ada257eedf48ba24b5661c6a80fc5d19234b7bd4c39ce371ad392172899607f"
     }
   },
-  "verified": 4,
+  "verified": 5,
   "pending": [
     "Adams",
     "Asotin",
@@ -51,7 +51,6 @@
     "Thurston",
     "Wahkiakum",
     "Walla Walla",
-    "Whatcom",
     "Whitman",
     "Yakima"
   ],

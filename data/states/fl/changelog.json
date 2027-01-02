@@ -28,5 +28,11 @@
   "rule_id": "FL-MU-001..003",
   "change": "Initial entry of municipal notices: City of Jacksonville (Ordinance 2026-0570-E), City of Miami Beach (effective July 22, 2027), City of Orlando. City rules do not change county banners.",
   "source": "jacksonville.gov; miamibeachfl.gov; orlando.gov"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "FL-CO-002",
+  "change": "Updated Orange County for the September 29, 2026 micromobility ordinance summary and existing trail class rules.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

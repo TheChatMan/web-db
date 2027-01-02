@@ -292,9 +292,9 @@
   "fips_code": "06065",
   "county_seat": "Riverside",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16320/1364637/pdf",
+  "ordinance_host": "Riverside County Ordinance No. 995 (effective June 18, 2025)"
  },
  {
   "county_name": "Sacramento County",
@@ -391,9 +391,9 @@
   "fips_code": "06087",
   "county_seat": "Santa Cruz",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&sectionNum=312.5",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://ecode360.com/47529992",
+  "ordinance_host": "Santa Cruz County Code Chapter 9.54 (Ord. 5451, 2024)"
  },
  {
   "county_name": "Shasta County",

@@ -16,5 +16,11 @@
   "rule_id": "NY-CO-001..005; NY-MU-001; (counties)",
   "change": "Bronx, Kings, New York, Queens and Richmond set to Verified on NYC rules (NYC DOT 15 mph limit effective October 24, 2025; NYC Parks pilot; Local Law 39 of 2023 UL 2849 sales rule). Suffolk set to Verified on County Code Chapter 319 Article IX (L.L. No. 6-2026, amended L.L. No. 14-2026). Westchester set to Verified on Westchester County Parks trailway rule (no e-bikes). Other 55 counties In progress. Nassau County stays In progress: a Cedarhurst village notice describes a Nassau County ban on Class 2 and 3 e-bikes, but the county text was not found on an official county page; recorded as NY-MU-001. Albany County Local Law E (reported October 2026) was seen only in news, not on an official county page, so Albany stays In progress.",
   "source": "nyc.gov; ecode360.com; parks.westchestergov.com; cedarhurst.gov"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "NY-CO-006",
+  "change": "Added Albany County all-ages e-bike helmet law. Albany marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

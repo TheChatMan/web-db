@@ -173,5 +173,19 @@
     "type": "Reference (county FIPS)",
     "last_checked": "2026-12-24",
     "quoted_text": "64 Colorado counties, FIPS 08001 to 08125, including City and County of Broomfield (08014) and City and County of Denver (08031)."
+  },
+  {
+    "source_name": "Larimer County Natural Resources Regulations",
+    "url": "https://www.larimer.gov/naturalresources/regulations",
+    "type": "County regulations",
+    "last_checked": "2026-12-30",
+    "quoted_text": "No e-bikes on soft-surface trails. No Class III e-bikes on hard-surface trails."
+  },
+  {
+    "source_name": "Adams County Parks rules",
+    "url": "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/rules-and-regulations/",
+    "type": "County parks rules",
+    "last_checked": "2026-12-30",
+    "quoted_text": "No person shall ride a bicycle, including electric powered bikes or unicycles, within any Adams County park, trail, or open space area except on trails where such use is designated."
   }
 ]

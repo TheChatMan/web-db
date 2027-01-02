@@ -40,11 +40,11 @@
   ],
   "source_type": "steward",
   "relation_to_county": "unverified",
-  "rule_summary": "The PATH Foundation trail etiquette page says electric bikes are permitted on its trails. This is a steward source, so the row is steward-only. Cobb County is In progress: a 2022 draft Chapter 90 amendment package proposed allowing only Class I e-bikes on the Silver Comet Trail, but adoption was not confirmed.",
+  "rule_summary": "The PATH Foundation trail etiquette page says electric bikes are permitted on its trails. This is a steward source, so the row is steward-only. Cobb County Code section 90-63(i), approved September 27, 2022, allows Class I e-bikes only on the Silver Comet Trail, Bob Callan Trail, and Noonday Creek Trail, and bars Class II and Class III on county park trails. See GA-CO-004.",
   "quote": "Motorized wheelchairs, electric scooters and electric bikes are permitted. Mopeds are not.",
   "source_url": "https://www.pathfoundation.org/etiquette",
   "source_label": "PATH Foundation, Trail Etiquette",
-  "checked": "2026-12-24",
+  "checked": "2026-12-30",
   "status": "steward-only",
   "site_page": "",
   "supplements": []

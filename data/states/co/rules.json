@@ -336,13 +336,13 @@
     "county": "Larimer",
     "applies_to": "all",
     "location_type": "county paved and natural surface trails",
-    "rule_summary": "Larimer County Natural Resources allows Class 1 and 2 e-bikes on all paved surface trails managed by LCDNR and prohibits e-bikes and other motorized devices on natural surface trails managed by LCDNR, except that beginning July 1, 2021, individuals with a mobility disability may use e-bikes as an other powered mobility device on all LCDNR paved and natural surface trails where bikes are allowed. The page is a 2021 study results update; check for later changes.",
+    "rule_summary": "Larimer County Natural Resources Regulations (published January 21, 2026) prohibit operating any class of electric powered bicycle on a natural surface trail, and prohibit operating a Class III e-bike on a hard surface trail. On natural surface trails fully located within U.S. Bureau of Reclamation property, Class I and II e-bikes are exempt and may be used where bicycles are otherwise permitted. On natural surface trails within all other parks and open spaces, Class I and II e-bikes operated by an individual with a mobility disability are exempt. A violation carries a fine of $100 plus fees and surcharges.",
     "allowed": "Conditional",
-    "conditions": "Class 1 and 2 on paved trails; prohibited on natural surface trails except mobility disability use",
-    "citation": "Larimer County, E-bike Study (results update 5/24/21)",
-    "source_url": "https://www.larimer.gov/naturalresources/e-bike-study",
-    "effective_date": "2021",
-    "last_verified_date": "2026-12-24"
+    "conditions": "Class 1 and 2 on hard-surface trails; Class 3 prohibited on trails; e-bikes prohibited on natural-surface trails except listed USBR and mobility-disability exceptions",
+    "citation": "Larimer County Natural Resources Regulations (2026), prohibited act 10 (Hours and Access / Use Restriction), and Section Z(4)",
+    "source_url": "https://www.larimer.gov/naturalresources/regulations",
+    "effective_date": "2026-01-21",
+    "last_verified_date": "2026-12-30"
   },
   {
     "rule_id": "CO-CO-004",
@@ -448,5 +448,35 @@
     "source_url": "https://www.broomfield.org/4159/E-Bikes-in-the-CCOB-Parks-and-Trails-Sys",
     "effective_date": "",
     "last_verified_date": "2026-12-24"
+  },
+  {
+    "rule_id": "CO-CO-011",
+    "jurisdiction_level": "County",
+    "jurisdiction_name": "Adams County Parks, Open Space and Cultural Arts",
+    "county": "Adams",
+    "applies_to": "all",
+    "location_type": "county parks, trails, and open space",
+    "rule_summary": "Adams County Parks Rule 3(g) says no person shall ride a bicycle, including electric powered bikes or unicycles, within any Adams County park, trail, or open space area except on trails where such use is designated, including day-of-use and directional designations, and at Riverdale Regional Park. The rule does not distinguish e-bike classes. Colorado state law limits Class 3 on bike or pedestrian paths unless the path is within a street or highway or the local authority permits Class 3 operation.",
+    "allowed": "Conditional",
+    "conditions": "Electric powered bikes only on trails where such use is designated, and at Riverdale Regional Park",
+    "citation": "Adams County Parks, Open Space and Cultural Arts Rules and Regulations, Rule 3(g)",
+    "source_url": "https://adamscountyco.gov/our-county/parks-open-space-cultural-arts/rules-and-regulations/",
+    "effective_date": "",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "rule_id": "CO-CO-012",
+    "jurisdiction_level": "County",
+    "jurisdiction_name": "Eagle County ECO Trails",
+    "county": "Eagle",
+    "applies_to": "all",
+    "location_type": "Eagle County non-motorized trails",
+    "rule_summary": "Eagle County ECO Trails says that in Eagle County jurisdiction, e-bikes are legal on non-motorized trails because state laws apply, and that Class 1 and Class 2 e-bikes are not considered motor vehicles. The FAQ does not mention Class 3. The Class 3 path limit comes from C.R.S. 42-4-1412(14), not from the county FAQ. E-bikes are not currently allowed on National Forest Service land, including the upper sections of the Vail Pass Trail. The FAQ says that as of February 2020, e-bikes were still not allowed on BLM lands in Eagle County on non-motorized trails. See trail rule TRL-CO-006 for the Vail Pass upper sections.",
+    "allowed": "Conditional",
+    "conditions": "Class 1 and 2 legal on county non-motorized trails; Class 3 path limit is state law; USFS and BLM trails follow federal rules",
+    "citation": "Eagle County ECO Trails Rules and Etiquette; C.R.S. 42-4-1412(14)",
+    "source_url": "https://www.eaglecounty.us/departments___services/eco_trails/rules___etiquette.php",
+    "effective_date": "",
+    "last_verified_date": "2026-12-30"
   }
 ]

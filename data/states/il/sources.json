@@ -222,5 +222,26 @@
     "type": "Municipal trail rules",
     "last_checked": "2026-12-23",
     "quoted_text": "Motor vehicles* prohibited. ... *This policy does not prohibit the use of mobility assistance devices and other approved accommodations under the Americans with Disabilities Act."
+  },
+  {
+    "source_name": "Illinois Vehicle Code - 625 ILCS 5/1-146",
+    "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K1-146",
+    "type": "State statute",
+    "last_checked": "2026-12-30",
+    "quoted_text": "except for vehicles moved solely by human power, motorized wheelchairs, low-speed electric bicycles, and low-speed gas bicycles."
+  },
+  {
+    "source_name": "17 Ill. Adm. Code 110.165",
+    "url": "https://www.ilga.gov/commission/jcar/admincode/017/017001100A01650R.html",
+    "type": "State administrative code",
+    "last_checked": "2026-12-30",
+    "quoted_text": "Bicycles and low-speed electric bicycles may be used on Department property only on a roadway designated for vehicular use, a parking lot, or a posted bicycle trail."
+  },
+  {
+    "source_name": "Forest Preserve District of Kane County General Use Ordinance",
+    "url": "https://kaneforest.com/upload/UseOrdinance.pdf",
+    "type": "Forest preserve ordinance",
+    "last_checked": "2026-12-30",
+    "quoted_text": "Low-speed electric bicycles equipped with fully operational pedals and an electric motor of less than 750 watts (Class 1 or Class 2 low speed electric bicycles) ... shall be considered a bicycle."
   }
 ]

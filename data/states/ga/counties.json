@@ -292,9 +292,9 @@
   "fips_code": "13067",
   "county_seat": "Marietta",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t40-ch6-16-(v29)-pdf.pdf?sfvrsn=f322c22b_0",
-  "ordinance_host": "Pending county ordinance lookup. A 2022 draft Chapter 90 amendment package (archived) proposed Class I only on Silver Comet, Bob Callan, and Noonday Creek trails; adoption not confirmed from an official current source"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/10572/1177899/pdf?forceDownload=true",
+  "ordinance_host": "Cobb County Code Sec. 90-63(i), Final Chapter 90 package approved September 27, 2022"
  },
  {
   "county_name": "Coffee County",

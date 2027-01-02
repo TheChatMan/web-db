@@ -28,5 +28,11 @@
   "rule_id": "CA-MU-001..005",
   "change": "Initial entry of municipal notices: City of San Diego (O-2026-142, under 12), Carlsbad (minimum age 12), Mill Valley and San Anselmo (Marin Class 2 pilot), City of Sacramento. City rules do not change county banners.",
   "source": "sandiego.gov; carlsbadca.gov; cityofmillvalley.gov; sananselmo.gov; cityofsacramento.gov"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "CA-ST-011; CA-CO-002; CA-CO-004; CA-CO-005; CA-CO-010; CA-CO-011; CA-CO-012",
+  "change": "Added CVC 21201(f) rear reflector or light rule. Updated Marin, Orange, and Sacramento county citations. Added Riverside Ordinance 995, Santa Cruz Chapter 9.54, and San Mateo Ordinance 4923 effective January 1, 2027. Riverside and Santa Cruz marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

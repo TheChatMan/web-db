@@ -2,24 +2,23 @@
   "files": {
     "counties.json": {
       "rows": 62,
-      "sha256": "321b40328dc631232d679419d2e4ecad89b30cebe49170d2904ba47075e2cf3e"
+      "sha256": "c569078684fd67716633ea8a1ba698e91ac9b58be72b5f8bc343177cd9adef33"
     },
     "rules.json": {
-      "rows": 22,
-      "sha256": "f52fe960c1afeb2c3027af2054745b23c2c11f7b5bbf818463fd673fd9a8b3c0"
+      "rows": 23,
+      "sha256": "545035586c70279c8b11f2af13a8bfdb5925686daef77d8409178568d9a5de8f"
     },
     "sources.json": {
-      "rows": 22,
-      "sha256": "d23acc14f38bdc40607b95b6cffab15a8eb6221ba3e20c2d42514da74429e43c"
+      "rows": 23,
+      "sha256": "bd2bfc68d1d9cccde975787d50cdcb4cf37b6df6c5e228a69ac8b1c142a03744"
     },
     "changelog.json": {
-      "rows": 3,
-      "sha256": "ed29df21dbe4a7ef2941e81fb9df518c823aae75ed92b022c9f49680712547a4"
+      "rows": 4,
+      "sha256": "8a25445fe257d329290fd4603a5504f27d9fb40cd1514a1bdae63dd7accda8b9"
     }
   },
-  "verified": 7,
+  "verified": 8,
   "pending": [
-    "Albany",
     "Allegany",
     "Broome",
     "Cattaraugus",

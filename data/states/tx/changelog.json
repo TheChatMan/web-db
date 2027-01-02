@@ -16,5 +16,11 @@
   "rule_id": "TX-CO-001..002; TX-MU-001..003",
   "change": "Initial entry of Travis County Code 232.017 and Williamson County Parks trail rules (both counties Verified), plus notices for City of Austin Urban Trails, Dallas Park and Recreation, and Hays County WCID 1 & 2.",
   "source": "traviscountytx.gov; wilcotx.gov; austintexas.gov; dallasparks.org; hayswcid.org"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "TX-ST-005",
+  "change": "Added the license, registration, title, and insurance exemption to conditions.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

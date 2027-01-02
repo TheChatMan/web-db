@@ -194,5 +194,12 @@
     "type": "Reference (county FIPS)",
     "last_checked": "2026-12-24",
     "quoted_text": "AZ|04|013|00037026|Maricopa County|H1|A"
+  },
+  {
+    "source_name": "Coconino County Parks rules PDF",
+    "url": "https://www.coconino.az.gov/DocumentCenter/View/1337/CCPR-Park-and-Event-Facility-Rules-and-Policies-combined?bidId=",
+    "type": "County parks rules",
+    "last_checked": "2026-12-30",
+    "quoted_text": "Class 1 and Class 2 e-bikes allowed on CCPR multi-use trails; Class 3 e-bikes not permitted."
   }
 ]

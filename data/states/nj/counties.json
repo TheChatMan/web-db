@@ -103,9 +103,9 @@
   "fips_code": "34023",
   "county_seat": "New Brunswick",
   "county_website_url": "",
-  "research_status": "In progress",
-  "code_of_ordinances_url (WSLL list, not individually verified)": "https://lis.njleg.state.nj.us/nxt/gateway.dll/statutes/1/32749/32750",
-  "ordinance_host": "Pending county ordinance lookup"
+  "research_status": "Verified",
+  "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.middlesexcountynj.gov/home/showpublisheddocument/9649",
+  "ordinance_host": "Middlesex County Parks Rules and Regulations, Resolution #25-1406-R"
  },
  {
   "county_name": "Monmouth County",

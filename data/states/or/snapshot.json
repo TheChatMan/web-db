@@ -2,22 +2,22 @@
   "files": {
     "counties.json": {
       "rows": 36,
-      "sha256": "3c6b3e9cfb9038419728198628eaed9be3cd1c7e557e0d9a641dea91ca0893b1"
+      "sha256": "71569a309f160088fd5eee1ba4954bbbf4f048e001846d77dd982137d634ec2a"
     },
     "rules.json": {
-      "rows": 26,
-      "sha256": "f5f27244701e1d57ddd145636c8d9d229d0a8a87795d0cc1e8956c106f6e4114"
+      "rows": 28,
+      "sha256": "3fb4939a8c70b39e8572db7caccf037d5cbe40693fd79d6bf49269b912f505f5"
     },
     "sources.json": {
-      "rows": 31,
-      "sha256": "165f02ad353bb92e87d103bd31c8fdfec048ebaef2e866cc40d0e9fb77007698"
+      "rows": 33,
+      "sha256": "8b723cca87f756506fb5a6943306358eb87ea123aff315929c661a8d7cc577ae"
     },
     "changelog.json": {
-      "rows": 4,
-      "sha256": "db37243ce948ebba28a2aa86a565ea1a2b41ef934623c314fd1a4dd70a307984"
+      "rows": 5,
+      "sha256": "6b6079254c6abc5bb834ac18fb3c986da0732c94bb9814798489a2801888b3de"
     }
   },
-  "verified": 1,
+  "verified": 2,
   "pending": [
     "Baker",
     "Benton",
@@ -32,7 +32,6 @@
     "Gilliam",
     "Grant",
     "Harney",
-    "Jackson",
     "Jefferson",
     "Josephine",
     "Klamath",

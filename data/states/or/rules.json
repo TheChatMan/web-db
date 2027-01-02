@@ -388,5 +388,35 @@
   "source_url": "https://bendoregon.gov/top-priorities/e-biking-in-bend/",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "OR-MU-004",
+  "jurisdiction_level": "Municipality",
+  "jurisdiction_name": "Tualatin Hills Park and Recreation District",
+  "county": "Washington",
+  "applies_to": "all",
+  "location_type": "THPRD parks, paths, and Regional Trail System",
+  "rule_summary": "Tualatin Hills Park and Recreation District Policy section 7.08 treats e-bicycles as motorized vehicles. Electric motorized vehicles are permitted for transportation purposes on the Regional Trail System, including the Westside, Rock Creek, Fanno Creek, and Waterhouse trails. E-bicycles are limited to Class I type. Class 2 and Class 3 are not within that allowance. Otherwise motorized vehicles are limited to designated roadways and parking areas, except mobility devices for persons with disabilities. This is a special-district rule, not a Washington County ordinance.",
+  "allowed": "Conditional",
+  "conditions": "Class 1 allowed for transportation on named regional trails; Class 2 and 3 not in that allowance",
+  "citation": "THPRD District Compiled Policies, Chapter 7, section 7.08",
+  "source_url": "https://www.tualatinhillsparks.org/DocumentCenter/View/1435/District-Compiled-Policies-Chapter-7-PDF",
+  "effective_date": "2022-11-12",
+  "last_verified_date": "2026-12-30"
+ },
+ {
+  "rule_id": "OR-CO-002",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Jackson County Parks (Bear Creek Greenway)",
+  "county": "Jackson",
+  "applies_to": "all",
+  "location_type": "Bear Creek Greenway",
+  "rule_summary": "Jackson County Parks Bear Creek Greenway rules set a 15 mph speed limit and say no motorized vehicles. Jackson County Code Chapter 1228 says a person shall not ride a bicycle in excess of 15 miles per hour unless otherwise posted, and no unauthorized person shall operate a motorized vehicle within the Greenway except in designated areas. Neither the Greenway page nor Chapter 1228 states whether e-bikes count as motorized vehicles. Oregon law treats an electric assisted bicycle as a bicycle for the vehicle code.",
+  "allowed": "Conditional",
+  "conditions": "15 mph on Bear Creek Greenway; county does not state whether e-bikes are motorized vehicles",
+  "citation": "Jackson County Code Ch. 1228 (sections 1228.06(b)(2), 1228.06(d)(1)); Bear Creek Greenway Trail Etiquette and Rules",
+  "source_url": "https://www.jacksoncountyor.gov/departments/parks/greenway/trail_etiquette___rules.php",
+  "effective_date": "",
+  "last_verified_date": "2026-12-30"
  }
 ]

@@ -28,5 +28,11 @@
   "rule_id": "counties",
   "change": "All 95 Tennessee counties (FIPS 47001 Anderson to 47189 Wilson) entered as In progress. No verified published county-level e-bike rule was found in this pass; Metro Nashville documents show no change to local e-bike regulations.",
   "source": "census.gov; county and metro pages checked"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "TN-ST-001; TN-ST-002; TN-ST-003; TN-ST-004; TN-ST-007",
+  "change": "Replaced Justia links with the official 2016 Public Chapter 823 act PDF. TN-ST-009 and the class statute URL stay on the prior links because no readable official codified copy was verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

@@ -16,5 +16,11 @@
   "rule_id": "PA-CO-001..002; PA-MU-001; (counties)",
   "change": "Montgomery County (Ordinance 25-2, August 14, 2025) and York County (Heritage Rail Trail Class 1 only) set to Verified on county-level park rules. Other 65 counties In progress. Doylestown Borough Ordinance 2026-12 recorded as a municipal notice in Bucks County, which stays In progress.",
   "source": "montgomerycountypa.gov; yorkcountypa.gov; ecode360.com"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "PA-CO-003; PA-CO-004",
+  "change": "Added Bucks Ordinance 170 as amended by 174, and Chester Ordinance 2025-02. Bucks and Chester marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

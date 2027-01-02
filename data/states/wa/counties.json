@@ -328,9 +328,9 @@
     "fips_code": "53073",
     "county_seat": "Bellingham",
     "county_website_url": "",
-    "research_status": "In progress",
-    "code_of_ordinances_url (WSLL list, not individually verified)": "https://app.leg.wa.gov/RCW/default.aspx?cite=46.61.710",
-    "ordinance_host": "Pending county ordinance lookup"
+    "research_status": "Verified",
+    "code_of_ordinances_url (WSLL list, not individually verified)": "https://www.whatcomcounty.us/3867/Park-Rules",
+    "ordinance_host": "Whatcom County Parks Rules, Regulations and Policies"
   },
   {
     "county_name": "Whitman County",

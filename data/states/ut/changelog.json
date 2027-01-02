@@ -28,5 +28,11 @@
   "rule_id": "UT-MU-001..002",
   "change": "Initial entry of city notices: Park City singletrack and pathway rules, and Salt Lake City ordinance amendment approved December 1, 2026. Other 28 counties In progress.",
   "source": "parkcity.gov; slc.gov"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "UT-CO-002",
+  "change": "Added Salt Lake County Ordinance 11.33.30(A). Salt Lake marked Verified. Summit County was not added because UT-BASIN-001 already records it.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

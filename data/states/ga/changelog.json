@@ -28,5 +28,11 @@
   "rule_id": "GA-MU-001",
   "change": "Initial entry of municipal notice: City of Alpharetta Sec. 32-4 (Class 1 and 2 on Greenway and AlphaLoop, Class 3 prohibited). Does not change the Fulton County banner.",
   "source": "Alpharetta code"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "GA-CO-004; TRL-GA-002",
+  "change": "Added Cobb County Code section 90-63(i) from the Final Chapter 90 package approved September 27, 2022. Cobb marked Verified. Updated the Silver Comet trail note.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

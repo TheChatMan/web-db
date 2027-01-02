@@ -28,5 +28,11 @@
     "rule_id": "AZ-MU-001..006",
     "change": "Initial entry of city notices: Phoenix, Scottsdale, Tucson, Tempe, Mesa, Flagstaff.",
     "source": "Official city publications"
+  },
+  {
+    "date": "2026-12-30",
+    "rule_id": "AZ-CO-005",
+    "change": "Added Coconino County Parks December 9, 2025 rules. Coconino marked Verified.",
+    "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
   }
 ]

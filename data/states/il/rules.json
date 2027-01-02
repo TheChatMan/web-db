@@ -145,9 +145,9 @@
     "allowed": "Conditional",
     "conditions": "Posted bicycle trails, vehicular roads, and parking lots only; 20 mph max (10 mph in parking areas); obey one-way postings",
     "citation": "17 Ill. Adm. Code 110.165 (45 Ill. Reg. 12553)",
-    "source_url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-17-SS-110.165",
+    "source_url": "https://www.ilga.gov/commission/jcar/admincode/017/017001100A01650R.html",
     "effective_date": "2021-09-24",
-    "last_verified_date": "2026-12-23"
+    "last_verified_date": "2026-12-30"
   },
   {
     "rule_id": "IDNR-T-001",
@@ -306,13 +306,13 @@
     "county": "Kane",
     "applies_to": "Class 1, Class 2",
     "location_type": "forest preserve trails",
-    "rule_summary": "Under the Forest Preserve District of Kane County General Use Ordinance, Class 1 and Class 2 low-speed electric bicycles (fully operational pedals, motor under 750W, max speed under 20 mph) are treated as bicycles and allowed on trails with a 15 mph trail speed limit.",
+    "rule_summary": "Under the Forest Preserve District of Kane County General Use Ordinance, Chapter 3, Section 5, Class 1 or Class 2 low-speed electric bicycles with fully operational pedals, a motor of less than 750 watts, and a maximum speed under 20 mph when powered solely by the motor are considered bicycles. Kane County Connects reported on May 28, 2024 that the trail speed limit is 15 mph. The ordinance text sets 15 mph for roads, drives, and parking areas, and does not state a separate bicycle trail speed.",
     "allowed": "Conditional",
-    "conditions": "15 mph trail speed limit; Class 1 and Class 2 only",
-    "citation": "Forest Preserve District of Kane County General Use Ordinance (quoted on Kane County Connects, 2024-05-28)",
-    "source_url": "https://kanecountyconnects.com/article/KaneCountyForestPreserve-E-Bikes",
+    "conditions": "Class 1 and Class 2 treated as bicycles; 15 mph trail speed reported by Kane County Connects",
+    "citation": "Forest Preserve District of Kane County General Use Ordinance, Chapter 3, Section 5; Kane County Connects, May 28, 2024",
+    "source_url": "https://kaneforest.com/upload/UseOrdinance.pdf",
     "effective_date": "2024-05-28",
-    "last_verified_date": "2026-12-23"
+    "last_verified_date": "2026-12-30"
   },
   {
     "rule_id": "IL-CO-007",
@@ -321,13 +321,13 @@
     "county": "Kane",
     "applies_to": "Class 3",
     "location_type": "forest preserve trails",
-    "rule_summary": "Class 3 and above e-bikes are not permitted on trails maintained by the Forest Preserve District of Kane County.",
+    "rule_summary": "Kane County Connects reported that Class 3 and above e-bikes are not permitted on trails maintained by the Forest Preserve District of Kane County. The General Use Ordinance treats only Class 1 or Class 2 low-speed electric bicycles as bicycles, and prohibits motorized bicycles on any path or trail on District property.",
     "allowed": "No",
     "conditions": "Class 3 prohibited on District trails",
-    "citation": "Forest Preserve District of Kane County General Use Ordinance (quoted on Kane County Connects, 2024-05-28)",
-    "source_url": "https://kanecountyconnects.com/article/KaneCountyForestPreserve-E-Bikes",
+    "citation": "Forest Preserve District of Kane County General Use Ordinance, Chapter 3, Section 5; Kane County Connects, May 28, 2024",
+    "source_url": "https://kaneforest.com/upload/UseOrdinance.pdf",
     "effective_date": "2024-05-28",
-    "last_verified_date": "2026-12-23"
+    "last_verified_date": "2026-12-30"
   },
   {
     "rule_id": "IL-CO-008",
@@ -411,13 +411,13 @@
     "county": "Cook",
     "applies_to": "Class 3",
     "location_type": "city bike lanes & sidewalks",
-    "rule_summary": "Under current Evanston City Code, riders may not operate a Class 3 e-bike in a bike lane or on a sidewalk. Evanston notes it is reviewing its local rules ahead of Illinois P.A. 104-854 (SB 3484) taking effect January 1, 2027 (which includes state preemption of municipal low-speed e-bike rules).",
-    "allowed": "No",
-    "conditions": "Class 3 prohibited in Evanston bike lanes and on sidewalks under current city code; under review for 2027-01-01 state law",
-    "citation": "City of Evanston Micromobility Safety Law Guidance",
-    "source_url": "https://www.cityofevanston.org/explore/transportation_mobility/micromobility_safety_law.php",
-    "effective_date": "2026-01-01",
-    "last_verified_date": "2026-12-23"
+    "rule_summary": "Starting January 1, 2027, Illinois P.A. 104-0854 reserves regulation of low-speed electric bicycles to the State, with specified exceptions. Under 625 ILCS 5/11-1517, a person may operate a low-speed electric bicycle upon any highway, street, or roadway authorized for use by bicycles, including bicycle lanes. A person may not operate a low-speed electric bicycle on a sidewalk. A person may operate a Class 3 low-speed electric bicycle only if the person is 16 years of age or older. Evanston's earlier city-code ban on Class 3 in bike lanes and on sidewalks is displaced by that state preemption, except as Section 11-1517 specifically authorizes local regulation.",
+    "allowed": "Conditional",
+    "conditions": "From January 1, 2027: Class 3 allowed in bike lanes for riders 16+; prohibited on sidewalks",
+    "citation": "Illinois P.A. 104-0854, 625 ILCS 5/11-1517(e), (g), (h), (i)",
+    "source_url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0854",
+    "effective_date": "2027-01-01",
+    "last_verified_date": "2027-01-01"
   },
   {
     "rule_id": "IL-MU-002",
@@ -508,5 +508,20 @@
     "source_url": "https://www.springfieldparks.org/Resources/c1096a74-d364-4bb6-838b-33d19427fd27/2024_SPD_general_use_ordinance_final.pdf",
     "effective_date": "",
     "last_verified_date": "2026-12-23"
+  },
+  {
+    "rule_id": "IL-ST-010",
+    "jurisdiction_level": "State",
+    "jurisdiction_name": "State of Illinois",
+    "county": "Statewide",
+    "applies_to": "all",
+    "location_type": "motor vehicle definition",
+    "rule_summary": "The Illinois Vehicle Code definition of motor vehicle excludes vehicles moved solely by human power, motorized wheelchairs, low-speed electric bicycles, and low-speed gas bicycles. Both the text before P.A. 104-854 and the text after that amendment, effective January 1, 2027, keep that exclusion. The section defines motor vehicle only. It does not state a license, registration, or title rule.",
+    "allowed": "N/A (definition)",
+    "conditions": "Excluded from the definition of 'motor vehicle'",
+    "citation": "625 ILCS 5/1-146",
+    "source_url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K1-146",
+    "effective_date": "",
+    "last_verified_date": "2026-12-30"
   }
 ]

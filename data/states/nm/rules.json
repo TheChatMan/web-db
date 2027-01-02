@@ -23,7 +23,7 @@
     "location_type": "definitions, motor vehicle and off-highway motor vehicle",
     "rule_summary": "The Motor Vehicle Code definition of 'motor vehicle' does not include an electric-assisted bicycle (66-1-4.11(H)), and the definition of 'off-highway motor vehicle' does not include an electric-assisted bicycle (66-1-4.13(B)).",
     "allowed": "N/A (definition)",
-    "conditions": "",
+    "conditions": "E-bikes are excluded from the motor vehicle and off-highway motor vehicle definitions",
     "citation": "NMSA 1978, 66-1-4.11(H); 66-1-4.13(B)",
     "source_url": "https://www.nmlegis.gov/Sessions/23%20Regular/final/SB0069.pdf",
     "effective_date": "2023-07-01",

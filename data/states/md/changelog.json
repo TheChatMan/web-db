@@ -16,5 +16,11 @@
   "rule_id": "MD-CO-001..004; MD-MU-001; (counties)",
   "change": "Montgomery (MC-26-001, June 18, 2026), Prince George's (PG-23-01), Anne Arundel and Baltimore city (24510, independent city) set to Verified on county-level or county-equivalent rules. Other 20 county equivalents In progress. Ocean City boardwalk rule recorded as a municipal notice in Worcester County, which stays In progress. Howard County CB 49-2021 (introduced) mentions electronic bikes, but the current county code could not be read (code host timed out), so Howard stays In progress.",
   "source": "montgomeryplanningboard.org; montgomeryparks.org; pgparks.com; aacounty.org; codes.baltimorecity.gov; oceancitymd.gov"
+ },
+ {
+  "date": "2026-12-30",
+  "rule_id": "MD-CO-003; MD-CO-005; MD-CO-006",
+  "change": "Updated Anne Arundel citation to sections 14-1-102 and 14-2-115. Added Carroll and Howard county park rules. Carroll and Howard marked Verified.",
+  "source": "Official sources checked 2026-12-30; Evanston checked against P.A. 104-0854"
  }
 ]

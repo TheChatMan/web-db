@@ -238,5 +238,35 @@
   "source_url": "https://ecode360.com/DO1641/laws/LF2818352.pdf",
   "effective_date": "",
   "last_verified_date": "2026-12-24"
+ },
+ {
+  "rule_id": "PA-CO-003",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Bucks County Park System",
+  "county": "Bucks",
+  "applies_to": "all",
+  "location_type": "county park trails, paved roads, and natural areas",
+  "rule_summary": "Bucks County Ordinance No. 170, as amended by Ordinance No. 174, effective October 1, 2025: an e-bike must weigh not more than 100 pounds, have a motor of not more than 750 watts, have operable pedals, and not exceed 20 mph on a level surface when powered by the motor only. This excludes Class 3. E-bikes are allowed only on specifically designated areas or trails and paved roads, and not within natural areas. On non-motorized trails, riders must use human power or pedal-assist only; using the motor exclusively for an extended period of time without pedaling is prohibited; and speed may not exceed 15 mph while using the electric motor. Riders must yield to pedestrians and give an audible signal before passing.",
+  "allowed": "Conditional",
+  "conditions": "PA-compliant e-bikes on designated trails and paved roads; pedal-assist only on non-motorized trails; 15 mph while using the motor",
+  "citation": "Bucks County Ordinance No. 170 as amended by Ordinance No. 174, section 7",
+  "source_url": "https://www.buckscounty.gov/DocumentCenter/View/23254/Bucks-County-Ordinance-170-as-amended-by-174-Parks-Rules-and-Regulations",
+  "effective_date": "2025-10-01",
+  "last_verified_date": "2026-12-30"
+ },
+ {
+  "rule_id": "PA-CO-004",
+  "jurisdiction_level": "County",
+  "jurisdiction_name": "Chester County Parks and Trails",
+  "county": "Chester",
+  "applies_to": "all",
+  "location_type": "county park roads and trails",
+  "rule_summary": "Chester County Ordinance No. 2025-02, approved July 23, 2025, section 22.B: e-bikes must meet the pedalcycle with electric assist definition in 75 Pa. C.S. They are permitted on public use roads unless marked prohibited to bicycles, and on trails where traditional bikes are permitted. E-bike users shall propel their e-bikes by pedaling on trails; throttle-only functionality is not permitted on trails. Riders may not exceed the posted speed limit. A helmet is required for a youth under 12 in the rider's care.",
+  "allowed": "Conditional",
+  "conditions": "PA-compliant e-bikes on roads and trails where bikes are allowed; pedal on trails; no throttle-only on trails",
+  "citation": "Chester County Ordinance No. 2025-02, section 22.B",
+  "source_url": "https://www.chesco.org/DocumentCenter/View/80566",
+  "effective_date": "2025-07-23",
+  "last_verified_date": "2026-12-30"
  }
 ]
