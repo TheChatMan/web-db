@@ -1,0 +1,13 @@
+---
+description: Rule cards, county view, and trail override UI
+globs: ["src/components/**"]
+alwaysApply: false
+---
+
+Read AGENTS.md and follow it.
+
+- `RuleCard.astro` renders one rule. Keep `data-rule`, `data-classes`, `id={rule.rule_id}`, `data-citation`, `data-source-link`, and `data-source-onfile`.
+- `CountyView.astro` owns the county answer. Keep `data-county-answer` and `data-muni-note`. A city or village ordinance stays in the municipal note. It never flips the county banner.
+- `TrailOverrides.astro` owns county trail boxes. Keep `data-trail-overrides`, `data-trail-override`, `data-trail-table`, and `data-trail-scope`.
+- Source link text is a human label from `sources.json`, `source_label`, `Official ordinance`, or `Read official source`. Never use a raw URL or `Read source for {rule_id}` as link text.
+- Keep citation text in `data-citation`. Keep `rule.rule_id` in the quiet footer metadata.

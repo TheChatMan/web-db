@@ -24,6 +24,34 @@ Static Astro site for US e-bike rules. Wisconsin is the live state. Read this be
 - `lighthouserc.cjs`: Lighthouse CI against `dist/`.
 - `.github/workflows/site.yml`: the `site` workflow.
 
+## File-to-Responsibility Map
+
+| Path | Primary exports | Responsibility |
+| --- | --- | --- |
+| `src/pages/index.astro` | default page | Home `/` |
+| `src/pages/[state]/index.astro` | `getStaticPaths` | Live state map `/wi/` |
+| `src/pages/[state]/[county]/index.astro` | `getStaticPaths` | County page `/wi/milwaukee/` |
+| `src/pages/[state]/[county]/[klass].astro` | `getStaticPaths` | Class page `/wi/milwaukee/c2/` |
+| `src/pages/[state]/state-law.astro` | `getStaticPaths` | State law `/wi/state-law/` |
+| `src/pages/[state]/trail/[slug]/index.astro` | `getStaticPaths` | Trail page |
+| `src/components/CountyView.astro` | default component | County answer, banner, municipal note |
+| `src/components/RuleCard.astro` | default component | One rule card, citation, source button |
+| `src/components/TrailOverrides.astro` | default component | County trail override boxes |
+| `src/lib/search-index.mjs` | `searchRows` | Unified search rows |
+| `src/pages/search/[state].json.js` | `GET` | Search JSON `/search/wi.json` |
+| `public/scripts/search.js` | browser IIFE | County, trail, and park search UI |
+| `src/styles/tokens.css` | `--st-primary`, `--st-accent` | Per-state color tokens |
+| `src/styles/theme.css` | citation and stamp rules | Theme, stamps, citation strip |
+| `src/lib/data.mjs` | `stateData`, `allLiveSources` | Load a state pack |
+| `src/lib/rules.mjs` | `pageModel`, `sourceMode`, `slugify` | Rule grouping and source mode |
+| `src/lib/status.mjs` | `verdict`, `chipLabel` | Allowed-value verdicts |
+| `src/lib/banner.mjs` | `classBanner`, `overallStatus` | County class banner copy |
+| `src/lib/trail-rules.mjs` | `countyOverrideModel`, `trailPageModel` | Trail override and note models |
+| `scripts/validate-data.mjs` | CLI | Snapshot hashes, schema, row counts |
+| `scripts/verify` | CLI | Validate, contrast, build, HTML, links, screenshots |
+| `tests/site.spec.js` | Playwright specs | Page, citation, trail, and axe checks |
+| `tests/trail-rules.check.mjs` | `node:test` | Trail override model checks |
+
 ## Find code efficiently
 
 - Start with this file's site map and the brief's "Read first" list.

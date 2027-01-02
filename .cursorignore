@@ -1,0 +1,11 @@
+package-lock.json
+dist/
+.astro/
+node_modules/
+test-results/
+playwright-report/
+.lighthouseci/
+*.png
+data/us-cities.json
+data/states/*/snapshot.json
+public/search/**
