@@ -57,10 +57,10 @@ const browseItems = live.map((state) => {
       <h1>Can I ride<br />here?</h1>
       <p class="sub">US eBike Database. Pick your class. Search any trail or {liveUnitLabel(false, true)}. Get a plain answer with the source underneath.</p>
       <form class="search" action={stateHref(primary.code)} method="get">
-        <label class="vh" for="county-search">Search a trail or {liveUnitLabel(false, true)}</label>
+        <label class="vh" for="county-search">Search city, county, park, or trail...</label>
         <div class="sbox">
           <Icon name="search" />
-          <input id="county-search" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder={`${liveUnitLabel()} or trail`} />
+          <input id="county-search" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search city, county, park, or trail..." data-search-scope="all" />
           <button class="go" type="submit">Check</button>
         </div>
         <ul id="search-results" hidden></ul>

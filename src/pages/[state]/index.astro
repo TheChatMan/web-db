@@ -72,10 +72,10 @@ const countyItems = rows.map((county) => {
     <div class="mapbar">
       <div class="map-tools">
         <form class="search" action={path} method="get">
-          <label class="vh" for="map-search">Search a {unit.toLowerCase()} or trail</label>
+          <label class="vh" for="map-search">Search city, county, park, or trail</label>
           <div class="sbox">
             <Icon name="search" />
-            <input id="map-search" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder={`Search a ${unit.toLowerCase()} or trail`} />
+            <input id="map-search" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="Search city, county, park, or trail" />
             <button class="go" type="submit">Check</button>
           </div>
           <ul id="search-results" hidden></ul>

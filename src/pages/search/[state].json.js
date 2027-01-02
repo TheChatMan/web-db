@@ -1,4 +1,4 @@
-import { searchRows } from "../../lib/search-index.mjs";
+import { searchPayload } from "../../lib/search-index.mjs";
 import { liveStates } from "../../lib/states.mjs";
 
 export function getStaticPaths() {
@@ -9,7 +9,7 @@ export function getStaticPaths() {
 }
 
 export function GET({ props }) {
-  return new Response(JSON.stringify(searchRows(props.state.code)), {
+  return new Response(JSON.stringify(searchPayload(props.state.code)), {
     headers: { "Content-Type": "application/json; charset=utf-8" },
   });
 }

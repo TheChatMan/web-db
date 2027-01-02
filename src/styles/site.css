@@ -1110,7 +1110,18 @@ html[data-mode="dark"] .donate-qr img {
   text-decoration: none;
   font-weight: 700;
 }
-#search-results a span {
+#search-results a .hit-copy {
+  min-width: 0;
+  font-weight: 700;
+}
+#search-results a .hit-name {
+  font-weight: 700;
+}
+#search-results a .hit-sub {
+  font-weight: 600;
+  color: #4f5c55;
+}
+#search-results a .hit-kind {
   flex: none;
   font-size: 12px;
   font-weight: 700;
